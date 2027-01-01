@@ -2,6 +2,7 @@ import { createContext, useContext, useLayoutEffect, useState } from "react";
 import type { State } from "../db/storage";
 import type { Round } from "../modules/flashcards/Session";
 import type { GrammarRound } from "../modules/grammar/Grammar";
+import type { UnitTestRound } from "../modules/unit-test/UnitTest";
 
 export type PlaylistMeta = {
   tempo: 3 | 6 | 12;
@@ -14,6 +15,7 @@ export type Destination = {
   path: string;
   round?: Round;
   grammar?: GrammarRound;
+  unitTest?: UnitTestRound;
   story?: string;
   listening?: { wordIds: string[]; storyIds: string[] };
   mode?: string;

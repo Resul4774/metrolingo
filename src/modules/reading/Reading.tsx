@@ -16,6 +16,7 @@ import {
 import type { State } from "../../db/storage";
 import { recordActivity } from "../../engine/activity";
 import { triggerHaptic } from "../../engine/haptics";
+import { playSfx } from "../../engine/sfx";
 import { Options } from "../flashcards/Session";
 import { ListenButton } from "../practice/Audio";
 import {
@@ -206,11 +207,16 @@ function Reader({
   async function answer(choice: number) {
     if (saving || finished) return;
     const question = story.questions[answers.length];
-    if (question)
+    if (question) {
       triggerHaptic(
         choice === question.answer ? "correct" : "incorrect",
         state.haptics,
       );
+      playSfx(choice === question.answer ? "correct" : "incorrect", {
+        enabled: state.sfx,
+        silent: state.audio.silent,
+      });
+    }
     const next = [...answers, choice];
     if (next.length < story.questions.length) {
       setAnswers(next);

@@ -8,6 +8,8 @@ import type { StoryLibrary } from "../reading/model";
 import { DrawingBoard } from "./DrawingBoard";
 import { Listening } from "./Listening";
 import { Kana } from "./Kana";
+import { Reflex } from "./Reflex";
+import { Shadowing } from "./Shadowing";
 import "./practice.css";
 
 export function Practice({
@@ -53,11 +55,15 @@ export function Practice({
           ["/kana", "Kana"],
           ["/writing", "Çizim"],
           ["/listening", "Dinleme"],
+          ["/reflex", "Refleks"],
+          ["/shadowing", "Gölgeleme"],
           ["/reading", "Okuma"],
           ["/grammar", "Dil Bilgisi"],
         ] as const)
       : ([
           ["/listening", "Dinleme"],
+          ["/reflex", "Refleks"],
+          ["/shadowing", "Gölgeleme"],
           ["/reading", "Okuma"],
           ["/grammar", "Dil Bilgisi"],
         ] as const);
@@ -118,6 +124,14 @@ export function Practice({
         <DrawingBoard
           library={writing}
           {...{ state, change, run, navigate, onAdvance, nextTitle }}
+        />
+      ) : page === "/reflex" ? (
+        <Reflex {...{ state, change, activeLevel }} />
+      ) : page === "/shadowing" ? (
+        <Shadowing
+          decks={decks}
+          stories={passages}
+          {...{ state, change, navigate, activeLevel }}
         />
       ) : page === "/reading" ? (
         <Reading

@@ -33,7 +33,14 @@ export async function enableLightTheme(page: Page) {
 
 export async function openPracticeMode(
   page: Page,
-  mode: "Dinleme" | "Okuma" | "Dil Bilgisi" | "Kana" | "Çizim",
+  mode:
+    | "Dinleme"
+    | "Refleks"
+    | "Gölgeleme"
+    | "Okuma"
+    | "Dil Bilgisi"
+    | "Kana"
+    | "Çizim",
 ) {
   const switchBar = page.locator(".practice-switch");
   if (!(await switchBar.isVisible())) {

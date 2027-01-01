@@ -21,6 +21,7 @@ import {
 import type { State } from "../../db/storage";
 import { recordActivity } from "../../engine/activity";
 import { triggerHaptic } from "../../engine/haptics";
+import { playSfx } from "../../engine/sfx";
 import {
   effectiveScopeLabel,
   lessonLevel,
@@ -453,6 +454,10 @@ function Question({
   async function submit(correct: boolean, choice?: number) {
     if (submitting.current || result) return;
     triggerHaptic(correct ? "correct" : "incorrect", state.haptics);
+    playSfx(correct ? "correct" : "incorrect", {
+      enabled: state.sfx,
+      silent: state.audio.silent,
+    });
     submitting.current = true;
     setSaving(true);
     try {
@@ -672,7 +677,22 @@ function Question({
           </h1>
           <p>{exercise.prompt}</p>
           {exercise.type === "fill" && (
-            <Reading value={exercise.sentence} settings={state} />
+            <>
+              <Reading value={exercise.sentence} settings={state} />
+              {!result && (
+                <div className="grammar-listen-row">
+                  <ListenButton
+                    text={exercise.sentence.text.replace(
+                      /___+/g,
+                      state.lang === "jp" ? "、" : " ... ",
+                    )}
+                    lang={state.lang}
+                    label="Cümleyi Dinle"
+                    description="Soru cümlesini dinle"
+                  />
+                </div>
+              )}
+            </>
           )}
         </div>
         <div className="grammar-controls">
@@ -700,6 +720,14 @@ function Question({
                   <Reading value={solution(exercise, state)} settings={state} />
                 )}
                 <p>{exercise.feedback}</p>
+                <div className="grammar-listen-row">
+                  <ListenButton
+                    text={solution(exercise, state).text}
+                    lang={state.lang}
+                    label="Doğru Cümleyi Dinle"
+                    description="Doğru cümleyi dinle"
+                  />
+                </div>
               </div>
             )}
           </div>

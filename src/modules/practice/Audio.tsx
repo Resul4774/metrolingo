@@ -6,9 +6,10 @@ import {
   useState,
   type ReactNode,
 } from "react";
-import { Volume2, VolumeX } from "lucide-react";
+import { Sparkles, Volume2, VolumeX } from "lucide-react";
 import type { Lang } from "../../data";
 import type { State } from "../../db/storage";
+import { playSfx } from "../../engine/sfx";
 import {
   deviceVoices,
   offlineVoice,
@@ -80,6 +81,24 @@ export function AudioSettingsPanel({ state, change }: SettingsProps) {
     <section id="audio" className="panel settings">
       <h2>Ses ve dinleme</h2>
       <SilentToggle {...{ state, change }} />
+      <button
+        aria-pressed={state.sfx}
+        onClick={() => {
+          const next = !state.sfx;
+          if (next && !state.audio.silent) {
+            playSfx("correct", { enabled: true, silent: false });
+          }
+          change({ ...state, sfx: next });
+        }}
+      >
+        <Sparkles size={18} />
+        Ses Efektleri · {state.sfx ? "Açık" : "Kapalı"}
+      </button>
+      {state.audio.silent && state.sfx && (
+        <small>
+          Sessiz Metro Modu açıkken ses efektleri otomatik olarak susturulur.
+        </small>
+      )}
       <button
         onClick={() =>
           change({

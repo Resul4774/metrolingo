@@ -253,6 +253,67 @@ console.log(
   `Validated ${tokenCount} story tokens. Zero duplicate IDs, duplicate word-and-meaning pairs, generic or empty notes, or missing reading and romaji fields.`,
 );
 
+const contrastRaw = readFileSync(
+  new URL("../src/data/en/contrast_drills.json", import.meta.url),
+  "utf8",
+);
+const contrastDrills = JSON.parse(contrastRaw);
+assert(
+  Array.isArray(contrastDrills) && contrastDrills.length >= 50,
+  "contrast_drills.json must have at least 50 items",
+);
+const contrastCategories = new Set([
+  "articles",
+  "tense",
+  "make-do",
+  "since-for",
+  "prepositions",
+]);
+const contrastLevels = new Set(["A1", "A2", "B1", "B2", "C1"]);
+const seenContrastCategories = new Set();
+const seenContrastLevels = new Set();
+const contrastIds = new Set();
+for (const item of contrastDrills) {
+  unique(contrastIds, item.id, "Duplicate contrast drill ID");
+  assert(
+    contrastCategories.has(item.category),
+    `Invalid contrast category: ${item.category}`,
+  );
+  assert(
+    contrastLevels.has(item.level),
+    `Invalid contrast level: ${item.level}`,
+  );
+  seenContrastCategories.add(item.category);
+  seenContrastLevels.add(item.level);
+  required(item.promptTr, `${item.id}: promptTr`);
+  required(item.sentence, `${item.id}: sentence`);
+  assert(item.sentence.includes("___"), `${item.id}: missing ___ blank`);
+  assert(
+    Array.isArray(item.options) &&
+      item.options.length === 4 &&
+      new Set(item.options).size === 4,
+    `${item.id}: must have 4 unique options`,
+  );
+  assert(
+    Number.isInteger(item.answer) && item.options[item.answer] !== undefined,
+    `${item.id}: invalid answer index`,
+  );
+  explanation(item.tipTr, `${item.id}: tipTr`);
+}
+assert.deepEqual(
+  seenContrastCategories,
+  contrastCategories,
+  "All 5 English contrast categories must be covered",
+);
+assert.deepEqual(
+  seenContrastLevels,
+  contrastLevels,
+  "All 5 English levels (A1–C1) must be covered in contrast_drills.json",
+);
+console.log(
+  `Validated ${contrastDrills.length} English contrastive reflex drills across 5 categories and 5 levels.`,
+);
+
 if (process.argv.includes("--precache")) {
   const dist = new URL("../dist/", import.meta.url);
   const assets = new URL("assets/", dist);
@@ -270,6 +331,16 @@ if (process.argv.includes("--precache")) {
       `Missing precache entry: ${packName}`,
     );
   }
+  const contrastFile = names.find(
+    (name) =>
+      name.startsWith("contrast_drills-") &&
+      name.endsWith(".json") &&
+      readFileSync(new URL(name, assets), "utf8") === contrastRaw,
+  );
+  assert(
+    contrastFile && worker.includes(`url:"assets/${contrastFile}"`),
+    "Missing precache entry: contrast_drills",
+  );
   for (const level of Object.keys(lists)) {
     const module = names.find(
       (name) => name.startsWith(level + "-") && name.endsWith(".js"),
@@ -280,6 +351,6 @@ if (process.argv.includes("--precache")) {
     );
   }
   console.log(
-    `Workbox precaches all ${sourcePacks.size} N5–N1 JSON packs and ${Object.keys(lists).length} curriculum modules.`,
+    `Workbox precaches all ${sourcePacks.size} N5–N1 JSON packs, contrast_drills.json, and ${Object.keys(lists).length} curriculum modules.`,
   );
 }

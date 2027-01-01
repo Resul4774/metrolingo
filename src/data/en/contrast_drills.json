@@ -1,0 +1,502 @@
+[
+  {
+    "id": "en-art-a1-1",
+    "level": "A1",
+    "category": "articles",
+    "promptTr": "Uygun artikeli seç (artikel yoksa Ø).",
+    "sentence": "I drink ___ water every morning.",
+    "options": ["a", "an", "the", "Ø (artikel yok)"],
+    "answer": 3,
+    "tipTr": "Sayılamayan isimlerden genel olarak söz ederken artikel kullanılmaz: “I drink water.”"
+  },
+  {
+    "id": "en-art-a1-2",
+    "level": "A1",
+    "category": "articles",
+    "promptTr": "Uygun artikeli seç.",
+    "sentence": "She bought ___ umbrella before the rain started.",
+    "options": ["a", "an", "the", "Ø (artikel yok)"],
+    "answer": 1,
+    "tipTr": "“umbrella” ünlü sesle (a/u) başladığı ve ilk kez söz edildiği için “an” gelir."
+  },
+  {
+    "id": "en-art-a2-1",
+    "level": "A2",
+    "category": "articles",
+    "promptTr": "Uygun artikeli seç.",
+    "sentence": "Could you close ___ door, please?",
+    "options": ["a", "an", "the", "Ø (artikel yok)"],
+    "answer": 2,
+    "tipTr": "İkinizin de hangi kapıdan söz ettiğinizi bildiğiniz belirli bir nesne olduğu için “the” kullanılır."
+  },
+  {
+    "id": "en-art-a2-2",
+    "level": "A2",
+    "category": "articles",
+    "promptTr": "Uygun artikeli seç (artikel yoksa Ø).",
+    "sentence": "My brother goes to work by ___ train.",
+    "options": ["a", "an", "the", "Ø (artikel yok)"],
+    "answer": 3,
+    "tipTr": "“by” ile ulaşım aracı söylerken artikel konmaz: by train, by bus, by subway."
+  },
+  {
+    "id": "en-art-b1-1",
+    "level": "B1",
+    "category": "articles",
+    "promptTr": "Uygun artikeli seç.",
+    "sentence": "It took us ___ hour to reach the airport.",
+    "options": ["a", "an", "the", "Ø (artikel yok)"],
+    "answer": 1,
+    "tipTr": "“hour” sözcüğündeki “h” okunmadığı için ilk ses ünlüdür; bu yüzden “an hour” denir."
+  },
+  {
+    "id": "en-art-b1-2",
+    "level": "B1",
+    "category": "articles",
+    "promptTr": "Uygun artikeli seç (artikel yoksa Ø).",
+    "sentence": "___ patience helps a lot during rush hour.",
+    "options": ["a", "an", "the", "Ø (artikel yok)"],
+    "answer": 3,
+    "tipTr": "Soyut kavramlardan genel olarak söz ederken Türkçedeki gibi artikel eklemeden kullanırız."
+  },
+  {
+    "id": "en-art-b2-1",
+    "level": "B2",
+    "category": "articles",
+    "promptTr": "Uygun artikeli seç.",
+    "sentence": "___ advice you gave me saved the entire project.",
+    "options": ["a", "an", "the", "Ø (artikel yok)"],
+    "answer": 2,
+    "tipTr": "“advice” sayılamaz ama “you gave me” ile belirli hâle getirildiği için “the” alır."
+  },
+  {
+    "id": "en-art-b2-2",
+    "level": "B2",
+    "category": "articles",
+    "promptTr": "Uygun artikeli seç.",
+    "sentence": "He plans to attend ___ university in Berlin next autumn.",
+    "options": ["a", "an", "the", "Ø (artikel yok)"],
+    "answer": 0,
+    "tipTr": "“university” yazıda u ile başlasa da okunuşu /yuː/ ünsüz sesiyle başlar; bu yüzden “a” gelir."
+  },
+  {
+    "id": "en-art-c1-1",
+    "level": "C1",
+    "category": "articles",
+    "promptTr": "Uygun artikeli seç (artikel yoksa Ø).",
+    "sentence": "___ consensus is rarely easy to achieve across diverse teams.",
+    "options": ["a", "an", "the", "Ø (artikel yok)"],
+    "answer": 3,
+    "tipTr": "Genel anlamda kullanılan sayılamayan/soyut isimler (“consensus”) yalın bırakılır."
+  },
+  {
+    "id": "en-art-c1-2",
+    "level": "C1",
+    "category": "articles",
+    "promptTr": "Uygun artikeli seç.",
+    "sentence": "That shift marked ___ turning point in the firm's strategy.",
+    "options": ["a", "an", "the", "Ø (artikel yok)"],
+    "answer": 0,
+    "tipTr": "“a turning point” sayılabilir tekil bir kavram olarak bir dönüm noktasını vurgular."
+  },
+  {
+    "id": "en-tense-a1-1",
+    "level": "A1",
+    "category": "tense",
+    "promptTr": "Doğru zaman biçimini seç.",
+    "sentence": "I ___ my keys yesterday morning.",
+    "options": ["lose", "lost", "have lost", "losing"],
+    "answer": 1,
+    "tipTr": "“yesterday” gibi bitmiş bir zaman verildiği için Past Simple (“lost”) kullanılır."
+  },
+  {
+    "id": "en-tense-a1-2",
+    "level": "A1",
+    "category": "tense",
+    "promptTr": "Doğru zaman biçimini seç.",
+    "sentence": "We ___ to Izmir last summer.",
+    "options": ["have gone", "went", "go", "are going"],
+    "answer": 1,
+    "tipTr": "“last summer” geçmişte kapanmış bir zaman noktasıdır; “have gone” değil “went” gelir."
+  },
+  {
+    "id": "en-tense-a2-1",
+    "level": "A2",
+    "category": "tense",
+    "promptTr": "Doğru zaman biçimini seç.",
+    "sentence": "I ___ already ___ breakfast, thank you.",
+    "options": ["did / eat", "have / eaten", "was / eating", "am / eaten"],
+    "answer": 1,
+    "tipTr": "Türkçedeki “-dim”in aksine etkisi şimdi süren yakın geçmişte Present Perfect (“have eaten”) kullanılır."
+  },
+  {
+    "id": "en-tense-a2-2",
+    "level": "A2",
+    "category": "tense",
+    "promptTr": "Doğru zaman biçimini seç.",
+    "sentence": "She ___ that movie three times so far.",
+    "options": ["saw", "sees", "has seen", "is seeing"],
+    "answer": 2,
+    "tipTr": "“so far” (şimdiye kadar) ifadesi bugüne bağlandığı için “has seen” ister."
+  },
+  {
+    "id": "en-tense-b1-1",
+    "level": "B1",
+    "category": "tense",
+    "promptTr": "Doğru zaman biçimini seç.",
+    "sentence": "I ___ in London for two years before moving back.",
+    "options": ["have lived", "lived", "am living", "live"],
+    "answer": 1,
+    "tipTr": "“before moving back” artık bittiğini gösterir; geçmişte kalan bir dönem için “lived” seçilir."
+  },
+  {
+    "id": "en-tense-b1-2",
+    "level": "B1",
+    "category": "tense",
+    "promptTr": "Doğru zaman biçimini seç.",
+    "sentence": "My phone battery ___ just ___, sorry!",
+    "options": ["did / die", "has / died", "was / dying", "had / died"],
+    "answer": 1,
+    "tipTr": "“just” ile az önce olup şu anı etkileyen olaylarda Present Perfect (“has died”) kullanılır."
+  },
+  {
+    "id": "en-tense-b2-1",
+    "level": "B2",
+    "category": "tense",
+    "promptTr": "Doğru zaman biçimini seç.",
+    "sentence": "Sales ___ sharply over the past quarter.",
+    "options": ["rose", "have risen", "rise", "are risen"],
+    "answer": 1,
+    "tipTr": "“over the past quarter” bugüne kadar uzanan açık bir dönemdir; “have risen” doğaldır."
+  },
+  {
+    "id": "en-tense-b2-2",
+    "level": "B2",
+    "category": "tense",
+    "promptTr": "Doğru zaman biçimini seç.",
+    "sentence": "We ___ the contract when the CFO signed off in April.",
+    "options": ["finalized", "have finalized", "are finalizing", "finalize"],
+    "answer": 0,
+    "tipTr": "“in April” belirli ve bitmiş bir zamanı işaretlediği için Past Simple (“finalized”) gerekir."
+  },
+  {
+    "id": "en-tense-c1-1",
+    "level": "C1",
+    "category": "tense",
+    "promptTr": "Doğru zaman biçimini seç.",
+    "sentence": "Researchers ___ little evidence to support the claim so far.",
+    "options": ["found", "have found", "find", "were finding"],
+    "answer": 1,
+    "tipTr": "“so far” araştırma sürecinin hâlâ açık olduğunu bildirir; Present Perfect (“have found”) seçilir."
+  },
+  {
+    "id": "en-tense-c1-2",
+    "level": "C1",
+    "category": "tense",
+    "promptTr": "Doğru zaman biçimini seç.",
+    "sentence": "The firm ___ its flagship hub in 2019.",
+    "options": ["has launched", "launched", "is launching", "launches"],
+    "answer": 1,
+    "tipTr": "“in 2019” kesin geçmiş tarih olduğu için Present Perfect değil “launched” kullanılır."
+  },
+  {
+    "id": "en-md-a1-1",
+    "level": "A1",
+    "category": "make-do",
+    "promptTr": "make mi, do mu?",
+    "sentence": "I usually ___ my homework after dinner.",
+    "options": ["make", "do", "take", "put"],
+    "answer": 1,
+    "tipTr": "Görev ve ödev gibi işlerde “make” değil “do” kullanılır: do homework."
+  },
+  {
+    "id": "en-md-a1-2",
+    "level": "A1",
+    "category": "make-do",
+    "promptTr": "make mi, do mu?",
+    "sentence": "Let me ___ a cup of coffee for you.",
+    "options": ["do", "make", "work", "say"],
+    "answer": 1,
+    "tipTr": "Yeni bir şey hazırlamak/üretmek anlamında “make” kullanılır: make coffee, make breakfast."
+  },
+  {
+    "id": "en-md-a2-1",
+    "level": "A2",
+    "category": "make-do",
+    "promptTr": "make mi, do mu?",
+    "sentence": "Don't worry, everyone can ___ a mistake.",
+    "options": ["do", "make", "get", "keep"],
+    "answer": 1,
+    "tipTr": "Türkçede “hata yapmak” desek de İngilizcede sabit kalıp “make a mistake”tir."
+  },
+  {
+    "id": "en-md-a2-2",
+    "level": "A2",
+    "category": "make-do",
+    "promptTr": "make mi, do mu?",
+    "sentence": "We need to ___ the shopping before six.",
+    "options": ["make", "do", "build", "create"],
+    "answer": 1,
+    "tipTr": "Alışveriş ve ev işleri rutin eylemdir: do the shopping, do the dishes."
+  },
+  {
+    "id": "en-md-b1-1",
+    "level": "B1",
+    "category": "make-do",
+    "promptTr": "make mi, do mu?",
+    "sentence": "It's time to ___ a decision about the trip.",
+    "options": ["do", "make", "take up", "bring"],
+    "answer": 1,
+    "tipTr": "Karar vermek kalıbı İngilizcede daima “make a decision” olarak kurulur."
+  },
+  {
+    "id": "en-md-b1-2",
+    "level": "B1",
+    "category": "make-do",
+    "promptTr": "make mi, do mu?",
+    "sentence": "Could you ___ me a quick favor?",
+    "options": ["make", "do", "give", "lend"],
+    "answer": 1,
+    "tipTr": "İyilik istemek için sabit kalıp “do someone a favor”dır."
+  },
+  {
+    "id": "en-md-b2-1",
+    "level": "B2",
+    "category": "make-do",
+    "promptTr": "make mi, do mu?",
+    "sentence": "The team has to ___ extensive research first.",
+    "options": ["make", "do", "set", "form"],
+    "answer": 1,
+    "tipTr": "Araştırma yapmak İngilizcede “make research” değil “do research” kalıbıyla söylenir."
+  },
+  {
+    "id": "en-md-b2-2",
+    "level": "B2",
+    "category": "make-do",
+    "promptTr": "make mi, do mu?",
+    "sentence": "We've ___ real progress since last Monday.",
+    "options": ["done", "made", "worked", "taken"],
+    "answer": 1,
+    "tipTr": "İlerleme kaydetmek kalıbı “make progress”tir (do progress yanlıştır)."
+  },
+  {
+    "id": "en-md-c1-1",
+    "level": "C1",
+    "category": "make-do",
+    "promptTr": "make mi, do mu?",
+    "sentence": "Such rumors ___ lasting damage to public trust.",
+    "options": ["make", "do", "build", "render"],
+    "answer": 1,
+    "tipTr": "Hasar veya zarar vermek kalıbı “do damage” / “do harm” olarak kullanılır."
+  },
+  {
+    "id": "en-md-c1-2",
+    "level": "C1",
+    "category": "make-do",
+    "promptTr": "make mi, do mu?",
+    "sentence": "Both sides had to ___ meaningful concessions.",
+    "options": ["do", "make", "hold", "keep"],
+    "answer": 1,
+    "tipTr": "Ödün vermek anlamında “make concessions” doğru birlikteliktir."
+  },
+  {
+    "id": "en-sf-a1-1",
+    "level": "A1",
+    "category": "since-for",
+    "promptTr": "since mi, for mu?",
+    "sentence": "I have lived here ___ three years.",
+    "options": ["since", "for", "from", "ago"],
+    "answer": 1,
+    "tipTr": "“three years” bir süre uzunluğu olduğu için “for” kullanılır."
+  },
+  {
+    "id": "en-sf-a1-2",
+    "level": "A1",
+    "category": "since-for",
+    "promptTr": "since mi, for mu?",
+    "sentence": "She has worked at the café ___ 2022.",
+    "options": ["for", "since", "during", "until"],
+    "answer": 1,
+    "tipTr": "“2022” bir başlangıç noktasıdır; başlangıç anıyla daima “since” kullanılır."
+  },
+  {
+    "id": "en-sf-a2-1",
+    "level": "A2",
+    "category": "since-for",
+    "promptTr": "since mi, for mu?",
+    "sentence": "We have waited at the station ___ twenty minutes.",
+    "options": ["since", "for", "at", "by"],
+    "answer": 1,
+    "tipTr": "Kaç dakika sürdüğünü söylerken (“twenty minutes”) “for” tercih edilir."
+  },
+  {
+    "id": "en-sf-a2-2",
+    "level": "A2",
+    "category": "since-for",
+    "promptTr": "since mi, for mu?",
+    "sentence": "I haven't seen Ali ___ Monday.",
+    "options": ["for", "since", "ago", "during"],
+    "answer": 1,
+    "tipTr": "Pazartesi gününden beri: belli bir başlangıç günü olduğu için “since Monday”."
+  },
+  {
+    "id": "en-sf-b1-1",
+    "level": "B1",
+    "category": "since-for",
+    "promptTr": "since mi, for mu?",
+    "sentence": "They have known each other ___ university.",
+    "options": ["for", "since", "during", "from"],
+    "answer": 1,
+    "tipTr": "Üniversite döneminden bu yana başlangıç noktası verildiği için “since” gelir."
+  },
+  {
+    "id": "en-sf-b1-2",
+    "level": "B1",
+    "category": "since-for",
+    "promptTr": "since mi, for mu?",
+    "sentence": "He has been on leave ___ almost a month.",
+    "options": ["since", "for", "from", "ago"],
+    "answer": 1,
+    "tipTr": "“almost a month” yaklaşık bir süre ölçüsüdür; “for” kullanılır."
+  },
+  {
+    "id": "en-sf-b2-1",
+    "level": "B2",
+    "category": "since-for",
+    "promptTr": "since mi, for mu?",
+    "sentence": "Inflation has eased ___ the policy change took effect.",
+    "options": ["for", "since", "during", "until"],
+    "answer": 1,
+    "tipTr": "“since” bir olay cümlesinin önünde “-den beri” bağlacı olarak da kullanılır."
+  },
+  {
+    "id": "en-sf-b2-2",
+    "level": "B2",
+    "category": "since-for",
+    "promptTr": "since mi, for mu?",
+    "sentence": "The archive has stayed offline ___ several hours.",
+    "options": ["since", "for", "from", "by"],
+    "answer": 1,
+    "tipTr": "“several hours” toplam süreyi anlattığı için “for” alır."
+  },
+  {
+    "id": "en-sf-c1-1",
+    "level": "C1",
+    "category": "since-for",
+    "promptTr": "since mi, for mu?",
+    "sentence": "Demand has stayed buoyant ___ the launch of the revised tier.",
+    "options": ["for", "since", "while", "during"],
+    "answer": 1,
+    "tipTr": "Lansmandan itibaren süren bir durum anlatıldığı için “since” doğrudur."
+  },
+  {
+    "id": "en-sf-c1-2",
+    "level": "C1",
+    "category": "since-for",
+    "promptTr": "since mi, for mu?",
+    "sentence": "Negotiations have dragged on ___ well over a decade.",
+    "options": ["since", "for", "until", "from"],
+    "answer": 1,
+    "tipTr": "“well over a decade” on yılı aşan bir süre uzunluğudur; “for” ile kullanılır."
+  },
+  {
+    "id": "en-prep-a1-1",
+    "level": "A1",
+    "category": "prepositions",
+    "promptTr": "Doğru edatı seç (in / on / at).",
+    "sentence": "The train leaves ___ 8:15.",
+    "options": ["in", "on", "at", "by"],
+    "answer": 2,
+    "tipTr": "Kesin saatlerin önüne daima “at” gelir: at 8:15, at noon."
+  },
+  {
+    "id": "en-prep-a1-2",
+    "level": "A1",
+    "category": "prepositions",
+    "promptTr": "Doğru edatı seç (in / on / at).",
+    "sentence": "We always meet ___ Fridays.",
+    "options": ["in", "on", "at", "to"],
+    "answer": 1,
+    "tipTr": "Haftanın günleri ve tarihlerle daima “on” kullanılır: on Fridays, on Monday."
+  },
+  {
+    "id": "en-prep-a2-1",
+    "level": "A2",
+    "category": "prepositions",
+    "promptTr": "Doğru edatı seç (in / on / at).",
+    "sentence": "I was born ___ July.",
+    "options": ["in", "on", "at", "to"],
+    "answer": 0,
+    "tipTr": "Aylar, mevsimler ve yıllar “in” alır: in July, in summer, in 2020."
+  },
+  {
+    "id": "en-prep-a2-2",
+    "level": "A2",
+    "category": "prepositions",
+    "promptTr": "Doğru edatı seç (in / on / at).",
+    "sentence": "I'll wait for you ___ the station entrance.",
+    "options": ["in", "on", "at", "of"],
+    "answer": 2,
+    "tipTr": "Harita üzerindeki belirli buluşma noktalarında “at” kullanılır: at the entrance."
+  },
+  {
+    "id": "en-prep-b1-1",
+    "level": "B1",
+    "category": "prepositions",
+    "promptTr": "Doğru edatı seç (in / on / at).",
+    "sentence": "Let's finalize the slides ___ Tuesday morning.",
+    "options": ["in", "on", "at", "by"],
+    "answer": 1,
+    "tipTr": "Bir gün adı (“Tuesday”) geçtiği için “in the morning” değil “on Tuesday morning” denir!"
+  },
+  {
+    "id": "en-prep-b1-2",
+    "level": "B1",
+    "category": "prepositions",
+    "promptTr": "Doğru edatı seç (in / on / at).",
+    "sentence": "I read two chapters while I was ___ the train.",
+    "options": ["in", "on", "at", "to"],
+    "answer": 1,
+    "tipTr": "İçinde yürüyebildiğin toplu taşıma araçlarıyla “on” kullanılır: on the train, on the bus."
+  },
+  {
+    "id": "en-prep-b2-1",
+    "level": "B2",
+    "category": "prepositions",
+    "promptTr": "Doğru edatı seç (in / on / at).",
+    "sentence": "The briefing is scheduled ___ the first floor.",
+    "options": ["in", "on", "at", "by"],
+    "answer": 1,
+    "tipTr": "Bina katları yüzey olarak düşünülür; “on the first floor” doğru kalıptır."
+  },
+  {
+    "id": "en-prep-b2-2",
+    "level": "B2",
+    "category": "prepositions",
+    "promptTr": "Doğru edatı seç (in / on / at).",
+    "sentence": "We aim to release the update ___ the end of March.",
+    "options": ["in", "on", "at", "of"],
+    "answer": 2,
+    "tipTr": "Belirli bir sınır noktası anlatan sabit kalıp “at the end of”dur."
+  },
+  {
+    "id": "en-prep-c1-1",
+    "level": "C1",
+    "category": "prepositions",
+    "promptTr": "Doğru edatı seç (in / on / at).",
+    "sentence": "The board insisted ___ immediate transparency.",
+    "options": ["in", "on", "at", "with"],
+    "answer": 1,
+    "tipTr": "“insist” fiili sabit olarak “on” edatını alır: insist on something."
+  },
+  {
+    "id": "en-prep-c1-2",
+    "level": "C1",
+    "category": "prepositions",
+    "promptTr": "Doğru edatı seç (in / on / at).",
+    "sentence": "She excelled ___ navigating complex stakeholder conflicts.",
+    "options": ["in", "on", "at", "to"],
+    "answer": 2,
+    "tipTr": "Beceri ve uzmanlık alanını belirtirken “excel at” kalıbı kullanılır."
+  }
+]

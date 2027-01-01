@@ -105,3 +105,59 @@ export function speakOffline(
     if (active === utterance) stopSpeech();
   };
 }
+
+export type MediaSessionHandlers = {
+  play: () => void;
+  pause: () => void;
+  nexttrack: () => void;
+  previoustrack: () => void;
+};
+
+/**
+ * Connect offline hands-free playback controls to Android Bluetooth/wired
+ * earbud buttons and lock-screen media notifications via standard MediaSession.
+ */
+export function bindMediaSession(
+  meta: { title: string; artist: string; album: string },
+  playbackState: "none" | "paused" | "playing",
+  handlers: MediaSessionHandlers,
+): () => void {
+  if (typeof navigator === "undefined" || !("mediaSession" in navigator)) {
+    return () => {};
+  }
+  const session = navigator.mediaSession;
+  try {
+    if (typeof MediaMetadata !== "undefined") {
+      session.metadata = new MediaMetadata({
+        title: meta.title,
+        artist: meta.artist,
+        album: meta.album,
+      });
+    }
+    session.playbackState = playbackState;
+  } catch {}
+
+  const actions = [
+    "play",
+    "pause",
+    "nexttrack",
+    "previoustrack",
+  ] as const;
+
+  for (const action of actions) {
+    try {
+      session.setActionHandler(action, () => handlers[action]());
+    } catch {}
+  }
+
+  return () => {
+    for (const action of actions) {
+      try {
+        session.setActionHandler(action, null);
+      } catch {}
+    }
+    try {
+      session.playbackState = "none";
+    } catch {}
+  };
+}

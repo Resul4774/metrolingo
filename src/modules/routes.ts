@@ -17,5 +17,12 @@ export const pagePaths = [
   activeRoutes.practice.path,
 ];
 
-export const practicePaths = ["/writing", "/listening", "/kana"];
+export const practicePaths = [
+  "/writing",
+  "/listening",
+  "/kana",
+  "/reflex",
+  "/shadowing",
+  "/unit-test",
+];
 export const cardPath = "/cards";

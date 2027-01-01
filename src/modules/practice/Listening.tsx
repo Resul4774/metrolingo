@@ -7,6 +7,7 @@ import type { Deck } from "../../data";
 import type { State } from "../../db/storage";
 import { recordActivity } from "../../engine/activity";
 import { triggerHaptic } from "../../engine/haptics";
+import { playSfx } from "../../engine/sfx";
 import {
   effectiveScopeLabel,
   scopeDecksForLevel,
@@ -466,6 +467,10 @@ export function Listening({
                           correct ? "correct" : "incorrect",
                           state.haptics,
                         );
+                        playSfx(correct ? "correct" : "incorrect", {
+                          enabled: state.sfx,
+                          silent: state.audio.silent,
+                        });
                         setChoice(option);
                         if (correct) setScore(score + 1);
                       }}

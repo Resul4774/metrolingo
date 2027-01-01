@@ -66,6 +66,7 @@ const titles: Record<string, string> = {
   stories_b2: "B2 Okuma",
   grammar_c1: "C1 Dil Bilgisi",
   stories_c1: "C1 Okuma",
+  contrast_drills: "İngilizce Kontrast Refleksi",
   ...englishDecks,
   ...intermediateDecks,
   ...upperIntermediateDecks,
@@ -189,11 +190,37 @@ const japanesePacks: Record<JapaneseLevel, string[]> = {
   N1: jlptPacks("N1"),
 };
 const lazyKeys = new Set([
+  "./en/contrast_drills.json",
   ...lazyEnglishLevels.flatMap((level) => levelPacks(level).keys),
   ...Object.values(japanesePacks)
     .flat()
     .map((id) => `./jp/${id}.json`),
 ]);
+
+export type ContrastCategory =
+  | "articles"
+  | "tense"
+  | "make-do"
+  | "since-for"
+  | "prepositions";
+
+export type ContrastDrillItem = {
+  id: string;
+  level: "A1" | "A2" | "B1" | "B2" | "C1";
+  category: ContrastCategory;
+  promptTr: string;
+  sentence: string;
+  options: string[];
+  answer: number;
+  tipTr: string;
+};
+
+let contrastRequest: Promise<ContrastDrillItem[]> | undefined;
+export function loadEnglishContrastDrills(): Promise<ContrastDrillItem[]> {
+  return (contrastRequest ??= loadPack("./en/contrast_drills.json") as Promise<
+    ContrastDrillItem[]
+  >);
+}
 
 async function loadEnglishLevelPacks(level: LazyEnglishLevel) {
   const { keys, labels, grammar, stories } = levelPacks(level);

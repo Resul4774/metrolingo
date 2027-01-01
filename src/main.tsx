@@ -76,7 +76,13 @@ import { masteryTarget } from "./modules/grammar/model";
 import { recordActivity, totalActivity } from "./engine/activity";
 import { stopSpeech } from "./engine/tts";
 import { triggerHaptic } from "./engine/haptics";
-import { Session, Options, type Round } from "./modules/flashcards/Session";
+import {
+  Session,
+  Options,
+  type RateOptions,
+  type Round,
+} from "./modules/flashcards/Session";
+import { UnitTestSession } from "./modules/unit-test/UnitTest";
 import { ReviewView } from "./modules/flashcards/ReviewView";
 import {
   activeRoutes,
@@ -282,7 +288,9 @@ function App({
     state.lang === "jp" &&
     !run?.step &&
     !run?.story &&
-    ([1, 2, grammarPage, readingPage].includes(page) || path === "/listening");
+    ([1, 2, grammarPage, readingPage].includes(page) ||
+      path === "/listening" ||
+      path === "/shadowing");
   const writingPage = path === "/writing";
   const [drawingKanji, setDrawingKanji] = useState<WritingLibrary["kanji"]>();
   useEffect(() => {
@@ -298,7 +306,7 @@ function App({
   );
   const waitingForRun =
     (state.lang === "jp" &&
-      path === "/listening" &&
+      (path === "/listening" || path === "/shadowing") &&
       !run?.step &&
       waitingForJapanese) ||
     (isLazyEnglishLevel(runLevel) && !englishLevelsLoaded[runLevel]) ||
@@ -411,7 +419,8 @@ function App({
   ]);
 
   const round = run?.round,
-    grammarRound = run?.grammar;
+    grammarRound = run?.grammar,
+    unitTestRound = run?.unitTest;
   function sync(s: State) {
     set((old) => (s.revision > old.revision ? s : old));
   }
@@ -658,6 +667,7 @@ function App({
               "furigana",
               "lang",
               "haptics",
+              "sfx",
             ] as const)
               if (update[k] !== state[k])
                 Object.assign(result, { [k]: update[k] });
@@ -713,8 +723,9 @@ function App({
       return false;
     }
   }
-  function rate(card: Card, g: Grade, index: number) {
+  function rate(card: Card, g: Grade, index: number, opts?: RateOptions) {
     const date = day();
+    const shouldCount = opts?.countActivity ?? true;
     return change(
       (current) => ({
         ...current,
@@ -722,10 +733,14 @@ function App({
           ...current.progress,
           [card.id]: review(current.progress[card.id], g),
         },
-        activity: recordActivity(current.activity, lang, date),
-        history: recordActivity(current.history, lang, date),
+        activity: shouldCount
+          ? recordActivity(current.activity, lang, date)
+          : current.activity,
+        history: shouldCount
+          ? recordActivity(current.history, lang, date)
+          : current.history,
       }),
-      index + 1 === round?.cards.length,
+      opts?.isLast ?? index + 1 === round?.cards.length,
       index,
     );
   }
@@ -841,6 +856,15 @@ function App({
                 navigate(run?.step || run?.playlist ? "/" : "/grammar", true)
               }
             />
+          ) : unitTestRound ? (
+            <UnitTestSession
+              key={runId}
+              round={unitTestRound}
+              {...{ state, change }}
+              onAdvance={advanceStep}
+              nextTitle={nextDestination?.title}
+              close={() => go(0)}
+            />
           ) : (
             <>
               <main>
@@ -917,7 +941,16 @@ function App({
                     >
                       {state.audio.silent ? (
                         <VolumeX size={19} />
-                      ) : (
+                      ) : unitTestRound ? (
+            <UnitTestSession
+              key={runId}
+              round={unitTestRound}
+              {...{ state, change }}
+              onAdvance={advanceStep}
+              nextTitle={nextDestination?.title}
+              close={() => go(0)}
+            />
+          ) : (
                         <Volume2 size={19} />
                       )}
                     </button>
@@ -981,7 +1014,16 @@ function App({
                     dueCount={due}
                     onOpenDue={openDueReview}
                   />
-                ) : (
+                ) : unitTestRound ? (
+            <UnitTestSession
+              key={runId}
+              round={unitTestRound}
+              {...{ state, change }}
+              onAdvance={advanceStep}
+              nextTitle={nextDestination?.title}
+              close={() => go(0)}
+            />
+          ) : (
                   !inPracticeHub && <h1>{pages[page]}</h1>
                 )}
                 {page === 1 && (

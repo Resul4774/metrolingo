@@ -92,10 +92,12 @@ for (const [width, height] of [
     await expect(page.locator(".deck-group-title")).toHaveText(["B1"]);
     await expectZeroOverflow(page);
 
-    // 5. Pratik in EN: Dinleme · Okuma · Dil Bilgisi only (no Japonca çizime geç)
+    // 5. Pratik in EN: Dinleme · Refleks · Gölgeleme · Okuma · Dil Bilgisi (no Japonca çizime geç)
     await btn(page, "Pratik").click();
     await expect(page.locator(".practice-switch button")).toHaveText([
       "Dinleme",
+      "Refleks",
+      "Gölgeleme",
       "Okuma",
       "Dil Bilgisi",
     ]);
@@ -103,12 +105,14 @@ for (const [width, height] of [
     await expect(page.locator(".shortcuts")).toHaveCount(0);
     await expectZeroOverflow(page);
 
-    // 6. Pratik in JP: Kana · Çizim · Dinleme · Okuma · Dil Bilgisi & Kana 3 clean modes
+    // 6. Pratik in JP: Kana · Çizim · Dinleme · Refleks · Gölgeleme · Okuma · Dil Bilgisi & Kana 3 clean modes
     await switchLang(page, "jp");
     await expect(page.locator(".practice-switch button")).toHaveText([
       "Kana",
       "Çizim",
       "Dinleme",
+      "Refleks",
+      "Gölgeleme",
       "Okuma",
       "Dil Bilgisi",
     ]);
@@ -170,8 +174,9 @@ test("1-tap Daily Metro Session chains warmup, unit step (with Silent substituti
   );
 
   // Start the 3 dk playlist: Stage 1 (no due yet) -> Unit 1 Step 1 (10 cards) -> Lock-in recap (3 cards)
+  // Rating card 0 "Tekrar" re-queues it once in-session => 11 total turns before completion.
   await btn(page, "Seansa Başla (3 dk)").click();
-  for (let i = 0; i < 10; i++) {
+  for (let i = 0; i < 11; i++) {
     await btn(page, "Cevabı Göster").click();
     await btn(page, i === 0 ? "Tekrar" : "İyi").click();
   }

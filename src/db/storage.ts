@@ -50,6 +50,7 @@ export type State = Omit<PhaseFourState, "version"> & {
   version: 5;
   completed: Record<string, true>;
   haptics: boolean;
+  sfx: boolean;
   revision: number;
   epoch: number;
 };
@@ -58,7 +59,10 @@ export type Change = (
   finish?: boolean,
   turn?: number,
 ) => Promise<boolean>;
-type PhaseFiveBackup = Omit<State, "haptics"> & { haptics?: boolean };
+type PhaseFiveBackup = Omit<State, "haptics" | "sfx"> & {
+  haptics?: boolean;
+  sfx?: boolean;
+};
 type StoredState =
   | PhaseFourState
   | PhaseOneState
@@ -83,6 +87,7 @@ function migrate(state: StoredState): State {
     return {
       ...state,
       haptics: typeof state.haptics === "boolean" ? state.haptics : true,
+      sfx: typeof state.sfx === "boolean" ? state.sfx : true,
     };
   const current =
     state.version === 4
@@ -116,6 +121,7 @@ function migrate(state: StoredState): State {
     version: 5,
     completed: {},
     haptics: true,
+    sfx: true,
     revision: 0,
     epoch: 0,
   };
@@ -124,6 +130,7 @@ const initial: State = {
   version: 5,
   completed: {},
   haptics: true,
+  sfx: true,
   revision: 0,
   epoch: 0,
   lang: "en",
@@ -438,6 +445,7 @@ export async function restore(file: File) {
     if (
       !object(s.completed) ||
       (s.haptics !== undefined && typeof s.haptics !== "boolean") ||
+      (s.sfx !== undefined && typeof s.sfx !== "boolean") ||
       Object.entries(s.completed).some(
         ([k, v]) => !/^(en|jp)\/[A-Za-z0-9/-]+$/.test(k) || v !== true,
       )

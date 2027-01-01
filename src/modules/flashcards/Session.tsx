@@ -2,13 +2,61 @@ import { Canvas3D } from "../../components/Canvas3D";
 import { useDraft } from "../../engine/session";
 
 import { useEffect, useState, useRef } from "react";
-import { X, RotateCw, CheckCircle2, ArrowRight, Eye, EyeOff } from "lucide-react";
+import {
+  X,
+  RotateCw,
+  CheckCircle2,
+  ArrowRight,
+  Eye,
+  EyeOff,
+} from "lucide-react";
 import type { Card } from "../../data";
 import type { State } from "../../db/storage";
 import type { Grade } from "../../engine/srs";
 import { triggerHaptic } from "../../engine/haptics";
+import { playSfx } from "../../engine/sfx";
 import { ListenButton, SilentToggle } from "../practice/Audio";
+
 export type Round = { name: string; cards: Card[] };
+export type SessionItem = { card: Card; requeued?: boolean };
+export type RateOptions = { isLast?: boolean; countActivity?: boolean };
+
+export type ClozeMatch = { before: string; match: string; after: string };
+
+function escapeRegExp(value: string) {
+  return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+export function buildCloze(front: string, example: string): ClozeMatch | null {
+  const trimmedFront = front.trim();
+  const trimmedExample = example.trim();
+  if (!trimmedFront || !trimmedExample) return null;
+
+  const stripped = trimmedFront.replace(/[?!.]+$/, "").trim();
+  const candidates =
+    stripped && stripped !== trimmedFront
+      ? [trimmedFront, stripped]
+      : [trimmedFront];
+
+  for (const candidate of candidates) {
+    const escaped = escapeRegExp(candidate);
+    const hasWordEdges =
+      /^[A-Za-z0-9]/.test(candidate) && /[A-Za-z0-9]$/.test(candidate);
+    const pattern = hasWordEdges
+      ? new RegExp(`(?<![A-Za-z0-9])${escaped}(?![A-Za-z0-9])`, "i")
+      : new RegExp(escaped, "i");
+    const found = pattern.exec(trimmedExample);
+    if (found) {
+      return {
+        before: trimmedExample.slice(0, found.index),
+        match: found[0],
+        after: trimmedExample.slice(found.index + found[0].length),
+      };
+    }
+  }
+  return null;
+}
+
 export function Options({
   state,
   change,
@@ -31,7 +79,19 @@ export function Options({
     </div>
   );
 }
+
 const grades = [1, 3, 4, 5] as const;
+
+type UndoSnapshot = {
+  previous: State;
+  grade: Grade;
+  prevItems: SessionItem[];
+  prevRequeueCounts: Record<string, number>;
+  prevCountedIds: string[];
+  prevMisses: Card[];
+  prevScore: number;
+};
+
 export function Session({
   round,
   state,
@@ -49,17 +109,31 @@ export function Session({
   change: (s: State) => void;
   retry: (r: Round) => void;
   undoRating: (previous: State, turn: number) => Promise<boolean>;
-  rate: (card: Card, g: Grade, index: number) => Promise<boolean>;
+  rate: (
+    card: Card,
+    g: Grade,
+    index: number,
+    opts?: RateOptions,
+  ) => Promise<boolean>;
   onAdvance?: () => void;
   nextTitle?: string;
 }) {
+  const [items, setItems] = useDraft<SessionItem[]>("items", () =>
+    round.cards.map((card) => ({ card })),
+  );
+  const [requeueCounts, setRequeueCounts] = useDraft<Record<string, number>>(
+    "requeueCounts",
+    {},
+  );
+  const [countedIds, setCountedIds] = useDraft<string[]>("countedIds", []);
   const [index, next] = useDraft("index", 0),
     [back, flip] = useDraft("back", false),
     [score, setScore] = useDraft("score", 0);
   const [misses, miss] = useDraft<Card[]>("misses", []);
   const [frontHint, setFrontHint] = useState(false);
   const [saving, lock] = useState(false);
-  const [undo, setUndo] = useState<{ previous: State; grade: Grade }>();
+  const [undo, setUndo] = useState<UndoSnapshot>();
+
   useEffect(() => {
     setFrontHint(false);
   }, [index]);
@@ -68,6 +142,7 @@ export function Session({
     const timer = setTimeout(() => setUndo(undefined), 5000);
     return () => clearTimeout(timer);
   }, [undo]);
+
   const undoButton = undo && state.revision === undo.previous.revision + 1 && (
     <button
       disabled={saving}
@@ -75,8 +150,11 @@ export function Session({
       onClick={async () => {
         lock(true);
         if (await undoRating(undo.previous, index - 1)) {
-          if (undo.grade === 1) miss(misses.slice(0, -1));
-          else setScore(score - 1);
+          setItems(undo.prevItems);
+          setRequeueCounts(undo.prevRequeueCounts);
+          setCountedIds(undo.prevCountedIds);
+          miss(undo.prevMisses);
+          setScore(undo.prevScore);
           flip(true);
           next(index - 1);
         }
@@ -87,9 +165,12 @@ export function Session({
       Puanı geri al
     </button>
   );
+
   const stack = useRef<HTMLDivElement>(null);
-  const card = round.cards[index],
-    jp = state.lang === "jp";
+  const item = items[index];
+  const card = item?.card;
+  const jp = state.lang === "jp";
+
   if (!card)
     return (
       <div className="session items-center justify-center text-center">
@@ -97,7 +178,8 @@ export function Session({
         <CheckCircle2 size={68} color="var(--accent)" />
         <h1>Tur tamamlandı!</h1>
         <p>
-          {index} kart çalıştın. {index - score} kartı tekrar işaretledin.
+          {round.cards.length} kart çalıştın. {misses.length} kartı tekrar
+          işaretledin.
         </p>
         {nextTitle && <p className="next-step-hint">Sırada: {nextTitle}</p>}
         {undoButton}
@@ -125,12 +207,39 @@ export function Session({
         )}
       </div>
     );
+
   const kana = jp && !card.meaning;
   const hasFurigana = Boolean(card.furigana && card.front !== card.furigana);
   const hasFrontHint = Boolean(jp && !kana && (hasFurigana || card.romaji));
+  const reps = state.progress[card.id]?.reps ?? 0;
+  const cloze =
+    !jp && reps >= 2 ? buildCloze(card.front, card.example) : null;
+
   async function submit(grade: Grade) {
     if (saving) return;
-    triggerHaptic(grade === 1 ? "incorrect" : "correct", state.haptics);
+    const isCorrect = grade > 1;
+    triggerHaptic(isCorrect ? "correct" : "incorrect", state.haptics);
+    playSfx(isCorrect ? "correct" : "incorrect", {
+      enabled: state.sfx,
+      silent: state.audio.silent,
+    });
+
+    const prevItems = items;
+    const prevRequeueCounts = requeueCounts;
+    const prevCountedIds = countedIds;
+    const prevMisses = misses;
+    const prevScore = score;
+
+    const countActivity = !countedIds.includes(card.id);
+    const currentRequeues = requeueCounts[card.id] ?? 0;
+    const shouldRequeue = grade === 1 && currentRequeues < 2;
+    const nextItems = [...items];
+    if (shouldRequeue) {
+      const insertAt = Math.min(nextItems.length, index + 4);
+      nextItems.splice(insertAt, 0, { card, requeued: true });
+    }
+    const isLast = index + 1 === nextItems.length;
+
     lock(true);
     const leaving = matchMedia("(prefers-reduced-motion: reduce)").matches
       ? undefined
@@ -141,16 +250,39 @@ export function Session({
           ],
           { duration: 165, easing: "ease-in" },
         );
-    if (await rate(card, grade, index)) {
+    if (await rate(card, grade, index, { isLast, countActivity })) {
       await leaving?.finished.catch(() => {});
-      setUndo({ previous: state, grade });
-      if (grade === 1) miss([...misses, card]);
-      if (grade > 1) setScore((n) => n + 1);
+      setUndo({
+        previous: state,
+        grade,
+        prevItems,
+        prevRequeueCounts,
+        prevCountedIds,
+        prevMisses,
+        prevScore,
+      });
+      setItems(nextItems);
+      if (shouldRequeue) {
+        setRequeueCounts({
+          ...requeueCounts,
+          [card.id]: currentRequeues + 1,
+        });
+      }
+      if (countActivity) {
+        setCountedIds([...countedIds, card.id]);
+      }
+      if (grade === 1 && !misses.some((m) => m.id === card.id)) {
+        miss([...misses, card]);
+      }
+      if (grade > 1 && countActivity) {
+        setScore((n) => n + 1);
+      }
       flip(false);
       next((i) => i + 1);
     }
     lock(false);
   }
+
   return (
     <div className="session study card-session">
       <div className="row">
@@ -164,10 +296,10 @@ export function Session({
         </button>
         <strong>{round.name}</strong>
         <span>
-          {index + 1} / {round.cards.length}
+          {index + 1} / {items.length}
         </span>
       </div>
-      <progress value={index} max={round.cards.length} />
+      <progress value={index} max={items.length} />
 
       {jp && <Options state={state} change={change} />}
       <div key={index} className="stack">
@@ -201,9 +333,7 @@ export function Session({
                 Boolean(card.romaji) &&
                 (reverse
                   ? state.romaji
-                  : !kana &&
-                    frontHint &&
-                    (state.romaji || !hasFurigana));
+                  : !kana && frontHint && (state.romaji || !hasFurigana));
               return (
                 <div
                   key={String(reverse)}
@@ -218,27 +348,58 @@ export function Session({
                   }}
                 >
                   <div className={reverse === back ? "face" : "inactive"}>
-                    {showFurigana && <small lang="ja">{card.furigana}</small>}
-                    <strong
-                      className={kana ? "kana" : ""}
-                      lang={jp ? "ja" : "en"}
-                    >
-                      {card.front}
-                    </strong>
-                    {showRomaji && <p lang="ja-Latn">{card.romaji}</p>}
-                    {!reverse && hasFrontHint && (
-                      <button
-                        type="button"
-                        className="audio-button front-hint-toggle"
-                        aria-pressed={frontHint}
-                        onClick={(e) => {
-                          e.stopPropagation();
-                          setFrontHint((v) => !v);
-                        }}
-                      >
-                        {frontHint ? <EyeOff size={16} /> : <Eye size={16} />}
-                        {frontHint ? "İpucunu Gizle" : "İpucu Göster"}
-                      </button>
+                    {!reverse && item.requeued && (
+                      <span className="requeue-badge">
+                        Tekrar · Pekiştirme
+                      </span>
+                    )}
+                    {!reverse && cloze ? (
+                      <>
+                        <span className="cloze-tag">Boşluğu doldur</span>
+                        <p className="cloze-sentence" lang="en">
+                          {cloze.before}
+                          <span className="cloze-blank" aria-label="boşluk">
+                            _____
+                          </span>
+                          {cloze.after}
+                        </p>
+                        {card.meaning && (
+                          <small className="cloze-hint">
+                            İpucu · {card.meaning}
+                          </small>
+                        )}
+                      </>
+                    ) : (
+                      <>
+                        {showFurigana && (
+                          <small lang="ja">{card.furigana}</small>
+                        )}
+                        <strong
+                          className={kana ? "kana" : ""}
+                          lang={jp ? "ja" : "en"}
+                        >
+                          {card.front}
+                        </strong>
+                        {showRomaji && <p lang="ja-Latn">{card.romaji}</p>}
+                        {!reverse && hasFrontHint && (
+                          <button
+                            type="button"
+                            className="audio-button front-hint-toggle"
+                            aria-pressed={frontHint}
+                            onClick={(e) => {
+                              e.stopPropagation();
+                              setFrontHint((v) => !v);
+                            }}
+                          >
+                            {frontHint ? (
+                              <EyeOff size={16} />
+                            ) : (
+                              <Eye size={16} />
+                            )}
+                            {frontHint ? "İpucunu Gizle" : "İpucu Göster"}
+                          </button>
+                        )}
+                      </>
                     )}
                     {reverse && (
                       <>
@@ -252,7 +413,17 @@ export function Session({
                           </small>
                         )}
                         <hr />
-                        <p lang={jp ? "ja" : "en"}>{card.example}</p>
+                        {cloze ? (
+                          <p lang="en">
+                            {cloze.before}
+                            <mark className="cloze-highlight">
+                              {cloze.match}
+                            </mark>
+                            {cloze.after}
+                          </p>
+                        ) : (
+                          <p lang={jp ? "ja" : "en"}>{card.example}</p>
+                        )}
                         {state.furigana &&
                           card.exampleKana &&
                           card.example !== card.exampleKana && (
@@ -278,11 +449,11 @@ export function Session({
       <div className="dock card-dock">
         <SilentToggle {...{ state, change }} />
 
-        <div className="practice-actions" key={card.id}>
+        <div className="practice-actions" key={`${card.id}-${index}`}>
           <ListenButton
-            text={card.front}
+            text={cloze && !back ? card.example.replace(cloze.match, "...") : card.front}
             lang={state.lang}
-            description="Kartı dinle"
+            description={cloze && !back ? "Cümleyi dinle" : "Kartı dinle"}
           />
           {!back && undoButton}
           {back && (

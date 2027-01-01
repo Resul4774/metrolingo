@@ -52,7 +52,7 @@ test("1522 kart ve önbellek kapsamı", () => {
     expect(sw).toContain("assets/" + file);
     if (
       file.endsWith(".json") &&
-      !/^(?:(?:grammar|stories)(?:_b[12]|_c1|_n[1-5])?|kanji_writing(?:_n[1-5])?|sounds)-/.test(
+      !/^(?:(?:grammar|stories)(?:_b[12]|_c1|_n[1-5])?|kanji_writing(?:_n[1-5])?|sounds|contrast_drills)-/.test(
         file,
       )
     ) {
@@ -81,14 +81,21 @@ test("çevrimdışı tur, ayarlar ve yedek", async ({ page, context }) => {
   await page.reload();
   await click("Tekrar");
   await click("10 Kartlık Metro Turu");
+  // Rotating [Tekrar, Zor, İyi, Kolay] over 10 turns hits Tekrar at i=0 (re-queued at 4),
+  // i=4 (the same card re-queued a 2nd time at 8), and i=8 (capped at 2 requeues) => 12 total turns.
+  // Answer the 2 re-queued turns with "İyi"; daily goal must stay 10 (zero double-counting).
   for (let i = 0; i < 10; i++) {
     await click("Cevabı Göster");
     await click(["Tekrar", "Zor", "İyi", "Kolay"][i % 4]);
   }
+  for (let i = 0; i < 2; i++) {
+    await click("Cevabı Göster");
+    await click("İyi");
+  }
   await click("Ana sayfaya dön");
   await page.reload();
   await expect(page.locator(".goal b")).toHaveText("10");
-  await expect(page.locator(".numbers b").first()).toHaveText("7");
+  await expect(page.locator(".numbers b").first()).toHaveText("9");
   await switchLang(page, "jp");
   await click("Tekrar");
   await page.locator(".decks").getByText("Hiragana", { exact: true }).click();

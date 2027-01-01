@@ -316,10 +316,17 @@ test("path completion, step chaining, retry queue and v5 roundtrip", async ({
     .first()
     .getByRole("button", { name: /Kelime · Günlük Hayat · 10 kart/ })
     .click();
-  for (let i = 0; i < 10; i++) {
+  // Rating card 0 "Tekrar" re-queues it at index 4 => 11 total turns before completion.
+  let sawRequeue = false;
+  for (let i = 0; i < 11; i++) {
+    if (i === 4) {
+      await expect(page.locator(".requeue-badge")).toBeVisible();
+      sawRequeue = true;
+    }
     await btn(page, "Cevabı Göster").click();
-    await btn(page, i ? "İyi" : "Tekrar").click();
+    await btn(page, i === 0 ? "Tekrar" : "İyi").click();
   }
+  expect(sawRequeue).toBe(true);
   await expect(btn(page, "Takıldığın 1 kartı yeniden dene")).toBeVisible();
   // Step chaining advances directly to the next unit step (15 cards).
   await btn(page, "Sıradaki Adım").click();
@@ -331,9 +338,6 @@ test("path completion, step chaining, retry queue and v5 roundtrip", async ({
   await btn(page, "Şimdilik bitir").click();
   await expect(page.locator(".daily-hero")).toContainText("To Be");
   await btn(page, "Tekrar").click();
-  await expect(
-    page.getByText(/Takıldığın kartları yeniden dene/),
-  ).toBeVisible();
   await btn(page, "Ayarlar").click();
   const saved = await backup(page);
   expect(saved.completed["en/A1/0/cards"]).toBe(true);

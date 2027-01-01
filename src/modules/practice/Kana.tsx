@@ -6,6 +6,7 @@ import type { Change, State } from "../../db/storage";
 import { useDraft, type Run, type Destination } from "../../engine/session";
 import { recordActivity } from "../../engine/activity";
 import { triggerHaptic } from "../../engine/haptics";
+import { playSfx } from "../../engine/sfx";
 import { speakOffline, stopSpeech, offlineVoice } from "../../engine/tts";
 import { useAudio } from "./Audio";
 
@@ -150,6 +151,10 @@ export function Kana({
     if (!q || choice || !timed || listening) return;
     if (!left) {
       triggerHaptic("incorrect", state.haptics);
+      playSfx("incorrect", {
+        enabled: state.sfx,
+        silent: state.audio.silent,
+      });
       choose("timeout");
       return;
     }
@@ -394,6 +399,10 @@ export function Kana({
               onClick={() => {
                 const correct = c === q.answer;
                 triggerHaptic(correct ? "correct" : "incorrect", state.haptics);
+                playSfx(correct ? "correct" : "incorrect", {
+                  enabled: state.sfx,
+                  silent: state.audio.silent,
+                });
                 choose(c);
                 if (correct) point(score + 1);
               }}

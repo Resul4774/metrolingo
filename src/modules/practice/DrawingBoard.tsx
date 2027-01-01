@@ -20,6 +20,7 @@ import {
 import type { State } from "../../db/storage";
 import { recordActivity } from "../../engine/activity";
 import { triggerHaptic } from "../../engine/haptics";
+import { playSfx } from "../../engine/sfx";
 import { Options } from "../flashcards/Session";
 
 type Point = { x: number; y: number };
@@ -286,6 +287,10 @@ export function DrawingBoard({
   async function assess(mastered: boolean) {
     if (saving || !strokes.length) return;
     triggerHaptic(mastered ? "correct" : "incorrect", state.haptics);
+    playSfx(mastered ? "correct" : "incorrect", {
+      enabled: state.sfx,
+      silent: state.audio.silent,
+    });
     setSaving(true);
     const saved = await change(
       (current) => ({
