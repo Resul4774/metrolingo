@@ -309,15 +309,15 @@ export function GrammarSession({
         {onAdvance ? (
           <>
             <button className="primary" onClick={onAdvance}>
-              Sıradaki Adım <ArrowRight size={20} />
+              Sıradaki Adıma Geç <ArrowRight size={20} />
             </button>
             <button className="audio-button" onClick={close}>
-              Şimdilik bitir
+              Yola Dön
             </button>
           </>
         ) : (
           <button className="primary" onClick={close}>
-            {guided ? "Yola dön" : "Derslere dön"} <ArrowRight size={20} />
+            {guided ? "Yola Dön" : "Derslere dön"} <ArrowRight size={20} />
           </button>
         )}
       </section>
@@ -387,6 +387,13 @@ export function GrammarSession({
                 <small>{lesson.formulaRomaji}</small>
               )}
             </div>
+            {state.lang === "jp" && (
+              <p className="tr-parallel-note">
+                <b>Türkçe ek mantığı:</b> Japoncada tıpkı Türkçedeki gibi
+                edatlar kelimenin <i>sonuna</i> eklenir ve yüklem cümlenin
+                sonunda yer alır.
+              </p>
+            )}
             <h2>Örnekler</h2>
             <ul>
               {lesson.examples.map((example) => (

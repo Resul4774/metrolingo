@@ -22,6 +22,12 @@ declare const __CATALOG__: {
   stories: [string, number][];
 };
 const catalog = __CATALOG__;
+
+const VALID_LEVELS: Record<Lang, readonly string[]> = {
+  en: ["A1", "A2", "B1", "B2", "C1"],
+  jp: ["Kana", "N5", "N4", "N3", "N2", "N1"],
+};
+
 type PhaseOneState = {
   version: 1;
   lang: Lang;
@@ -46,11 +52,21 @@ type PhaseFourState = Omit<PhaseThreeState, "version"> & {
   writing: Record<string, WritingResult>;
   listening: Record<Lang, ListeningResult>;
 };
-export type State = Omit<PhaseFourState, "version"> & {
+type PhaseFiveState = Omit<PhaseFourState, "version"> & {
   version: 5;
+  completed: Record<string, true>;
+  haptics?: boolean;
+  sfx?: boolean;
+  revision?: number;
+  epoch?: number;
+};
+export type State = Omit<PhaseFourState, "version"> & {
+  version: 6;
   completed: Record<string, true>;
   haptics: boolean;
   sfx: boolean;
+  placement: Partial<Record<Lang, string>>;
+  unlockedLevel: Partial<Record<Lang, string>>;
   revision: number;
   epoch: number;
 };
@@ -59,16 +75,19 @@ export type Change = (
   finish?: boolean,
   turn?: number,
 ) => Promise<boolean>;
-type PhaseFiveBackup = Omit<State, "haptics" | "sfx"> & {
+type PhaseSixBackup = Omit<State, "revision" | "epoch" | "haptics" | "sfx"> & {
   haptics?: boolean;
   sfx?: boolean;
+  revision?: number;
+  epoch?: number;
 };
 type StoredState =
-  | PhaseFourState
   | PhaseOneState
   | PhaseTwoState
   | PhaseThreeState
-  | PhaseFiveBackup;
+  | PhaseFourState
+  | PhaseFiveState
+  | PhaseSixBackup;
 
 function phaseFour(history: DailyActivity) {
   return {
@@ -82,13 +101,121 @@ function phaseFour(history: DailyActivity) {
   };
 }
 
+function isCardForLang(cardId: string, lang: Lang): boolean {
+  if (cardId.startsWith("[")) {
+    return cardId.includes(`"${lang}"`);
+  }
+  const deck = cardId.split("/")[0];
+  const isJpDeck =
+    deck === "hiragana" ||
+    deck === "katakana" ||
+    /^n[1-5](?:_|$)/.test(deck);
+  return lang === "jp" ? isJpDeck : !isJpDeck;
+}
+
+function inferLegacyPlacement(
+  state: Omit<State, "version" | "placement" | "unlockedLevel">,
+): {
+  placement: Partial<Record<Lang, string>>;
+  unlockedLevel: Partial<Record<Lang, string>>;
+} {
+  const placement: Partial<Record<Lang, string>> = {};
+  const unlockedLevel: Partial<Record<Lang, string>> = {};
+
+  for (const lang of ["en", "jp"] as const) {
+    const order = VALID_LEVELS[lang];
+    const completedLevels = Object.keys(state.completed)
+      .filter((k) => k.startsWith(lang + "/"))
+      .map((k) => k.split("/")[1])
+      .filter((lvl) => order.includes(lvl));
+
+    const hasActivity =
+      Object.keys(state.history[lang]).length > 0 ||
+      Object.keys(state.activity[lang]).length > 0 ||
+      state.listening[lang].completed > 0 ||
+      Object.keys(state.reading.stories).some((id) =>
+        id.startsWith(lang + "/"),
+      ) ||
+      Object.keys(state.reading.vocabulary[lang]).length > 0 ||
+      Object.keys(state.grammar.lessons).some((id) =>
+        id.startsWith(lang + "/"),
+      ) ||
+      Object.keys(state.progress).some((id) => isCardForLang(id, lang)) ||
+      (lang === "jp" && Object.keys(state.writing).length > 0);
+
+    if (completedLevels.length > 0) {
+      const indices = completedLevels.map((l) => order.indexOf(l));
+      const minIdx = Math.min(...indices);
+      const maxIdx = Math.max(...indices);
+      placement[lang] = order[minIdx];
+      unlockedLevel[lang] = order[maxIdx];
+    } else if (hasActivity) {
+      placement[lang] = order[0];
+      unlockedLevel[lang] = order[0];
+    }
+  }
+
+  return { placement, unlockedLevel };
+}
+
+function sanitizePlacement(
+  raw: Partial<Record<Lang, string>> | undefined,
+): Partial<Record<Lang, string>> {
+  const out: Partial<Record<Lang, string>> = {};
+  if (!raw || typeof raw !== "object") return out;
+  for (const lang of ["en", "jp"] as const) {
+    const value = raw[lang];
+    if (typeof value === "string" && VALID_LEVELS[lang].includes(value)) {
+      out[lang] = value;
+    }
+  }
+  return out;
+}
+
 function migrate(state: StoredState): State {
-  if (state.version === 5)
+  if (state.version === 6) {
+    const placement = sanitizePlacement(state.placement);
+    const unlockedLevel = sanitizePlacement(state.unlockedLevel);
+    for (const lang of ["en", "jp"] as const) {
+      if (placement[lang] && !unlockedLevel[lang]) {
+        unlockedLevel[lang] = placement[lang];
+      }
+      if (placement[lang] && unlockedLevel[lang]) {
+        const order = VALID_LEVELS[lang];
+        if (order.indexOf(unlockedLevel[lang]!) < order.indexOf(placement[lang]!)) {
+          unlockedLevel[lang] = placement[lang];
+        }
+      }
+    }
     return {
+      ...state,
+      version: 6,
+      haptics: typeof state.haptics === "boolean" ? state.haptics : true,
+      sfx: typeof state.sfx === "boolean" ? state.sfx : true,
+      placement,
+      unlockedLevel,
+      revision: typeof state.revision === "number" ? state.revision : 0,
+      epoch: typeof state.epoch === "number" ? state.epoch : 0,
+    };
+  }
+
+  if (state.version === 5) {
+    const base = {
       ...state,
       haptics: typeof state.haptics === "boolean" ? state.haptics : true,
       sfx: typeof state.sfx === "boolean" ? state.sfx : true,
+      revision: typeof state.revision === "number" ? state.revision : 0,
+      epoch: typeof state.epoch === "number" ? state.epoch : 0,
     };
+    const { placement, unlockedLevel } = inferLegacyPlacement(base);
+    return {
+      ...base,
+      version: 6,
+      placement,
+      unlockedLevel,
+    };
+  }
+
   const current =
     state.version === 4
       ? state
@@ -114,23 +241,32 @@ function migrate(state: StoredState): State {
       }
     }
   }
-  return {
+  const base = {
     ...current,
     progress,
     reading,
-    version: 5,
-    completed: {},
+    completed: {} as Record<string, true>,
     haptics: true,
     sfx: true,
     revision: 0,
     epoch: 0,
   };
+  const { placement, unlockedLevel } = inferLegacyPlacement(base);
+  return {
+    ...base,
+    version: 6,
+    placement,
+    unlockedLevel,
+  };
 }
+
 const initial: State = {
-  version: 5,
+  version: 6,
   completed: {},
   haptics: true,
   sfx: true,
+  placement: {},
+  unlockedLevel: {},
   revision: 0,
   epoch: 0,
   lang: "en",
@@ -143,7 +279,8 @@ const initial: State = {
   reading: emptyReading(),
   ...phaseFour({ en: {}, jp: {} }),
 };
-const db = openDB("MetroLingo", 5, {
+
+const db = openDB("MetroLingo", 6, {
   upgrade(db, oldVersion, _newVersion, transaction) {
     if (oldVersion === 0) {
       db.createObjectStore("learning");
@@ -168,16 +305,19 @@ const db = openDB("MetroLingo", 5, {
     (event.target as IDBDatabase).close();
   },
 });
+
 export async function read(): Promise<State> {
   const stored = (await (await db).get("learning", "state")) as
     | StoredState
     | undefined;
   return stored ? migrate(stored) : initial;
 }
+
 const channel =
   typeof BroadcastChannel !== "undefined"
     ? new BroadcastChannel("metro-learning")
     : null;
+
 export function subscribe(sync: () => void) {
   channel?.addEventListener("message", sync);
   const changed = (e: StorageEvent) => {
@@ -190,6 +330,7 @@ export function subscribe(sync: () => void) {
     window.removeEventListener("storage", changed);
   };
 }
+
 export async function save(
   base: State,
   update: (current: State) => State,
@@ -230,6 +371,7 @@ export async function save(
     } catch {}
   return next;
 }
+
 export function download({ revision, epoch, ...state }: State) {
   const a = document.createElement("a");
   a.href = URL.createObjectURL(
@@ -239,9 +381,11 @@ export function download({ revision, epoch, ...state }: State) {
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 30000);
 }
+
 function object(v: unknown) {
   return !!v && typeof v === "object" && !Array.isArray(v);
 }
+
 function natural(n: number, minimum = 0) {
   return Number.isSafeInteger(n) && n >= minimum;
 }
@@ -263,7 +407,9 @@ function validateDailyActivity(activity: DailyActivity) {
   }
 }
 
-function validatePractice(state: State | PhaseFourState | PhaseFiveBackup) {
+function validatePractice(
+  state: State | PhaseFourState | PhaseFiveState | PhaseSixBackup,
+) {
   const { audio, activity, writing, listening } = state;
   validateDailyActivity(activity);
   if (
@@ -338,11 +484,7 @@ function validSavedCard(id: string, card: Card, lang: Lang) {
   );
 }
 
-function validateReading(
-  reading: ReadingProgress,
-
-  ids: Set<string>,
-) {
+function validateReading(reading: ReadingProgress, ids: Set<string>) {
   if (
     !object(reading) ||
     !object(reading.stories) ||
@@ -406,6 +548,14 @@ function validateGrammar(progress: GrammarProgress) {
   }
 }
 
+function validateLevelMap(map: unknown) {
+  if (!object(map)) throw Error();
+  for (const [k, v] of Object.entries(map as Record<string, unknown>)) {
+    if (k !== "en" && k !== "jp") throw Error();
+    if (typeof v !== "string" || !VALID_LEVELS[k].includes(v)) throw Error();
+  }
+}
+
 export async function restore(file: File) {
   const s: StoredState = JSON.parse(await file.text());
   if (
@@ -414,7 +564,8 @@ export async function restore(file: File) {
       s.version !== 2 &&
       s.version !== 3 &&
       s.version !== 4 &&
-      s.version !== 5) ||
+      s.version !== 5 &&
+      s.version !== 6) ||
     !["en", "jp"].includes(s.lang) ||
     [s.light, s.romaji, s.furigana].some((v) => typeof v !== "boolean") ||
     !object(s.progress) ||
@@ -423,7 +574,12 @@ export async function restore(file: File) {
     throw Error();
   const ids = new Set(catalog.cards);
   if (s.version !== 1) validateGrammar(s.grammar);
-  if (s.version === 3 || s.version === 4 || s.version === 5)
+  if (
+    s.version === 3 ||
+    s.version === 4 ||
+    s.version === 5 ||
+    s.version === 6
+  )
     validateReading(s.reading, ids);
   for (const [id, p] of Object.entries(s.progress)) {
     if (
@@ -440,8 +596,9 @@ export async function restore(file: File) {
       throw Error();
   }
   validateDailyActivity(s.history);
-  if (s.version === 4 || s.version === 5) validatePractice(s);
-  if (s.version === 5) {
+  if (s.version === 4 || s.version === 5 || s.version === 6)
+    validatePractice(s);
+  if (s.version === 5 || s.version === 6) {
     if (
       !object(s.completed) ||
       (s.haptics !== undefined && typeof s.haptics !== "boolean") ||
@@ -454,6 +611,10 @@ export async function restore(file: File) {
     for (const lang of ["en", "jp"] as const)
       for (const c of Object.values(s.reading.vocabulary[lang]))
         if (c.id !== savedVocabularyId(c, lang)) throw Error();
+  }
+  if (s.version === 6) {
+    if (s.placement !== undefined) validateLevelMap(s.placement);
+    if (s.unlockedLevel !== undefined) validateLevelMap(s.unlockedLevel);
   }
   return migrate(s);
 }

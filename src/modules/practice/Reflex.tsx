@@ -1,6 +1,6 @@
 import { Canvas3D } from "../../components/Canvas3D";
 import { useEffect, useState } from "react";
-import { ArrowRight, RotateCw, Timer, Zap } from "lucide-react";
+import { ArrowRight, CheckCircle2, RotateCw, Timer, X, Zap } from "lucide-react";
 import {
   loadEnglishContrastDrills,
   type ContrastDrillItem,
@@ -15,11 +15,13 @@ import {
   type ReflexQuestion,
 } from "../../engine/jpConjugate";
 import { effectiveScopeLabel } from "../../engine/scope";
+import type { Run } from "../../engine/session";
 import { Options } from "../flashcards/Session";
 import { ListenButton } from "./Audio";
 
 const DRILL_SECONDS = 120;
 const ROUND_SIZE = 10;
+const GUIDED_SIZE = 6;
 
 const EN_LEVELS = ["A1", "A2", "B1", "B2", "C1"] as const;
 
@@ -52,6 +54,7 @@ function buildEnglishReflexQuestions(
   activeLevel: string,
   focus: ReflexCategory,
   allLevels: boolean,
+  limit = ROUND_SIZE,
 ): ReflexQuestion[] {
   const maxIdx = Math.max(
     0,
@@ -65,13 +68,13 @@ function buildEnglishReflexQuestions(
   if (focus !== "all") {
     filtered = filtered.filter((it) => it.category === focus);
   }
-  // If filtering by category on A1 leaves fewer than 4, widen to all levels so user always gets a rich drill
-  if (filtered.length < 4 && focus !== "all") {
+  // If filtering by category on A1 leaves fewer than limit, widen to all levels so user always gets a rich drill
+  if (filtered.length < Math.min(4, limit) && focus !== "all") {
     filtered = items.filter((it) => it.category === focus);
   }
 
   return shuffle(filtered)
-    .slice(0, ROUND_SIZE)
+    .slice(0, limit)
     .map((it) => {
       const correctText = it.options[it.answer];
       const spokenReplacement = correctText.startsWith("Ø")
@@ -105,18 +108,30 @@ export function Reflex({
   state,
   change,
   activeLevel,
+  run,
+  navigate,
+  onAdvance,
+  nextTitle,
 }: {
   state: State;
   change: Change;
   activeLevel: string;
+  run?: Run;
+  navigate?: (path: string) => void;
+  onAdvance?: () => void;
+  nextTitle?: string;
 }) {
   const jp = state.lang === "jp";
-  const scopeLabel = effectiveScopeLabel(state.lang, activeLevel, false);
+  const guided = Boolean(run?.step);
+  const effectiveLevel = run?.reflexLevel ?? activeLevel;
+  const scopeLabel = effectiveScopeLabel(state.lang, effectiveLevel, false);
 
   const [enPack, setEnPack] = useState<ContrastDrillItem[] | null>(null);
   const [loadError, setLoadError] = useState(false);
   const [scopedOnly, setScopedOnly] = useState(true);
-  const [category, setCategory] = useState<ReflexCategory>("all");
+  const [category, setCategory] = useState<ReflexCategory>(
+    run?.reflexCategory ?? "all",
+  );
   const [questions, setQuestions] = useState<ReflexQuestion[]>([]);
   const [index, setIndex] = useState(0);
   const [choice, setChoice] = useState<number | null>(null);
@@ -147,7 +162,7 @@ export function Reflex({
   // Reset drill state if language switches.
   useEffect(() => {
     setQuestions([]);
-    setCategory("all");
+    setCategory(run?.reflexCategory ?? "all");
     setIndex(0);
     setChoice(null);
     setScore(0);
@@ -155,14 +170,45 @@ export function Reflex({
     setRemaining(DRILL_SECONDS);
     setFinished(false);
     setTimedOut(false);
-  }, [state.lang]);
+  }, [state.lang, run?.id]);
+
+  // Auto-start guided linear-path reflex step immediately once data is ready.
+  useEffect(() => {
+    if (!guided || questions.length > 0 || finished) return;
+    if (!jp && !enPack) return;
+    const focus = run?.reflexCategory ?? "all";
+    const nextQuestions = jp
+      ? buildJapaneseReflexQuestions(
+          effectiveLevel,
+          focus === "conjugation" || focus === "particles" ? focus : "all",
+          GUIDED_SIZE,
+          false,
+        )
+      : buildEnglishReflexQuestions(
+          enPack ?? [],
+          effectiveLevel,
+          focus,
+          false,
+          GUIDED_SIZE,
+        );
+    if (nextQuestions.length > 0) {
+      setQuestions(nextQuestions);
+      setIndex(0);
+      setChoice(null);
+      setScore(0);
+      setAnsweredCount(0);
+      setRemaining(DRILL_SECONDS);
+      setFinished(false);
+      setTimedOut(false);
+    }
+  }, [guided, jp, enPack, effectiveLevel, run?.reflexCategory, questions.length, finished]);
 
   const active = questions.length > 0 && !finished;
   const current = questions[index];
 
-  // 2-minute live countdown timer (pauses while inspecting post-answer feedback).
+  // 2-minute live countdown timer in free mode (pauses while inspecting post-answer feedback).
   useEffect(() => {
-    if (!active || !current || choice !== null) return;
+    if (guided || !active || !current || choice !== null) return;
     if (remaining <= 0) {
       setTimedOut(true);
       setFinished(true);
@@ -174,23 +220,25 @@ export function Reflex({
     }
     const timer = window.setTimeout(() => setRemaining((r) => r - 1), 1000);
     return () => clearTimeout(timer);
-  }, [active, current, choice, remaining]);
+  }, [guided, active, current, choice, remaining]);
 
   function startRound() {
+    const size = guided ? GUIDED_SIZE : ROUND_SIZE;
     const nextQuestions = jp
       ? buildJapaneseReflexQuestions(
-          activeLevel,
+          effectiveLevel,
           category === "conjugation" || category === "particles"
             ? category
             : "all",
-          ROUND_SIZE,
+          size,
           !scopedOnly,
         )
       : buildEnglishReflexQuestions(
           enPack ?? [],
-          activeLevel,
+          effectiveLevel,
           category,
           !scopedOnly,
+          size,
         );
     setQuestions(nextQuestions);
     setIndex(0);
@@ -223,10 +271,14 @@ export function Reflex({
       return;
     }
     setSaving(true);
-    await change((s) => ({
-      ...s,
-      activity: recordActivity(s.activity, state.lang),
-    }));
+    await change(
+      (s) => ({
+        ...s,
+        activity: recordActivity(s.activity, state.lang),
+      }),
+      guided,
+      0,
+    );
     setSaving(false);
     setFinished(true);
   }
@@ -235,7 +287,35 @@ export function Reflex({
     jp ? JP_CATEGORY_LABELS : EN_CATEGORY_LABELS,
   );
 
-  // Setup screen
+  // Loading state for guided EN reflex while contrast_drills.json resolves
+  if (guided && !questions.length && !finished) {
+    return (
+      <section className="panel practice-panel reflex-hub">
+        <div className="row">
+          <h2>{jp ? "Çekim & Edat Refleksi" : "Türkçe Tuzak Kontrastı"}</h2>
+          {navigate && (
+            <button
+              type="button"
+              className="square"
+              aria-label="Yola dön"
+              onClick={() => navigate("/")}
+            >
+              <X />
+            </button>
+          )}
+        </div>
+        {loadError ? (
+          <p role="status" className="practice-notice">
+            Kontrast paketi yüklenemedi.
+          </p>
+        ) : (
+          <p role="status">Refleks soruları hazırlanıyor…</p>
+        )}
+      </section>
+    );
+  }
+
+  // Free-mode setup screen
   if (!questions.length) {
     return (
       <section className="panel practice-panel reflex-hub">
@@ -320,31 +400,61 @@ export function Reflex({
     const elapsed = DRILL_SECONDS - remaining;
     return (
       <section
-        className="panel practice-panel reflex-done"
+        className="panel practice-panel reflex-done items-center text-center"
         data-mark={accuracy >= 70 ? "correct" : undefined}
       >
         <Canvas3D burst />
+        {guided && <CheckCircle2 size={58} color="var(--ok)" />}
         <h2>{timedOut ? "Süre doldu!" : "Refleks turu tamamlandı!"}</h2>
         <p>
           <strong>
             {score} / {answeredCount} doğru
           </strong>{" "}
-          · %{accuracy} doğruluk · {elapsed} sn
+          · %{accuracy} doğruluk{!guided ? ` · ${elapsed} sn` : ""}
         </p>
-        <div className="practice-actions">
-          <button className="primary" onClick={startRound}>
-            <RotateCw size={18} /> Yeni Tur
-          </button>
-          <button
-            className="audio-button"
-            onClick={() => {
-              setQuestions([]);
-              setFinished(false);
-            }}
-          >
-            Konu Değiştir
-          </button>
-        </div>
+        {guided ? (
+          <div className="step-chain-actions">
+            {nextTitle && (
+              <p className="next-step-hint">Sırada: {nextTitle}</p>
+            )}
+            {onAdvance ? (
+              <>
+                <button className="primary" onClick={onAdvance}>
+                  Sıradaki Adıma Geç <ArrowRight size={18} />
+                </button>
+                {navigate && (
+                  <button
+                    className="audio-button"
+                    onClick={() => navigate("/")}
+                  >
+                    Yola Dön
+                  </button>
+                )}
+              </>
+            ) : (
+              navigate && (
+                <button className="primary" onClick={() => navigate("/")}>
+                  Yola Dön <ArrowRight size={18} />
+                </button>
+              )
+            )}
+          </div>
+        ) : (
+          <div className="practice-actions">
+            <button className="primary" onClick={startRound}>
+              <RotateCw size={18} /> Yeni Tur
+            </button>
+            <button
+              className="audio-button"
+              onClick={() => {
+                setQuestions([]);
+                setFinished(false);
+              }}
+            >
+              Konu Değiştir
+            </button>
+          </div>
+        )}
       </section>
     );
   }
@@ -362,10 +472,22 @@ export function Reflex({
       data-feedback={feedback}
     >
       <div className="row reflex-meta">
+        {guided && navigate && (
+          <button
+            type="button"
+            className="square"
+            aria-label="Yola dön"
+            onClick={() => navigate("/")}
+          >
+            <X />
+          </button>
+        )}
         <span className="unit-test-badge">{current.badge}</span>
-        <span className="reflex-timer" aria-label="Kalan süre">
-          <Timer size={15} aria-hidden /> {formatClock(remaining)}
-        </span>
+        {!guided && (
+          <span className="reflex-timer" aria-label="Kalan süre">
+            <Timer size={15} aria-hidden /> {formatClock(remaining)}
+          </span>
+        )}
         <b>
           {index + 1} / {questions.length}
         </b>

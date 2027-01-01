@@ -195,7 +195,7 @@ export function UnitTestSession({
         <Canvas3D burst />
         <CheckCircle2 size={64} color="var(--accent)" />
         <h1 ref={heading} tabIndex={-1}>
-          Ünite Testi tamamlandı!
+          Ünite Sınavı tamamlandı!
         </h1>
         <p>
           {score} / {total} doğru · %
@@ -215,15 +215,15 @@ export function UnitTestSession({
         {onAdvance ? (
           <>
             <button className="primary" onClick={onAdvance}>
-              Sıradaki Adım <ArrowRight size={20} />
+              Sıradaki Adıma Geç <ArrowRight size={20} />
             </button>
             <button className="audio-button" onClick={close}>
-              Şimdilik bitir
+              Yola Dön
             </button>
           </>
         ) : (
           <button className="primary" onClick={close}>
-            Yola dön <ArrowRight size={20} />
+            Yola Dön <ArrowRight size={20} />
           </button>
         )}
       </section>

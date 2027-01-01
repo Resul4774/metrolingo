@@ -17,7 +17,7 @@ import { triggerHaptic } from "../../engine/haptics";
 import { playSfx } from "../../engine/sfx";
 import { ListenButton, SilentToggle } from "../practice/Audio";
 
-export type Round = { name: string; cards: Card[] };
+export type Round = { name: string; cards: Card[]; forceCloze?: boolean };
 export type SessionItem = { card: Card; requeued?: boolean };
 export type RateOptions = { isLast?: boolean; countActivity?: boolean };
 
@@ -194,15 +194,15 @@ export function Session({
         {onAdvance ? (
           <>
             <button className="primary" onClick={onAdvance}>
-              Sıradaki Adım <ArrowRight />
+              Sıradaki Adıma Geç <ArrowRight />
             </button>
             <button className="audio-button" onClick={close}>
-              Şimdilik bitir
+              Yola Dön
             </button>
           </>
         ) : (
           <button className="primary" onClick={close}>
-            Ana sayfaya dön <ArrowRight />
+            Yola Dön <ArrowRight />
           </button>
         )}
       </div>
@@ -213,7 +213,9 @@ export function Session({
   const hasFrontHint = Boolean(jp && !kana && (hasFurigana || card.romaji));
   const reps = state.progress[card.id]?.reps ?? 0;
   const cloze =
-    !jp && reps >= 2 ? buildCloze(card.front, card.example) : null;
+    !jp && (round.forceCloze || reps >= 2)
+      ? buildCloze(card.front, card.example)
+      : null;
 
   async function submit(grade: Grade) {
     if (saving) return;

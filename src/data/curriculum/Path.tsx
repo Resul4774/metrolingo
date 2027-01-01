@@ -1,31 +1,59 @@
-import { Canvas3D } from "../../components/Canvas3D";
 import { useEffect, useRef, useState } from "react";
 import {
   ArrowRight,
+  BookOpen,
+  BookText,
   Check,
-  CheckCircle2,
   ChevronDown,
-  ChevronRight,
-  RotateCcw,
-  Route,
-  Target,
-  VolumeX,
+  GraduationCap,
+  Headphones,
+  Lock,
+  Sparkles,
+  Trophy,
   X,
+  Zap,
 } from "lucide-react";
 import type { State } from "../../db/storage";
-import type { DailyPlaylist, Tempo } from "../../engine/playlist";
-import type { Destination, Run } from "../../engine/session";
+import { triggerHaptic } from "../../engine/haptics";
+import type { Destination, NodeKind, Run } from "../../engine/session";
 import {
   levelDescriptions,
+  levelIndex,
   levels,
+  nextLevelFor,
   type BuiltUnit,
 } from "./builder";
 
-const tempos: { value: Tempo; label: string }[] = [
-  { value: 3, label: "3 dk" },
-  { value: 6, label: "6 dk" },
-  { value: 12, label: "12 dk" },
-];
+// Winding left-center-right rhythm for circular stepping stones (safe on 360px screens)
+const WINDING_OFFSETS = [0, -1, -1.4, -0.9, 0, 1, 1.4, 0.9];
+
+function NodeIcon({
+  status,
+  kind,
+}: {
+  status: "completed" | "active" | "locked" | "unlocked";
+  kind?: NodeKind;
+}) {
+  if (status === "completed") return <Check size={30} strokeWidth={3} />;
+  if (status === "locked") return <Lock size={23} strokeWidth={2.3} />;
+  const size = status === "active" ? 30 : 25;
+  switch (kind) {
+    case "kana":
+      return <Sparkles size={size} />;
+    case "grammar":
+      return <GraduationCap size={size} />;
+    case "reflex":
+      return <Zap size={size} />;
+    case "story":
+      return <BookText size={size} />;
+    case "listen":
+      return <Headphones size={size} />;
+    case "exam":
+      return <Trophy size={size} />;
+    default:
+      return <BookOpen size={size} />;
+  }
+}
 
 type Props = {
   state: State;
@@ -34,17 +62,9 @@ type Props = {
   path: BuiltUnit[];
   loadingContent: boolean;
   error: boolean;
-  playlist?: DailyPlaylist;
-  tempo: Tempo;
-  onSelectTempo: (tempo: Tempo) => void;
-  onStartPlaylist: () => void;
   pending?: Run;
   open: (d: Destination) => void;
   resume: () => void;
-  todayActivity: number;
-  learnedCount: number;
-  dueCount: number;
-  onOpenDue: () => void;
 };
 
 export function Path({
@@ -54,49 +74,37 @@ export function Path({
   path,
   loadingContent,
   error,
-  playlist,
-  tempo,
-  onSelectTempo,
-  onStartPlaylist,
   pending,
   open,
   resume,
-  todayActivity,
-  learnedCount,
-  dueCount,
-  onOpenDue,
 }: Props) {
   const { lang, completed } = state;
   const options = levels[lang];
-  const all = path.flatMap((u) => u.steps);
-  const next = all.find((d) => !completed[d.step!]);
-  const activeStep = pending?.step ?? next?.step;
-  const current = path.findIndex((u) =>
-    u.steps.some((s) => s.step === activeStep),
-  );
-  const allCompleted = all.length > 0 && !next;
-  const nextLevel = options[options.indexOf(activeLevel) + 1];
+  const placementLevel = state.placement[lang] ?? options[0];
+  const highestUnlocked = state.unlockedLevel[lang] ?? placementLevel;
+  const placementIdx = levelIndex(lang, placementLevel);
+  const unlockedIdx = Math.max(placementIdx, levelIndex(lang, highestUnlocked));
+  const currentLevelIdx = levelIndex(lang, activeLevel);
 
-  useEffect(() => {
-    const station = window.history.state?.station;
-    if (!station || !path.length) return;
-    const button = document.getElementById("station-" + station);
-    if (button) {
-      const frame = requestAnimationFrame(() => {
-        const target = button.offsetHeight ? button : button.closest(".unit");
-        target?.scrollIntoView({ block: "center" });
-      });
-      return () => cancelAnimationFrame(frame);
-    }
-  }, [activeLevel, path.length]);
+  const allSteps = path.flatMap((u) => u.steps);
+  const completedInLevel = allSteps.filter((s) => completed[s.step!]).length;
+  const firstIncompleteIdx = allSteps.findIndex((s) => !completed[s.step!]);
+  const activeStep =
+    firstIncompleteIdx >= 0 ? allSteps[firstIncompleteIdx]?.step : undefined;
+  const allCompleted = allSteps.length > 0 && firstIncompleteIdx === -1;
+  const nextLevel = nextLevelFor(lang, activeLevel);
 
-  const [expanded, expand] = useState<Record<number, boolean>>({});
+  // Is this level strictly prior to the user's chosen starting placement?
+  const isPriorUnlockedLevel = currentLevelIdx < placementIdx;
+  const isFutureLockedLevel = currentLevelIdx > unlockedIdx;
+
+  const [shakenStep, setShakenStep] = useState<string | null>(null);
+  const [lockToast, setLockToast] = useState("");
   const [levelSheetOpen, setLevelSheetOpen] = useState(false);
   const dialogRef = useRef<HTMLDialogElement>(null);
-
-  useEffect(() => {
-    expand({});
-  }, [activeLevel, lang]);
+  const shakeTimerRef = useRef<number | undefined>(undefined);
+  const toastTimerRef = useRef<number | undefined>(undefined);
+  const lastScrolledRef = useRef<string>("");
 
   useEffect(() => {
     const sheet = dialogRef.current;
@@ -105,126 +113,57 @@ export function Path({
     else if (!levelSheetOpen && sheet.open) sheet.close();
   }, [levelSheetOpen]);
 
-  function jump() {
-    if (current < 0) return;
-    expand((prev) => ({ ...prev, [current]: true }));
-    requestAnimationFrame(() =>
-      document
-        .getElementById("unit-" + current)
-        ?.scrollIntoView({ block: "start" }),
-    );
+  useEffect(() => {
+    return () => {
+      if (shakeTimerRef.current) clearTimeout(shakeTimerRef.current);
+      if (toastTimerRef.current) clearTimeout(toastTimerRef.current);
+    };
+  }, []);
+
+  // Auto-scroll the ONE active current node into view when opening Yol or unlocking a new step
+  useEffect(() => {
+    if (!path.length || loadingContent) return;
+    const targetId = activeStep ?? allSteps[0]?.step;
+    if (!targetId) return;
+    const scrollKey = `${lang}:${activeLevel}:${targetId}`;
+    if (lastScrolledRef.current === scrollKey) return;
+    lastScrolledRef.current = scrollKey;
+
+    const frame = requestAnimationFrame(() => {
+      const el = document.getElementById("node-" + targetId);
+      if (!el) return;
+      const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+      el.scrollIntoView({
+        block: "center",
+        behavior: reduced ? "auto" : "smooth",
+      });
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [lang, activeLevel, activeStep, path.length, loadingContent, allSteps]);
+
+  function handleLockedTap(stepId: string) {
+    triggerHaptic("incorrect", state.haptics);
+    setShakenStep(null);
+    requestAnimationFrame(() => setShakenStep(stepId));
+    setLockToast("Önce önceki adımı tamamla");
+    if (shakeTimerRef.current) clearTimeout(shakeTimerRef.current);
+    if (toastTimerRef.current) clearTimeout(toastTimerRef.current);
+    shakeTimerRef.current = window.setTimeout(() => setShakenStep(null), 460);
+    toastTimerRef.current = window.setTimeout(() => setLockToast(""), 2800);
   }
 
-  const canResume = Boolean(
-    pending && (!pending.playlist || pending.playlist.tempo === tempo),
-  );
+  let globalIndex = 0;
 
   return (
-    <>
-      {playlist && (
-        <section className="hero daily-hero" aria-labelledby="daily-session-heading">
-          <Canvas3D />
-          <div className="heroText">
-            <span className="tag">
-              <Route size={15} /> {activeLevel} · {playlist.unitTitle}
+    <section className="linear-path" aria-label={`${activeLevel} öğrenme yolu`}>
+      <header className="panel path-level-banner">
+        <div className="row path-level-top">
+          <div className="path-level-info">
+            <span className="path-lang-kicker">
+              {lang === "jp" ? "Japonca Yolu" : "İngilizce Yolu"}
             </span>
-            <h1 id="daily-session-heading">Bugünkü Metro Seansın</h1>
-            <ol className="playlist-preview">
-              {playlist.summaries.map((stage, idx) => (
-                <li key={stage.kind + idx}>
-                  <b>{idx + 1}.</b>
-                  <span>
-                    <strong>{stage.label}</strong> · {stage.detail}
-                    {stage.adaptedSilent && (
-                      <em className="silent-badge">
-                        <VolumeX size={13} aria-hidden /> Sessiz Mod
-                      </em>
-                    )}
-                  </span>
-                </li>
-              ))}
-            </ol>
-            <div
-              className="tempo-selector"
-              role="group"
-              aria-label="Seans süresi"
-            >
-              {tempos.map(({ value, label }) => (
-                <button
-                  key={value}
-                  type="button"
-                  aria-pressed={tempo === value}
-                  onClick={() => onSelectTempo(value)}
-                >
-                  {label}
-                </button>
-              ))}
-            </div>
-            <button
-              className="hero-cta"
-              onClick={() => (canResume ? resume() : onStartPlaylist())}
-            >
-              {canResume
-                ? "Seansa Devam Et"
-                : `Seansa Başla (${tempo} dk)`}{" "}
-              <ArrowRight size={18} />
-            </button>
-          </div>
-        </section>
-      )}
-
-      <section className="stats panel" aria-label="Günlük hedef özeti">
-        <div className="goal">
-          <div className="row">
-            <strong>
-              <Target /> Günlük hedef
-            </strong>
-            <span>
-              <b>{todayActivity}</b> / 10 etkinlik
-            </span>
-          </div>
-          <small>
-            Kart, dil bilgisi, okuma, dinleme ve çizim çalışmaları hedefe
-            eklenir.
-          </small>
-          <progress max="10" value={Math.min(todayActivity, 10)} />
-        </div>
-        <div className="numbers">
-          <div className="stat-item">
-            <i>
-              <CheckCircle2 />
-            </i>
-            <div>
-              <b>{learnedCount}</b>
-              <small>Çalışılan</small>
-            </div>
-          </div>
-          <button
-            type="button"
-            className="stat-item stat-clickable"
-            onClick={onOpenDue}
-          >
-            <i>
-              <RotateCcw />
-            </i>
-            <div>
-              <b>{dueCount}</b>
-              <small>Tekrar bekleyen</small>
-            </div>
-            <ChevronRight className="stat-chevron" size={17} aria-hidden />
-          </button>
-        </div>
-      </section>
-
-      <div className="route-map">
-        <div className="unit-list-head row">
-          <div className="unit-list-title">
-            <h2>{activeLevel} Yol Haritası</h2>
-            {current >= 0 && (
-              <button type="button" className="jump-pill" onClick={jump}>
-                Aktif Üniteye Git
-              </button>
-            )}
+            <h1>{activeLevel}</h1>
+            <small>{levelDescriptions[activeLevel] ?? activeLevel}</small>
           </div>
           <button
             type="button"
@@ -238,81 +177,171 @@ export function Path({
             <ChevronDown size={16} aria-hidden />
           </button>
         </div>
-
-        {allCompleted && nextLevel && (
-          <div className="panel level-complete-banner">
-            <strong>{activeLevel} tamamlandı!</strong>
-            <button
-              className="primary"
-              onClick={() => onSelectLevel(nextLevel)}
-            >
-              {nextLevel} Seviyesine Geç <ArrowRight size={18} />
-            </button>
+        {allSteps.length > 0 && (
+          <div className="path-level-progress">
+            <div className="row">
+              <small>Seviye ilerlemesi</small>
+              <small>
+                <b>{completedInLevel}</b> / {allSteps.length} adım
+              </small>
+            </div>
+            <progress max={allSteps.length} value={completedInLevel} />
           </div>
         )}
+      </header>
 
-        {error ? (
-          <p>{activeLevel} yol haritası yüklenemedi.</p>
-        ) : loadingContent ? (
-          <p role="status">{activeLevel} içeriği yükleniyor…</p>
-        ) : (
-          path.map(({ title, steps }, i) => {
-            const shown = expanded[i] ?? i === current;
-            const total = steps.filter((s) => completed[s.step!]).length;
+      {error ? (
+        <p className="panel practice-notice">
+          {activeLevel} yol haritası yüklenemedi.
+        </p>
+      ) : loadingContent ? (
+        <p role="status" className="panel practice-notice">
+          {activeLevel} yol haritası hazırlanıyor…
+        </p>
+      ) : (
+        <div className="winding-units">
+          {path.map((unit, unitIndex) => {
+            const unitDone = unit.steps.filter(
+              (s) => completed[s.step!],
+            ).length;
+            const unitComplete =
+              unit.steps.length > 0 && unitDone === unit.steps.length;
+
             return (
               <section
-                key={title}
-                id={"unit-" + i}
-                className="panel unit"
-                data-mark={
-                  total && total === steps.length ? "correct" : undefined
-                }
+                key={unit.title + unitIndex}
+                id={"unit-" + unitIndex}
+                className="winding-unit"
+                aria-label={`Ünite ${unitIndex + 1}: ${unit.title}`}
               >
-                <div className="row">
-                  <small>
-                    {activeLevel} · Ünite {i + 1}
-                  </small>
-                  <small>
-                    {total}/{steps.length} adım
-                  </small>
+                <div
+                  className="path-unit-banner panel"
+                  data-tone={unitIndex % 4}
+                  data-complete={unitComplete ? "true" : undefined}
+                >
+                  <div className="row">
+                    <span className="unit-kicker">
+                      {activeLevel} · ÜNİTE {unitIndex + 1}
+                    </span>
+                    <span className="unit-count">
+                      {unitDone} / {unit.steps.length}
+                    </span>
+                  </div>
+                  <h2>{unit.title}</h2>
+                  {unit.subtitle && <small>{unit.subtitle}</small>}
                 </div>
-                <h2>
-                  <button
-                    className="unit-toggle"
-                    aria-expanded={shown}
-                    onClick={() => expand((prev) => ({ ...prev, [i]: !shown }))}
-                  >
-                    {title}
-                    <ChevronRight aria-hidden size={20} />
-                  </button>
-                </h2>
-                {steps.length > 0 && (
-                  <progress value={total} max={steps.length} />
-                )}
-                <div hidden={!shown}>
-                  {steps.map((s) => (
-                    <button
-                      className="station"
-                      id={"station-" + s.step}
-                      key={s.step}
-                      aria-current={s.step === activeStep ? "step" : undefined}
-                      onClick={() =>
-                        pending?.step === s.step ? resume() : open(s)
-                      }
-                    >
-                      <span>
-                        {completed[s.step!] ? <Check size={16} /> : null}
-                      </span>
-                      {s.title}
-                      <ChevronRight size={16} />
-                    </button>
-                  ))}
-                </div>
+
+                <ol className="stepping-trail">
+                  {unit.steps.map((step, localIdx) => {
+                    const idx = globalIndex++;
+                    const stepId = step.step!;
+                    const isDone = Boolean(completed[stepId]);
+                    let status: "completed" | "active" | "locked" | "unlocked";
+                    if (isFutureLockedLevel) {
+                      status = "locked";
+                    } else if (isPriorUnlockedLevel) {
+                      status = isDone ? "completed" : "unlocked";
+                    } else if (isDone) {
+                      status = "completed";
+                    } else if (idx === firstIncompleteIdx) {
+                      status = "active";
+                    } else {
+                      status = "locked";
+                    }
+
+                    const offsetFactor =
+                      WINDING_OFFSETS[localIdx % WINDING_OFFSETS.length];
+                    const isResumable =
+                      status === "active" && pending?.step === stepId;
+                    const labelText = step.shortLabel ?? step.title;
+                    const statusSr =
+                      status === "completed"
+                        ? "Tamamlandı, tekrar oynat"
+                        : status === "active"
+                          ? "Sıradaki adım, başla"
+                          : status === "locked"
+                            ? "Kilitli"
+                            : "Açık adım";
+
+                    return (
+                      <li
+                        key={stepId}
+                        className="stepping-slot"
+                        style={
+                          {
+                            "--offset": offsetFactor,
+                          } as React.CSSProperties
+                        }
+                      >
+                        <div className="node-anchor">
+                          {status === "active" && (
+                            <span className="start-callout" aria-hidden="true">
+                              {isResumable ? "DEVAM ET" : "BAŞLA"}
+                            </span>
+                          )}
+                          <button
+                            type="button"
+                            id={"node-" + stepId}
+                            className="path-node"
+                            data-node-status={status}
+                            data-node-kind={step.nodeKind ?? "vocab"}
+                            data-shake={
+                              shakenStep === stepId ? "true" : undefined
+                            }
+                            aria-current={
+                              status === "active" ? "step" : undefined
+                            }
+                            aria-label={`${step.title} (${statusSr})`}
+                            onClick={() => {
+                              if (status === "locked") {
+                                handleLockedTap(stepId);
+                                return;
+                              }
+                              if (pending?.step === stepId) {
+                                resume();
+                              } else {
+                                open(step);
+                              }
+                            }}
+                          >
+                            <span className="path-node-disc" aria-hidden="true">
+                              <NodeIcon status={status} kind={step.nodeKind} />
+                            </span>
+                            <span className="path-node-label">{labelText}</span>
+                          </button>
+                        </div>
+                      </li>
+                    );
+                  })}
+                </ol>
               </section>
             );
-          })
-        )}
-      </div>
+          })}
+
+          {allCompleted && nextLevel && (
+            <div className="panel level-complete-banner">
+              <strong>{activeLevel} tamamlandı!</strong>
+              <p>
+                Tebrikler! Bir sonraki seviye olan <b>{nextLevel}</b> kilidi
+                açıldı.
+              </p>
+              <button
+                className="primary"
+                onClick={() => onSelectLevel(nextLevel)}
+              >
+                {nextLevel} Seviyesine Geç <ArrowRight size={18} />
+              </button>
+            </div>
+          )}
+        </div>
+      )}
+
+      {lockToast && (
+        <div role="status" aria-live="polite" className="lock-toast">
+          <Lock size={16} aria-hidden />
+          <span>{lockToast}</span>
+        </div>
+      )}
 
       <dialog
         ref={dialogRef}
@@ -332,27 +361,41 @@ export function Path({
           >
             <X />
           </button>
-          <h2 id="level-sheet-heading">Seviye Seç</h2>
+          <h2 id="level-sheet-heading">Seviyeler</h2>
+          <p className="level-sheet-note">
+            Kilidi açılmış seviyelere geçebilirsin. Başlangıç seviyeni
+            değiştirmek için <b>Profil</b> sekmesini kullan.
+          </p>
           <div className="level-sheet-list" role="group" aria-label="Seviye">
-            {options.map((l) => (
-              <button
-                key={l}
-                type="button"
-                className="audio-button level-option"
-                aria-pressed={l === activeLevel}
-                onClick={() => {
-                  onSelectLevel(l);
-                  setLevelSheetOpen(false);
-                }}
-              >
-                <strong>{l}</strong>
-                <small>{levelDescriptions[l] ?? l}</small>
-                {l === activeLevel && <Check size={18} aria-hidden />}
-              </button>
-            ))}
+            {options.map((lvl, i) => {
+              const locked = i > unlockedIdx;
+              return (
+                <button
+                  key={lvl}
+                  type="button"
+                  className="audio-button level-option"
+                  aria-pressed={lvl === activeLevel}
+                  aria-disabled={locked ? "true" : undefined}
+                  disabled={locked}
+                  onClick={() => {
+                    if (locked) return;
+                    onSelectLevel(lvl);
+                    setLevelSheetOpen(false);
+                  }}
+                >
+                  <strong>{lvl}</strong>
+                  <small>{levelDescriptions[lvl] ?? lvl}</small>
+                  {locked ? (
+                    <Lock size={16} aria-hidden />
+                  ) : lvl === activeLevel ? (
+                    <Check size={18} aria-hidden />
+                  ) : null}
+                </button>
+              );
+            })}
           </div>
         </div>
       </dialog>
-    </>
+    </section>
   );
 }

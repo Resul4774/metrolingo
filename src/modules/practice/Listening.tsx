@@ -316,10 +316,10 @@ export function Listening({
                 <p className="next-step-hint">Sırada: {nextTitle}</p>
               )}
               <button className="primary" onClick={onAdvance}>
-                Sıradaki Adım <ArrowRight size={18} />
+                Sıradaki Adıma Geç <ArrowRight size={18} />
               </button>
               <button className="audio-button" onClick={() => navigate("/")}>
-                Şimdilik bitir
+                Yola Dön
               </button>
             </div>
           ) : (
@@ -335,7 +335,7 @@ export function Listening({
                   className="audio-button"
                   onClick={() => navigate("/")}
                 >
-                  Yola dön
+                  Yola Dön
                 </button>
               )}
             </>
@@ -517,6 +517,17 @@ export function Listening({
                     </p>
                     {jp && state.romaji && question.prompt.romaji && (
                       <small lang="ja-Latn">{question.prompt.romaji}</small>
+                    )}
+                    {!blocked && (
+                      <div className="grammar-listen-row">
+                        <button
+                          type="button"
+                          className="audio-button"
+                          onClick={() => play(question.prompt, 0.75)}
+                        >
+                          <Volume2 size={16} /> Yavaş Gölgele (0.75×)
+                        </button>
+                      </div>
                     )}
                   </div>
                   <button

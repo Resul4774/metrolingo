@@ -156,7 +156,7 @@ test("ders bitirme, cümle kurma, yazma ve kalıcı hata tekrarı", async ({
   }
   await expect(review(offline, 0)).toBeDisabled();
   await expect(lesson(offline, "To Be")).toContainText("%83 doğruluk");
-  await click(offline, "Ayarlar");
+  await click(offline, "Profil");
   const masteredDownload = offline.waitForEvent("download");
   await click(offline, "İlerlemeyi Yedekle (JSON İndir)");
   const masteredBackup = JSON.parse(
@@ -249,10 +249,11 @@ test("v1 IndexedDB ve JSON yedeği yükseltilir, v2 ilerlemesi geri yüklenir", 
       }),
     legacy,
   );
-  await page.goto("./");
+  await page.goto("./profile");
   await expect(page.locator(".light")).toHaveCount(1);
-  await expect(page.locator(".goal b")).toHaveText("3");
-  await expect(page.locator(".numbers b").first()).toHaveText("1");
+  await expect(
+    page.getByRole("progressbar", { name: "Bugünkü metro hedefi" }),
+  ).toHaveAttribute("value", "3");
   const database = await page.evaluate(
     () =>
       new Promise<{ version: number; state: unknown }>((resolve, reject) => {
@@ -273,10 +274,10 @@ test("v1 IndexedDB ve JSON yedeği yükseltilir, v2 ilerlemesi geri yüklenir", 
       }),
   );
   expect(database).toMatchObject({
-    version: 5,
+    version: 6,
     state: {
       ...legacy,
-      version: 5,
+      version: 6,
       grammar: { lessons: {}, mistakes: {} },
       reading: { stories: {}, vocabulary: { en: {}, jp: {} } },
       activity: legacy.history,
@@ -288,14 +289,14 @@ test("v1 IndexedDB ve JSON yedeği yükseltilir, v2 ilerlemesi geri yüklenir", 
   await click(page, "is");
   await click(page, "Dil bilgisi derslerine dön");
   await expect(review(page, 1)).toBeEnabled();
-  await click(page, "Ayarlar");
+  await click(page, "Profil");
   const pendingDownload = page.waitForEvent("download");
   await click(page, "İlerlemeyi Yedekle (JSON İndir)");
   const file = await (await pendingDownload).path();
   const backup = JSON.parse(readFileSync(file, "utf8"));
   expect(backup).toMatchObject({
     ...legacy,
-    version: 5,
+    version: 6,
     grammar: {
       lessons: { "en/to-be": { attempts: 1, correct: 0, completions: 0 } },
       mistakes: { "en/to-be/1": { misses: 1, streak: 0 } },
@@ -318,20 +319,22 @@ test("v1 IndexedDB ve JSON yedeği yükseltilir, v2 ilerlemesi geri yüklenir", 
   await importBackup(legacy, "Yedek geri yüklendi.");
   await openPracticeMode(page, "Dil Bilgisi");
   await expect(review(page, 0)).toBeDisabled();
-  await click(page, "Ayarlar");
+  await click(page, "Profil");
   await importBackup(
     { ...backup, grammar: {} },
     "Bu dosya geçerli bir MetroLingo yedeği değil.",
   );
   await openPracticeMode(page, "Dil Bilgisi");
   await expect(review(page, 0)).toBeDisabled();
-  await click(page, "Ayarlar");
-  const { reading: _reading, ...phaseTwo } = backup;
+  await click(page, "Profil");
+  const { reading: _reading, placement: _p, unlockedLevel: _u, ...phaseTwo } = backup;
   await importBackup({ ...phaseTwo, version: 2 }, "Yedek geri yüklendi.");
   await openPracticeMode(page, "Dil Bilgisi");
   await page.reload();
   await expect(review(page, 1)).toBeEnabled();
   await expect(lesson(page, "To Be")).toContainText("%0 doğruluk");
-  await click(page, "Bugün");
-  await expect(page.locator(".goal b")).toHaveText("3");
+  await click(page, "Profil");
+  await expect(
+    page.getByRole("progressbar", { name: "Bugünkü metro hedefi" }),
+  ).toHaveAttribute("value", "3");
 });

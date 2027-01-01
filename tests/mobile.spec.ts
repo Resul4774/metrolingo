@@ -5,7 +5,9 @@ import type { Card } from "../src/data";
 import type { Destination } from "../src/engine/session";
 import {
   enableLightTheme,
+  openDeckBrowser,
   openPracticeMode,
+  pickPlacementOption,
   selectLevel,
   switchLang,
 } from "./helpers";
@@ -105,6 +107,7 @@ for (const [width, height] of [
         await page.getByText("Çevrimdışı kullanıma hazır").waitFor();
         if (light) await enableLightTheme(page);
         await switchLang(page, "jp");
+        await pickPlacementOption(page, "N1");
         await expect(page.getByRole("button", { name: /^Seviye:/ })).toBeVisible();
         await context.setOffline(true);
       });
@@ -137,8 +140,11 @@ for (const [width, height] of [
         await button(page, "Puanı geri al").tap();
         await expect(page.locator(".face strong")).toHaveText("更迭");
         await button(page, "Zor").tap();
-        await button(page, "Ana sayfaya dön").tap();
-        await expect(page.locator(".goal b")).toHaveText("2");
+        await button(page, "Yola Dön").tap();
+        await button(page, "Profil").tap();
+        await expect(
+          page.getByRole("progressbar", { name: "Bugünkü metro hedefi" }),
+        ).toHaveAttribute("value", "2");
       });
       test("N1 fill, build, keyboard and composing Enter", async ({ page }) => {
         const lesson = pack<Lesson>("grammar_n1").find(
@@ -246,19 +252,16 @@ for (const [width, height] of [
         page,
       }) => {
         await selectLevel(page, "N1");
-        const toggles = page.locator(".unit-toggle");
-        await expect(toggles).toHaveCount(4);
-        await expect(
-          page.locator(".unit-toggle[aria-expanded=true]"),
-        ).toHaveCount(1);
-        await toggles.first().tap();
-        await expect(page.locator(".station:visible")).toHaveCount(0);
-        await button(page, "Aktif Üniteye Git").tap();
-        await expect(page.locator(".station[aria-current]")).toBeInViewport({
-          ratio: 1,
+        await expect(page.locator(".winding-unit")).toHaveCount(4);
+        await expect(page.locator('[data-node-status="active"]')).toBeInViewport({
+          ratio: 0.5,
         });
-        await button(page, "Çizim · 裁").tap();
-        await expect(page.getByRole("combobox", { name: "Çizilecek karakter" })).toHaveCount(0);
+        // Free drawing defaults to compact mode; expanding reveals Kanji search.
+        await openPracticeMode(page, "Çizim");
+        await expect(page.locator(".drawing")).toHaveAttribute(
+          "data-compact",
+          "true",
+        );
         await fit(
           page,
           ".drawing-grid canvas,.drawing-tools button,.drawing-check button",
@@ -271,13 +274,6 @@ for (const [width, height] of [
         await button(page, "Geri Al").tap();
         await canvas.tap();
         await button(page, "Oldu").tap();
-        await button(page, "Şimdilik bitir").tap();
-        // Free drawing defaults to compact mode; expanding reveals Kanji search.
-        await openPracticeMode(page, "Çizim");
-        await expect(page.locator(".drawing")).toHaveAttribute(
-          "data-compact",
-          "true",
-        );
         await page.getByRole("button", { name: /Değiştir/ }).tap();
         await button(page, "Kanji").tap();
         await page.getByRole("searchbox").fill("sairyou");
@@ -287,7 +283,7 @@ for (const [width, height] of [
           .tap();
         await button(page, "Seçicileri gizle").tap();
         await fit(page, ".drawing-check button", 2);
-        await button(page, "Tekrar").tap();
+        await openDeckBrowser(page);
         await page.getByRole("searchbox").fill("更迭");
         await expect(page.locator(".deck")).toHaveCount(1);
         await openPracticeMode(page, "Okuma");

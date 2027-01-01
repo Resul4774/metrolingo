@@ -95,10 +95,17 @@ export function adaptStepForSilentMode(
       return {
         path: "/cards",
         step: step.step,
-        title: "Sessiz Eşleştirme · " + (unit?.title ?? "Bağlam"),
+        title:
+          lang === "en"
+            ? "Sessiz Cloze & Eşleştirme · " + (unit?.title ?? "Bağlam")
+            : "Sessiz Okuma-Eşleştirme · " + (unit?.title ?? "Bağlam"),
         round: {
-          name: "Sessiz Eşleştirme · " + (unit?.title ?? "Bağlam"),
+          name:
+            lang === "en"
+              ? "Sessiz Cloze & Eşleştirme"
+              : "Sessiz Okuma-Eşleştirme",
           cards: matchingCards,
+          forceCloze: lang === "en",
         },
         silentSubstitute: true,
       };

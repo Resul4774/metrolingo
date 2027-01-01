@@ -1,5 +1,14 @@
-import type { Card, Deck, Lang, Library, Sound } from "..";
+import type {
+  Card,
+  Deck,
+  Lang,
+  Library,
+  Sound,
+  WritingCharacter,
+} from "..";
 import { isJapaneseLevel, japaneseLevels } from "..";
+import type { ReflexCategory } from "../../engine/jpConjugate";
+import type { Destination } from "../../engine/session";
 import type { GrammarLibrary, Lesson } from "../../modules/grammar/model";
 import {
   sentenceReading,
@@ -8,11 +17,11 @@ import {
   type Story,
   type StoryLibrary,
 } from "../../modules/reading/model";
-import type { Destination } from "../../engine/session";
 import type {
   UnitTestItem,
   UnitTestRound,
 } from "../../modules/unit-test/UnitTest";
+import { KANA_ROW_LESSONS, KANA_UNITS } from "./kanaRows";
 
 export type CardRange = {
   deck?: string;
@@ -22,6 +31,7 @@ export type CardRange = {
 
 export type Unit = CardRange & {
   title: string;
+  subtitle?: string;
   modes?: string[];
   extraCards?: CardRange[];
   lessons?: string[];
@@ -34,7 +44,10 @@ export type BuiltUnit = Unit & {
   cards: Card[];
 };
 
-const registry = import.meta.glob<Unit[]>("./*.ts", { import: "default" });
+const registry = import.meta.glob<Unit[]>(
+  ["./A[12].ts", "./B[12].ts", "./C1.ts", "./N[1-5].ts", "./Kana.ts"],
+  { import: "default" },
+);
 
 export const levels: Record<Lang, readonly string[]> = {
   en: ["A1", "A2", "B1", "B2", "C1"],
@@ -47,13 +60,40 @@ export const levelDescriptions: Record<string, string> = {
   B1: "Orta · Öbek fiiller ve akıcı ifade",
   B2: "Üst-Orta · Tartışma ve liderlik",
   C1: "İleri · Kurumsal iletişim ve nüans",
-  Kana: "Alfabe · Hiragana, Katakana ve sesler",
-  N5: "Başlangıç · Temel Japonca",
-  N4: "Temel · Günlük konuşma ve çekimler",
+  Kana: "Alfabe · Satır satır Hiragana, Katakana ve ilk kelimeler",
+  N5: "Başlangıç · Temel Japonca, edatlar ve ilk Kanjiler",
+  N4: "Temel · Günlük konuşma, çekimler ve Kanjiler",
   N3: "Orta · Bileşik fiiller ve ince anlamlar",
   N2: "Üst-Orta · İş, haber ve resmî dil",
   N1: "İleri · Yönetim ve edebî anlatım",
 };
+
+const EN_CONTRAST_ROTATION: { category: ReflexCategory; label: string }[] = [
+  { category: "articles", label: "a / the Kontrastı" },
+  { category: "prepositions", label: "in / on / at Kontrastı" },
+  { category: "tense", label: "Zaman Kontrastı" },
+  { category: "make-do", label: "make / do Kontrastı" },
+  { category: "since-for", label: "since / for Kontrastı" },
+  { category: "all", label: "Türkçe Tuzak Kontrastı" },
+];
+
+const JP_REFLEX_ROTATION: { category: ReflexCategory; label: string }[] = [
+  { category: "particles", label: "Edat Refleksi" },
+  { category: "conjugation", label: "Fiil Çekimi" },
+  { category: "all", label: "Çekim & Edat" },
+];
+
+export function levelIndex(lang: Lang, level: string): number {
+  const idx = levels[lang].indexOf(level);
+  return idx === -1 ? 0 : idx;
+}
+
+export function nextLevelFor(lang: Lang, level: string): string | undefined {
+  const order = levels[lang];
+  const idx = order.indexOf(level);
+  if (idx === -1 || idx + 1 >= order.length) return undefined;
+  return order[idx + 1];
+}
 
 export function readSavedLevel(lang: Lang): string {
   const options = levels[lang];
@@ -74,9 +114,94 @@ export function saveLevel(lang: Lang, level: string) {
 }
 
 export function loadCurriculumUnits(level: string): Promise<Unit[]> {
+  if (level === "Kana") {
+    return Promise.resolve(
+      KANA_UNITS.map(({ title, subtitle }) => ({ title, subtitle })),
+    );
+  }
   const loader = registry["./" + level + ".ts"];
   if (!loader) return Promise.resolve([]);
   return loader();
+}
+
+function chunkCards(cards: Card[], maxPerStep = 15): Card[][] {
+  if (cards.length <= maxPerStep) return cards.length ? [cards] : [];
+  const chunkCount = Math.ceil(cards.length / maxPerStep);
+  const size = Math.ceil(cards.length / chunkCount);
+  const out: Card[][] = [];
+  for (let i = 0; i < cards.length; i += size) {
+    out.push(cards.slice(i, i + size));
+  }
+  return out;
+}
+
+function selectUnitKanji(
+  unit: Unit,
+  unitIndex: number,
+  unitCount: number,
+  unitCards: Card[],
+  levelKanji: WritingCharacter[],
+): WritingCharacter[] {
+  if (!levelKanji.length) return [];
+  const result: WritingCharacter[] = [];
+  const seen = new Set<string>();
+  const add = (k?: WritingCharacter) => {
+    if (!k || seen.has(k.character)) return;
+    seen.add(k.character);
+    result.push(k);
+  };
+  // Always prioritize the unit's signature Kanji first
+  if (unit.drawing) {
+    add(levelKanji.find((k) => k.character === unit.drawing));
+  }
+  // Then include Kanji appearing inside this unit's vocabulary words
+  const cardText = unitCards.map((c) => c.front).join("");
+  for (const k of levelKanji) {
+    if (cardText.includes(k.character)) add(k);
+  }
+  // Also assign a fair slice of the level's 245 Kanji across units so every Kanji belongs to a unit
+  const perUnit = Math.ceil(levelKanji.length / Math.max(1, unitCount));
+  const sliceStart = unitIndex * perUnit;
+  for (const k of levelKanji.slice(sliceStart, sliceStart + perUnit)) {
+    add(k);
+  }
+  return result;
+}
+
+function buildKanaPath(): BuiltUnit[] {
+  return KANA_UNITS.map((meta, unitIndex) => {
+    const unitLessons = KANA_ROW_LESSONS.filter(
+      (lesson) => lesson.unitIndex === unitIndex,
+    );
+    const prefix = `jp/Kana/${unitIndex}/`;
+    const steps: Destination[] = unitLessons.map((lesson) => ({
+      path: "/kana-lesson",
+      kanaLessonId: lesson.id,
+      title: lesson.title,
+      shortLabel: lesson.shortLabel,
+      nodeKind: "kana",
+      step: prefix + lesson.id,
+    }));
+
+    // Final Kana unit ends with a Kana Mastery Exam that unlocks N5!
+    if (unitIndex === KANA_UNITS.length - 1) {
+      steps.push({
+        path: "/kana",
+        mode: "Ünite Testi",
+        title: "Kana Bitirme Sınavı",
+        shortLabel: "Kana Sınavı",
+        nodeKind: "exam",
+        step: prefix + "exam",
+      });
+    }
+
+    return {
+      title: meta.title,
+      subtitle: meta.subtitle,
+      steps,
+      cards: [],
+    };
+  });
 }
 
 export function buildLevelPath({
@@ -86,7 +211,7 @@ export function buildLevelPath({
   library,
   grammar,
   stories,
-  sounds,
+  kanji = [],
   legacyN5,
 }: {
   lang: Lang;
@@ -95,39 +220,79 @@ export function buildLevelPath({
   library: Library;
   grammar: GrammarLibrary;
   stories: StoryLibrary;
-  sounds: Sound[];
+  sounds?: Sound[];
+  kanji?: WritingCharacter[];
   legacyN5?: Deck;
 }): BuiltUnit[] {
+  if (lang === "jp" && active === "Kana") {
+    return buildKanaPath();
+  }
+
+  const jp = lang === "jp";
   const japaneseLevel = isJapaneseLevel(active) ? active : undefined;
+  const levelKanji = japaneseLevel
+    ? kanji.filter((entry) => !entry.level || entry.level === japaneseLevel)
+    : [];
+
   return units.map((unit, i) => {
     const steps: Destination[] = [];
     const prefix = lang + "/" + active + "/" + i + "/";
     function add(d: Destination, id: string) {
       steps.push({ ...d, step: prefix + id });
     }
+
     const cardGroups = [unit, ...(unit.extraCards ?? [])].map(
-      ({ deck, first, end }, index) => {
+      ({ deck, first, end }) => {
         const source =
           deck === "n5" ? legacyN5 : library[lang].find((d) => d.id === deck);
         return {
-          index,
-          name: source?.name,
+          name: source?.name ?? unit.title,
           cards: source?.cards.slice(first, end) ?? [],
         };
       },
     );
     const unitCards = cardGroups.flatMap(({ cards }) => cards);
-    for (const { index, name, cards } of cardGroups) {
-      if (!cards.length) continue;
+    const unitKanji = jp
+      ? selectUnitKanji(unit, i, units.length, unitCards, levelKanji)
+      : [];
+
+    // 1. Teach-First Vocabulary (EN: Günlük Kalıp & Kelime | JP: Yeni Kelime & Kanji)
+    const vocabChunks = cardGroups.flatMap(({ name, cards }) =>
+      chunkCards(cards, 16).map((chunk) => ({ name, cards: chunk })),
+    );
+    vocabChunks.forEach(({ name, cards }, chunkIdx) => {
+      if (!cards.length) return;
+      const stepId = chunkIdx === 0 ? "cards" : `cards-${chunkIdx + 1}`;
+      const partSuffix =
+        vocabChunks.length > 1 ? ` (${chunkIdx + 1}/${vocabChunks.length})` : "";
       add(
         {
-          path: "/cards",
-          title: `Kelime · ${name} · ${cards.length} kart`,
-          round: { name: unit.title, cards },
+          path: "/vocab-lesson",
+          nodeKind: "vocab",
+          title: jp
+            ? `Yeni Kelime & Kanji · ${name}${partSuffix}`
+            : `Kalıp & Kelime · ${name}${partSuffix}`,
+          shortLabel: jp
+            ? chunkIdx === 0
+              ? "Kelime & Kanji"
+              : `Kelime ${chunkIdx + 1}`
+            : chunkIdx === 0
+              ? "Kalıp & Kelime"
+              : `Kalıplar ${chunkIdx + 1}`,
+          vocabLesson: {
+            title: jp
+              ? `Yeni Kelime & Kanji${partSuffix}`
+              : `Kalıp & Kelime${partSuffix}`,
+            unitTitle: unit.title,
+            cards,
+            kanji: jp && chunkIdx === 0 ? unitKanji : undefined,
+          },
         },
-        index === 0 ? "cards" : `cards-${index + 1}`,
+        stepId,
       );
-    }
+    });
+
+    // 2. Grammar (EN: Mikro Gramer & SVO | JP: Edat & Dil Bilgisi)
     const lessons = (unit.lessons ?? []).flatMap((id) =>
       grammar[lang].filter((lesson) => lesson.id === `${lang}/${id}`),
     );
@@ -138,7 +303,9 @@ export function buildLevelPath({
       }));
       add(
         {
-          title: "Dil bilgisi · " + lesson.title,
+          title: (jp ? "Edat & Dil Bilgisi · " : "Mikro Gramer · ") + lesson.title,
+          shortLabel: lesson.title,
+          nodeKind: "grammar",
           path: "/grammar",
           grammar: { kind: "lesson", title: lesson.title, turns: lessonTurns },
         },
@@ -146,65 +313,70 @@ export function buildLevelPath({
       );
       return lessonTurns;
     });
+
+    // 3. Language-Specific Reflex (JP: Çekim/Edat Refleksi | EN: Türkçe Tuzak Kontrastı)
+    if (jp) {
+      const focus = JP_REFLEX_ROTATION[i % JP_REFLEX_ROTATION.length];
+      add(
+        {
+          path: "/reflex",
+          nodeKind: "reflex",
+          title: `Çekim & Edat Refleksi · ${focus.label}`,
+          shortLabel: focus.label,
+          reflexCategory: focus.category,
+          reflexLevel: active,
+        },
+        "reflex",
+      );
+    } else {
+      const focus = EN_CONTRAST_ROTATION[i % EN_CONTRAST_ROTATION.length];
+      add(
+        {
+          path: "/reflex",
+          nodeKind: "reflex",
+          title: `Türkçe Tuzak Kontrastı · ${focus.label}`,
+          shortLabel: focus.label,
+          reflexCategory: focus.category,
+          reflexLevel: active,
+        },
+        "reflex",
+      );
+    }
+
+    // 4. Tap-to-Translate Mini Story (EN: Mini Diyalog | JP: Mini Hikâye)
     const unitStories = stories[lang].filter((s) =>
       unit.stories?.includes(s.id.split("/")[1]),
     );
-    for (const story of unitStories)
+    for (const story of unitStories) {
       add(
         {
-          title: "Mini hikâye · " + story.titleTr,
+          title: (jp ? "Mini Hikâye · " : "Mini Diyalog · ") + story.titleTr,
+          shortLabel: story.titleTr,
+          nodeKind: "story",
           path: "/reading",
           story: story.id,
         },
         story.id,
       );
+    }
+
+    // 5. Listening & Shadowing (Auto-adapts to silent reading/Cloze in Silent Metro Mode)
     const wordIds = unitCards.map(({ id }) => id);
-    if (unit.drawing && japaneseLevel)
+    if (wordIds.length || unitStories.length) {
       add(
         {
-          title: "Çizim · " + unit.drawing,
-          path: "/writing",
-          mode: japaneseLevel,
-          character: unit.drawing,
-        },
-        "draw",
-      );
-    if (!unit.modes && (wordIds.length || unitStories.length))
-      add(
-        {
-          title: "Dinleme · 5 soru",
+          title: "Dinleme & Gölgeleme",
+          shortLabel: "Dinleme & Gölgeleme",
+          nodeKind: "listen",
           path: "/listening",
           mode: "start",
           listening: { wordIds, storyIds: unitStories.map(({ id }) => id) },
         },
         "listen",
       );
-    unit.modes?.forEach((mode, n) => {
-      if (
-        ["Hiragana", "Katakana"].includes(mode) &&
-        !library.jp.some((d) => d.name === mode)
-      )
-        return;
-      if (
-        [
-          "Dakuten",
-          "Handakuten",
-          "Birleşik Sesler",
-          "Gerçek Kelime Okuma",
-        ].includes(mode) &&
-        !sounds.length
-      )
-        return;
-      if (
-        !library.jp.some((d) => d.id === "hiragana" || d.id === "katakana") &&
-        (i === 0 || n >= 4)
-      )
-        return;
-      add(
-        { path: mode === "Çizim" ? "/writing" : "/kana", mode, title: mode },
-        String(n),
-      );
-    });
+    }
+
+    // 6. Unlocking Unit Exam (Mixed Vocab + Grammar + Reading + Listening/Silent)
     if (turns.length) {
       const unitTest = buildUnitTestRound({
         lang,
@@ -217,7 +389,9 @@ export function buildLevelPath({
       if (unitTest.items.length > 0) {
         add(
           {
-            title: "Ünite Testi",
+            title: "Ünite Sınavı",
+            shortLabel: "Ünite Sınavı",
+            nodeKind: "exam",
             path: "/unit-test",
             unitTest,
           },
@@ -226,10 +400,12 @@ export function buildLevelPath({
       } else {
         add(
           {
-            title: "Ünite Testi",
+            title: "Ünite Sınavı",
+            shortLabel: "Ünite Sınavı",
+            nodeKind: "exam",
             path: "/grammar",
             grammar: {
-              title: "Ünite Testi · " + unit.title,
+              title: "Ünite Sınavı · " + unit.title,
               kind: "mix",
               turns: turns.filter(
                 (_, j) => j % 2 === i % 2 || turns.length === 4,
@@ -240,6 +416,7 @@ export function buildLevelPath({
         );
       }
     }
+
     return { ...unit, steps, cards: unitCards };
   });
 }
@@ -294,7 +471,11 @@ export function buildUnitTestRound({
   // 1. Vocabulary (up to 3 items from this unit)
   const vocabStep = Math.max(1, Math.floor(vocabPool.length / 3));
   const selectedVocab: Card[] = [];
-  for (let idx = 0; idx < vocabPool.length && selectedVocab.length < 3; idx += vocabStep) {
+  for (
+    let idx = 0;
+    idx < vocabPool.length && selectedVocab.length < 3;
+    idx += vocabStep
+  ) {
     selectedVocab.push(vocabPool[idx]);
   }
   const vocabItems: UnitTestItem[] = selectedVocab.map((card, idx) => {
@@ -367,7 +548,11 @@ export function buildUnitTestRound({
   const listeningItems: UnitTestItem[] = [];
   const usedVocabIds = new Set(selectedVocab.map((c) => c.id));
   const listeningCandidates = vocabPool.filter((c) => !usedVocabIds.has(c.id));
-  for (let i = 0; i < listeningCandidates.length && listeningItems.length < 1; i++) {
+  for (
+    let i = 0;
+    i < listeningCandidates.length && listeningItems.length < 1;
+    i++
+  ) {
     const card = listeningCandidates[i];
     const { options, answer } = rotateOptions(
       card.meaning!,
@@ -388,7 +573,9 @@ export function buildUnitTestRound({
   const sentenceSource = unitStories[unitStories.length - 1] ?? unitStories[0];
   if (sentenceSource && listeningItems.length < 2) {
     const sentence =
-      sentenceSource.sentences[Math.min(1, sentenceSource.sentences.length - 1)];
+      sentenceSource.sentences[
+        Math.min(1, sentenceSource.sentences.length - 1)
+      ];
     if (sentence) {
       const otherTranslations = unitStories
         .flatMap((s) => s.sentences.map((st) => st.translationTr))
@@ -425,7 +612,7 @@ export function buildUnitTestRound({
   }
 
   return {
-    title: "Ünite Testi · " + unitTitle,
+    title: "Ünite Sınavı · " + unitTitle,
     unitTitle,
     items,
   };

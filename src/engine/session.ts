@@ -1,8 +1,26 @@
 import { createContext, useContext, useLayoutEffect, useState } from "react";
+import type { Card, WritingCharacter } from "../data";
 import type { State } from "../db/storage";
+import type { ReflexCategory } from "./jpConjugate";
 import type { Round } from "../modules/flashcards/Session";
 import type { GrammarRound } from "../modules/grammar/Grammar";
 import type { UnitTestRound } from "../modules/unit-test/UnitTest";
+
+export type NodeKind =
+  | "kana"
+  | "vocab"
+  | "grammar"
+  | "reflex"
+  | "story"
+  | "listen"
+  | "exam";
+
+export type VocabLessonPayload = {
+  title: string;
+  unitTitle: string;
+  cards: Card[];
+  kanji?: WritingCharacter[];
+};
 
 export type PlaylistMeta = {
   tempo: 3 | 6 | 12;
@@ -12,12 +30,18 @@ export type PlaylistMeta = {
 
 export type Destination = {
   title: string;
+  shortLabel?: string;
+  nodeKind?: NodeKind;
   path: string;
   round?: Round;
+  vocabLesson?: VocabLessonPayload;
+  kanaLessonId?: string;
   grammar?: GrammarRound;
   unitTest?: UnitTestRound;
   story?: string;
   listening?: { wordIds: string[]; storyIds: string[] };
+  reflexCategory?: ReflexCategory;
+  reflexLevel?: string;
   mode?: string;
   character?: string;
   step?: string;
@@ -27,17 +51,20 @@ export type Destination = {
   recap?: boolean;
   silentSubstitute?: boolean;
 };
+
 export type Run = Destination & {
   id: string;
   fields: Record<string, unknown>;
   done?: boolean;
   updated?: number;
 };
+
 const key = (s: State) => "metro/" + s.epoch + "/" + s.lang + "/";
 // Each attempt has its own URL and checkpoint. Keep the newest drafts bounded,
 // including completed attempts retained for browser back/forward navigation.
 const memory = new Map<string, Run>();
 const pointers = new Map<string, string>();
+
 export function loadRun(s: State, id: string | null): Run | undefined {
   const prefix = key(s);
   try {
@@ -51,6 +78,7 @@ export function loadRun(s: State, id: string | null): Run | undefined {
     return memory.get(prefix + (id ?? pointers.get(prefix)));
   }
 }
+
 function prune() {
   const drafts = Object.keys(localStorage).filter((k) =>
     /^metro\/\d+\/(en|jp)\/.+/.test(k),
@@ -68,6 +96,7 @@ function prune() {
       localStorage.removeItem(name);
   }
 }
+
 export function begin(s: State, target: Destination) {
   const run = { ...target, id: crypto.randomUUID(), fields: {} };
   try {
@@ -76,6 +105,7 @@ export function begin(s: State, target: Destination) {
   persist(s, run);
   return run;
 }
+
 export function persist(s: State, run: Run) {
   const prefix = key(s),
     name = prefix + run.id;
@@ -90,6 +120,7 @@ export function persist(s: State, run: Run) {
     window.dispatchEvent(new Event("draft-unavailable"));
   }
 }
+
 const pending = new Set<Run>();
 function schedule(s: State, run: Run) {
   if (pending.has(run)) return;
@@ -99,9 +130,11 @@ function schedule(s: State, run: Run) {
     persist(s, run);
   });
 }
+
 export const SessionContext = createContext<{ state: State; run?: Run } | null>(
   null,
 );
+
 export function useDraft<T>(key: string, initial: T | (() => T)) {
   const context = useContext(SessionContext)!;
   const { run, state } = context;

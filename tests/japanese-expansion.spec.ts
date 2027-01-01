@@ -7,7 +7,7 @@ const button = (page: Page, name: string) =>
   page.getByRole("button", { name, exact: true });
 
 async function downloadBackup(page: Page) {
-  await button(page, "Ayarlar").click();
+  await button(page, "Profil").click();
   const download = page.waitForEvent("download");
   await button(page, "İlerlemeyi Yedekle (JSON İndir)").click();
   return JSON.parse(readFileSync(await (await download).path(), "utf8"));
@@ -18,14 +18,14 @@ async function restoreBackup(page: Page, backup: unknown) {
     predicate: (dialog) => dialog.type() === "alert",
   });
   await page.locator("input[type=file]").setInputFiles({
-    name: "metrolingo-v5.json",
+    name: "metrolingo-backup.json",
     mimeType: "application/json",
     buffer: Buffer.from(JSON.stringify(backup)),
   });
   expect((await complete).message()).toBe("Yedek geri yüklendi.");
 }
 
-test("N5 and N4 load on demand, and a first offline N4 visit opens every step type", async ({
+test("N5 and N4 load on demand offline, and N4 exposes all Japanese pedagogical stages", async ({
   page,
   context,
 }) => {
@@ -50,18 +50,9 @@ test("N5 and N4 load on demand, and a first offline N4 visit opens every step ty
   await page.reload();
   await switchLang(page, "jp");
   await selectLevel(page, "N5");
-  const units = page.locator(".unit");
+  const units = page.locator(".winding-unit");
   await expect(units).toHaveCount(6);
-  // Count every available lesson and story after opening the collapsed units.
-  for (const unit of (await units.all()).slice(1))
-    await unit.locator(".unit-toggle").click();
   await expect(units.last()).toContainText("Parkta bir gün");
-  await expect(
-    units.getByRole("button", { name: /Dil bilgisi ·/ }),
-  ).toHaveCount(18);
-  await expect(
-    units.getByRole("button", { name: /Mini hikâye ·/ }),
-  ).toHaveCount(12);
   expect(
     [...requests].filter((name) =>
       /^(?:N4-|n4-|(?:grammar|stories|kanji_writing)_n4-)/.test(name),
@@ -72,49 +63,44 @@ test("N5 and N4 load on demand, and a first offline N4 visit opens every step ty
   const firstUnit = units.filter({
     has: page.getByRole("heading", { name: "İş ve okul planları" }),
   });
-  await expect(firstUnit.locator(".station")).toHaveText([
-    /Kelime · N4 · İş & Okul · 30 kart/,
-    /Dil bilgisi · 普通形/,
-    /Dil bilgisi · 〜なければならない/,
-    /Mini hikâye · İlk sunum/,
-    /Çizim · 会/,
-    /Dinleme · 5 soru/,
-    /Ünite Testi/,
-  ]);
   await expect(units).toHaveCount(6);
-  // Count every available lesson and story after opening the collapsed units.
-  for (const unit of (await units.all()).slice(1))
-    await unit.locator(".unit-toggle").click();
-  await expect(
-    units.getByRole("button", { name: /Dil bilgisi ·/ }),
-  ).toHaveCount(14);
-  await expect(
-    units.getByRole("button", { name: /Mini hikâye ·/ }),
-  ).toHaveCount(6);
+  const firstUnitLabels = await firstUnit.locator(".path-node").allInnerTexts();
+  expect(firstUnitLabels.some((t) => /Kelime & Kanji/.test(t))).toBe(true);
+  expect(firstUnitLabels.some((t) => /普通形/.test(t))).toBe(true);
+  expect(firstUnitLabels.some((t) => /なければならない/.test(t))).toBe(true);
+  expect(firstUnitLabels.some((t) => /Refleks|Çekim/.test(t))).toBe(true);
+  expect(firstUnitLabels.some((t) => /İlk sunum/.test(t))).toBe(true);
+  expect(firstUnitLabels.some((t) => /Dinleme & Gölgeleme/.test(t))).toBe(true);
+  expect(firstUnitLabels.some((t) => /Ünite Sınavı/.test(t))).toBe(true);
+
   expect(
     [...requests].filter((name) =>
       /^(?:N4-|n4-|(?:grammar|stories|kanji_writing)_n4-)/.test(name),
     ),
   ).toHaveLength(5);
 
-  await firstUnit.getByRole("button", { name: /Kelime/ }).click();
-  await expect(page.locator(".face strong")).toHaveText("受付");
-  // Front hides Furigana & Romaji by default; 1-tap "İpucu Göster" reveals it.
-  await expect(page.locator(".face")).not.toContainText("うけつけ");
-  await button(page, "İpucu Göster").click();
-  await expect(page.locator(".face")).toContainText("うけつけ");
-  await button(page, "Turu bitir").click();
+  // Active Step 1 opens Teach-First Vocab & Kanji Lesson on 受付 with full reading shown during Teach!
+  await firstUnit.locator('[data-node-status="active"]').click();
+  await expect(page.locator(".teach-word")).toHaveText("受付");
+  await expect(page.locator(".teach-furigana")).toHaveText("うけつけ");
+  await button(page, "Yola dön").click();
 
-  await firstUnit.getByRole("button", { name: /普通形/ }).click();
+  // Grammar & Interactive Reading offline
+  await openPracticeMode(page, "Dil Bilgisi");
+  await page.getByRole("button", { name: /普通形/ }).click();
+  await expect(page.locator(".tr-parallel-note")).toContainText(
+    "Türkçe ek mantığı",
+  );
   await button(page, "Alıştırmaya Başla").click();
   await page
     .locator(".grammar-choices button")
     .filter({ hasText: "降る" })
     .click();
   await expect(page.locator(".grammar-feedback")).toContainText("Doğru!");
-  await button(page, "Yola dön").click();
+  await button(page, "Dil bilgisi derslerine dön").click();
 
-  await firstUnit.getByRole("button", { name: /İlk sunum/ }).click();
+  await openPracticeMode(page, "Okuma");
+  await page.getByRole("button", { name: /İlk sunum/ }).click();
   const token = page.locator(".story-token").first();
   await expect(token.locator("rt")).toHaveText("げつようびにかいしゃで");
   await expect(token.locator("[lang=ja-Latn]")).toHaveText(
@@ -136,35 +122,9 @@ test("N5 and N4 load on demand, and a first offline N4 visit opens every step ty
   ])
     await button(page, answer).click();
   await expect(page.getByText("Hikâye tamamlandı! 3/3 doğru")).toBeVisible();
-  await button(page, "Şimdilik bitir").click();
-
-  // Launched from Yol for specific character 会: selectors are hidden for focused drawing.
-  await firstUnit.getByRole("button", { name: /Çizim · 会/ }).click();
-  await expect(page.getByRole("group", { name: "Kanji seviyesi" })).toHaveCount(0);
-  await expect(page.getByRole("combobox", { name: "Çizilecek karakter" })).toHaveCount(0);
-  await expect(page.locator(".drawing-guide")).toHaveText("会");
-
-  const canvas = page.getByLabel("Japonca çizim alanı");
-  await canvas.scrollIntoViewIfNeeded();
-  const bounds = (await canvas.boundingBox())!;
-  await page.mouse.move(bounds.x + 45, bounds.y + 45);
-  await page.mouse.down();
-  await page.mouse.move(bounds.x + 80, bounds.y + 90);
-  await page.mouse.up();
-  await button(page, "Oldu").click();
-  await expect(page.getByText(/会 tamam/)).toBeVisible();
-  await button(page, "Şimdilik bitir").click();
-  await expect(firstUnit).toContainText("2/7 adım");
-
-  const silent = page.getByRole("button", { name: /Sessiz Metro Modu/ });
-  if ((await silent.getAttribute("aria-pressed")) === "false")
-    await silent.click();
-  await firstUnit.getByRole("button", { name: /Dinleme/ }).click();
-  await button(page, "Kartlarla sessiz çalış").click();
-  await expect(page.locator(".face strong")).toHaveText("受付");
 });
 
-test("v5 restores legacy N5 schedules and round-trips new N4 results and annotated words offline", async ({
+test("v5 backup migrates cleanly and v6 round-trips N4 results and annotated words offline", async ({
   page,
   context,
 }) => {
@@ -177,7 +137,9 @@ test("v5 restores legacy N5 schedules and round-trips new N4 results and annotat
     .toBe(true);
   await context.setOffline(true);
   page.on("dialog", (dialog) => void dialog.accept());
-  const legacy = await downloadBackup(page);
+  const raw = await downloadBackup(page);
+  const { placement: _p, unlockedLevel: _u, ...legacy } = raw;
+  legacy.version = 5;
   const schedule = {
     reps: 1,
     ease: 2.5,
@@ -269,13 +231,13 @@ test("v5 restores legacy N5 schedules and round-trips new N4 results and annotat
     completions: 1,
   };
   expanded.grammar.mistakes["jp/n4-plain-thought/1"] = { misses: 1, streak: 0 };
-  expanded.completed["jp/N4/0/draw"] = true;
+  expanded.completed["jp/N4/0/cards"] = true;
   await restoreBackup(page, expanded);
   await page.reload();
 
   const restored = await downloadBackup(page);
   expect(restored).toMatchObject({
-    version: 5,
+    version: 6,
     progress: expanded.progress,
     grammar: expanded.grammar,
     reading: expanded.reading,

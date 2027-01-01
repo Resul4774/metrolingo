@@ -565,7 +565,11 @@ nav {
   border-top: 1px solid var(--border);
   padding-bottom: env(safe-area-inset-bottom);
 }
-nav > div,
+nav > div {
+  margin: auto;
+  max-width: 960px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
 .ratings {
   margin: auto;
   max-width: 960px;
@@ -578,9 +582,6 @@ nav button {
   color: var(--muted);
   font-size: 13px;
   font-weight: 600;
-}
-nav > div {
-  grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 .settings,
 .session {

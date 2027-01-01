@@ -281,13 +281,13 @@ export function Kana({
                   <p className="next-step-hint">Sırada: {nextTitle}</p>
                 )}
                 <button className="primary" onClick={onAdvance}>
-                  Sıradaki Adım <ArrowRight size={18} />
+                  Sıradaki Adıma Geç <ArrowRight size={18} />
                 </button>
                 <button
                   className="audio-button"
                   onClick={() => navigate("/")}
                 >
-                  Şimdilik bitir
+                  Yola Dön
                 </button>
               </div>
             ) : (

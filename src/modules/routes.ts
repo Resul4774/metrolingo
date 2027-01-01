@@ -4,23 +4,26 @@ export const activeRoutes = {
   grammar,
   reading,
   practice: { path: "/practice", title: "Alıştırma" },
-  stats: { path: "/stats", title: "İlerleme" },
+  stats: { path: "/stats", title: "Profil" },
 };
 
 export const pagePaths = [
   "/",
   "/decks",
-  activeRoutes.stats.path,
+  "/profile",
   "/settings",
   activeRoutes.grammar.path,
   activeRoutes.reading.path,
   activeRoutes.practice.path,
+  activeRoutes.stats.path,
 ];
 
 export const practicePaths = [
   "/writing",
   "/listening",
   "/kana",
+  "/kana-lesson",
+  "/vocab-lesson",
   "/reflex",
   "/shadowing",
   "/unit-test",

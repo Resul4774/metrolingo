@@ -1,3 +1,4 @@
+import { ArrowLeft } from "lucide-react";
 import type { Library, WritingLibrary, Sound } from "../../data";
 import type { State, Change } from "../../db/storage";
 import type { Run, Destination } from "../../engine/session";
@@ -84,25 +85,35 @@ export function Practice({
   return (
     <>
       {!guided && !inStory && (
-        <div
-          className="practice-actions practice-switch"
-          role="group"
-          aria-label="Alıştırma türü"
-        >
-          {options.map(([targetPath, label]) => (
-            <button
-              key={targetPath}
-              className="audio-button"
-              aria-pressed={page === targetPath}
-              onClick={() => {
-                if (targetPath === "/writing")
-                  open({ title: "Çizim", path: targetPath });
-                else navigate(targetPath);
-              }}
-            >
-              {label}
-            </button>
-          ))}
+        <div className="free-tool-bar">
+          <button
+            type="button"
+            className="audio-button free-tool-back"
+            aria-label="Tekrar sayfasına dön"
+            onClick={() => navigate("/decks")}
+          >
+            <ArrowLeft size={16} /> Geri
+          </button>
+          <div
+            className="practice-actions practice-switch"
+            role="group"
+            aria-label="Serbest araçlar"
+          >
+            {options.map(([targetPath, label]) => (
+              <button
+                key={targetPath}
+                className="audio-button"
+                aria-pressed={page === targetPath}
+                onClick={() => {
+                  if (targetPath === "/writing")
+                    open({ title: "Çizim", path: targetPath });
+                  else navigate(targetPath);
+                }}
+              >
+                {label}
+              </button>
+            ))}
+          </div>
         </div>
       )}
       {page === "/listening" ? (
@@ -126,7 +137,17 @@ export function Practice({
           {...{ state, change, run, navigate, onAdvance, nextTitle }}
         />
       ) : page === "/reflex" ? (
-        <Reflex {...{ state, change, activeLevel }} />
+        <Reflex
+          {...{
+            state,
+            change,
+            activeLevel,
+            run,
+            navigate,
+            onAdvance,
+            nextTitle,
+          }}
+        />
       ) : page === "/shadowing" ? (
         <Shadowing
           decks={decks}

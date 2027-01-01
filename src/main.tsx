@@ -4,19 +4,11 @@ import { registerSW } from "virtual:pwa-register";
 import {
   TrainFront,
   Flame,
-  Sun,
-  Moon,
-  House,
-  Layers,
-  ChartNoAxesColumn,
-  Settings,
+  Route,
+  RotateCcw,
+  User,
   ChevronDown,
-  ChevronRight,
-  Download,
-  Upload,
   CloudCheck,
-  PenLine,
-  Vibrate,
   Volume2,
   VolumeX,
 } from "lucide-react";
@@ -45,25 +37,21 @@ import {
   subscribe,
   type Change,
   restore,
-  download,
   type State,
 } from "./db/storage";
 import { day, streak, queue, review, type Grade } from "./engine/srs";
 import { Path } from "./data/curriculum/Path";
 import {
   buildLevelPath,
+  levelIndex,
+  levels,
   loadCurriculumUnits,
+  nextLevelFor,
   readSavedLevel,
   saveLevel,
   type Unit,
 } from "./data/curriculum/builder";
-import {
-  adaptStepForSilentMode,
-  buildDailyPlaylist,
-  readSavedTempo,
-  saveTempo,
-  type Tempo,
-} from "./engine/playlist";
+import { adaptStepForSilentMode } from "./engine/playlist";
 import { scopeDecksForLevel } from "./engine/scope";
 import {
   begin,
@@ -75,17 +63,18 @@ import {
 import { masteryTarget } from "./modules/grammar/model";
 import { recordActivity, totalActivity } from "./engine/activity";
 import { stopSpeech } from "./engine/tts";
-import { triggerHaptic } from "./engine/haptics";
+import { Onboarding } from "./components/Onboarding";
 import {
   Session,
-  Options,
   type RateOptions,
   type Round,
 } from "./modules/flashcards/Session";
 import { UnitTestSession } from "./modules/unit-test/UnitTest";
 import { ReviewView } from "./modules/flashcards/ReviewView";
+import { KanaLesson } from "./modules/kana-lesson/KanaLesson";
+import { VocabLesson } from "./modules/vocab-lesson/VocabLesson";
+import { Profile } from "./modules/profile/Profile";
 import {
-  activeRoutes,
   cardPath,
   pagePaths,
   practicePaths,
@@ -99,42 +88,30 @@ import {
   readingDeck,
   type StoryLibrary,
 } from "./modules/reading/model";
-import {
-  AudioProvider,
-  AudioSettingsPanel,
-} from "./modules/practice/Audio";
+import { AudioProvider } from "./modules/practice/Audio";
 import { Practice } from "./modules/practice/Practice";
-import { Stats } from "./modules/stats/Stats";
 import "./style.css";
 import "./mobile.css";
 
-const grammarRoute = activeRoutes.grammar;
-const readingRoute = activeRoutes.reading;
-const statsRoute = activeRoutes.stats;
-const pages = [
-  "Bugün",
-  "Tekrar",
-  statsRoute.title,
-  "Ayarlar",
-  grammarRoute.title,
-  readingRoute.title,
-  "Pratik",
-];
 const grammarPage = 4;
 const readingPage = 5;
 const practicePage = 6;
-const navigation = [
-  [House, 0],
-  [Layers, 1],
-  [PenLine, practicePage],
-  [ChartNoAxesColumn, 2],
+const navTabs = [
+  { icon: Route, page: 0, label: "Yol", path: "/" },
+  { icon: RotateCcw, page: 1, label: "Tekrar", path: "/decks" },
+  { icon: User, page: 2, label: "Profil", path: "/profile" },
 ] as const;
+
 const languages = { en: "İngilizce", jp: "Japonca" };
 const base = import.meta.env.BASE_URL;
 
 function pageFromPath(path: string) {
-  if (path === cardPath) return 1;
-  if (practicePaths.includes(path)) return practicePage;
+  if (path === cardPath || path === "/decks") return 1;
+  if (path === "/profile" || path === "/stats" || path === "/settings")
+    return 2;
+  if (path === "/grammar") return grammarPage;
+  if (path === "/reading") return readingPage;
+  if (path === "/practice" || practicePaths.includes(path)) return practicePage;
   const index = pagePaths.indexOf(path);
   return index === -1 ? 0 : index;
 }
@@ -178,6 +155,17 @@ function Flag({ jp }: { jp: boolean }) {
   );
 }
 
+function initialLevelFor(state: State, l: "en" | "jp"): string {
+  const saved = readSavedLevel(l);
+  const placement = state.placement[l];
+  const unlocked = state.unlockedLevel[l] ?? placement;
+  if (!placement) return saved;
+  if (unlocked && levelIndex(l, saved) <= levelIndex(l, unlocked)) {
+    return saved;
+  }
+  return unlocked ?? placement;
+}
+
 function App({
   library: baseLibrary,
   grammar: baseGrammar,
@@ -193,8 +181,8 @@ function App({
   initial: State;
   sounds: Sound[];
 }) {
-  const [state, set] = useState(initial),
-    [url, setUrl] = useState(() => location.href);
+  const [state, set] = useState(initial);
+  const [url, setUrl] = useState(() => location.href);
   const [temporary, warn] = useState(false);
   const [langMenuOpen, setLangMenuOpen] = useState(false);
   const langMenuRef = useRef<HTMLDivElement>(null);
@@ -224,10 +212,31 @@ function App({
 
   const [activeLevels, setActiveLevels] = useState<{ en: string; jp: string }>(
     () => ({
-      en: readSavedLevel("en"),
-      jp: readSavedLevel("jp"),
+      en: initialLevelFor(initial, "en"),
+      jp: initialLevelFor(initial, "jp"),
     }),
   );
+
+  // Clamp activeLevel cleanly when placement / unlockedLevel updates (e.g., backup restore)
+  useEffect(() => {
+    setActiveLevels((prev) => {
+      let changed = false;
+      const next = { ...prev };
+      for (const l of ["en", "jp"] as const) {
+        const placement = state.placement[l];
+        const unlocked = state.unlockedLevel[l] ?? placement;
+        if (placement && unlocked) {
+          if (levelIndex(l, next[l]) > levelIndex(l, unlocked)) {
+            next[l] = unlocked;
+            saveLevel(l, unlocked);
+            changed = true;
+          }
+        }
+      }
+      return changed ? next : prev;
+    });
+  }, [state.placement, state.unlockedLevel]);
+
   const activeLevel = activeLevels[state.lang];
   const selectActiveLevel = useCallback(
     (level: string) => {
@@ -236,12 +245,6 @@ function App({
     },
     [state.lang],
   );
-
-  const [tempo, setTempo] = useState<Tempo>(readSavedTempo);
-  const selectTempo = useCallback((next: Tempo) => {
-    saveTempo(next);
-    setTempo(next);
-  }, []);
 
   const currentUrl = new URL(url);
   const path = currentUrl.pathname.startsWith(base)
@@ -288,7 +291,7 @@ function App({
     state.lang === "jp" &&
     !run?.step &&
     !run?.story &&
-    ([1, 2, grammarPage, readingPage].includes(page) ||
+    ([1, grammarPage, readingPage].includes(page) ||
       path === "/listening" ||
       path === "/shadowing");
   const writingPage = path === "/writing";
@@ -327,38 +330,63 @@ function App({
 
   useEffect(() => {
     if (isLazyEnglishLevel(runLevel)) requestEnglishLevel(runLevel);
-    else if (page === 0 && state.lang === "en" && isLazyEnglishLevel(activeLevel))
+    else if (
+      page === 0 &&
+      state.lang === "en" &&
+      state.placement.en &&
+      isLazyEnglishLevel(activeLevel)
+    )
       requestEnglishLevel(activeLevel);
     else if (
-      page === 2 ||
-      (state.lang === "en" && !run?.step && page !== 0 && page !== 3)
+      (page === 2 && path !== "/settings" && state.lang === "en") ||
+      (state.lang === "en" && !run?.step && page !== 0 && page !== 2)
     )
       lazyEnglishLevels.forEach(requestEnglishLevel);
-  }, [page, state.lang, run?.step, runLevel, activeLevel, requestEnglishLevel]);
+  }, [
+    page,
+    path,
+    state.lang,
+    state.placement.en,
+    run?.step,
+    runLevel,
+    activeLevel,
+    requestEnglishLevel,
+  ]);
 
   useEffect(() => {
-    if ((state.lang === "jp" && page !== 3) || runLevel === "N5")
+    if (
+      (state.lang === "jp" && page !== 2 && state.placement.jp && activeLevel !== "Kana") ||
+      runLevel === "N5"
+    )
       requestJapaneseLevel("N5");
     if (isJapaneseLevel(runLevel)) requestJapaneseLevel(runLevel);
-    if (page === 0 && state.lang === "jp" && isJapaneseLevel(activeLevel))
+    if (
+      page === 0 &&
+      state.lang === "jp" &&
+      state.placement.jp &&
+      isJapaneseLevel(activeLevel)
+    )
       requestJapaneseLevel(activeLevel);
-    if (japaneseLibraryPage) japaneseLevels.forEach(requestJapaneseLevel);
+    if (japaneseLibraryPage && path !== "/settings")
+      japaneseLevels.forEach(requestJapaneseLevel);
   }, [
     state.lang,
+    state.placement.jp,
     page,
+    path,
     runLevel,
     activeLevel,
     japaneseLibraryPage,
     requestJapaneseLevel,
   ]);
 
-  // Load active curriculum units on demand (never on Settings or unrelated levels).
   const [loadedUnits, setLoadedUnits] = useState<{
     level: string;
     units: Unit[];
   }>();
   const [curriculumError, setCurriculumError] = useState(false);
-  const needCurriculum = page === 0 || Boolean(run?.step);
+  const needCurriculum =
+    (page === 0 && Boolean(state.placement[state.lang])) || Boolean(run?.step);
   useEffect(() => {
     if (!needCurriculum) return;
     let current = true;
@@ -418,9 +446,12 @@ function App({
     writing,
   ]);
 
-  const round = run?.round,
-    grammarRound = run?.grammar,
-    unitTestRound = run?.unitTest;
+  const round = run?.round;
+  const kanaLessonId = run?.kanaLessonId;
+  const vocabLesson = run?.vocabLesson;
+  const grammarRound = run?.grammar;
+  const unitTestRound = run?.unitTest;
+
   function sync(s: State) {
     set((old) => (s.revision > old.revision ? s : old));
   }
@@ -429,8 +460,9 @@ function App({
     if (state.audio.silent) stopSpeech();
   }, [state.audio.silent]);
   useEffect(() => stopSpeech(), [state.lang, state.epoch]);
-  const [ready, offline] = useState(false),
-    [now, time] = useState(Date.now);
+
+  const [ready, offline] = useState(false);
+  const [now, time] = useState(Date.now);
   useEffect(() => {
     registerSW({ onOfflineReady: () => offline(true) });
     navigator.serviceWorker?.ready.then(() => offline(true));
@@ -442,8 +474,15 @@ function App({
       window.removeEventListener("focus", tick);
     };
   }, []);
+
   useEffect(() => {
-    window.scrollTo(0, 0);
+    if (location.hash === "#audio") {
+      requestAnimationFrame(() =>
+        document.getElementById("audio")?.scrollIntoView(),
+      );
+      return;
+    }
+    if (page !== 0) window.scrollTo(0, 0);
     if (!run && page === readingPage && window.history.state?.story) {
       const id = window.history.state.story;
       const focusTile = () =>
@@ -452,9 +491,8 @@ function App({
           ?.scrollIntoView({ block: "center" });
       requestAnimationFrame(focusTile);
     }
-    if (location.hash === "#audio")
-      document.getElementById("audio")?.scrollIntoView();
   }, [url]);
+
   useEffect(() => {
     function back() {
       stopSpeech();
@@ -463,6 +501,7 @@ function App({
     window.addEventListener("popstate", back);
     return () => window.removeEventListener("popstate", back);
   }, []);
+
   function navigate(targetPath: string, replace = false) {
     stopSpeech();
     setLangMenuOpen(false);
@@ -501,10 +540,9 @@ function App({
       open({ title: grammar.title, path: "/grammar", grammar });
   }
 
-  const { lang, progress, light } = state,
-    jp = lang === "jp";
+  const { lang, progress, light } = state;
+  const jp = lang === "jp";
   const personal = readingDeck(state.reading, lang);
-  // Omit the redundant legacyN5 duplicate deck view; all 60 legacy cards live inside the 6 themed N5 decks.
   const decks = personal.cards.length
     ? [...library[lang], personal]
     : library[lang];
@@ -513,17 +551,17 @@ function App({
   const loadingDecks = jp
     ? waitingForJapanese
     : lazyEnglishLevels.some((l) => !englishLevelsLoaded[l]);
-  // Unified daily goal: drive from state.activity[lang] so every activity counts.
-  const todayActivity = state.activity[lang][day(new Date(now))] ?? 0;
   const streakCount = streak(totalActivity(state.activity));
-  const learned = (c: Card) => progress[c.id]?.reps > 0;
-  const count = cards.filter(learned).length,
-    due = cards.filter((c) => progress[c.id]?.due <= now).length;
+  const due = cards.filter((c) => progress[c.id]?.due <= now).length;
 
   const loadingActiveCurriculum =
     (isLazyEnglishLevel(curriculumLevel) &&
       !englishLevelsLoaded[curriculumLevel]) ||
     (isJapaneseLevel(curriculumLevel) && !japaneseLevelsLoaded[curriculumLevel]);
+
+  const activeKanji = isJapaneseLevel(curriculumLevel)
+    ? japaneseLevelsLoaded[curriculumLevel]?.kanji ?? []
+    : [];
 
   const builtPath = useMemo(() => {
     if (loadedUnits?.level !== curriculumLevel || loadingActiveCurriculum)
@@ -536,6 +574,7 @@ function App({
       grammar,
       stories,
       sounds,
+      kanji: activeKanji,
       legacyN5,
     });
   }, [
@@ -547,31 +586,8 @@ function App({
     grammar,
     stories,
     sounds,
+    activeKanji,
     legacyN5,
-  ]);
-
-  const dailyPlaylist = useMemo(() => {
-    if (page !== 0 || !builtPath.length) return undefined;
-    return buildDailyPlaylist({
-      state,
-      activeLevel,
-      path: builtPath,
-      library,
-      grammar,
-      stories,
-      tempo,
-      now,
-    });
-  }, [
-    page,
-    builtPath,
-    state,
-    activeLevel,
-    library,
-    grammar,
-    stories,
-    tempo,
-    now,
   ]);
 
   const lastRun = loadRun(state, null);
@@ -583,36 +599,31 @@ function App({
       ? lastRun
       : undefined;
 
-  // Resolve next chained step for either an active Daily Playlist or a guided Yol unit step.
-  const nextDestination = useMemo<Destination | undefined>(() => {
-    if (!run) return undefined;
-    if (run.playlist) {
-      const nextIdx = run.playlist.index + 1;
-      if (nextIdx >= run.playlist.items.length) return undefined;
-      const rawNext = run.playlist.items[nextIdx];
-      const nextPlaylist = { ...run.playlist, index: nextIdx };
-      if (rawNext.recap && rawNext.round) {
-        // Refresh lock-in recap cards to prioritize any cards missed during earlier stages.
-        const fallback = rawNext.round.cards;
-        const limit = fallback.length;
-        const seen = new Set<string>();
-        const refreshed: Card[] = [];
-        const addCard = (card: Card) => {
-          if (!seen.has(card.id) && refreshed.length < limit) {
-            seen.add(card.id);
-            refreshed.push(card);
-          }
-        };
-        for (const card of cards) {
-          if (state.progress[card.id]?.reps === 0) addCard(card);
-        }
-        for (const card of fallback) addCard(card);
-        return {
-          ...rawNext,
-          round: { ...rawNext.round, cards: refreshed },
-          playlist: nextPlaylist,
-        };
-      }
+  function openPathStep(step: Destination) {
+    const unit = builtPath.find((u) =>
+      u.steps.some((s) => s.step === step.step),
+    );
+    const adapted = adaptStepForSilentMode(
+      step,
+      unit,
+      state,
+      library,
+      stories,
+      6,
+    );
+    open(adapted);
+  }
+
+  // Resolve next step after completing a linear path node (or advance to next unlocked level)
+  const { advanceStep, nextTitle } = useMemo<{
+    advanceStep?: () => void;
+    nextTitle?: string;
+  }>(() => {
+    if (!run?.step || !builtPath.length) return {};
+    const allSteps = builtPath.flatMap((u) => u.steps);
+    const currentIdx = allSteps.findIndex((s) => s.step === run.step);
+    if (currentIdx >= 0 && currentIdx + 1 < allSteps.length) {
+      const rawNext = allSteps[currentIdx + 1];
       const unit = builtPath.find((u) =>
         u.steps.some((s) => s.step === rawNext.step),
       );
@@ -622,34 +633,27 @@ function App({
         state,
         library,
         stories,
-        run.playlist.tempo,
+        6,
       );
-      return { ...adapted, playlist: nextPlaylist };
+      return {
+        nextTitle: adapted.title,
+        advanceStep: () => open(adapted),
+      };
     }
-    if (run.step && builtPath.length) {
-      const allSteps = builtPath.flatMap((u) => u.steps);
-      const currentIdx = allSteps.findIndex((s) => s.step === run.step);
-      if (currentIdx >= 0 && currentIdx + 1 < allSteps.length) {
-        const rawNext = allSteps[currentIdx + 1];
-        const unit = builtPath.find((u) =>
-          u.steps.some((s) => s.step === rawNext.step),
-        );
-        return adaptStepForSilentMode(
-          rawNext,
-          unit,
-          state,
-          library,
-          stories,
-          tempo,
-        );
+    if (currentIdx === allSteps.length - 1) {
+      const nextLvl = nextLevelFor(lang, curriculumLevel);
+      if (nextLvl) {
+        return {
+          nextTitle: `${nextLvl} Seviyesine Geç`,
+          advanceStep: () => {
+            selectActiveLevel(nextLvl);
+            go(0);
+          },
+        };
       }
     }
-    return undefined;
-  }, [run, builtPath, cards, state, library, stories, tempo]);
-
-  const advanceStep = nextDestination
-    ? () => open(nextDestination)
-    : undefined;
+    return {};
+  }, [run, builtPath, state, library, stories, lang, curriculumLevel, selectActiveLevel]);
 
   const change: Change = async (update, finish = false, turn) => {
     try {
@@ -659,7 +663,6 @@ function App({
           let result = current;
           if (typeof update === "function") result = update(current);
           else {
-            // Settings buttons submit snapshots. Only copy fields the button changed.
             result = { ...current, audio: { ...current.audio } };
             for (const k of [
               "light",
@@ -675,11 +678,38 @@ function App({
               if (update.audio[k] !== state.audio[k])
                 Object.assign(result.audio, { [k]: update.audio[k] });
           }
-          if (finish && run?.step)
+          if (finish && run?.step) {
             result = {
               ...result,
               completed: { ...result.completed, [run.step]: true },
             };
+            // Automatically unlock the next level when all steps in the current level are completed
+            const allSteps = builtPath.flatMap((u) => u.steps);
+            if (
+              allSteps.length > 0 &&
+              allSteps.every((s) => result.completed[s.step!])
+            ) {
+              const nextLvl = nextLevelFor(current.lang, curriculumLevel);
+              if (nextLvl) {
+                const currentUnlocked =
+                  result.unlockedLevel[current.lang] ??
+                  result.placement[current.lang] ??
+                  levels[current.lang][0];
+                if (
+                  levelIndex(current.lang, nextLvl) >
+                  levelIndex(current.lang, currentUnlocked)
+                ) {
+                  result = {
+                    ...result,
+                    unlockedLevel: {
+                      ...result.unlockedLevel,
+                      [current.lang]: nextLvl,
+                    },
+                  };
+                }
+              }
+            }
+          }
           return result;
         },
         false,
@@ -691,8 +721,12 @@ function App({
       }
       if (next.lang !== lang) {
         stopSpeech();
-        if (page === practicePage) navigate("/practice", true);
-        else if (run) go(0);
+        if (run) go(0);
+        else if (
+          next.lang === "en" &&
+          (path === "/kana" || path === "/writing")
+        )
+          navigate("/decks", true);
       }
       sync(next);
       time(Date.now());
@@ -706,6 +740,18 @@ function App({
       return false;
     }
   };
+
+  async function handleSelectPlacement(chosenLevel: string) {
+    const saved = await change((current) => ({
+      ...current,
+      placement: { ...current.placement, [current.lang]: chosenLevel },
+      unlockedLevel: { ...current.unlockedLevel, [current.lang]: chosenLevel },
+    }));
+    if (saved) {
+      selectActiveLevel(chosenLevel);
+    }
+  }
+
   async function undoRating(previous: State, turn: number) {
     if (!run || state.revision !== previous.revision + 1) return false;
     try {
@@ -723,6 +769,7 @@ function App({
       return false;
     }
   }
+
   function rate(card: Card, g: Grade, index: number, opts?: RateOptions) {
     const date = day();
     const shouldCount = opts?.countActivity ?? true;
@@ -744,6 +791,7 @@ function App({
       index,
     );
   }
+
   const pendingGrammar = grammar[lang].flatMap((lesson) =>
     lesson.exercises
       .filter((e) => state.grammar.mistakes[e.id]?.streak < masteryTarget)
@@ -770,7 +818,7 @@ function App({
   function openDueReview() {
     if (due > 0) {
       start({
-        name: "Bugünkü tekrar",
+        name: "Zamanı gelen tekrarlar",
         cards: queue(
           cards.filter((c) => progress[c.id]?.due <= now),
           progress,
@@ -781,7 +829,6 @@ function App({
     }
   }
   function tour() {
-    // Scope 10-card tour to active level (and lower/studied decks) to prevent upward level leakage.
     const scoped = scopeDecksForLevel(lang, activeLevel, decks, state, {
       includeKana: activeLevel === "Kana",
       preferActive: true,
@@ -799,14 +846,7 @@ function App({
       });
     else deckRound("Erken tekrar", queue(mixed, progress).slice(0, 10));
   }
-  function startDailyPlaylist() {
-    if (!dailyPlaylist?.items.length) return;
-    const [first] = dailyPlaylist.items;
-    open({
-      ...first,
-      playlist: { tempo, items: dailyPlaylist.items, index: 0 },
-    });
-  }
+
   async function upload(file: File) {
     try {
       const s = await restore(file);
@@ -815,7 +855,13 @@ function App({
           "Mevcut ilerlemen ve ayarların bu yedekle değiştirilecek. Devam edilsin mi?",
         )
       ) {
-        sync(await save(state, () => s, true));
+        const saved = await save(state, () => s, true);
+        sync(saved);
+        // Sync local active level pointers with restored placement
+        setActiveLevels({
+          en: initialLevelFor(saved, "en"),
+          jp: initialLevelFor(saved, "jp"),
+        });
         alert("Yedek geri yüklendi.");
       }
     } catch (e) {
@@ -827,34 +873,50 @@ function App({
     }
   }
 
-  const activeNav = inPracticeHub ? practicePage : page;
+  const activeNav = inPracticeHub ? (run?.step ? 0 : 1) : page;
+  const needsOnboarding = page === 0 && !state.placement[lang];
 
   return (
     <SessionContext.Provider value={{ state, run }}>
       <AudioProvider settings={state.audio} navigate={navigate}>
         <div className={light ? "app light" : "app"}>
-          {round ? (
+          {kanaLessonId ? (
+            <KanaLesson
+              key={runId}
+              lessonId={kanaLessonId}
+              {...{ state, change }}
+              onAdvance={advanceStep}
+              nextTitle={nextTitle}
+              close={() => go(0)}
+            />
+          ) : vocabLesson ? (
+            <VocabLesson
+              key={runId}
+              payload={vocabLesson}
+              fallbackCards={cards}
+              {...{ state, change }}
+              onAdvance={advanceStep}
+              nextTitle={nextTitle}
+              close={() => go(0)}
+            />
+          ) : round ? (
             <Session
               key={runId}
               retry={start}
               {...{ round, state, change, rate, undoRating }}
               onAdvance={advanceStep}
-              nextTitle={nextDestination?.title}
-              close={() => {
-                go(0);
-              }}
+              nextTitle={nextTitle}
+              close={() => go(run?.step ? 0 : 1)}
             />
           ) : grammarRound ? (
             <GrammarSession
               key={runId}
               round={grammarRound}
               {...{ state, change }}
-              guided={Boolean(run?.step || run?.playlist)}
+              guided={Boolean(run?.step)}
               onAdvance={advanceStep}
-              nextTitle={nextDestination?.title}
-              close={() =>
-                navigate(run?.step || run?.playlist ? "/" : "/grammar", true)
-              }
+              nextTitle={nextTitle}
+              close={() => navigate(run?.step ? "/" : "/grammar", true)}
             />
           ) : unitTestRound ? (
             <UnitTestSession
@@ -862,7 +924,7 @@ function App({
               round={unitTestRound}
               {...{ state, change }}
               onAdvance={advanceStep}
-              nextTitle={nextDestination?.title}
+              nextTitle={nextTitle}
               close={() => go(0)}
             />
           ) : (
@@ -903,14 +965,15 @@ function App({
                               aria-checked={lang === l}
                               onClick={() => {
                                 setLangMenuOpen(false);
-                                if (l !== lang) void change({ ...state, lang: l });
+                                if (l !== lang)
+                                  void change({ ...state, lang: l });
                               }}
                             >
                               <Flag jp={l === "jp"} />
                               <span>
                                 {languages[l]}{" "}
                                 <small>
-                                  ({l === "en" ? "A1-C1" : "Kana–N1"})
+                                  ({l === "en" ? "A1–C1" : "Kana–N1"})
                                 </small>
                               </span>
                             </button>
@@ -941,16 +1004,7 @@ function App({
                     >
                       {state.audio.silent ? (
                         <VolumeX size={19} />
-                      ) : unitTestRound ? (
-            <UnitTestSession
-              key={runId}
-              round={unitTestRound}
-              {...{ state, change }}
-              onAdvance={advanceStep}
-              nextTitle={nextDestination?.title}
-              close={() => go(0)}
-            />
-          ) : (
+                      ) : (
                         <Volume2 size={19} />
                       )}
                     </button>
@@ -958,20 +1012,17 @@ function App({
                       className="streak"
                       aria-label={`Günlük seri: ${streakCount} gün`}
                     >
-                      <Flame fill="#ff9138" color="#ff9138" size={16} aria-hidden />
+                      <Flame
+                        fill="#ff9138"
+                        color="#ff9138"
+                        size={16}
+                        aria-hidden
+                      />
                       <span>{streakCount}</span>
                     </div>
-                    <button
-                      type="button"
-                      className="topbar-icon"
-                      aria-label="Ayarlar"
-                      aria-current={page === 3 ? "page" : undefined}
-                      onClick={() => go(3)}
-                    >
-                      <Settings size={19} />
-                    </button>
                   </div>
                 </header>
+
                 {temporary && (
                   <p role="alert">
                     Cihazda yer açana kadar yarım kalan turunu yalnızca bu
@@ -993,67 +1044,86 @@ function App({
                     </button>
                   </aside>
                 )}
-                {page === 0 ? (
+
+                {page === 0 && needsOnboarding && (
+                  <Onboarding
+                    lang={lang}
+                    onSelect={(lvl) => void handleSelectPlacement(lvl)}
+                  />
+                )}
+
+                {page === 0 && !needsOnboarding && (
                   <Path
-                    key={lang}
+                    key={lang + activeLevel}
                     state={state}
                     activeLevel={activeLevel}
                     onSelectLevel={selectActiveLevel}
                     path={builtPath}
                     loadingContent={loadingActiveCurriculum}
                     error={curriculumError}
-                    playlist={dailyPlaylist}
-                    tempo={tempo}
-                    onSelectTempo={selectTempo}
-                    onStartPlaylist={startDailyPlaylist}
                     pending={pendingRun}
-                    open={open}
+                    open={openPathStep}
                     resume={resume}
-                    todayActivity={todayActivity}
-                    learnedCount={count}
-                    dueCount={due}
-                    onOpenDue={openDueReview}
                   />
-                ) : unitTestRound ? (
-            <UnitTestSession
-              key={runId}
-              round={unitTestRound}
-              {...{ state, change }}
-              onAdvance={advanceStep}
-              nextTitle={nextDestination?.title}
-              close={() => go(0)}
-            />
-          ) : (
-                  !inPracticeHub && <h1>{pages[page]}</h1>
                 )}
+
                 {page === 1 && (
-                  <ReviewView
-                    state={state}
-                    decks={decks}
-                    activeLevel={activeLevel}
-                    loadingDecks={loadingDecks}
-                    now={now}
-                    due={due}
-                    hardCount={hard.length}
-                    pendingGrammarCount={pendingGrammar.length}
-                    onTour={tour}
-                    onReviewDue={openDueReview}
-                    onReviewHard={() =>
-                      start({ name: "Takıldığın kartlar", cards: hard })
-                    }
-                    onReviewGrammar={() =>
-                      startGrammar({
-                        kind: "review",
-                        title: "Hatalı Soruları Tekrar Et",
-                        turns: pendingGrammar,
-                      })
-                    }
-                    onOpenDeck={deckRound}
-                  />
+                  <>
+                    <h1 className="page-title">Tekrar</h1>
+                    <ReviewView
+                      state={state}
+                      decks={decks}
+                      activeLevel={activeLevel}
+                      loadingDecks={loadingDecks}
+                      now={now}
+                      due={due}
+                      hardCount={hard.length}
+                      pendingGrammarCount={pendingGrammar.length}
+                      onTour={tour}
+                      onReviewDue={openDueReview}
+                      onReviewHard={() =>
+                        start({ name: "Takıldığın kartlar", cards: hard })
+                      }
+                      onReviewGrammar={() =>
+                        startGrammar({
+                          kind: "review",
+                          title: "Hatalı Soruları Tekrar Et",
+                          turns: pendingGrammar,
+                        })
+                      }
+                      onOpenDeck={deckRound}
+                      onOpenTool={(tool) => {
+                        if (tool === "/writing")
+                          open({ title: "Çizim", path: tool });
+                        else navigate(tool);
+                      }}
+                    />
+                  </>
                 )}
+
                 {page === 2 && (
-                  <Stats {...{ state, library, grammar, stories, now }} />
+                  <>
+                    <h1 className="page-title">Profil</h1>
+                    <Profile
+                      state={state}
+                      change={change}
+                      library={library}
+                      grammar={grammar}
+                      stories={stories}
+                      now={now}
+                      activeLevel={activeLevel}
+                      onSelectLevel={(lvl) => {
+                        selectActiveLevel(lvl);
+                        go(0);
+                      }}
+                      onChangePlacement={(lvl) => {
+                        void handleSelectPlacement(lvl).then(() => go(0));
+                      }}
+                      onUpload={(file) => void upload(file)}
+                    />
+                  </>
                 )}
+
                 {inPracticeHub && waitingForRun && (
                   <p role="status">İçerik yükleniyor…</p>
                 )}
@@ -1072,70 +1142,10 @@ function App({
                     {...{ library, grammar, stories, state, change }}
                     writing={writingContent}
                     onAdvance={advanceStep}
-                    nextTitle={nextDestination?.title}
+                    nextTitle={nextTitle}
                   />
                 )}
-                {page === 3 && (
-                  <>
-                    <AudioSettingsPanel {...{ state, change }} />
-                    <section className="panel settings">
-                      <h2>Görünüm</h2>
-                      <button
-                        aria-label={
-                          light ? "Koyu temaya geç" : "Açık temaya geç"
-                        }
-                        onClick={() => change({ ...state, light: !light })}
-                      >
-                        {light ? <Sun /> : <Moon />}
-                        {light ? "Açık" : "Koyu"} tema{" "}
-                        <ChevronRight className="ml-auto" />
-                      </button>
-                      <button
-                        aria-pressed={state.haptics}
-                        onClick={() => {
-                          const next = !state.haptics;
-                          if (next) triggerHaptic("correct", true);
-                          void change({ ...state, haptics: next });
-                        }}
-                      >
-                        <Vibrate />
-                        Titreşim Geri Bildirimi ·{" "}
-                        {state.haptics ? "Açık" : "Kapalı"}
-                      </button>
-                      <strong>Japonca okuma yardımı</strong>
-                      <small>
-                        Bu ayarlar kart arka yüzündeki ve okuma/dil bilgisi
-                        ekranlarındaki okunuş etiketlerini değiştirir. Kart ön
-                        yüzünde okunuşlar gizlidir; dilersen “İpucu Göster” ile
-                        açabilirsin.
-                      </small>
-                      <Options state={state} change={change} />
-                    </section>
-                    <section className="panel settings">
-                      <h2>Yedekleme</h2>
-                      <small>
-                        Kart, dil bilgisi, okuma, çizim ve dinleme ilerlemen,
-                        günlük etkinliklerin ve ayarların yedeğe dâhildir.
-                      </small>
-                      <button onClick={async () => download(await read())}>
-                        <Download /> İlerlemeyi Yedekle (JSON İndir)
-                      </button>
-                      <label>
-                        <Upload /> Yedekten Geri Yükle (JSON Yükle)
-                        <input
-                          className="sr-only"
-                          type="file"
-                          accept=".json,application/json"
-                          onChange={(e) => {
-                            const file = e.target.files?.[0];
-                            if (file) upload(file);
-                            e.target.value = "";
-                          }}
-                        />
-                      </label>
-                    </section>
-                  </>
-                )}
+
                 <footer>
                   <CloudCheck size={17} />
                   {ready
@@ -1145,14 +1155,14 @@ function App({
               </main>
               <nav aria-label="Ana menü">
                 <div>
-                  {navigation.map(([Icon, i]) => (
+                  {navTabs.map(({ icon: Icon, page: tabPage, label, path: tabPath }) => (
                     <button
-                      key={i}
-                      aria-current={activeNav === i ? "page" : undefined}
-                      onClick={() => go(i)}
+                      key={tabPage}
+                      aria-current={activeNav === tabPage ? "page" : undefined}
+                      onClick={() => navigate(tabPath)}
                     >
                       <Icon size={23} />
-                      {pages[i]}
+                      {label}
                     </button>
                   ))}
                 </div>
@@ -1164,6 +1174,7 @@ function App({
     </SessionContext.Provider>
   );
 }
+
 const root = createRoot(document.getElementById("root")!);
 async function bootstrap() {
   const [db, content] = await Promise.allSettled([read(), loadContent()]);

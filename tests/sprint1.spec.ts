@@ -2,7 +2,15 @@ import { expect, test, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
 import type { Card } from "../src/data";
 import type { Lesson } from "../src/modules/grammar/model";
-import { btn, openPracticeMode, selectLevel, switchLang } from "./helpers";
+import {
+  btn,
+  openDeckBrowser,
+  openFreeToolsDrawer,
+  openPracticeMode,
+  pickPlacementOption,
+  selectLevel,
+  switchLang,
+} from "./helpers";
 
 const pack = <T>(path: string): T[] =>
   JSON.parse(readFileSync(`src/data/${path}.json`, "utf8"));
@@ -42,12 +50,13 @@ for (const [width, height] of [
   [360, 740],
   [390, 844],
 ]) {
-  test(`compact 52px header, 4-tab nav, clutter removal & 0px overflow at ${width}x${height}`, async ({
+  test(`compact 52px header, 3-tab nav, clutter removal & 0px overflow at ${width}x${height}`, async ({
     page,
   }) => {
     await page.setViewportSize({ width, height });
     await page.goto("./");
     await page.getByText("Çevrimdışı kullanıma hazır").waitFor();
+    await pickPlacementOption(page, "A1");
 
     // 1. Single-row ~52px header without theme button
     const headerBox = (await page.locator("header.topbar").boundingBox())!;
@@ -57,78 +66,48 @@ for (const [width, height] of [
     ).toHaveCount(0);
     await expectZeroOverflow(page);
 
-    // 2. 4-tab bottom nav
+    // 2. Clean 3-tab bottom nav: Yol, Tekrar, Profil
     await expect(page.locator("nav button")).toHaveText([
-      "Bugün",
+      "Yol",
       "Tekrar",
-      "Pratik",
-      "İlerleme",
+      "Profil",
     ]);
 
-    // 3. No orphan .shortcuts, no Destelerim dump, no competing Tura Başla on Bugün
-    await expect(page.locator(".shortcuts")).toHaveCount(0);
+    // 3. No competing Daily Hero card, no Destelerim dump, no Pratik tab on Yol
+    await expect(page.getByText("Bugünkü Metro Seansın")).toHaveCount(0);
     await expect(page.getByText("Destelerim")).toHaveCount(0);
     await expect(btn(page, "Tura Başla")).toHaveCount(0);
     await expect(page.locator(".decks")).toHaveCount(0);
 
-    // 4. Tekrar: 10 Kartlık Metro Turu at top, level filter pills, X tekrar bekliyor badges
+    // 4. Tekrar: calm review hub with collapsed Serbest Araçlar drawer at bottom
     await btn(page, "Tekrar").click();
-    await expect(page.locator(".shortcuts")).toHaveCount(0);
-    const tourBtn = btn(page, "10 Kartlık Metro Turu");
-    await expect(tourBtn).toBeVisible();
+    await expect(
+      page.getByRole("heading", { name: "Zamanı Gelen Tekrarlar" }),
+    ).toBeVisible();
+    await expectZeroOverflow(page);
+
+    // Expanding Serbest Araçlar -> deck browser with B1 filter & due badges
+    await openDeckBrowser(page);
     const firstDeck = page.locator(".deck").first();
     await expect(firstDeck).toBeVisible();
-    expect((await tourBtn.boundingBox())!.y).toBeLessThan(
-      (await firstDeck.boundingBox())!.y,
-    );
     await expect(firstDeck.locator(".due-badge")).toContainText(
       /tekrar bekliyor/,
     );
-    await expectZeroOverflow(page);
-
-    // Level filter in Tekrar
     const filterBar = page.getByRole("group", { name: "Deste seviye filtresi" });
     await filterBar.getByRole("button", { name: "B1", exact: true }).click();
     await expect(page.locator(".deck-group-title")).toHaveText(["B1"]);
     await expectZeroOverflow(page);
 
-    // 5. Pratik in EN: Dinleme · Refleks · Gölgeleme · Okuma · Dil Bilgisi (no Japonca çizime geç)
-    await btn(page, "Pratik").click();
-    await expect(page.locator(".practice-switch button")).toHaveText([
-      "Dinleme",
-      "Refleks",
-      "Gölgeleme",
-      "Okuma",
-      "Dil Bilgisi",
-    ]);
+    // 5. Free tools in EN & JP + DrawingBoard compact default
+    await openPracticeMode(page, "Dinleme");
     await expect(page.getByText("Japonca çizime geç")).toHaveCount(0);
-    await expect(page.locator(".shortcuts")).toHaveCount(0);
     await expectZeroOverflow(page);
 
-    // 6. Pratik in JP: Kana · Çizim · Dinleme · Refleks · Gölgeleme · Okuma · Dil Bilgisi & Kana 3 clean modes
     await switchLang(page, "jp");
-    await expect(page.locator(".practice-switch button")).toHaveText([
-      "Kana",
-      "Çizim",
-      "Dinleme",
-      "Refleks",
-      "Gölgeleme",
-      "Okuma",
-      "Dil Bilgisi",
-    ]);
+    await openPracticeMode(page, "Kana");
     await expect(page.locator(".kana-modes button")).toHaveCount(3);
-    await expect(
-      page.getByRole("button", { name: /Akıllı Kana Tekrarı/ }),
-    ).toBeVisible();
-    await expect(
-      page.getByRole("button", { name: /Grup Seçerek Çalış/ }),
-    ).toBeVisible();
-    await expect(
-      page.getByRole("button", { name: /Ses-Harf Refleksi/ }),
-    ).toBeVisible();
     await expectZeroOverflow(page);
 
-    // DrawingBoard defaults to compact=true in free drawing
     await openPracticeMode(page, "Çizim");
     await expect(page.locator(".drawing")).toHaveAttribute(
       "data-compact",
@@ -136,66 +115,29 @@ for (const [width, height] of [
     );
     await expectZeroOverflow(page);
 
-    // Tekrar in JP hides redundant N5 Kelimeler duplicate deck
-    await btn(page, "Tekrar").click();
+    // Deck browser in JP hides redundant N5 Kelimeler duplicate deck
+    await openDeckBrowser(page);
     await expect(page.getByText("N5 Kelimeler", { exact: true })).toHaveCount(0);
     await expect(page.getByText("N5 · Temel Fiiller")).toBeVisible();
     await expectZeroOverflow(page);
 
-    // 7. İlerleme has no duplicate review-actions block
-    await btn(page, "İlerleme").click();
-    await expect(page.locator(".review-actions")).toHaveCount(0);
-    await expect(page.locator(".shortcuts")).toHaveCount(0);
-    await expectZeroOverflow(page);
-
-    // 8. Header gear opens Ayarlar with theme toggle
-    await btn(page, "Ayarlar").click();
+    // 6. Profil combines stats, placement switcher, and Settings (theme toggle)
+    await btn(page, "Profil").click();
     await expect(btn(page, "Açık temaya geç")).toBeVisible();
-    await expect(page.locator(".shortcuts")).toHaveCount(0);
     await expectZeroOverflow(page);
   });
 }
 
-test("1-tap Daily Metro Session chains warmup, unit step (with Silent substitution), and lock-in recap", async ({
+test("Silent Metro Mode automatically substitutes a guided Listening step with silent Cloze matching", async ({
   page,
 }) => {
   await page.goto("./");
   await page.getByText("Çevrimdışı kullanıma hazır").waitFor();
+  await pickPlacementOption(page, "A1");
 
-  // Tempo selector switches 3 dk / 6 dk / 12 dk
-  await expect(
-    page.getByRole("heading", { name: "Bugünkü Metro Seansın" }),
-  ).toBeVisible();
-  await btn(page, "3 dk").click();
-  await expect(btn(page, "3 dk")).toHaveAttribute("aria-pressed", "true");
-  await expect(btn(page, "Seansa Başla (3 dk)")).toBeVisible();
-  await expect(page.locator(".playlist-preview")).toContainText(
-    "Hızlı Pekiştirme · 3 kart",
-  );
-
-  // Start the 3 dk playlist: Stage 1 (no due yet) -> Unit 1 Step 1 (10 cards) -> Lock-in recap (3 cards)
-  // Rating card 0 "Tekrar" re-queues it once in-session => 11 total turns before completion.
-  await btn(page, "Seansa Başla (3 dk)").click();
-  for (let i = 0; i < 11; i++) {
-    await btn(page, "Cevabı Göster").click();
-    await btn(page, i === 0 ? "Tekrar" : "İyi").click();
-  }
-  // Chained completion screen shows Sıradaki Adım + Şimdilik bitir
-  await expect(btn(page, "Sıradaki Adım")).toBeVisible();
-  await expect(btn(page, "Şimdilik bitir")).toBeVisible();
-  await btn(page, "Sıradaki Adım").click();
-  // Lock-in recap has 3 cards
-  await expect(page.getByText("1 / 3")).toBeVisible();
-  for (let i = 0; i < 3; i++) {
-    await btn(page, "Cevabı Göster").click();
-    await btn(page, "İyi").click();
-  }
-  await btn(page, "Ana sayfaya dön").click();
-
-  // Verify Silent Metro Mode automatically substitutes a Listening step in the playlist
-  // Mark all earlier steps of A1 Unit 0 complete except listening so next step is Dinleme
+  // Unlock up to the Dinleme & Gölgeleme step in A1 Unit 0
   await page.evaluate(async () => {
-    const req = indexedDB.open("MetroLingo", 5);
+    const req = indexedDB.open("MetroLingo", 6);
     await new Promise<void>((resolve, reject) => {
       req.onsuccess = () => {
         const db = req.result;
@@ -210,6 +152,7 @@ test("1-tap Daily Metro Session chains warmup, unit step (with Silent substituti
             "en/A1/0/cards-2": true,
             "en/A1/0/en/to-be": true,
             "en/A1/0/en/present-simple": true,
+            "en/A1/0/reflex": true,
             "en/A1/0/en/subway": true,
             "en/A1/0/en/coffee": true,
           };
@@ -226,14 +169,14 @@ test("1-tap Daily Metro Session chains warmup, unit step (with Silent substituti
     });
   });
   await page.reload();
-  await expect(page.locator(".playlist-preview")).toContainText("Dinleme");
-  // Enable Silent Metro Mode from compact header
+  await expect(page.locator('[data-node-status="active"]')).toContainText(
+    "Dinleme & Gölgeleme",
+  );
+  // Enable Silent Metro Mode -> clicking Dinleme & Gölgeleme automatically launches silent Cloze session!
   await btn(page, "Sessiz Metro Modu").click();
-  await expect(page.locator(".playlist-preview")).toContainText("Sessiz");
-  await expect(page.locator(".playlist-preview")).toContainText("Sessiz Mod");
-  await btn(page, "Seansa Başla (3 dk)").click();
-  // Automatically substituted with silent card matching rather than blocked audio
+  await page.locator('[data-node-status="active"]').click();
   await expect(page.locator(".card-session")).toBeVisible();
+  await expect(page.locator(".cloze-tag")).toHaveText("Boşluğu doldur");
 });
 
 test("Listening.tsx uses SPA navigation without full-page reload", async ({
@@ -242,8 +185,8 @@ test("Listening.tsx uses SPA navigation without full-page reload", async ({
   await mockSpeech(page);
   await page.goto("./");
   await page.getByText("Çevrimdışı kullanıma hazır").waitFor();
+  await pickPlacementOption(page, "A1");
 
-  // Plant a JS marker on window to guarantee zero full-page reloads
   await page.evaluate(() => {
     (window as unknown as { __spaAlive: boolean }).__spaAlive = true;
   });
@@ -253,24 +196,6 @@ test("Listening.tsx uses SPA navigation without full-page reload", async ({
   await openPracticeMode(page, "Dinleme");
   await btn(page, "Ses ayarlarına git").click();
   await expect(page).toHaveURL(/\/settings#audio$/);
-  expect(
-    await page.evaluate(
-      () => (window as unknown as { __spaAlive?: boolean }).__spaAlive,
-    ),
-  ).toBe(true);
-
-  // Turn off silent mode and complete a guided Listening step from Bugün -> SPA return / chain
-  await btn(page, "Sessiz Metro Modu").click();
-  await btn(page, "Bugün").click();
-  await page.locator(".unit").first().getByRole("button", { name: /Dinleme/ }).click();
-  for (let i = 0; i < 5; i++) {
-    await btn(page, "Dinle").click();
-    await page.locator(".grammar-choices button").first().click();
-    await btn(page, i === 4 ? "Sonucu Gör" : "Sonraki Soru").click();
-  }
-  await expect(btn(page, "Sıradaki Adım")).toBeVisible();
-  await btn(page, "Şimdilik bitir").click();
-  await expect(page.locator(".daily-hero")).toBeVisible();
   expect(
     await page.evaluate(
       () => (window as unknown as { __spaAlive?: boolean }).__spaAlive,
@@ -305,9 +230,10 @@ test("level leakage is closed in 10-card Tour, 5-min Grammar Mix, and Listening 
 
   await page.goto("./");
   await page.getByText("Çevrimdışı kullanıma hazır").waitFor();
+  await pickPlacementOption(page, "A1");
 
   // 1. EN A1: 10 Kartlık Metro Turu never leaks B1/B2/C1 cards
-  await btn(page, "Tekrar").click();
+  await openFreeToolsDrawer(page);
   await btn(page, "10 Kartlık Metro Turu").click();
   for (let i = 0; i < 10; i++) {
     const front = await page.locator(".face strong").innerText();
@@ -317,7 +243,7 @@ test("level leakage is closed in 10-card Tour, 5-min Grammar Mix, and Listening 
     await btn(page, "Cevabı Göster").click();
     await btn(page, "İyi").click();
   }
-  await btn(page, "Ana sayfaya dön").click();
+  await btn(page, "Yola Dön").click();
 
   // 2. EN A1: 5 Dakikalık Karma Alıştırma stays within A1 lessons
   await openPracticeMode(page, "Dil Bilgisi");
@@ -336,7 +262,7 @@ test("level leakage is closed in 10-card Tour, 5-min Grammar Mix, and Listening 
   ).toBe(false);
   await btn(page, "Dil bilgisi derslerine dön").click();
 
-  // 3. EN A1: Pratik → Dinleme scopes to A1
+  // 3. EN A1: Dinleme scopes to A1
   await openPracticeMode(page, "Dinleme");
   await expect(btn(page, "Aktif seviye (A1)")).toHaveAttribute(
     "aria-pressed",
@@ -350,10 +276,10 @@ test("level leakage is closed in 10-card Tour, 5-min Grammar Mix, and Listening 
   expect(c1Cards.has(spokenEn)).toBe(false);
 
   // 4. JP N5: 10 Kartlık Metro Turu, 5 Dakikalık Karma, and Dinleme never leak N4–N1
-  await btn(page, "Bugün").click();
+  await btn(page, "Yol").click();
   await switchLang(page, "jp");
   await selectLevel(page, "N5");
-  await btn(page, "Tekrar").click();
+  await openFreeToolsDrawer(page);
   await btn(page, "10 Kartlık Metro Turu").click();
   for (let i = 0; i < 5; i++) {
     const front = await page.locator(".face strong").innerText();
@@ -388,12 +314,12 @@ test("level leakage is closed in 10-card Tour, 5-min Grammar Mix, and Listening 
   );
 });
 
-test("unified daily goal counts grammar and reading, and Tekrar bekleyen chip is clickable", async ({
+test("unified daily goal counts grammar, and due SRS cards launch from Tekrar", async ({
   page,
 }) => {
   await page.goto("./");
   await page.getByText("Çevrimdışı kullanıma hazır").waitFor();
-  await expect(page.locator(".goal b")).toHaveText("0");
+  await pickPlacementOption(page, "A1");
 
   // Answer 1 grammar question (NOT a flashcard) -> daily goal must increment to 1
   await openPracticeMode(page, "Dil Bilgisi");
@@ -401,18 +327,14 @@ test("unified daily goal counts grammar and reading, and Tekrar bekleyen chip is
   await btn(page, "Alıştırmaya Başla").click();
   await btn(page, "am").click();
   await btn(page, "Dil bilgisi derslerine dön").click();
-  await btn(page, "Bugün").click();
-  await expect(page.locator(".goal b")).toHaveText("1");
-
-  // Also reflected in İlerleme progress bar
-  await btn(page, "İlerleme").click();
+  await btn(page, "Profil").click();
   await expect(
     page.getByRole("progressbar", { name: "Bugünkü metro hedefi" }),
   ).toHaveAttribute("value", "1");
 
-  // Make one card due now and verify clicking Tekrar bekleyen chip opens review directly
+  // Seed one due card and verify Tekrar shows 1-tap review button
   await page.evaluate(async () => {
-    const req = indexedDB.open("MetroLingo", 5);
+    const req = indexedDB.open("MetroLingo", 6);
     await new Promise<void>((resolve, reject) => {
       req.onsuccess = () => {
         const db = req.result;
@@ -440,14 +362,12 @@ test("unified daily goal counts grammar and reading, and Tekrar bekleyen chip is
     });
   });
   await page.reload();
-  await btn(page, "Bugün").click();
-  const dueChip = page.getByRole("button", { name: /Tekrar bekleyen/ });
-  await expect(dueChip).toContainText("1");
-  await dueChip.click();
+  await btn(page, "Tekrar").click();
+  await btn(page, "1 Kartı Şimdi Tekrar Et").click();
   await expect(page.locator(".face strong")).toHaveText("Good morning");
 });
 
-test("Japanese N5–N1 card fronts hide Furigana & Romaji until İpucu Göster is tapped, and back shows full readings", async ({
+test("Japanese N5–N1 review card fronts hide Furigana & Romaji until İpucu Göster is tapped", async ({
   page,
 }) => {
   await page.goto("./");
@@ -455,33 +375,25 @@ test("Japanese N5–N1 card fronts hide Furigana & Romaji until İpucu Göster i
   await switchLang(page, "jp");
   await selectLevel(page, "N5");
 
-  await page
-    .locator(".unit")
-    .first()
-    .getByRole("button", { name: /Kelime/ })
-    .first()
-    .click();
-  // Front shows Kanji only (no Furigana, no Romaji)
-  await expect(page.locator(".face strong")).toHaveText("私");
-  await expect(page.locator(".face")).not.toContainText("わたし");
-  await expect(page.locator(".face")).not.toContainText("watashi");
+  await openDeckBrowser(page);
+  await page.getByText("N5 · Temel Fiiller", { exact: true }).click();
+  // Front hides Furigana & Romaji until "İpucu Göster" is tapped
+  await expect(page.locator(".face strong")).toHaveText("起きる");
+  await expect(page.locator(".face")).not.toContainText("おきる");
+  await expect(page.locator(".face")).not.toContainText("okiru");
 
-  // 1-tap İpucu Göster reveals reading on front without flipping
   await btn(page, "İpucu Göster").click();
-  await expect(page.locator(".face")).toContainText("わたし");
-  await expect(page.locator(".face")).toContainText("watashi");
+  await expect(page.locator(".face")).toContainText("おきる");
+  await expect(page.locator(".face")).toContainText("okiru");
   await expect(btn(page, "İpucunu Gizle")).toHaveAttribute(
     "aria-pressed",
     "true",
   );
 
-  // Tapping İpucunu Gizle hides it again
   await btn(page, "İpucunu Gizle").click();
-  await expect(page.locator(".face")).not.toContainText("わたし");
+  await expect(page.locator(".face")).not.toContainText("おきる");
 
-  // Flipping to back shows full Furigana & Romaji
   await btn(page, "Cevabı Göster").click();
-  await expect(page.locator(".face")).toContainText("わたし");
-  await expect(page.locator(".face")).toContainText("watashi");
-  await expect(page.locator(".face")).toContainText("ben");
+  await expect(page.locator(".face")).toContainText("おきる");
+  await expect(page.locator(".face")).toContainText("okiru");
 });

@@ -456,16 +456,16 @@ function Reader({
           <div className="step-chain-actions">
             {nextTitle && <p className="next-step-hint">Sırada: {nextTitle}</p>}
             <button className="primary" onClick={onAdvance}>
-              Sıradaki Adım <ArrowRight size={20} />
+              Sıradaki Adıma Geç <ArrowRight size={20} />
             </button>
             <button className="audio-button" onClick={close}>
-              Şimdilik bitir
+              Yola Dön
             </button>
           </div>
         )}
         {finished && !onAdvance && guided && (
           <button className="primary" onClick={close}>
-            Yola dön
+            Yola Dön
           </button>
         )}
       </section>

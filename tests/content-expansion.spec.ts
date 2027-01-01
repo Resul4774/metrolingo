@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 import { readFileSync, readdirSync } from "node:fs";
-import { selectLevel } from "./helpers";
+import { openPracticeMode, selectLevel } from "./helpers";
 import A1 from "../src/data/curriculum/A1";
 import A2 from "../src/data/curriculum/A2";
 import B1 from "../src/data/curriculum/B1";
@@ -233,7 +233,7 @@ test("English pack schemas, unique entries and complete Yol coverage", () => {
   }
 });
 
-test("a first B1 visit offline opens a unit, lesson and interactive reading", async ({
+test("a first B1 visit offline opens Teach-First vocab, grammar and interactive reading", async ({
   page,
   context,
 }) => {
@@ -254,27 +254,33 @@ test("a first B1 visit offline opens a unit, lesson and interactive reading", as
   await page.reload();
   await selectLevel(page, "B1");
   const unit = page
-    .locator(".unit")
+    .locator(".winding-unit")
     .filter({ has: page.getByRole("heading", { name: "İşte ilk haftalar" }) });
-  await expect(page.locator(".unit")).toHaveCount(6);
-  await expect(unit.locator(".station")).toHaveText([
-    /Kelime.*30 kart/,
-    /Dil bilgisi.*Present Perfect/,
-    /Dil bilgisi.*Past Continuous/,
-    /Mini hikâye.*Daha Sakin Bir Masa/,
-    /Dinleme.*5 soru/,
-    /Ünite Testi/,
-  ]);
+  await expect(page.locator(".winding-unit")).toHaveCount(6);
+  const unitTexts = await unit.locator(".path-node").allInnerTexts();
+  expect(unitTexts.some((t) => /Kalıp & Kelime/.test(t))).toBe(true);
+  expect(unitTexts.some((t) => /Present Perfect/.test(t))).toBe(true);
+  expect(unitTexts.some((t) => /Kontrast/.test(t))).toBe(true);
+  expect(unitTexts.some((t) => /Daha Sakin Bir Masa/.test(t))).toBe(true);
+  expect(unitTexts.some((t) => /Dinleme & Gölgeleme/.test(t))).toBe(true);
+  expect(unitTexts.some((t) => /Ünite Sınavı/.test(t))).toBe(true);
   expect(b1Requests.size).toBe(8);
-  await unit.getByRole("button", { name: /Kelime/ }).click();
-  await expect(page.locator(".face strong")).toHaveText("agenda");
-  await page.getByRole("button", { name: "Turu bitir" }).click();
-  await unit.getByRole("button", { name: /Present Perfect/ }).click();
+
+  // Active Step 1 opens Teach-First VocabLesson on "agenda"
+  await unit.locator('[data-node-status="active"]').click();
+  await expect(page.locator(".teach-word")).toHaveText("agenda");
+  await page.getByRole("button", { name: "Yola dön" }).click();
+
+  // Grammar & Interactive Reading work offline via free tools too
+  await openPracticeMode(page, "Dil Bilgisi");
+  await page.getByRole("button", { name: /Present Perfect ve Past/ }).click();
   await page.getByRole("button", { name: "Alıştırmaya Başla" }).click();
   await page.getByRole("button", { name: "called", exact: true }).click();
   await expect(page.locator(".grammar-feedback")).toContainText("Doğru!");
-  await page.getByRole("button", { name: "Yola dön", exact: true }).click();
-  await unit.getByRole("button", { name: /Daha Sakin Bir Masa/ }).click();
+  await page.getByRole("button", { name: "Dil bilgisi derslerine dön" }).click();
+
+  await openPracticeMode(page, "Okuma");
+  await page.getByRole("button", { name: /Daha Sakin Bir Masa/ }).click();
   await expect(
     page.getByRole("heading", { name: "A Quieter Desk" }),
   ).toBeVisible();
@@ -293,24 +299,13 @@ test("a first B1 visit offline opens a unit, lesson and interactive reading", as
     await page.getByRole("button", { name: answer, exact: true }).click();
   }
   await expect(page.getByText("Hikâye tamamlandı! 3/3 doğru")).toBeVisible();
-  await page
-    .getByRole("button", { name: "Şimdilik bitir", exact: true })
-    .click();
-  await expect(unit).toContainText("1/6 adım");
-  const silent = page.getByRole("button", { name: /Sessiz Metro Modu/ });
-  if ((await silent.getAttribute("aria-pressed")) === "false")
-    await silent.click();
-  await expect(silent).toHaveAttribute("aria-pressed", "true");
-  await unit.getByRole("button", { name: /Dinleme/ }).click();
-  await page.getByRole("button", { name: "Kartlarla sessiz çalış" }).click();
-  await expect(page.locator(".face strong")).toHaveText("agenda");
 });
 
 for (const [level, units, deckCount] of [
   ["B2", B2, 6],
   ["C1", C1, 5],
 ] as const) {
-  test(`first ${level} visit and guided practice work offline`, async ({
+  test(`first ${level} visit and offline study work seamlessly`, async ({
     page,
     context,
   }) => {
@@ -323,8 +318,8 @@ for (const [level, units, deckCount] of [
     });
     await page.goto("./");
     await expect(page.getByText("Çevrimdışı kullanıma hazır")).toBeVisible({
-    timeout: 20000,
-  });
+      timeout: 20000,
+    });
     await page.evaluate(() =>
       navigator.serviceWorker.ready.then(() => undefined),
     );
@@ -333,20 +328,10 @@ for (const [level, units, deckCount] of [
     await context.setOffline(true);
     await page.reload();
     await selectLevel(page, level);
-    const path = page.locator(".unit");
+    const path = page.locator(".winding-unit");
     await expect(path.locator("h2")).toHaveText(
       units.map(({ title }) => title),
     );
-    for (const unit of await path.all()) {
-      await expect(unit.locator(".station")).toHaveText([
-        /Kelime.*kart/,
-        /Dil bilgisi/,
-        /Dil bilgisi/,
-        /Mini hikâye/,
-        /Dinleme/,
-        /Ünite Testi/,
-      ]);
-    }
     expect(requests.size).toBe(deckCount + 3);
     expect(
       [...requests].every(
@@ -354,7 +339,6 @@ for (const [level, units, deckCount] of [
       ),
     ).toBe(true);
 
-    const unit = path.first();
     const [firstCard] = pack<Card>(units[0].deck);
     const lesson = pack<Lesson>("grammar_" + suffix).find(
       ({ id }) => id === "en/" + units[0].lessons[0],
@@ -363,14 +347,22 @@ for (const [level, units, deckCount] of [
     const button = (name: string) =>
       page.getByRole("button", { name, exact: true });
 
-    await unit.getByRole("button", { name: /Kelime/ }).click();
-    await expect(page.locator(".face strong")).toHaveText(firstCard.front);
-    await button("Cevabı Göster").click();
-    await button("İyi").click();
-    await button("Turu bitir").click();
-    await unit
-      .getByRole("button", { name: "Dil bilgisi · " + lesson.title })
-      .click();
+    // Teach-First Vocab step teaches firstCard before quizzing it!
+    await path.first().locator('[data-node-status="active"]').click();
+    await expect(page.locator(".teach-word")).toHaveText(firstCard.front);
+    await button("Anladım").click();
+    await button("Anladım").click();
+    await page.locator(".dock .primary").click();
+    // Answer first practice item for firstCard
+    const meaningBtn = page
+      .locator(".grammar-choices button")
+      .filter({ hasText: firstCard.meaning! });
+    if ((await meaningBtn.count()) > 0) await meaningBtn.first().click();
+    else await page.locator(".grammar-choices button").first().click();
+    await button("Yola dön").click();
+
+    await openPracticeMode(page, "Dil Bilgisi");
+    await page.getByRole("button", { name: new RegExp(lesson.title) }).click();
     await button("Alıştırmaya Başla").click();
     for (const [index, exercise] of lesson.exercises.entries()) {
       if (exercise.type === "fill") {
@@ -398,11 +390,10 @@ for (const [level, units, deckCount] of [
       ).click();
     }
     await expect(page.getByText("4 / 4 doğru · %100 doğruluk")).toBeVisible();
-    await button("Şimdilik bitir").click();
+    await button("Derslere dön").click();
 
-    await unit
-      .getByRole("button", { name: "Mini hikâye · " + story.titleTr })
-      .click();
+    await openPracticeMode(page, "Okuma");
+    await page.getByRole("button", { name: new RegExp(story.titleTr) }).click();
     await page.reload();
     await expect(
       page.getByRole("heading", { name: story.title }),
@@ -417,26 +408,14 @@ for (const [level, units, deckCount] of [
     for (const { answer, optionsTr } of story.questions)
       await button(optionsTr[answer]).click();
     await expect(page.getByText("Hikâye tamamlandı! 3/3 doğru")).toBeVisible();
-    await button("Şimdilik bitir").click();
-    await expect(unit).toContainText("2/6 adım");
 
-    const silent = page.getByRole("button", { name: /Sessiz Metro Modu/ });
-    if ((await silent.getAttribute("aria-pressed")) === "false")
-      await silent.click();
-    await unit.getByRole("button", { name: /Dinleme/ }).click();
-    await page.reload();
-    await button("Kartlarla sessiz çalış").click();
-    await expect(page.locator(".face strong")).toHaveText(firstCard.front);
-
-    await button("Turu bitir").click();
-    await button("Ayarlar").click();
+    await button("Profil").click();
     const download = page.waitForEvent("download");
     await button("İlerlemeyi Yedekle (JSON İndir)").click();
     const filename = (await (await download).path())!;
     const backup = JSON.parse(readFileSync(filename, "utf8"));
     expect(backup).toMatchObject({
-      version: 5,
-      progress: { [units[0].deck + "/" + firstCard.front]: { reps: 1 } },
+      version: 6,
       grammar: {
         lessons: { [lesson.id]: { attempts: 4, correct: 4, completions: 1 } },
       },

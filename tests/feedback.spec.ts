@@ -48,7 +48,7 @@ for (const light of [false, true]) {
     }
 
     // 1. Settings haptics toggle defaults to enabled, persists, and respects backup/restore
-    await button(page, "Ayarlar").click();
+    await button(page, "Profil").click();
     const hapticsToggle = page.getByRole("button", {
       name: /^Titreşim Geri Bildirimi/,
     });
@@ -186,8 +186,7 @@ for (const light of [false, true]) {
     await expectNoOverflow(page);
 
     // Turn off haptics and confirm no further vibrate calls fire
-    await button(page, "Bugün").click();
-    await button(page, "Ayarlar").click();
+    await button(page, "Profil").click();
     await hapticsToggle.click();
     await expect(hapticsToggle).toHaveAttribute("aria-pressed", "false");
     const beforeDisabled = (await vibrateCalls(page)).length;

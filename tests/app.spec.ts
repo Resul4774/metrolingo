@@ -1,7 +1,12 @@
 import { test, expect } from "@playwright/test";
 import { review, streak } from "../src/engine/srs";
 import { readFileSync, readdirSync } from "node:fs";
-import { switchLang } from "./helpers";
+import {
+  openDeckBrowser,
+  openFreeToolsDrawer,
+  pickPlacementOption,
+  switchLang,
+} from "./helpers";
 
 test("SM-2 ve günlük seri", () => {
   const a = review(undefined, 4, 0),
@@ -13,6 +18,7 @@ test("SM-2 ve günlük seri", () => {
     streak({ "2026-12-31": 5, "2027-01-01": 2 }, new Date(2027, 0, 2)),
   ).toBe(2);
 });
+
 test("1522 kart ve önbellek kapsamı", () => {
   const sw = readFileSync("dist/sw.js", "utf8");
   const sizes: Record<string, number> = {
@@ -72,14 +78,16 @@ test("1522 kart ve önbellek kapsamı", () => {
   ])
     expect(sw).toContain(file);
 });
+
 test("çevrimdışı tur, ayarlar ve yedek", async ({ page, context }) => {
   const click = (name: string) =>
     page.getByRole("button", { name, exact: true }).click();
   await page.goto("./");
   await page.getByText("Çevrimdışı kullanıma hazır").waitFor();
+  await pickPlacementOption(page, "A1");
   await context.setOffline(true);
   await page.reload();
-  await click("Tekrar");
+  await openFreeToolsDrawer(page);
   await click("10 Kartlık Metro Turu");
   // Rotating [Tekrar, Zor, İyi, Kolay] over 10 turns hits Tekrar at i=0 (re-queued at 4),
   // i=4 (the same card re-queued a 2nd time at 8), and i=8 (capped at 2 requeues) => 12 total turns.
@@ -92,32 +100,37 @@ test("çevrimdışı tur, ayarlar ve yedek", async ({ page, context }) => {
     await click("Cevabı Göster");
     await click("İyi");
   }
-  await click("Ana sayfaya dön");
+  await click("Yola Dön");
   await page.reload();
-  await expect(page.locator(".goal b")).toHaveText("10");
-  await expect(page.locator(".numbers b").first()).toHaveText("9");
+  await click("Profil");
+  await expect(
+    page.getByRole("progressbar", { name: "Bugünkü metro hedefi" }),
+  ).toHaveAttribute("value", "10");
+
   await switchLang(page, "jp");
-  await click("Tekrar");
+  await openDeckBrowser(page);
   await page.locator(".decks").getByText("Hiragana", { exact: true }).click();
   await click("Romaji · Açık");
   await click("Cevabı Göster");
   await expect(page.locator(".face")).toContainText("yağmur");
   await click("İyi");
   await click("Turu bitir");
-  await click("Ayarlar");
+  await click("Profil");
   const download = page.waitForEvent("download");
   await click("İlerlemeyi Yedekle (JSON İndir)");
   const file = await (await download).path();
   await click("Açık temaya geç");
   await expect(page.locator(".light")).toHaveCount(1);
   page.on("dialog", (d) => d.accept());
-  await page.locator("input").setInputFiles(file);
+  await page.locator("input[type=file]").setInputFiles(file);
   await expect(page.locator(".light")).toHaveCount(0);
   await page.reload();
-  await expect(page).toHaveURL(/settings$/);
-  await click("Bugün");
-  await expect(page.locator(".goal b")).toHaveText("1");
-  await click("Tekrar");
+  await expect(page).toHaveURL(/profile$/);
+  await expect(
+    page.getByRole("progressbar", { name: "Bugünkü metro hedefi" }),
+  ).toHaveAttribute("value", "1");
+
+  await openDeckBrowser(page);
   // Redundant legacy N5 Kelimeler deck is removed; themed N5 decks hold all N5 cards.
   await expect(page.getByText("N5 Kelimeler", { exact: true })).toHaveCount(0);
   await page.getByText("N5 · Temel Fiiller", { exact: true }).click();

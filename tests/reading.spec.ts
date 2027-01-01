@@ -86,7 +86,7 @@ test("offline reader, translation controls, saved SM-2 card, and quiz", async ({
   await expect(page.getByText("Çevrimdışı kullanıma hazır")).toBeVisible();
   await context.setOffline(true);
   await page.goto("./reading");
-  await expect(button(page, "Pratik")).toHaveAttribute("aria-current", "page");
+  await expect(button(page, "Tekrar")).toHaveAttribute("aria-current", "page");
   await expect(button(page, "Okuma")).toHaveAttribute("aria-pressed", "true");
   const subway = page.getByRole("button", { name: /Morning Subway/ });
   await expect(page.getByRole("button", { name: /朝の電車/ })).toHaveCount(0);
@@ -141,7 +141,7 @@ test("offline reader, translation controls, saved SM-2 card, and quiz", async ({
   await expect(page.locator(".face h2")).toHaveText("metro");
   await button(page, "İyi").tap();
   await expect(page.getByText("Tur tamamlandı!")).toBeVisible();
-  await button(page, "Ana sayfaya dön").tap();
+  await button(page, "Yola Dön").tap();
   await switchLang(page, "jp");
   await expect(deck).toHaveCount(0);
   await openPracticeMode(page, "Okuma");
@@ -212,8 +212,8 @@ test("migrates v2 IndexedDB and round-trips reading and SM-2 data after restorin
   await deck.click();
   await button(page, "Cevabı Göster").click();
   await button(page, "İyi").click();
-  await button(page, "Ana sayfaya dön").click();
-  await button(page, "Ayarlar").click();
+  await button(page, "Yola Dön").click();
+  await button(page, "Profil").click();
 
   const downloaded = page.waitForEvent("download");
   await button(page, "İlerlemeyi Yedekle (JSON İndir)").click();
@@ -221,7 +221,7 @@ test("migrates v2 IndexedDB and round-trips reading and SM-2 data after restorin
     readFileSync(await (await downloaded).path(), "utf8"),
   );
   expect(backup).toMatchObject({
-    version: 5,
+    version: 6,
     grammar: phaseTwo.grammar,
     reading: { stories: { "en/subway": { completed: true, score: 3 } } },
   });
@@ -249,7 +249,7 @@ test("migrates v2 IndexedDB and round-trips reading and SM-2 data after restorin
   await expect(subway).not.toContainText("Tamamlandı");
   await button(page, "Tekrar").click();
   await expect(deck).toHaveCount(0);
-  await button(page, "Ayarlar").click();
+  await button(page, "Profil").click();
   await restore(backup);
   await openPracticeMode(page, "Okuma");
   await page.reload();

@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test";
 import { readFileSync, readdirSync } from "node:fs";
 import type { State } from "../src/db/storage";
-import { openPracticeMode, switchLang } from "./helpers";
+import { openFreeToolsDrawer, openPracticeMode, switchLang } from "./helpers";
 
 const button = (page: Page, name: string) =>
   page.getByRole("button", { name, exact: true });
@@ -228,7 +228,7 @@ test("finger strokes, undo, clear and character results persist after an offline
   await page.getByRole("button", { name: /Değiştir/ }).click();
   await button(page, "Kanji").click();
   await expect(page.getByText("Oldu · 2 deneme")).toBeVisible();
-  await button(page, "İlerleme").click();
+  await button(page, "Profil").click();
   await expect(
     page
       .getByRole("list", { name: "14 günlük etkinlik" })
@@ -247,7 +247,7 @@ test("finger strokes, undo, clear and character results persist after an offline
     page.getByText("Oldu işaretli karakterler").locator(".."),
   ).toContainText("1");
   await page.reload();
-  await expect(page.getByRole("heading", { name: "İlerleme" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Profil" })).toBeVisible();
 });
 
 test("Silent Metro Mode protects every speech entry point and voice status refreshes", async ({
@@ -255,7 +255,7 @@ test("Silent Metro Mode protects every speech entry point and voice status refre
 }) => {
   await mockSpeech(page, false);
   await page.goto("./");
-  await button(page, "Ayarlar").click();
+  await button(page, "Profil").click();
   await expect(page.getByText(/İngilizce · Local American/)).toBeVisible();
   await expect(page.getByText("Japonca · Bulunamadı")).toBeVisible();
   await expect(page.getByText(/Android’de Ayarlar/)).toBeVisible();
@@ -265,7 +265,7 @@ test("Silent Metro Mode protects every speech entry point and voice status refre
   });
   await expect(page.getByText(/Japonca · Local Japanese/)).toBeVisible();
   await button(page, "Oynatma hızı · Normal (1.0x)").click();
-  await button(page, "Tekrar").click();
+  await openFreeToolsDrawer(page);
   await button(page, "10 Kartlık Metro Turu").click();
   await page.evaluate(() => {
     window.speechMock.hold = true;
@@ -280,7 +280,7 @@ test("Silent Metro Mode protects every speech entry point and voice status refre
   await button(page, "Cevabı Göster").click();
   await expect(button(page, "Örneği Dinle")).toBeDisabled();
   await button(page, "Turu bitir").click();
-  await button(page, "Ayarlar").click();
+  await button(page, "Profil").click();
   await expect(
     page.getByRole("button", { name: /otomatik oynat/ }),
   ).toHaveCount(0);
@@ -343,7 +343,7 @@ test("listening works in both languages offline and v1–v4 backups restore", as
     ).toBeVisible();
   }
   await finishDrill("Local American", 0.75);
-  await button(page, "Ayarlar").click();
+  await button(page, "Profil").click();
   await page.getByRole("button", { name: /otomatik oynat/ }).click();
   await switchLang(page, "jp");
   await openPracticeMode(page, "Dinleme");
@@ -357,7 +357,7 @@ test("listening works in both languages offline and v1–v4 backups restore", as
   });
   await button(page, "Dinlemeye Başla").click();
   await finishDrill("Local Japanese", 1);
-  await button(page, "İlerleme").click();
+  await button(page, "Profil").click();
   for (const title of ["İngilizce A1–C1", "Japonca Kana–N1"]) {
     const section = page.getByRole("region", { name: title });
     await expect(
@@ -367,10 +367,9 @@ test("listening works in both languages offline and v1–v4 backups restore", as
   await expect(
     page.locator(".activity-grid [aria-current=date] strong"),
   ).toHaveText("2 etkinlik");
-  await button(page, "Ayarlar").click();
   const backup = await exportBackup(page);
   expect(backup).toMatchObject({
-    version: 5,
+    version: 6,
     audio: { autoplay: true },
     listening: {
       en: { completed: 1, answered: 5 },
@@ -378,8 +377,20 @@ test("listening works in both languages offline and v1–v4 backups restore", as
     },
   });
 
-  const { audio, activity, listening, writing, reading, grammar, ...legacy } =
-    backup;
+  const {
+    audio,
+    activity,
+    listening,
+    writing,
+    reading,
+    grammar,
+    completed: _c,
+    haptics: _h,
+    sfx: _s,
+    placement: _p,
+    unlockedLevel: _u,
+    ...legacy
+  } = backup;
   const past = "2025-05-10";
   const v1 = {
     ...legacy,
@@ -408,7 +419,7 @@ test("listening works in both languages offline and v1–v4 backups restore", as
     await importBackup(page, previous);
     const migrated = await exportBackup(page);
     expect(migrated).toMatchObject({
-      version: 5,
+      version: 6,
       light: true,
       history: v1.history,
       activity: v1.history,
@@ -422,6 +433,7 @@ test("listening works in both languages offline and v1–v4 backups restore", as
   const today = Object.keys(backup.activity.en)[0];
   const v4 = {
     ...backup,
+    version: 4,
     lang: "en",
     grammar: v2.grammar,
     reading: v3.reading,
@@ -437,8 +449,15 @@ test("listening works in both languages offline and v1–v4 backups restore", as
     writing: { 一: { attempts: 2, mastered: true } },
   };
   await importBackup(page, v4);
-  expect(await exportBackup(page)).toEqual(v4);
-  await button(page, "İlerleme").click();
+  expect(await exportBackup(page)).toMatchObject({
+    version: 6,
+    lang: "en",
+    grammar: v2.grammar,
+    reading: v3.reading,
+    progress: v4.progress,
+    history: v4.history,
+    writing: v4.writing,
+  });
   await expect(
     page.getByRole("progressbar", { name: "Bugünkü metro hedefi" }),
   ).toHaveAttribute("value", "1");
