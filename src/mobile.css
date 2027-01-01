@@ -1,0 +1,676 @@
+.app {
+  --glass: color-mix(in srgb, var(--surface) 90%, transparent);
+  --shadow:
+    0 4px 0 color-mix(in srgb, var(--border) 75%, var(--bg)),
+    0 12px 22px -12px #0005;
+  --nav-height: 77px;
+  background-image:
+    radial-gradient(
+      ellipse 80vw 520px at 10% 0,
+      color-mix(in srgb, var(--accent) 10%, transparent),
+      transparent
+    ),
+    radial-gradient(ellipse 70vw 520px at 100% 590px, #8075fa12, transparent);
+}
+@media (max-width: 660px) {
+  .app {
+    --nav-height: 69px;
+  }
+}
+.panel,
+.hero {
+  box-shadow: var(--shadow);
+}
+nav,
+.dock,
+.level-bar,
+.story-filter,
+.reader-tools {
+  background: var(--glass);
+  backdrop-filter: blur(16px);
+  box-shadow: 0 -6px 22px #06152c12;
+}
+.app
+  :is(
+    .primary,
+    .hero button,
+    .ratings button,
+    .audio-button,
+    .grammar-bank button,
+    .grammar-built button,
+    .grammar-secondary,
+    .grammar-choices button,
+    .story-question button,
+    .options button
+  ) {
+  min-height: 46px;
+  border-bottom: 3px solid color-mix(in srgb, currentColor 30%, var(--border));
+  box-shadow:
+    inset 0 1px 0 #ffffff30,
+    0 2px 0 #020c2229,
+    0 5px 9px -5px #0006;
+  transition:
+    transform 90ms,
+    box-shadow 90ms;
+  overflow-wrap: anywhere;
+}
+.app
+  :is(
+    .primary,
+    .hero button,
+    .ratings button,
+    .audio-button,
+    .grammar-bank button,
+    .grammar-built button,
+    .grammar-secondary,
+    .grammar-choices button,
+    .story-question button,
+    .options button
+  ):enabled:active {
+  transform: translateY(3px);
+  box-shadow: inset 0 2px 4px #0003;
+  border-bottom-color: transparent;
+}
+.orb,
+.celebration {
+  position: absolute;
+  pointer-events: none;
+}
+.orb {
+  width: clamp(84px, 23vw, 108px);
+  right: 4%;
+  top: 3px;
+}
+.celebration {
+  position: fixed;
+  left: 50%;
+  top: 43%;
+  transform: translate(-50%, -50%);
+  width: min(100vw, 360px);
+  z-index: 8;
+}
+.level-bar,
+.story-filter,
+.reader-tools,
+main > .filter,
+.grammar-list > .filter {
+  position: sticky;
+  top: env(safe-area-inset-top);
+  z-index: 3;
+}
+.level-bar {
+  margin: 14px -4px;
+  padding: 6px 4px 0;
+  border-radius: 16px;
+}
+.levels {
+  margin: 0;
+}
+.levels .audio-button {
+  padding: 4px;
+}
+.jump,
+.unit-toggle {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: 8px;
+}
+.jump {
+  justify-content: center;
+  color: var(--accent);
+  font-weight: 650;
+  font-size: 14px;
+}
+.unit-toggle {
+  justify-content: space-between;
+  text-align: left;
+  font-size: 18px;
+}
+.unit-toggle svg {
+  flex: none;
+}
+.unit-toggle[aria-expanded="true"] svg {
+  transform: rotate(90deg);
+}
+.unit {
+  padding: 10px 16px;
+  scroll-margin-top: 106px;
+}
+.unit progress {
+  margin: 4px 0 8px;
+}
+.unit:has([aria-current]) {
+  border-color: color-mix(in srgb, var(--accent) 55%, var(--border));
+}
+.station {
+  scroll-margin-top: 110px;
+}
+.station span {
+  background: radial-gradient(
+    circle at 35% 25%,
+    var(--muted),
+    var(--border) 65%
+  );
+  box-shadow:
+    inset 0 2px 1px #fff6,
+    0 3px 0 var(--border),
+    0 5px 6px #0004;
+  position: relative;
+  z-index: 1;
+}
+.station:not(:last-child)::before {
+  left: 9px;
+  width: 4px;
+  background: linear-gradient(90deg, var(--tint), var(--accent), var(--tint));
+  box-shadow: 0 0 7px color-mix(in srgb, var(--accent) 36%, transparent);
+}
+.station[aria-current] span {
+  animation: pulse 2.6s ease-in-out infinite;
+  box-shadow:
+    inset 0 0 0 4px var(--surface),
+    0 3px var(--tint);
+}
+@keyframes pulse {
+  50% {
+    filter: drop-shadow(0 0 6px var(--accent));
+  }
+}
+.filter,
+.grammar-typing textarea,
+.grammar-built {
+  border: 1px solid var(--muted);
+  border-radius: 12px;
+  padding: 9px 12px;
+  min-height: 44px;
+  background: var(--surface);
+  min-width: 0;
+  width: 100%;
+  resize: none;
+}
+.filter:focus,
+.grammar-typing textarea:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+.filter {
+  font-size: 16px;
+  margin-block: 5px;
+}
+.study {
+  height: 100dvh;
+  min-height: 0;
+  gap: 9px;
+  padding-block: max(9px, env(safe-area-inset-top))
+    calc(15px + env(safe-area-inset-bottom));
+}
+.app:has(.study) {
+  overflow: clip;
+}
+.study > .row {
+  gap: 8px;
+}
+.study > .row strong {
+  line-height: 1.25;
+  text-align: center;
+  font-size: 15px;
+}
+.study > .row span,
+.study > .row button,
+.study > progress,
+.study > .options,
+.dock {
+  flex: none;
+}
+.study progress {
+  height: 6px;
+}
+.study .options button,
+.drawing .options button {
+  padding: 4px;
+}
+.dock {
+  padding: 9px;
+  border: 1px solid var(--border);
+  border-radius: 19px;
+  position: relative;
+}
+.dock:empty {
+  display: none;
+}
+.card-dock {
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  gap: 9px;
+}
+.card-dock > .audio-button.silent-toggle {
+  font-size: 0;
+  gap: 0;
+  padding: 0;
+}
+.card-dock > .silent-toggle span {
+  display: none;
+}
+.card-dock > .practice-actions {
+  justify-content: space-evenly;
+  flex-wrap: nowrap;
+}
+.card-dock .audio-button {
+  padding-inline: 6px;
+  font-size: 13px;
+}
+.card-dock .listen-control {
+  justify-items: center;
+}
+.card-dock .listen-control small {
+  max-height: 72px;
+  overflow: auto;
+}
+.card-dock > :is(.primary, .ratings) {
+  grid-column: 1/-1;
+}
+.stack {
+  flex: 1;
+  min-height: 0;
+  position: relative;
+  perspective: 1100px;
+  margin: 17px 2px 5px;
+}
+.stack:before,
+.stack:after {
+  content: "";
+  position: absolute;
+  inset: -16px 7% 20px;
+  border-radius: 19px;
+  background: color-mix(in srgb, var(--accent) 14%, var(--surface));
+  border: 1px solid var(--border);
+}
+.stack:after {
+  inset: -8px 3.5% 12px;
+  background: color-mix(in srgb, var(--accent) 7%, var(--surface));
+}
+.tilt,
+.flipper,
+.stack .flash {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.tilt,
+.flipper {
+  transform-style: preserve-3d;
+}
+.tilt {
+  z-index: 1;
+  transition: transform 0.15s;
+  animation: rise 0.23s ease-out;
+}
+@keyframes rise {
+  from {
+    transform: translateY(11px) translateZ(-50px);
+    opacity: 0.45;
+  }
+}
+.flipper {
+  transition: transform 0.34s cubic-bezier(0.22, 0.72, 0.28, 1);
+}
+.flipper[data-back="true"],
+.stack .flash:last-child {
+  transform: rotateY(180deg);
+}
+.stack .flash {
+  min-height: 0;
+  backface-visibility: hidden;
+  overflow: auto;
+  overscroll-behavior: contain;
+  justify-content: flex-start;
+  padding: 16px;
+  background: linear-gradient(
+    145deg,
+    color-mix(in srgb, var(--accent) 6%, var(--surface)),
+    var(--surface) 60%
+  );
+  transform: rotateY(0);
+  filter: none;
+}
+.stack .flash > * {
+  flex: none;
+}
+.stack .flash span {
+  margin-top: 10px;
+  font-size: 13px;
+}
+.stack hr {
+  margin: 10px 0;
+}
+.stack :is(.face, .inactive) :is(small, p) {
+  font-size: 16px;
+  line-height: 1.45;
+  margin: 4px auto;
+  overflow-wrap: anywhere;
+}
+.stack h2 {
+  margin-top: 5px;
+}
+.stack .flash:last-child .kana {
+  font-size: 44px;
+}
+.study-content {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  overflow: auto;
+  padding: 3px 2px 8px;
+  overscroll-behavior: contain;
+}
+.study-content > * {
+  flex: none;
+}
+.study-content .panel {
+  padding: 12px;
+}
+.grammar-controls {
+  gap: 0;
+}
+.study-content:has(.grammar-feedback) .grammar-controls {
+  margin-top: 0;
+}
+.grammar-reading,
+.grammar-build button {
+  max-width: 100%;
+}
+.grammar-built {
+  background: var(--bg);
+  padding: 6px;
+  min-height: 58px;
+}
+.grammar-build button {
+  padding: 5px 9px;
+  line-height: 1.35;
+}
+.grammar-typing label {
+  display: flex;
+  align-items: center;
+  min-height: 0;
+}
+.grammar-typing {
+  gap: 6px;
+}
+.study:has(.grammar-typing:focus-within) {
+  position: fixed;
+  inset: var(--visible-top, 0px) 0 auto;
+  height: var(--visible-height, 100dvh);
+}
+.study:has(.grammar-typing:focus-within)
+  > :is(.options, .silent-toggle, progress),
+.study:has(.grammar-typing:focus-within)
+  :is(.grammar-typing small, .grammar-question > small, .grammar-question h1) {
+  display: none;
+}
+.study:has(.grammar-typing:focus-within) .grammar-session-bar strong {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+main:has(:is(.drawing, .listening-active, .kana-active)) {
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+  gap: 6px;
+  padding-block: max(6px, env(safe-area-inset-top))
+    calc(var(--nav-height) + 14px + env(safe-area-inset-bottom));
+  max-width: 650px;
+}
+main:has(:is(.drawing, .listening-active, .kana-active)) > :is(header, .langs),
+main:has(.story-reader) > :is(header, .langs) {
+  display: none;
+}
+main:has(:is(.drawing, .listening-active, .kana-active)) > footer {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  margin: 0;
+}
+main:has(:is(.listening-active, .kana-active)) > .silent-toggle {
+  margin: 0;
+}
+main .practice-switch {
+  margin-bottom: 0;
+  flex-wrap: nowrap;
+}
+.practice-switch .audio-button {
+  padding: 4px;
+  font-size: 13px;
+}
+.practice-switch .audio-button:last-child:nth-child(3) {
+  flex: 2;
+}
+.practice-panel:is(.drawing, .listening-active, .kana-active) {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 9px;
+  min-height: 0;
+  flex: 1;
+}
+.drawing > * {
+  flex: none;
+}
+.drawing .practice-actions {
+  flex-wrap: nowrap;
+}
+.drawing .audio-button {
+  font-size: 13px;
+  padding: 3px 5px;
+  flex: 1;
+}
+.drawing-picker:has(.filter) {
+  grid-template-columns: minmax(0, 1fr) auto minmax(90px, 1fr) auto;
+  position: relative;
+  gap: 4px;
+}
+.drawing-picker select,
+.drawing-picker .filter {
+  margin: 0;
+  padding: 4px;
+  font-size: 15px;
+}
+.kanji-results {
+  position: absolute;
+  top: 100%;
+  inset-inline: 0;
+  z-index: 2;
+  max-height: 30dvh;
+  overflow: auto;
+  padding: 5px;
+}
+.kanji-results button {
+  width: 100%;
+}
+.drawing-meta {
+  flex: 1;
+  overflow: auto;
+  align-content: flex-start;
+  gap: 3px 6px;
+  font-size: 14px;
+  line-height: 1.38;
+}
+.drawing-meta strong {
+  font-size: 19px;
+}
+.drawing-meta .options {
+  width: 100%;
+}
+.drawing-grid {
+  width: min(100%, calc(100vw - 100px), 34dvh, 340px);
+}
+.drawing [role="status"] {
+  font-size: 13px;
+  color: var(--accent);
+}
+.drawing [role="status"]:empty {
+  display: none;
+}
+.group-picker {
+  display: flex;
+  gap: 5px;
+}
+.group-picker .practice-actions {
+  flex: 1;
+}
+.drawing .compact-toggle {
+  order: 1;
+  flex: none;
+  width: 44px;
+}
+.drawing[data-compact="true"] .practice-actions[role="group"] {
+  display: none;
+}
+.drawing[data-compact="true"] .compact-toggle {
+  width: 100%;
+}
+.drawing-meta {
+  scrollbar-width: thin;
+  scrollbar-color: var(--muted) transparent;
+}
+
+.grammar-dock:has(.grammar-choices) {
+  max-height: 48%;
+  overflow: auto;
+}
+
+.listening-active > h2 {
+  display: none;
+}
+.listening-active .grammar-choices,
+.listening-active .practice-notice {
+  overflow: auto;
+  min-height: 0;
+  overscroll-behavior: contain;
+  overflow-wrap: anywhere;
+  padding: 8px;
+}
+.listening-active .grammar-choices {
+  margin-top: auto;
+  grid-template-columns: 1fr;
+}
+.listening-active .grammar-choices button {
+  padding: 6px 10px;
+  font-size: 15px;
+  line-height: 1.35;
+}
+.listening-active .practice-notice {
+  margin-top: auto;
+}
+.listening-active .practice-notice ruby {
+  display: inline;
+  overflow-wrap: anywhere;
+}
+.listening-active .practice-notice p:lang(ja) {
+  overflow: visible;
+}
+.listening-active .playback {
+  order: 1;
+  flex-wrap: nowrap;
+  padding: 5px;
+}
+.playback button {
+  flex: 1;
+  padding: 4px;
+  font-size: 13px;
+}
+.listening-active .advance {
+  order: 2;
+  flex: none;
+  min-height: 50px;
+}
+.kana-active {
+  overflow: auto;
+}
+.kana-active .grammar-choices {
+  margin-top: auto;
+}
+.story-filter {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  margin-bottom: 8px;
+}
+.reader-tools {
+  border-radius: 12px;
+  gap: 6px;
+}
+.reader-tools button:first-child {
+  margin-right: auto;
+}
+.story-text li {
+  scroll-margin-top: 55px;
+}
+.story-text li[data-current="true"] {
+  box-shadow: inset 3px 0 var(--accent);
+  padding-left: 7px;
+}
+.story-line {
+  line-height: 1.85;
+  line-break: strict;
+}
+.story-token {
+  text-align: start;
+  text-decoration: none;
+  text-wrap: pretty;
+}
+.story-token[data-selected="true"] {
+  text-decoration: underline;
+}
+.app rt,
+.app .story-token small,
+.grammar-reading small {
+  font-size: max(12px, 0.65em);
+  line-height: 1.45;
+}
+.story-text .listen-control {
+  display: inline-grid;
+  vertical-align: middle;
+  margin-right: 14px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .orb,
+  .celebration {
+    display: none;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+  .tilt {
+    transform: none !important;
+  }
+}
+
+.app .practice-switch button {
+  line-height: 1.2;
+}
+.story-library:empty::after,
+.grammar-lessons:empty::after {
+  content: "Sonuç bulunamadı.";
+  color: var(--muted);
+}
+@media (max-height: 630px) {
+  main:has(.drawing) {
+    overflow: auto;
+  }
+  .drawing-meta {
+    min-height: 56px;
+  }
+  .practice-panel.drawing {
+    flex: none;
+  }
+}

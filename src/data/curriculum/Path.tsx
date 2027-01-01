@@ -1,3 +1,4 @@
+import { Canvas3D } from "../../components/Canvas3D";
 import { useEffect, useState } from "react";
 import { ArrowRight, Check, ChevronRight, Route } from "lucide-react";
 import type { State } from "../../db/storage";
@@ -233,10 +234,36 @@ export function Path({
       ? last
       : undefined;
   const target = pending ?? next ?? all[0];
+  const activeStep = pending?.step ?? next?.step;
+  const current = path.findIndex((u) =>
+    u.steps.some((s) => s.step === activeStep),
+  );
+  useEffect(() => {
+    const station = window.history.state?.station;
+    if (!station || !units.length) return;
+    const button = document.getElementById("station-" + station);
+    if (button) {
+      const frame = requestAnimationFrame(() => {
+        const target = button.offsetHeight ? button : button.closest(".unit");
+        target?.scrollIntoView({ block: "center" });
+      });
+      return () => cancelAnimationFrame(frame);
+    }
+  }, [active, units.length]);
+  const [expanded, expand] = useState<Record<number, boolean>>({});
+  function jump() {
+    expand((prev) => ({ ...prev, [current]: true }));
+    requestAnimationFrame(() =>
+      document
+        .getElementById("unit-" + current)
+        ?.scrollIntoView({ block: "start" }),
+    );
+  }
   return (
     <>
       {target && (
         <section className="hero">
+          <Canvas3D />
           <div className="heroText">
             <span className="tag">
               <Route size={16} /> Yol Haritası
@@ -253,68 +280,94 @@ export function Path({
           </div>
         </section>
       )}
-      <div className="levels" aria-label="Seviye">
-        {options.map((l) => (
-          <button
-            className="audio-button"
-            aria-pressed={l === level}
-            key={l}
-            onClick={() => {
-              try {
-                localStorage.setItem("level/" + lang, l);
-              } catch {}
-              select(l);
-            }}
-          >
-            {l}
-          </button>
-        ))}
+      <div className="route-map">
+        <div className="level-bar">
+          <div className="levels" aria-label="Seviye">
+            {options.map((l) => (
+              <button
+                className="audio-button"
+                aria-pressed={l === level}
+                key={l}
+                onClick={() => {
+                  try {
+                    localStorage.setItem("level/" + lang, l);
+                  } catch {}
+                  expand({});
+                  select(l);
+                }}
+              >
+                {l}
+              </button>
+            ))}
+          </div>
+          {current >= 0 && (
+            <button className="jump" onClick={jump}>
+              Aktif Üniteye Git <ArrowRight size={16} />
+            </button>
+          )}
+        </div>
+        {error ? (
+          <p>{level} yol haritası yüklenemedi.</p>
+        ) : loadingContent ? (
+          <p role="status">{level} içeriği yükleniyor…</p>
+        ) : (
+          path.map(({ title, steps }, i) => {
+            const shown = expanded[i] ?? i === current;
+            const total = steps.filter((s) => completed[s.step!]).length;
+            return (
+              <section
+                key={title}
+                id={"unit-" + i}
+                className="panel unit"
+                data-mark={
+                  total && total === steps.length ? "correct" : undefined
+                }
+              >
+                <div className="row">
+                  <small>
+                    {level} · Ünite {i + 1}
+                  </small>
+                  <small>
+                    {total}/{steps.length} adım
+                  </small>
+                </div>
+                <h2>
+                  <button
+                    className="unit-toggle"
+                    aria-expanded={shown}
+                    onClick={() => expand((prev) => ({ ...prev, [i]: !shown }))}
+                  >
+                    {title}
+                    <ChevronRight aria-hidden size={20} />
+                  </button>
+                </h2>
+                {steps.length > 0 && (
+                  <progress value={total} max={steps.length} />
+                )}
+                <div hidden={!shown}>
+                  {steps.map((s) => (
+                    <button
+                      className="station"
+                      id={"station-" + s.step}
+                      key={s.step}
+                      aria-current={s.step === activeStep ? "step" : undefined}
+                      onClick={() =>
+                        pending?.step === s.step ? resume() : open(s)
+                      }
+                    >
+                      <span>
+                        {completed[s.step!] ? <Check size={16} /> : null}
+                      </span>
+                      {s.title}
+                      <ChevronRight size={16} />
+                    </button>
+                  ))}
+                </div>
+              </section>
+            );
+          })
+        )}
       </div>
-      {error ? (
-        <p>{level} yol haritası yüklenemedi.</p>
-      ) : loadingContent ? (
-        <p role="status">{level} içeriği yükleniyor…</p>
-      ) : (
-        path.map(({ title, steps }, i) => {
-          const total = steps.filter((s) => completed[s.step!]).length;
-          return (
-            <section
-              key={title}
-              className="panel unit"
-              data-mark={
-                total && total === steps.length ? "correct" : undefined
-              }
-            >
-              <div className="row">
-                <small>
-                  {level} · Ünite {i + 1}
-                </small>
-                <small>
-                  {total}/{steps.length} adım
-                </small>
-              </div>
-              <h2>{title}</h2>
-              {steps.length > 0 && (
-                <progress value={total} max={steps.length} />
-              )}
-              {steps.map((s) => (
-                <button
-                  className="station"
-                  key={s.step}
-                  aria-current={s === next ? "step" : undefined}
-                  onClick={() =>
-                    pending?.step === s.step ? resume() : open(s)
-                  }
-                >
-                  <span>{completed[s.step!] ? <Check size={16} /> : null}</span>
-                  {s.title}
-                  <ChevronRight size={16} />
-                </button>
-              ))}
-            </section>
-          );
-        })
-      )}
     </>
   );
 }

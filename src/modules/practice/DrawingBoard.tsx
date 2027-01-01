@@ -1,7 +1,9 @@
+import { Canvas3D } from "../../components/Canvas3D";
+import { useFilter } from "../../components/Filter";
 import { useDraft, type Destination, type Run } from "../../engine/session";
 import type { Change } from "../../db/storage";
 import { useEffect, useRef, useState, type PointerEvent } from "react";
-import { ChevronLeft, ChevronRight } from "lucide-react";
+import { ChevronLeft, ChevronRight, ChevronUp } from "lucide-react";
 import {
   isJapaneseLevel,
   japaneseLevels,
@@ -197,14 +199,28 @@ export function DrawingBoard({
   );
   const kanji = library.kanji.filter((entry) => entry.level === level);
   const entries = group === "kanji" ? kanji : library[group];
+  const search = useFilter("Kanji ara");
+  const matches = library.kanji.filter((e) =>
+    search.matches(
+      e.character,
+      e.meaning,
+      e.on,
+      e.kun,
+      e.example.romaji,
+      e.example.reading,
+    ),
+  );
+  const [recent, remember] = useDraft<string[]>("recent", []);
   const initial = entries.findIndex(
     ({ character }) => character === run?.character,
   );
   const [index, setIndex] = useDraft("index", Math.max(0, initial));
   const [strokes, update] = useDraft<Stroke[]>("strokes", []);
+  const [compact, compactMode] = useState(false);
   const [guide, setGuide] = useState(true);
   const [message, setMessage] = useState("");
   const [saving, setSaving] = useState(false);
+  const [celebrate, setCelebrate] = useState(false);
   const [attempt, resetCanvas] = useState(0);
 
   if (!entries[index])
@@ -239,10 +255,12 @@ export function DrawingBoard({
   const result = state.writing[character];
 
   function select(next: number) {
+    search.clear();
     setIndex(next);
     update([]);
     resetCanvas((value) => value + 1);
     setMessage("");
+    setCelebrate(false);
   }
 
   async function assess(mastered: boolean) {
@@ -263,7 +281,11 @@ export function DrawingBoard({
       mastered && (!run?.character || character === run.character),
     );
     if (saved) {
+      remember(
+        [character, ...recent.filter((c) => c !== character)].slice(0, 5),
+      );
       select(mastered ? (index + 1) % entries.length : index);
+      setCelebrate(mastered);
       setMessage(
         mastered
           ? character +
@@ -277,32 +299,45 @@ export function DrawingBoard({
   }
 
   return (
-    <section className="practice-panel panel drawing">
-      <h2>Japonca Çizim Tahtası</h2>
-      {run?.character && !run.done && (
-        <p>
-          Bu adımı tamamlamak için {run.character} karakterini çiz ve “Oldu”ya
-          dokun.
-        </p>
-      )}
-      <Options {...{ state, change }} />
-      <div className="practice-actions" aria-label="Karakter türü" role="group">
-        {(Object.keys(groups) as WritingGroup[]).map((key) => (
-          <button
-            className="audio-button"
-            key={key}
-            disabled={saving || !library[key].length}
-            aria-pressed={group === key}
-            onClick={() => {
-              if (key !== group) {
-                setGroup(key);
-                select(0);
-              }
-            }}
-          >
-            {groups[key]}
-          </button>
-        ))}
+    <section className="practice-panel panel drawing" data-compact={compact}>
+      <div className="group-picker">
+        <button
+          aria-label={compact ? undefined : "Seçicileri gizle"}
+          className="audio-button compact-toggle"
+          aria-expanded={!compact}
+          onClick={() => compactMode(!compact)}
+        >
+          {compact ? (
+            groups[group] +
+            (group === "kanji" ? " · " + level : "") +
+            " · Değiştir"
+          ) : (
+            <ChevronUp size={18} />
+          )}
+        </button>
+        <h2>Japonca Çizim Tahtası</h2>
+        <div
+          className="practice-actions"
+          aria-label="Karakter türü"
+          role="group"
+        >
+          {(Object.keys(groups) as WritingGroup[]).map((key) => (
+            <button
+              className="audio-button"
+              key={key}
+              disabled={saving || !library[key].length}
+              aria-pressed={group === key}
+              onClick={() => {
+                if (key !== group) {
+                  setGroup(key);
+                  select(0);
+                }
+              }}
+            >
+              {groups[key]}
+            </button>
+          ))}
+        </div>
       </div>
       {group === "kanji" && (
         <div
@@ -331,6 +366,27 @@ export function DrawingBoard({
         </div>
       )}
       <div className="drawing-picker">
+        {group === "kanji" && search.bar}
+        {group === "kanji" && search.active && (
+          <div className="kanji-results panel">
+            {matches.length === 0 && <p>Kanji bulunamadı.</p>}
+            {matches.map((e) => (
+              <button
+                className="audio-button"
+                disabled={saving}
+                key={e.character}
+                onClick={() => {
+                  if (e.level) setLevel(e.level);
+                  select(
+                    library.kanji.filter((k) => k.level === e.level).indexOf(e),
+                  );
+                }}
+              >
+                {e.character} · {e.level} · {e.meaning}
+              </button>
+            ))}
+          </div>
+        )}
         <button
           className="square"
           aria-label="Önceki karakter"
@@ -360,7 +416,8 @@ export function DrawingBoard({
           <ChevronRight />
         </button>
       </div>
-      <div className="drawing-meta">
+      <div key={character + message} className="drawing-meta">
+        <p role="status">{message}</p>
         <strong lang="ja">{character}</strong>
         {state.romaji && romaji && <span lang="ja-Latn">{romaji}</span>}
         {meaning && (
@@ -400,7 +457,36 @@ export function DrawingBoard({
             deneme
           </small>
         )}
+        {run?.character && !run.done && (
+          <p>
+            Bu adımı tamamlamak için {run.character} karakterini çiz ve “Oldu”ya
+            dokun.
+          </p>
+        )}
+        <Options {...{ state, change }} />
+
+        {entries
+          .map((entry, i) => ({ entry, i }))
+          .filter(
+            ({ entry: e }) =>
+              recent.includes(e.character) ||
+              state.writing[e.character]?.mastered === false,
+          )
+          .map(({ entry: e, i }) => (
+            <button
+              key={e.character}
+              className="audio-button"
+              disabled={saving}
+              onClick={() => select(i)}
+            >
+              {e.character} ·{" "}
+              {state.writing[e.character]?.mastered === false
+                ? "Tekrar"
+                : "Son"}
+            </button>
+          ))}
       </div>
+      {celebrate && <Canvas3D key={"burst-" + attempt} burst />}
       <DrawingCanvas
         key={attempt}
         {...{ character, guide, strokes, update }}
@@ -445,7 +531,6 @@ export function DrawingBoard({
           Oldu
         </button>
       </div>
-      <p role="status">{message}</p>
     </section>
   );
 }

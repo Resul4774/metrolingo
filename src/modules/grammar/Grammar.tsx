@@ -1,3 +1,5 @@
+import { Canvas3D } from "../../components/Canvas3D";
+import { useFilter } from "../../components/Filter";
 import { useDraft, type Destination } from "../../engine/session";
 import type { Change } from "../../db/storage";
 import {
@@ -63,6 +65,7 @@ export function GrammarList({
   state: State;
   start: (round: GrammarRound) => void;
 }) {
+  const search = useFilter("Ders veya konu ara");
   const { grammar } = state;
   const completed = lessons.filter(
     ({ id }) => grammar.lessons[id]?.completions > 0,
@@ -116,8 +119,18 @@ export function GrammarList({
           </small>
         )}
       </div>
+      {search.bar}
       <ol className="grammar-lessons">
         {lessons.map((lesson, index) => {
+          if (
+            !search.matches(
+              lesson.title,
+              lesson.id,
+              lesson.formula,
+              lesson.explanation,
+            )
+          )
+            return null;
           const progress = grammar.lessons[lesson.id];
           return (
             <li key={lesson.id}>
@@ -232,6 +245,7 @@ export function GrammarSession({
   if (!turn)
     return (
       <section className="session items-center justify-center text-center">
+        <Canvas3D burst />
         <CheckCircle2 size={64} color="var(--accent)" />
         <h1 ref={heading} tabIndex={-1}>
           {round.kind === "lesson"
@@ -274,7 +288,7 @@ export function GrammarSession({
     return true;
   }
   return (
-    <section className="session grammar-session">
+    <section className={"session grammar-session" + (intro ? "" : " study")}>
       <div className="row grammar-session-bar">
         <button
           className="square"
@@ -373,10 +387,7 @@ function Question({
   const nextButton = useRef<HTMLButtonElement>(null);
   const locked = saving || !!result;
   useEffect(() => {
-    if (result) {
-      nextButton.current?.focus({ preventScroll: true });
-      nextButton.current?.scrollIntoView({ block: "nearest" });
-    }
+    if (result) nextButton.current?.focus({ preventScroll: true });
   }, [result]);
 
   async function submit(correct: boolean, choice?: number) {
@@ -391,22 +402,34 @@ function Question({
     }
   }
 
+  const input = useRef<HTMLTextAreaElement>(null);
+  useEffect(() => {
+    const viewport = window.visualViewport;
+    const shell = input.current?.closest<HTMLElement>(".study");
+    if (!shell || !viewport) return;
+    const syncViewport = () => {
+      shell.style.setProperty("--visible-height", viewport.height + "px");
+      shell.style.setProperty("--visible-top", viewport.offsetTop + "px");
+    };
+    syncViewport();
+    viewport.addEventListener("resize", syncViewport);
+    viewport.addEventListener("scroll", syncViewport);
+    return () => {
+      viewport.removeEventListener("resize", syncViewport);
+      viewport.removeEventListener("scroll", syncViewport);
+      shell.style.removeProperty("--visible-height");
+      shell.style.removeProperty("--visible-top");
+    };
+  }, [result]);
+  let actions: ReactNode;
   let controls: ReactNode;
   if (exercise.type === "fill") {
-    controls = (
+    actions = (
       <div className="grammar-choices">
         {order.map((index) => (
           <button
             key={index}
             disabled={locked}
-            data-mark={
-              result &&
-              (index === exercise.answer
-                ? "correct"
-                : index === result.choice
-                  ? "incorrect"
-                  : undefined)
-            }
             onClick={() => submit(index === exercise.answer, index)}
           >
             <Reading value={exercise.options[index]} settings={state} />
@@ -415,6 +438,24 @@ function Question({
       </div>
     );
   } else if (exercise.type === "build") {
+    actions = (
+      <div className="grammar-actions">
+        <button
+          className="grammar-secondary"
+          disabled={locked || !placed.length}
+          onClick={() => place([])}
+        >
+          Temizle
+        </button>
+        <button
+          className="primary"
+          disabled={locked || placed.length < exercise.order.length}
+          onClick={() => submit(isBuiltAnswer(exercise, placed))}
+        >
+          Kontrol Et
+        </button>
+      </div>
+    );
     controls = (
       <div className="grammar-build">
         <div className="grammar-built" role="group" aria-label="Kurulan cümle">
@@ -433,6 +474,7 @@ function Question({
           {exercise.chips.map((chip, index) => (
             <button
               key={index}
+              hidden={placed.includes(index)}
               disabled={locked || placed.includes(index)}
               onClick={() => place([...placed, index])}
             >
@@ -440,28 +482,10 @@ function Question({
             </button>
           ))}
         </div>
-        {!result && (
-          <div className="grammar-actions">
-            <button
-              className="grammar-secondary"
-              disabled={locked || !placed.length}
-              onClick={() => place([])}
-            >
-              Temizle
-            </button>
-            <button
-              className="primary"
-              disabled={locked || placed.length < exercise.order.length}
-              onClick={() => submit(isBuiltAnswer(exercise, placed))}
-            >
-              Kontrol Et
-            </button>
-          </div>
-        )}
       </div>
     );
   } else {
-    controls = (
+    actions = (
       <form
         className="grammar-typing"
         onSubmit={(event) => {
@@ -471,7 +495,19 @@ function Question({
         }}
       >
         <label htmlFor="grammar-answer">Cevabın</label>
-        <input
+        <textarea
+          ref={input}
+          rows={2}
+          onKeyDown={(e) => {
+            if (
+              e.key !== "Enter" ||
+              e.nativeEvent.isComposing ||
+              e.nativeEvent.keyCode === 229
+            )
+              return;
+            e.preventDefault();
+            e.currentTarget.form?.requestSubmit();
+          }}
           id="grammar-answer"
           autoComplete="off"
           autoCapitalize="off"
@@ -484,47 +520,61 @@ function Question({
         {state.lang === "jp" && (
           <small>Kana, kanji veya romaji kullanabilirsin.</small>
         )}
-        {!result && (
-          <button
-            type="submit"
-            className="primary"
-            disabled={locked || !typed.trim()}
-          >
-            Kontrol Et
-          </button>
-        )}
+        <button
+          type="submit"
+          // Keep the keyboard and dock still between touch-down and click.
+          onMouseDown={(event) => {
+            if (document.activeElement === input.current)
+              event.preventDefault();
+          }}
+          className="primary"
+          disabled={locked || !typed.trim()}
+        >
+          Kontrol Et
+        </button>
       </form>
     );
   }
 
   return (
     <>
-      <div className="panel grammar-question">
-        {context && <small>{context}</small>}
-        <h1 ref={heading} tabIndex={-1}>
-          {exerciseTitles[exercise.type]}
-        </h1>
-        <p>{exercise.prompt}</p>
-        {exercise.type === "fill" && (
-          <Reading value={exercise.sentence} settings={state} />
-        )}
-      </div>
-      <div className="grammar-controls">
-        {controls}
-        <div aria-live="polite" aria-atomic="true">
-          {result && (
-            <div
-              className="panel grammar-feedback"
-              data-mark={result.correct ? "correct" : "incorrect"}
-            >
-              <strong>{result.correct ? "Doğru!" : "Bu kez olmadı."}</strong>
-              {!result.correct && (
-                <Reading value={solution(exercise, state)} settings={state} />
-              )}
-              <p>{exercise.feedback}</p>
-            </div>
+      <div className="study-content" key={String(!!result)}>
+        <div className="panel grammar-question">
+          {context && <small>{context}</small>}
+          <h1 ref={heading} tabIndex={-1}>
+            {exerciseTitles[exercise.type]}
+          </h1>
+          <p>{exercise.prompt}</p>
+          {exercise.type === "fill" && (
+            <Reading value={exercise.sentence} settings={state} />
           )}
         </div>
+        <div className="grammar-controls">
+          {!result && controls}
+          <div aria-live="polite" aria-atomic="true">
+            {result && (
+              <div
+                className="panel grammar-feedback"
+                data-mark={result.correct ? "correct" : "incorrect"}
+              >
+                <strong>{result.correct ? "Doğru!" : "Bu kez olmadı."}</strong>
+                {!result.correct &&
+                  exercise.type === "fill" &&
+                  result.choice !== undefined && (
+                    <p>Seçimin · {exercise.options[result.choice].text}</p>
+                  )}
+                {result.correct && <p>{solution(exercise, state).text}</p>}
+                {!result.correct && (
+                  <Reading value={solution(exercise, state)} settings={state} />
+                )}
+                <p>{exercise.feedback}</p>
+              </div>
+            )}
+          </div>
+        </div>
+      </div>
+      <div className="dock grammar-dock">
+        {!result && actions}
         {result && (
           <button ref={nextButton} className="primary" onClick={next}>
             {last ? "Sonucu Gör" : "Devam Et"} <ArrowRight size={20} />

@@ -49,6 +49,9 @@ test("N5 and N4 load on demand, and a first offline N4 visit opens every step ty
   await button(page, "N5").click();
   const units = page.locator(".unit");
   await expect(units).toHaveCount(6);
+  // Count every available lesson and story after opening the collapsed units.
+  for (const unit of (await units.all()).slice(1))
+    await unit.locator(".unit-toggle").click();
   await expect(units.last()).toContainText("Parkta bir gün");
   await expect(
     units.getByRole("button", { name: /Dil bilgisi ·/ }),
@@ -76,6 +79,9 @@ test("N5 and N4 load on demand, and a first offline N4 visit opens every step ty
     /Ünite Testi/,
   ]);
   await expect(units).toHaveCount(6);
+  // Count every available lesson and story after opening the collapsed units.
+  for (const unit of (await units.all()).slice(1))
+    await unit.locator(".unit-toggle").click();
   await expect(
     units.getByRole("button", { name: /Dil bilgisi ·/ }),
   ).toHaveCount(14);

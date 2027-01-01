@@ -32,11 +32,7 @@ export function Practice({
 }) {
   const { lang } = state;
   const page =
-    path === "/practice"
-      ? lang === "en"
-        ? "/listening"
-        : "/kana"
-      : path;
+    path === "/practice" ? (lang === "en" ? "/listening" : "/kana") : path;
   const options = [
     ["/kana", "Kana"],
     ["/writing", "Çizim"],
@@ -74,6 +70,9 @@ export function Practice({
               {label}
             </button>
           ))}
+        <button className="audio-button" onClick={() => navigate("/reading")}>
+          Okuma
+        </button>
         {lang === "en" && (
           <button
             className="audio-button"

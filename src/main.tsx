@@ -1,3 +1,4 @@
+import { useFilter } from "./components/Filter";
 import { createRoot } from "react-dom/client";
 import { useState, useEffect, useMemo, useCallback } from "react";
 import { registerSW } from "virtual:pwa-register";
@@ -91,6 +92,7 @@ import {
 import { Practice } from "./modules/practice/Practice";
 import { Stats } from "./modules/stats/Stats";
 import "./style.css";
+import "./mobile.css";
 
 const grammarRoute = activeRoutes.grammar;
 const readingRoute = activeRoutes.reading;
@@ -231,8 +233,7 @@ function App({
     state.lang === "jp" &&
     !run?.step &&
     !run?.story &&
-    ([1, 2, grammarPage, readingPage].includes(page) ||
-      path === "/listening");
+    ([1, 2, grammarPage, readingPage].includes(page) || path === "/listening");
   const writingPage = path === "/writing";
   const [drawingKanji, setDrawingKanji] = useState<WritingLibrary["kanji"]>();
   useEffect(() => {
@@ -344,6 +345,14 @@ function App({
   }, []);
   useEffect(() => {
     window.scrollTo(0, 0);
+    if (!run && page === readingPage && window.history.state?.story) {
+      const id = window.history.state.story;
+      const focusTile = () =>
+        document
+          .getElementById("story-" + id)
+          ?.scrollIntoView({ block: "center" });
+      requestAnimationFrame(focusTile);
+    }
     if (location.hash === "#audio")
       document.getElementById("audio")?.scrollIntoView();
   }, [url]);
@@ -359,16 +368,21 @@ function App({
     stopSpeech();
     const href = base + path.slice(1);
     if (href !== location.pathname + location.search + location.hash)
-      window.history[replace ? "replaceState" : "pushState"](null, "", href);
+      window.history[replace ? "replaceState" : "pushState"](
+        run?.step && href === base ? { station: run.step } : null,
+        "",
+        href,
+      );
     setUrl(location.href);
   }
   function go(next: number) {
     navigate(pagePaths[next]);
   }
   function open(target: Destination) {
+    if (target.step && page === 0)
+      window.history.replaceState({ station: target.step }, "");
     const session = begin(state, target);
-    if (target.grammar && path !== "/grammar")
-      navigate("/grammar");
+    if (target.grammar && path !== "/grammar") navigate("/grammar");
     if (target.story && path !== "/reading") navigate("/reading");
     navigate(target.path + "?run=" + session.id);
   }
@@ -393,6 +407,18 @@ function App({
       ? [...library[lang], personal]
       : library[lang],
     cards = decks.flatMap((d) => d.cards);
+  const search = useFilter("Deste veya kelime ara");
+  const filteredDecks = (jp && legacyN5 ? [legacyN5, ...decks] : decks).filter(
+    (d) =>
+      page === 0 ||
+      search.matches(d.name, d.id) ||
+      d.cards.some((c) =>
+        search.matches(c.front, c.meaning, c.romaji, c.furigana),
+      ),
+  );
+  const loadingDecks = jp
+    ? waitingForJapanese
+    : lazyEnglishLevels.some((l) => !englishLevelsLoaded[l]);
   const daily = history[lang],
     today = daily[day()] ?? 0;
   const learned = (c: Card) => progress[c.id]?.reps > 0;
@@ -446,6 +472,23 @@ function App({
       return false;
     }
   };
+  async function undoRating(previous: State, turn: number) {
+    if (!run || state.revision !== previous.revision + 1) return false;
+    try {
+      const restored = await save(state, () => previous, false, {
+        run: run.id,
+        turn,
+        undo: true,
+      });
+      run.done = false;
+      persist(restored, run);
+      sync(restored);
+      return true;
+    } catch {
+      alert("Puan geri alınamadı. Çalışman değişmiş olabilir.");
+      return false;
+    }
+  }
   function rate(card: Card, g: Grade, index: number) {
     const date = day();
     return change(
@@ -562,7 +605,7 @@ function App({
             <Session
               key={runId}
               retry={start}
-              {...{ round, state, change, rate }}
+              {...{ round, state, change, rate, undoRating }}
               close={() => {
                 go(0);
               }}
@@ -656,7 +699,19 @@ function App({
                   page !== readingPage &&
                   page !== practicePage && <h1>{pages[page]}</h1>
                 )}
-                {page === 1 && actions}
+                {page === 1 && (
+                  <>
+                    {actions}
+                    {search.bar}
+                    {loadingDecks ? (
+                      <p role="status">Desteler yükleniyor…</p>
+                    ) : (
+                      !filteredDecks.length && (
+                        <p role="status">Deste bulunamadı.</p>
+                      )
+                    )}
+                  </>
+                )}
                 {page === 0 && (
                   <button
                     className="primary"
@@ -710,46 +765,44 @@ function App({
                 )}
                 {page < 2 && (
                   <div className="decks">
-                    {(jp && legacyN5 ? [legacyN5, ...decks] : decks).map(
-                      ({ id, name, cards }) => {
-                        const Icon = deckIcons[id] ?? Layers,
-                          total = cards.filter(learned).length;
-                        return (
-                          <button
-                            key={id}
-                            className="deck panel"
-                            onClick={() => deckRound(name, cards)}
-                          >
-                            <i>
-                              {id === readingDeckId ? (
-                                <Bookmark />
-                              ) : jp ? (
-                                id.startsWith("n") ? (
-                                  <BookOpen />
-                                ) : id === "hiragana" ? (
-                                  "あ"
-                                ) : (
-                                  "ア"
-                                )
+                    {filteredDecks.map(({ id, name, cards }) => {
+                      const Icon = deckIcons[id] ?? Layers,
+                        total = cards.filter(learned).length;
+                      return (
+                        <button
+                          key={id}
+                          className="deck panel"
+                          onClick={() => deckRound(name, cards)}
+                        >
+                          <i>
+                            {id === readingDeckId ? (
+                              <Bookmark />
+                            ) : jp ? (
+                              id.startsWith("n") ? (
+                                <BookOpen />
+                              ) : id === "hiragana" ? (
+                                "あ"
                               ) : (
-                                <Icon />
-                              )}
-                            </i>
-                            <div>
-                              <strong>{name}</strong>
-                              <small>
-                                {cards.length} kart
-                                {page !== 0 ? " · " + total + " öğrenildi" : ""}
-                              </small>
-                              {page !== 0 && (
-                                <progress value={total} max={cards.length} />
-                              )}
-                            </div>
-                            <ChevronRight size={20} />
-                          </button>
-                        );
-                      },
-                    )}
+                                "ア"
+                              )
+                            ) : (
+                              <Icon />
+                            )}
+                          </i>
+                          <div>
+                            <strong>{name}</strong>
+                            <small>
+                              {cards.length} kart
+                              {page !== 0 ? " · " + total + " öğrenildi" : ""}
+                            </small>
+                            {page !== 0 && (
+                              <progress value={total} max={cards.length} />
+                            )}
+                          </div>
+                          <ChevronRight size={20} />
+                        </button>
+                      );
+                    })}
                   </div>
                 )}
                 {page === 1 && (
@@ -790,7 +843,11 @@ function App({
                     storyId={run?.story}
                     open={open}
                     guided={Boolean(run?.step)}
-                    back={() => navigate(run?.step ? "/" : "/reading", true)}
+                    back={() => {
+                      navigate(run?.step ? "/" : "/reading", true);
+                      if (!run?.step)
+                        window.history.replaceState({ story: run?.story }, "");
+                    }}
                     stories={stories[lang]}
                     {...{ state, change }}
                   />

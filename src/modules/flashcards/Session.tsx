@@ -1,6 +1,7 @@
-import { useDraft, type Destination } from "../../engine/session";
-import type { Change } from "../../db/storage";
-import { useState } from "react";
+import { Canvas3D } from "../../components/Canvas3D";
+import { useDraft } from "../../engine/session";
+
+import { useEffect, useState, useRef } from "react";
 import { X, RotateCw, CheckCircle2, ArrowRight } from "lucide-react";
 import type { Card } from "../../data";
 import type { State } from "../../db/storage";
@@ -36,6 +37,7 @@ export function Session({
   close,
   change,
   rate,
+  undoRating,
   retry,
 }: {
   round: Round;
@@ -43,6 +45,7 @@ export function Session({
   close: () => void;
   change: (s: State) => void;
   retry: (r: Round) => void;
+  undoRating: (previous: State, turn: number) => Promise<boolean>;
   rate: (card: Card, g: Grade, index: number) => Promise<boolean>;
 }) {
   const [index, next] = useDraft("index", 0),
@@ -50,16 +53,44 @@ export function Session({
     [score, setScore] = useDraft("score", 0);
   const [misses, miss] = useDraft<Card[]>("misses", []);
   const [saving, lock] = useState(false);
+  const [undo, setUndo] = useState<{ previous: State; grade: Grade }>();
+  useEffect(() => {
+    if (!undo) return;
+    const timer = setTimeout(() => setUndo(undefined), 5000);
+    return () => clearTimeout(timer);
+  }, [undo]);
+  const undoButton = undo && state.revision === undo.previous.revision + 1 && (
+    <button
+      disabled={saving}
+      className="audio-button undo"
+      onClick={async () => {
+        lock(true);
+        if (await undoRating(undo.previous, index - 1)) {
+          if (undo.grade === 1) miss(misses.slice(0, -1));
+          else setScore(score - 1);
+          flip(true);
+          next(index - 1);
+        }
+        setUndo(undefined);
+        lock(false);
+      }}
+    >
+      Puanı geri al
+    </button>
+  );
+  const stack = useRef<HTMLDivElement>(null);
   const card = round.cards[index],
     jp = state.lang === "jp";
   if (!card)
     return (
       <div className="session items-center justify-center text-center">
+        <Canvas3D burst />
         <CheckCircle2 size={68} color="var(--accent)" />
         <h1>Tur tamamlandı!</h1>
         <p>
           {index} kart çalıştın. {index - score} kartı tekrar işaretledin.
         </p>
+        {undoButton}
         {misses.length > 0 && (
           <button
             className="audio-button"
@@ -77,7 +108,18 @@ export function Session({
   async function submit(grade: Grade) {
     if (saving) return;
     lock(true);
+    const leaving = matchMedia("(prefers-reduced-motion: reduce)").matches
+      ? undefined
+      : stack.current?.animate(
+          [
+            { transform: "none" },
+            { transform: "translateX(65%) rotate(9deg)", opacity: 0 },
+          ],
+          { duration: 165, easing: "ease-in" },
+        );
     if (await rate(card, grade, index)) {
+      await leaving?.finished.catch(() => {});
+      setUndo({ previous: state, grade });
       if (grade === 1) miss([...misses, card]);
       if (grade > 1) setScore((n) => n + 1);
       flip(false);
@@ -86,9 +128,14 @@ export function Session({
     lock(false);
   }
   return (
-    <div className="session">
+    <div className="session study card-session">
       <div className="row">
-        <button aria-label="Turu bitir" className="square" onClick={close}>
+        <button
+          aria-label="Turu bitir"
+          className="square"
+          disabled={saving}
+          onClick={close}
+        >
           <X />
         </button>
         <strong>{round.name}</strong>
@@ -97,74 +144,121 @@ export function Session({
         </span>
       </div>
       <progress value={index} max={round.cards.length} />
-      <SilentToggle {...{ state, change }} />
+
       {jp && <Options state={state} change={change} />}
-      <button className="flash panel" onClick={() => flip(!back)}>
-        <div key={String(back)} className="face">
-          {state.furigana && card.furigana && card.front !== card.furigana && (
-            <small lang="ja">{card.furigana}</small>
-          )}
-          <strong className={kana ? "kana" : ""} lang={jp ? "ja" : "en"}>
-            {card.front}
-          </strong>
-          {(!kana || back) && state.romaji && card.romaji && (
-            <p>{card.romaji}</p>
-          )}
+      <div key={index} className="stack">
+        <div
+          ref={stack}
+          className="tilt"
+          onPointerMove={(e) => {
+            if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+            const box = e.currentTarget.parentElement!.getBoundingClientRect();
+            e.currentTarget.style.transform =
+              "rotateX(" +
+              (0.5 - (e.clientY - box.top) / box.height) * 6 +
+              "deg) rotateY(" +
+              ((e.clientX - box.left) / box.width - 0.5) * 7 +
+              "deg)";
+          }}
+          onPointerCancel={(e) => (e.currentTarget.style.transform = "")}
+          onPointerLeave={(e) => (e.currentTarget.style.transform = "")}
+          onPointerUp={(e) => (e.currentTarget.style.transform = "")}
+        >
+          <div className="flipper" data-back={back}>
+            {[false, true].map((reverse) => (
+              <button
+                key={String(reverse)}
+                aria-hidden={reverse !== back}
+                inert={reverse !== back}
+                className="flash panel"
+                onClick={(e) => {
+                  if (!saving) {
+                    e.currentTarget.scrollTop = 0;
+                    flip(!back);
+                  }
+                }}
+              >
+                <div className={reverse === back ? "face" : "inactive"}>
+                  {state.furigana &&
+                    card.furigana &&
+                    card.front !== card.furigana && (
+                      <small lang="ja">{card.furigana}</small>
+                    )}
+                  <strong
+                    className={kana ? "kana" : ""}
+                    lang={jp ? "ja" : "en"}
+                  >
+                    {card.front}
+                  </strong>
+                  {(!kana || reverse) && state.romaji && card.romaji && (
+                    <p>{card.romaji}</p>
+                  )}
+                  {reverse && (
+                    <>
+                      {card.meaning && <h2>{card.meaning}</h2>}
+                      {card.hint && (
+                        <small>
+                          {!jp && !card.id.startsWith("[")
+                            ? "Yaklaşık okunuş · "
+                            : ""}
+                          {card.hint}
+                        </small>
+                      )}
+                      <hr />
+                      <p lang={jp ? "ja" : "en"}>{card.example}</p>
+                      {state.furigana &&
+                        card.exampleKana &&
+                        card.example !== card.exampleKana && (
+                          <small lang="ja">{card.exampleKana}</small>
+                        )}
+                      {state.romaji && card.exampleRomaji && (
+                        <small lang="ja-Latn">{card.exampleRomaji}</small>
+                      )}
+                      <small>{card.translation}</small>
+                    </>
+                  )}
+                </div>
+                <span>
+                  <RotateCw size={17} />
+                  {reverse ? "Ön yüzü göster" : "Cevabı görmek için dokun"}
+                </span>
+              </button>
+            ))}
+          </div>
+        </div>
+      </div>
+      <div className="dock card-dock">
+        <SilentToggle {...{ state, change }} />
+
+        <div className="practice-actions" key={card.id}>
+          <ListenButton
+            text={card.front}
+            lang={state.lang}
+            description="Kartı dinle"
+          />
+          {!back && undoButton}
           {back && (
-            <>
-              {card.meaning && <h2>{card.meaning}</h2>}
-              {card.hint && (
-                <small>
-                  {!jp && !card.id.startsWith("[") ? "Yaklaşık okunuş · " : ""}
-                  {card.hint}
-                </small>
-              )}
-              <hr />
-              <p lang={jp ? "ja" : "en"}>{card.example}</p>
-              {state.furigana &&
-                card.exampleKana &&
-                card.example !== card.exampleKana && (
-                  <small lang="ja">{card.exampleKana}</small>
-                )}
-              {state.romaji && card.exampleRomaji && (
-                <small lang="ja-Latn">{card.exampleRomaji}</small>
-              )}
-              <small>{card.translation}</small>
-            </>
+            <ListenButton
+              text={card.example}
+              lang={state.lang}
+              label="Örneği Dinle"
+            />
           )}
         </div>
-        <span>
-          <RotateCw size={17} />
-          {back ? "Ön yüzü göster" : "Cevabı görmek için dokun"}
-        </span>
-      </button>
-      <div className="practice-actions" key={card.id}>
-        <ListenButton
-          text={card.front}
-          lang={state.lang}
-          description="Kartı dinle"
-        />
-        {back && (
-          <ListenButton
-            text={card.example}
-            lang={state.lang}
-            label="Örneği Dinle"
-          />
+        {back ? (
+          <div className="ratings">
+            {grades.map((g, i) => (
+              <button key={g} disabled={saving} onClick={() => submit(g)}>
+                {["Tekrar", "Zor", "İyi", "Kolay"][i]}
+              </button>
+            ))}
+          </div>
+        ) : (
+          <button className="primary" onClick={() => flip(true)}>
+            Cevabı Göster <RotateCw size={20} />
+          </button>
         )}
       </div>
-      {back ? (
-        <div className="ratings">
-          {grades.map((g, i) => (
-            <button key={g} onClick={() => submit(g)}>
-              {["Tekrar", "Zor", "İyi", "Kolay"][i]}
-            </button>
-          ))}
-        </div>
-      ) : (
-        <button className="primary" onClick={() => flip(true)}>
-          Cevabı Göster <RotateCw size={20} />
-        </button>
-      )}
     </div>
   );
 }

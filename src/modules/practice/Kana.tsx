@@ -1,3 +1,4 @@
+import { Canvas3D } from "../../components/Canvas3D";
 import { useEffect, useState } from "react";
 import type { Sound, WritingLibrary } from "../../data";
 import type { Change, State } from "../../db/storage";
@@ -163,6 +164,7 @@ export function Kana({ state, change, open, run, sounds, writing }: Props) {
         <h2>{mode}</h2>
         {list.length ? (
           <>
+            <Canvas3D burst />
             Tur tamamlandı! {score}/{list.length} doğru
             <button className="audio-button" onClick={() => start(mode)}>
               Yeniden dene
@@ -191,7 +193,7 @@ export function Kana({ state, change, open, run, sounds, writing }: Props) {
     tick(8);
   }
   return (
-    <section className="panel practice-panel">
+    <section className="panel practice-panel kana-active">
       <div className="row">
         <h2>{mode}</h2>
         <b>
@@ -216,7 +218,9 @@ export function Kana({ state, change, open, run, sounds, writing }: Props) {
             <p>
               {error ||
                 "Ses için sessiz modu kapatıp Japonca cihaz sesini seç."}{" "}
-              <a href="/settings#audio">Ses ayarlarına git</a>{" "}
+              <a href={import.meta.env.BASE_URL + "settings#audio"}>
+                Ses ayarlarına git
+              </a>{" "}
               <button
                 className="audio-button"
                 onClick={() =>

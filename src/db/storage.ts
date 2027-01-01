@@ -172,7 +172,7 @@ export async function save(
   base: State,
   update: (current: State) => State,
   replace = false,
-  receipt?: { run: string; turn: number },
+  receipt?: { run: string; turn: number; undo?: boolean },
 ) {
   const tx = (await db).transaction("learning", "readwrite");
   const current: State = (await tx.store.get("state")) ?? initial;
@@ -183,14 +183,21 @@ export async function save(
     throw Error("Çalışman başka bir sekmede değişti. Yeniden dene.");
   // A replay after a reload or a second tab must never grade the same turn twice.
   const key = receipt && "turn/" + current.epoch + "/" + receipt.run;
-  if (key && receipt && ((await tx.store.get(key)) ?? -1) >= receipt.turn)
-    return current;
+  if (key && receipt) {
+    const last = (await tx.store.get(key)) ?? -1;
+    if (receipt.undo) {
+      // Rewind only the most recent write. A concurrent edit invalidates undo.
+      if (last !== receipt.turn || base.revision !== current.revision)
+        throw Error("Çalışman başka bir sekmede değişti. Geri alınamadı.");
+    } else if (last >= receipt.turn) return current;
+  }
   const next = {
     ...update(current),
     revision: current.revision + 1,
     epoch: current.epoch + Number(replace),
   };
-  if (key && receipt) await tx.store.put(receipt.turn, key);
+  if (key && receipt)
+    await tx.store.put(receipt.turn - Number(!!receipt.undo), key);
   await tx.store.put(next, "state");
   await tx.done;
   if (channel) channel.postMessage(next.revision);

@@ -158,7 +158,8 @@ export function ListenButton({
       </button>
       {error && (
         <small role="status">
-          {error} <a href="/settings#audio">Ayarlar</a>
+          {error}{" "}
+          <a href={import.meta.env.BASE_URL + "settings#audio"}>Ayarlar</a>
         </small>
       )}
     </span>

@@ -1,3 +1,4 @@
+import { Canvas3D } from "../../components/Canvas3D";
 import { useDraft, type Destination } from "../../engine/session";
 import type { Change } from "../../db/storage";
 import { useEffect, useRef, useState } from "react";
@@ -169,14 +170,6 @@ export function Listening({
   }
 
   const [skipped, skip] = useDraft("skipped", false);
-  useEffect(() => {
-    if (choice || question)
-      requestAnimationFrame(() =>
-        document
-          .querySelector(".practice-panel")
-          ?.scrollIntoView({ block: "end" }),
-      );
-  }, [index, choice, question, error]);
   function skipAudio() {
     stopSpeech();
     skip(true);
@@ -254,7 +247,12 @@ export function Listening({
   }
 
   return (
-    <section className="panel practice-panel">
+    <section
+      className={
+        "panel practice-panel" +
+        (question && !finished ? " listening-active" : "")
+      }
+    >
       <h2>Çevrimdışı Dinleme Alıştırması</h2>
       {jp && <Options {...{ state, change }} />}
       {finished ? (
@@ -264,6 +262,7 @@ export function Listening({
               "Bu turu puansız bitirdin."
             ) : (
               <>
+                <Canvas3D burst />
                 <strong>Dinleme alıştırması tamamlandı!</strong> {score}/
                 {questions.length} doğru
               </>
@@ -272,7 +271,7 @@ export function Listening({
           <button className="audio-button practice-emphasis" onClick={start}>
             <RotateCw size={18} /> Yeni alıştırma
           </button>
-          {run?.step && <a href="/">Yola dön</a>}
+          {run?.step && <a href={import.meta.env.BASE_URL}>Yola dön</a>}
         </>
       ) : (
         <>
@@ -281,7 +280,9 @@ export function Listening({
               {settings.silent
                 ? "Dinlemek için Sessiz Metro Modu’nu kapat."
                 : "Bu dil için çevrimdışı ses bulunamadı. Cihazına bir ses paketi yüklemek için Ayarlar bölümüne bak."}{" "}
-              <a href="/settings#audio">Ses ayarlarına git</a>
+              <a href={import.meta.env.BASE_URL + "settings#audio"}>
+                Ses ayarlarına git
+              </a>
             </p>
           )}
           {(blocked || error) && fallback}
@@ -313,7 +314,7 @@ export function Listening({
                 value={index + Number(!!choice)}
                 max={questions.length}
               />
-              <div className="practice-actions">
+              <div className="practice-actions playback dock">
                 <button
                   className="audio-button practice-emphasis"
                   disabled={blocked}
@@ -338,10 +339,12 @@ export function Listening({
               {error && !settings.silent && (
                 <p role="status" className="practice-notice">
                   {error} Bu soruyu atlarsan tur puansız biter.{" "}
-                  <a href="/settings#audio">Ses ayarlarına git</a>
+                  <a href={import.meta.env.BASE_URL + "settings#audio"}>
+                    Ses ayarlarına git
+                  </a>
                 </p>
               )}
-              <div className="grammar-choices">
+              <div key={index} className="grammar-choices" hidden={!!choice}>
                 {question.options.map((option) => (
                   <button
                     key={option}
@@ -392,7 +395,7 @@ export function Listening({
                     )}
                   </div>
                   <button
-                    className="audio-button practice-emphasis"
+                    className="audio-button practice-emphasis advance"
                     disabled={saving}
                     onClick={() => void advance()}
                   >

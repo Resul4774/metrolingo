@@ -1,3 +1,5 @@
+import { useFilter } from "../../components/Filter";
+import { Canvas3D } from "../../components/Canvas3D";
 import { useDraft, type Destination } from "../../engine/session";
 import type { Change } from "../../db/storage";
 import { useEffect, useRef, useState } from "react";
@@ -40,15 +42,37 @@ export function Reading({
   back: () => void;
   guided?: boolean;
 }) {
+  const search = useFilter("Hikâye, seviye veya süre ara");
+  const [unread, toggle] = useState(false);
   const selected = stories.find((s) => s.id === storyId);
   if (selected)
     return <Reader {...{ story: selected, state, change, close, guided }} />;
   return (
     <section aria-labelledby="reading-heading">
       <h1 id="reading-heading">Okuma</h1>
+      <div className="story-filter">
+        {search.bar}
+        <button
+          className="audio-button"
+          aria-pressed={unread}
+          onClick={() => toggle(!unread)}
+        >
+          Okunmadı
+        </button>
+      </div>
       <ul className="story-library">
         {stories.map((story) => {
           const result = state.reading.stories[story.id];
+          if (
+            (unread && result) ||
+            !search.matches(
+              story.title,
+              story.titleTr,
+              story.level,
+              story.readTime,
+            )
+          )
+            return null;
           return (
             <li key={story.id}>
               <button
@@ -109,6 +133,12 @@ function Reader({
   close: () => void;
   guided: boolean;
 }) {
+  const [size, resize] = useDraft("size", 19);
+  const [last, mark] = useDraft("sentence", 0);
+  const jump = (i: number) =>
+    document
+      .querySelectorAll(".story-text li")
+      [i]?.scrollIntoView({ block: "center" });
   const [visible, setVisible] = useDraft<number[]>("visible", []);
   const [selected, select] = useState<Selection>();
   const [answers, setAnswers] = useDraft<number[]>("answers", []);
@@ -116,10 +146,34 @@ function Reader({
   const [finished, setFinished] = useDraft("finished", false);
   const heading = useRef<HTMLHeadingElement>(null);
   useEffect(() => {
-    window.scrollTo(0, 0);
+    if (last) requestAnimationFrame(() => jump(last));
+    else window.scrollTo(0, 0);
     heading.current?.focus({ preventScroll: true });
   }, []);
   const jp = state.lang === "jp";
+  const preferenceKey = "reading/" + state.epoch + "/" + story.level;
+  const [preferences, prefer] = useState<Pick<State, "furigana" | "romaji">>(
+    () => {
+      try {
+        const stored = JSON.parse(
+          localStorage.getItem(preferenceKey) ?? "null",
+        );
+        if (
+          typeof stored?.furigana === "boolean" &&
+          typeof stored.romaji === "boolean"
+        )
+          return { furigana: stored.furigana, romaji: stored.romaji };
+      } catch {}
+      return { furigana: state.furigana, romaji: state.romaji };
+    },
+  );
+  const readingState = { ...state, ...preferences };
+  function setOptions({ furigana, romaji }: State) {
+    prefer({ furigana, romaji });
+    try {
+      localStorage.setItem(preferenceKey, JSON.stringify({ furigana, romaji }));
+    } catch {}
+  }
   const allVisible = visible.length === story.sentences.length;
   const score = answers.filter(
     (answer, i) => answer === story.questions[i].answer,
@@ -160,9 +214,25 @@ function Reader({
 
   return (
     <article className="story-reader">
-      <button className="story-control" onClick={close}>
-        <ArrowLeft size={18} /> {guided ? "Yola dön" : "Hikâyelere dön"}
-      </button>
+      <div className="row reader-tools">
+        <button className="story-control" onClick={close}>
+          <ArrowLeft size={18} /> {guided ? "Yola dön" : "Hikâyelere dön"}
+        </button>
+        <button
+          className="audio-button"
+          disabled={size <= 17}
+          onClick={() => resize(size - 2)}
+        >
+          A-
+        </button>
+        <button
+          className="audio-button"
+          disabled={size >= 27}
+          onClick={() => resize(size + 2)}
+        >
+          A+
+        </button>
+      </div>
       <header>
         <StoryMeta story={story} />
         <h1 ref={heading} tabIndex={-1} lang={jp ? "ja" : "en"}>
@@ -173,7 +243,20 @@ function Reader({
         </p>
         <p>{story.contextTr}</p>
       </header>
-      {jp && <Options {...{ state, change }} />}
+      {jp && <Options state={readingState} change={setOptions} />}
+      <div className="row">
+        <button className="story-control" onClick={() => jump(last)}>
+          Son cümle · {last + 1}
+        </button>
+        <button
+          className="story-control"
+          onClick={() =>
+            document.querySelector(".story-quiz")?.scrollIntoView()
+          }
+        >
+          Sorular
+        </button>
+      </div>
       <p className="story-help">Anlamını görmek için bir sözcüğe dokun.</p>
       <button
         className="story-control"
@@ -185,8 +268,12 @@ function Reader({
       </button>
       <ol className="panel story-text">
         {story.sentences.map((sentence, i) => (
-          <li key={i}>
-            <p className="story-line" lang={jp ? "ja" : "en"}>
+          <li key={i} data-current={last === i} onClick={() => mark(i)}>
+            <p
+              style={{ fontSize: size }}
+              className="story-line"
+              lang={jp ? "ja" : "en"}
+            >
               {sentence.tokens.map((token, j) => (
                 <span key={j} className="story-chunk">
                   <button
@@ -198,9 +285,14 @@ function Reader({
                     }
                     onClick={() => select({ sentence: i, token: j })}
                   >
-                    <TokenText {...{ token, state }} />
+                    <TokenText
+                      token={token}
+                      state={readingState}
+                      ending={
+                        j === sentence.tokens.length - 1 ? sentence.ending : ""
+                      }
+                    />
                   </button>
-                  {j === sentence.tokens.length - 1 && sentence.ending}
                 </span>
               ))}
             </p>
@@ -291,6 +383,7 @@ function Reader({
         })}
         {finished && (
           <div className="panel story-result" role="status">
+            <Canvas3D burst />
             <Check aria-hidden size={20} />
             <strong>
               Hikâye tamamlandı! {score}/{story.questions.length} doğru
@@ -305,7 +398,8 @@ function Reader({
       </section>
       {selected && (
         <WordSheet
-          {...{ state, change }}
+          state={readingState}
+          change={change}
           sentence={story.sentences[selected.sentence]}
           token={story.sentences[selected.sentence].tokens[selected.token]}
           close={() => select(undefined)}
@@ -315,7 +409,15 @@ function Reader({
   );
 }
 
-function TokenText({ token, state }: { token: Token; state: State }) {
+function TokenText({
+  token,
+  state,
+  ending,
+}: {
+  token: Token;
+  state: State;
+  ending?: string;
+}) {
   const jp = state.lang === "jp";
   return (
     <>
@@ -327,6 +429,7 @@ function TokenText({ token, state }: { token: Token; state: State }) {
       ) : (
         token.surface
       )}
+      {ending}
       {jp && state.romaji && token.romaji && (
         <small lang="ja-Latn">{token.romaji}</small>
       )}
@@ -352,7 +455,18 @@ function WordSheet({
   useEffect(() => {
     const sheet = dialog.current!;
     sheet.showModal();
-    return () => sheet.close();
+    const token = document.querySelector(".story-token[data-selected=true]");
+    const top = token?.getBoundingClientRect().top;
+    const offset = window.scrollY;
+    if (top !== undefined)
+      window.scrollBy(
+        0,
+        top - Math.max(12, sheet.getBoundingClientRect().top / 2 - 32),
+      );
+    return () => {
+      sheet.close();
+      window.scrollTo(0, offset);
+    };
   }, []);
   const { lang, reading } = state;
   const card = vocabularyCard(lang, sentence, token);
