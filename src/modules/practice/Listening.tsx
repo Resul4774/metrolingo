@@ -1,12 +1,17 @@
 import { Canvas3D } from "../../components/Canvas3D";
-import { useDraft, type Destination } from "../../engine/session";
+import { useDraft, type Destination, type Run } from "../../engine/session";
 import type { Change } from "../../db/storage";
 import { useEffect, useRef, useState } from "react";
-import { AudioLines, RotateCw, Volume2 } from "lucide-react";
+import { ArrowRight, AudioLines, RotateCw, Volume2 } from "lucide-react";
 import type { Deck } from "../../data";
 import type { State } from "../../db/storage";
 import { recordActivity } from "../../engine/activity";
 import { triggerHaptic } from "../../engine/haptics";
+import {
+  effectiveScopeLabel,
+  scopeDecksForLevel,
+  scopeStoriesForLevel,
+} from "../../engine/scope";
 import {
   offlineVoice,
   speakOffline,
@@ -112,15 +117,24 @@ export function Listening({
   stories,
   state,
   change,
+  navigate,
+  activeLevel,
+  onAdvance,
+  nextTitle,
 }: {
   decks: Deck[];
   open: (d: Destination) => void;
-  run?: import("../../engine/session").Run;
+  run?: Run;
   stories: Story[];
   state: State;
   change: Change;
+  navigate: (path: string) => void;
+  activeLevel: string;
+  onAdvance?: () => void;
+  nextTitle?: string;
 }) {
   const { settings, voices } = useAudio();
+  const [scopedOnly, setScopedOnly] = useDraft("scopedOnly", true);
   const [questions, setQuestions] = useDraft<Question[]>("questions", []);
   const [index, setIndex] = useDraft("index", 0);
   const [heard, setHeard] = useDraft("heard", false);
@@ -137,7 +151,23 @@ export function Listening({
   const jp = state.lang === "jp";
   useEffect(() => () => cancel.current?.(), []);
   const blocked = settings.silent || !available;
-  const silentCards = decks
+
+  // Scope free listening to the active level by default so A1/N5 learners never receive C1/N1 items.
+  const isGuidedScope = Boolean(run?.listening);
+  const effectiveDecks =
+    isGuidedScope || !scopedOnly
+      ? decks
+      : scopeDecksForLevel(state.lang, activeLevel, decks, state, {
+          includeKana: false,
+          preferActive: true,
+        });
+  const effectiveStories =
+    isGuidedScope || !scopedOnly
+      ? stories
+      : scopeStoriesForLevel(state.lang, activeLevel, stories);
+  const scopeLabel = effectiveScopeLabel(state.lang, activeLevel, false);
+
+  const silentCards = effectiveDecks
     .flatMap((d) => d.cards)
     .filter((c) => c.meaning)
     .slice(0, 5);
@@ -150,6 +180,7 @@ export function Listening({
             title: "Sessiz tekrar",
             path: "/cards",
             step: run.step,
+            playlist: run.playlist,
             round: { name: "Sessiz tekrar", cards: silentCards },
           })
         }
@@ -192,11 +223,12 @@ export function Listening({
         path: "/listening",
         step: run?.step,
         listening: run?.listening,
+        playlist: run?.playlist,
       });
       return;
     }
     skip(false);
-    const next = makeDrill(decks, stories, jp);
+    const next = makeDrill(effectiveDecks, effectiveStories, jp);
     setQuestions(next);
     setIndex(0);
     setScore(0);
@@ -277,10 +309,36 @@ export function Listening({
               </>
             )}
           </p>
-          <button className="audio-button practice-emphasis" onClick={start}>
-            <RotateCw size={18} /> Yeni alıştırma
-          </button>
-          {run?.step && <a href={import.meta.env.BASE_URL}>Yola dön</a>}
+          {onAdvance ? (
+            <div className="step-chain-actions">
+              {nextTitle && (
+                <p className="next-step-hint">Sırada: {nextTitle}</p>
+              )}
+              <button className="primary" onClick={onAdvance}>
+                Sıradaki Adım <ArrowRight size={18} />
+              </button>
+              <button className="audio-button" onClick={() => navigate("/")}>
+                Şimdilik bitir
+              </button>
+            </div>
+          ) : (
+            <>
+              <button
+                className="audio-button practice-emphasis"
+                onClick={start}
+              >
+                <RotateCw size={18} /> Yeni alıştırma
+              </button>
+              {run?.step && (
+                <button
+                  className="audio-button"
+                  onClick={() => navigate("/")}
+                >
+                  Yola dön
+                </button>
+              )}
+            </>
+          )}
         </>
       ) : (
         <>
@@ -289,21 +347,51 @@ export function Listening({
               {settings.silent
                 ? "Dinlemek için Sessiz Metro Modu’nu kapat."
                 : "Bu dil için çevrimdışı ses bulunamadı. Cihazına bir ses paketi yüklemek için Ayarlar bölümüne bak."}{" "}
-              <a href={import.meta.env.BASE_URL + "settings#audio"}>
+              <button
+                type="button"
+                className="link-button"
+                onClick={() => navigate("/settings#audio")}
+              >
                 Ses ayarlarına git
-              </a>
+              </button>
             </p>
           )}
           {(blocked || error) && fallback}
           {!question ? (
             <>
               <p>Sözcüğü veya cümleyi dinle, Türkçe karşılığını seç.</p>
+              {!isGuidedScope && (
+                <div
+                  className="scope-toggle-row"
+                  role="group"
+                  aria-label="Dinleme seviye kapsamı"
+                >
+                  <button
+                    type="button"
+                    className="audio-button"
+                    aria-pressed={scopedOnly}
+                    onClick={() => setScopedOnly(true)}
+                  >
+                    Aktif seviye ({scopeLabel})
+                  </button>
+                  <button
+                    type="button"
+                    className="audio-button"
+                    aria-pressed={!scopedOnly}
+                    onClick={() => setScopedOnly(false)}
+                  >
+                    Tüm seviyeler
+                  </button>
+                </div>
+              )}
               <button
                 className="audio-button practice-emphasis"
                 disabled={
                   blocked ||
-                  (!stories.length &&
-                    !decks.some((d) => d.cards.some((c) => c.meaning)))
+                  (!effectiveStories.length &&
+                    !effectiveDecks.some((d) =>
+                      d.cards.some((c) => c.meaning),
+                    ))
                 }
                 onClick={start}
               >
@@ -348,9 +436,13 @@ export function Listening({
               {error && !settings.silent && (
                 <p role="status" className="practice-notice">
                   {error} Bu soruyu atlarsan tur puansız biter.{" "}
-                  <a href={import.meta.env.BASE_URL + "settings#audio"}>
+                  <button
+                    type="button"
+                    className="link-button"
+                    onClick={() => navigate("/settings#audio")}
+                  >
                     Ses ayarlarına git
-                  </a>
+                  </button>
                 </p>
               )}
               <div key={index} className="grammar-choices">

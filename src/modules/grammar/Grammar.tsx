@@ -1,6 +1,6 @@
 import { Canvas3D } from "../../components/Canvas3D";
 import { useFilter } from "../../components/Filter";
-import { useDraft, type Destination } from "../../engine/session";
+import { useDraft } from "../../engine/session";
 import type { Change } from "../../db/storage";
 import {
   useEffect,
@@ -21,6 +21,11 @@ import {
 import type { State } from "../../db/storage";
 import { recordActivity } from "../../engine/activity";
 import { triggerHaptic } from "../../engine/haptics";
+import {
+  effectiveScopeLabel,
+  lessonLevel,
+  scopeLessonsForLevel,
+} from "../../engine/scope";
 import { Options } from "../flashcards/Session";
 import { ListenButton, SilentToggle } from "../practice/Audio";
 import {
@@ -60,13 +65,16 @@ function shuffled<T>(values: T[]) {
 export function GrammarList({
   lessons,
   state,
+  activeLevel,
   start,
 }: {
   lessons: Lesson[];
   state: State;
+  activeLevel: string;
   start: (round: GrammarRound) => void;
 }) {
   const search = useFilter("Ders veya konu ara");
+  const [scopedMix, setScopedMix] = useState(true);
   const { grammar } = state;
   const completed = lessons.filter(
     ({ id }) => grammar.lessons[id]?.completions > 0,
@@ -79,14 +87,26 @@ export function GrammarList({
         : [];
     }),
   );
+  const scopeLabel = effectiveScopeLabel(state.lang, activeLevel, false);
+  const scopedLessons = scopeLessonsForLevel(state.lang, activeLevel, lessons);
+
   function startMix() {
-    const turns = shuffled(lessons)
-      .slice(0, 10)
-      .map((lesson, index) => ({
-        lesson,
-        exercise: lesson.exercises[index % lesson.exercises.length],
-      }));
-    start({ kind: "mix", title: mixedTitle, turns });
+    const pool = scopedMix && scopedLessons.length ? scopedLessons : lessons;
+    const picked: Turn[] = [];
+    const used = new Set<string>();
+    const order = shuffled(pool);
+    // Pick 1 exercise per lesson first, then fill up to 10 from the same scoped lessons.
+    for (let pass = 0; picked.length < 10 && pass < 4; pass++) {
+      for (const [index, lesson] of order.entries()) {
+        if (picked.length >= 10) break;
+        const exercise =
+          lesson.exercises[(index + pass) % lesson.exercises.length];
+        if (!exercise || used.has(exercise.id)) continue;
+        used.add(exercise.id);
+        picked.push({ lesson, exercise });
+      }
+    }
+    start({ kind: "mix", title: mixedTitle, turns: picked });
   }
   return (
     <section className="grammar-list" aria-label="Dil bilgisi dersleri">
@@ -102,6 +122,28 @@ export function GrammarList({
           max={lessons.length}
           value={completed}
         />
+        <div
+          className="scope-toggle-row"
+          role="group"
+          aria-label="Karma alıştırma seviye kapsamı"
+        >
+          <button
+            type="button"
+            className="audio-button"
+            aria-pressed={scopedMix}
+            onClick={() => setScopedMix(true)}
+          >
+            Aktif seviye ({scopeLabel})
+          </button>
+          <button
+            type="button"
+            className="audio-button"
+            aria-pressed={!scopedMix}
+            onClick={() => setScopedMix(false)}
+          >
+            Tüm seviyeler
+          </button>
+        </div>
         <button className="primary" onClick={startMix}>
           <Clock3 size={20} /> {mixedTitle}
         </button>
@@ -123,10 +165,12 @@ export function GrammarList({
       {search.bar}
       <ol className="grammar-lessons">
         {lessons.map((lesson, index) => {
+          const level = lessonLevel(state.lang, lesson.id);
           if (
             !search.matches(
               lesson.title,
               lesson.id,
+              level,
               lesson.formula,
               lesson.explanation,
             )
@@ -151,13 +195,12 @@ export function GrammarList({
                 <i aria-hidden="true">{index + 1}</i>
                 <div>
                   <strong>{lesson.title}</strong>
-                  {progress && (
-                    <small>
-                      %
-                      {Math.round((progress.correct / progress.attempts) * 100)}{" "}
-                      doğruluk
-                    </small>
-                  )}
+                  <small>
+                    {level}
+                    {progress
+                      ? ` · %${Math.round((progress.correct / progress.attempts) * 100)} doğruluk`
+                      : ""}
+                  </small>
                   {progress?.completions > 0 && (
                     <span className="grammar-badge">Tamamlandı</span>
                   )}
@@ -226,12 +269,16 @@ export function GrammarSession({
   change,
   close,
   guided = false,
+  onAdvance,
+  nextTitle,
 }: {
   round: GrammarRound;
   state: State;
   change: Change;
   close: () => void;
   guided?: boolean;
+  onAdvance?: () => void;
+  nextTitle?: string;
 }) {
   const [intro, setIntro] = useDraft("intro", round.kind === "lesson");
   const [index, setIndex] = useDraft("index", 0);
@@ -257,9 +304,21 @@ export function GrammarSession({
           {score} / {round.turns.length} doğru · %
           {Math.round((score / round.turns.length) * 100)} doğruluk
         </p>
-        <button className="primary" onClick={close}>
-          {guided ? "Yola dön" : "Derslere dön"} <ArrowRight size={20} />
-        </button>
+        {nextTitle && <p className="next-step-hint">Sırada: {nextTitle}</p>}
+        {onAdvance ? (
+          <>
+            <button className="primary" onClick={onAdvance}>
+              Sıradaki Adım <ArrowRight size={20} />
+            </button>
+            <button className="audio-button" onClick={close}>
+              Şimdilik bitir
+            </button>
+          </>
+        ) : (
+          <button className="primary" onClick={close}>
+            {guided ? "Yola dön" : "Derslere dön"} <ArrowRight size={20} />
+          </button>
+        )}
       </section>
     );
 

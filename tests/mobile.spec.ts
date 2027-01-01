@@ -3,6 +3,12 @@ import { readFileSync } from "node:fs";
 import type { Lesson } from "../src/modules/grammar/model";
 import type { Card } from "../src/data";
 import type { Destination } from "../src/engine/session";
+import {
+  enableLightTheme,
+  openPracticeMode,
+  selectLevel,
+  switchLang,
+} from "./helpers";
 
 const pack = <T>(name: string): T[] =>
   JSON.parse(readFileSync("src/data/jp/" + name + ".json", "utf8"));
@@ -97,9 +103,9 @@ for (const [width, height] of [
       test.beforeEach(async ({ page, context }) => {
         await page.goto("./");
         await page.getByText("Çevrimdışı kullanıma hazır").waitFor();
-        if (light) await button(page, "Açık temaya geç").click();
-        await button(page, "Japonca (Kana–N1)").click();
-        await button(page, "N1").waitFor();
+        if (light) await enableLightTheme(page);
+        await switchLang(page, "jp");
+        await expect(page.getByRole("button", { name: /^Seviye:/ })).toBeVisible();
         await context.setOffline(true);
       });
       test("offline N2 and N1 flip and rate", async ({ page }) => {
@@ -239,7 +245,7 @@ for (const [width, height] of [
       test("offline path, writing tools, search and reading scale", async ({
         page,
       }) => {
-        await button(page, "N1").tap();
+        await selectLevel(page, "N1");
         const toggles = page.locator(".unit-toggle");
         await expect(toggles).toHaveCount(4);
         await expect(
@@ -252,6 +258,7 @@ for (const [width, height] of [
           ratio: 1,
         });
         await button(page, "Çizim · 裁").tap();
+        await expect(page.getByRole("combobox", { name: "Çizilecek karakter" })).toHaveCount(0);
         await fit(
           page,
           ".drawing-grid canvas,.drawing-tools button,.drawing-check button",
@@ -259,22 +266,31 @@ for (const [width, height] of [
         );
         const canvas = page.locator(".drawing-grid canvas");
         expect((await canvas.boundingBox())!.x).toBeGreaterThanOrEqual(44);
-        await button(page, "Seçicileri gizle").tap();
         await canvas.tap();
         await fit(page, ".drawing-check button", 2);
         await button(page, "Geri Al").tap();
+        await canvas.tap();
+        await button(page, "Oldu").tap();
+        await button(page, "Şimdilik bitir").tap();
+        // Free drawing defaults to compact mode; expanding reveals Kanji search.
+        await openPracticeMode(page, "Çizim");
+        await expect(page.locator(".drawing")).toHaveAttribute(
+          "data-compact",
+          "true",
+        );
+        await page.getByRole("button", { name: /Değiştir/ }).tap();
+        await button(page, "Kanji").tap();
         await page.getByRole("searchbox").fill("sairyou");
         await page
           .locator(".kanji-results button")
           .filter({ hasText: "裁" })
           .tap();
-        await canvas.tap();
-        await button(page, "Oldu").tap();
+        await button(page, "Seçicileri gizle").tap();
         await fit(page, ".drawing-check button", 2);
         await button(page, "Tekrar").tap();
         await page.getByRole("searchbox").fill("更迭");
         await expect(page.locator(".deck")).toHaveCount(1);
-        await button(page, "Okuma").tap();
+        await openPracticeMode(page, "Okuma");
         await page.getByRole("searchbox").fill("Çatı bahçesi");
         await expect(page.locator(".story-tile")).toHaveCount(1);
         await page.locator(".story-tile").tap();

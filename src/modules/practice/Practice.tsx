@@ -1,6 +1,9 @@
 import type { Library, WritingLibrary, Sound } from "../../data";
 import type { State, Change } from "../../db/storage";
 import type { Run, Destination } from "../../engine/session";
+import { GrammarList, type GrammarRound } from "../grammar/Grammar";
+import type { GrammarLibrary } from "../grammar/model";
+import { Reading } from "../reading/Reading";
 import type { StoryLibrary } from "../reading/model";
 import { DrawingBoard } from "./DrawingBoard";
 import { Listening } from "./Listening";
@@ -9,35 +12,58 @@ import "./practice.css";
 
 export function Practice({
   library,
+  grammar,
   stories,
   writing,
   state,
   change,
   sounds,
   open,
+  startGrammar,
   run,
   navigate,
   path,
+  activeLevel,
+  onAdvance,
+  nextTitle,
 }: {
   library: Library;
+  grammar: GrammarLibrary;
   stories: StoryLibrary;
   writing: WritingLibrary;
   state: State;
   change: Change;
   sounds: Sound[];
   open: (d: Destination) => void;
+  startGrammar: (round: GrammarRound) => void;
   run?: Run;
-  navigate: (path: string) => void;
+  navigate: (path: string, replace?: boolean) => void;
   path: string;
+  activeLevel: string;
+  onAdvance?: () => void;
+  nextTitle?: string;
 }) {
   const { lang } = state;
   const page =
     path === "/practice" ? (lang === "en" ? "/listening" : "/kana") : path;
-  const options = [
-    ["/kana", "Kana"],
-    ["/writing", "Çizim"],
-    ["/listening", "Dinleme"],
-  ];
+
+  const options =
+    lang === "jp"
+      ? ([
+          ["/kana", "Kana"],
+          ["/writing", "Çizim"],
+          ["/listening", "Dinleme"],
+          ["/reading", "Okuma"],
+          ["/grammar", "Dil Bilgisi"],
+        ] as const)
+      : ([
+          ["/listening", "Dinleme"],
+          ["/reading", "Okuma"],
+          ["/grammar", "Dil Bilgisi"],
+        ] as const);
+
+  const guided = Boolean(run?.step || run?.playlist);
+  const inStory = page === "/reading" && Boolean(run?.story);
   const scope = run?.listening;
   const decks = scope
     ? library[lang].map((deck) => ({
@@ -48,52 +74,89 @@ export function Practice({
   const passages = scope
     ? stories[lang].filter(({ id }) => scope.storyIds.includes(id))
     : stories[lang];
+
   return (
     <>
-      <div
-        className="practice-actions practice-switch"
-        role="group"
-        aria-label="Alıştırma türü"
-      >
-        {options
-          .filter(([path]) => lang === "jp" || path === "/listening")
-          .map(([path, label]) => (
+      {!guided && !inStory && (
+        <div
+          className="practice-actions practice-switch"
+          role="group"
+          aria-label="Alıştırma türü"
+        >
+          {options.map(([targetPath, label]) => (
             <button
-              key={path}
+              key={targetPath}
               className="audio-button"
-              aria-pressed={page === path}
+              aria-pressed={page === targetPath}
               onClick={() => {
-                if (path === "/writing") open({ title: "Çizim", path });
-                else navigate(path);
+                if (targetPath === "/writing")
+                  open({ title: "Çizim", path: targetPath });
+                else navigate(targetPath);
               }}
             >
               {label}
             </button>
           ))}
-        <button className="audio-button" onClick={() => navigate("/reading")}>
-          Okuma
-        </button>
-        {lang === "en" && (
-          <button
-            className="audio-button"
-            onClick={async () => {
-              if (await change({ ...state, lang: "jp" })) navigate("/writing");
-            }}
-          >
-            Japonca çizime geç
-          </button>
-        )}
-      </div>
+        </div>
+      )}
       {page === "/listening" ? (
         <Listening
           decks={decks}
           stories={passages}
-          {...{ state, change, open, run }}
+          {...{
+            state,
+            change,
+            open,
+            run,
+            navigate,
+            activeLevel,
+            onAdvance,
+            nextTitle,
+          }}
         />
       ) : page === "/writing" ? (
-        <DrawingBoard library={writing} {...{ state, change, run }} />
+        <DrawingBoard
+          library={writing}
+          {...{ state, change, run, navigate, onAdvance, nextTitle }}
+        />
+      ) : page === "/reading" ? (
+        <Reading
+          storyId={run?.story}
+          open={open}
+          guided={guided}
+          back={() => {
+            navigate(guided ? "/" : "/reading", true);
+            if (!guided)
+              window.history.replaceState({ story: run?.story }, "");
+          }}
+          stories={stories[lang]}
+          {...{ state, change, onAdvance, nextTitle }}
+        />
+      ) : page === "/grammar" ? (
+        grammar[lang].length ? (
+          <GrammarList
+            lessons={grammar[lang]}
+            state={state}
+            activeLevel={activeLevel}
+            start={startGrammar}
+          />
+        ) : (
+          <p role="status">İçerik yükleniyor…</p>
+        )
       ) : (
-        <Kana {...{ state, change, open, run, sounds, writing }} />
+        <Kana
+          {...{
+            state,
+            change,
+            open,
+            navigate,
+            run,
+            sounds,
+            writing,
+            onAdvance,
+            nextTitle,
+          }}
+        />
       )}
     </>
   );

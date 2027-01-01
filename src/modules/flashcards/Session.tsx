@@ -2,7 +2,7 @@ import { Canvas3D } from "../../components/Canvas3D";
 import { useDraft } from "../../engine/session";
 
 import { useEffect, useState, useRef } from "react";
-import { X, RotateCw, CheckCircle2, ArrowRight } from "lucide-react";
+import { X, RotateCw, CheckCircle2, ArrowRight, Eye, EyeOff } from "lucide-react";
 import type { Card } from "../../data";
 import type { State } from "../../db/storage";
 import type { Grade } from "../../engine/srs";
@@ -40,6 +40,8 @@ export function Session({
   rate,
   undoRating,
   retry,
+  onAdvance,
+  nextTitle,
 }: {
   round: Round;
   state: State;
@@ -48,13 +50,19 @@ export function Session({
   retry: (r: Round) => void;
   undoRating: (previous: State, turn: number) => Promise<boolean>;
   rate: (card: Card, g: Grade, index: number) => Promise<boolean>;
+  onAdvance?: () => void;
+  nextTitle?: string;
 }) {
   const [index, next] = useDraft("index", 0),
     [back, flip] = useDraft("back", false),
     [score, setScore] = useDraft("score", 0);
   const [misses, miss] = useDraft<Card[]>("misses", []);
+  const [frontHint, setFrontHint] = useState(false);
   const [saving, lock] = useState(false);
   const [undo, setUndo] = useState<{ previous: State; grade: Grade }>();
+  useEffect(() => {
+    setFrontHint(false);
+  }, [index]);
   useEffect(() => {
     if (!undo) return;
     const timer = setTimeout(() => setUndo(undefined), 5000);
@@ -91,6 +99,7 @@ export function Session({
         <p>
           {index} kart çalıştın. {index - score} kartı tekrar işaretledin.
         </p>
+        {nextTitle && <p className="next-step-hint">Sırada: {nextTitle}</p>}
         {undoButton}
         {misses.length > 0 && (
           <button
@@ -100,12 +109,25 @@ export function Session({
             Takıldığın {misses.length} kartı yeniden dene
           </button>
         )}
-        <button className="primary" onClick={close}>
-          Ana sayfaya dön <ArrowRight />
-        </button>
+        {onAdvance ? (
+          <>
+            <button className="primary" onClick={onAdvance}>
+              Sıradaki Adım <ArrowRight />
+            </button>
+            <button className="audio-button" onClick={close}>
+              Şimdilik bitir
+            </button>
+          </>
+        ) : (
+          <button className="primary" onClick={close}>
+            Ana sayfaya dön <ArrowRight />
+          </button>
+        )}
       </div>
     );
   const kana = jp && !card.meaning;
+  const hasFurigana = Boolean(card.furigana && card.front !== card.furigana);
+  const hasFrontHint = Boolean(jp && !kana && (hasFurigana || card.romaji));
   async function submit(grade: Grade) {
     if (saving) return;
     triggerHaptic(grade === 1 ? "incorrect" : "correct", state.haptics);
@@ -167,65 +189,89 @@ export function Session({
           onPointerUp={(e) => (e.currentTarget.style.transform = "")}
         >
           <div className="flipper" data-back={back}>
-            {[false, true].map((reverse) => (
-              <button
-                key={String(reverse)}
-                aria-hidden={reverse !== back}
-                inert={reverse !== back}
-                className="flash panel"
-                onClick={(e) => {
-                  if (!saving) {
-                    e.currentTarget.scrollTop = 0;
-                    flip(!back);
-                  }
-                }}
-              >
-                <div className={reverse === back ? "face" : "inactive"}>
-                  {state.furigana &&
-                    card.furigana &&
-                    card.front !== card.furigana && (
-                      <small lang="ja">{card.furigana}</small>
+            {[false, true].map((reverse) => {
+              // On Japanese N5–N1 card fronts, hide Furigana & Romaji by default to prevent spoilers.
+              // Keep full Furigana & Romaji on the back (respecting user toggles), or on the front when toggled via "İpucu Göster".
+              const showFurigana =
+                hasFurigana &&
+                (reverse
+                  ? state.furigana
+                  : frontHint && (state.furigana || !state.romaji));
+              const showRomaji =
+                Boolean(card.romaji) &&
+                (reverse
+                  ? state.romaji
+                  : !kana &&
+                    frontHint &&
+                    (state.romaji || !hasFurigana));
+              return (
+                <div
+                  key={String(reverse)}
+                  aria-hidden={reverse !== back}
+                  inert={reverse !== back}
+                  className="flash panel"
+                  onClick={(e) => {
+                    if (!saving) {
+                      e.currentTarget.scrollTop = 0;
+                      flip(!back);
+                    }
+                  }}
+                >
+                  <div className={reverse === back ? "face" : "inactive"}>
+                    {showFurigana && <small lang="ja">{card.furigana}</small>}
+                    <strong
+                      className={kana ? "kana" : ""}
+                      lang={jp ? "ja" : "en"}
+                    >
+                      {card.front}
+                    </strong>
+                    {showRomaji && <p lang="ja-Latn">{card.romaji}</p>}
+                    {!reverse && hasFrontHint && (
+                      <button
+                        type="button"
+                        className="audio-button front-hint-toggle"
+                        aria-pressed={frontHint}
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          setFrontHint((v) => !v);
+                        }}
+                      >
+                        {frontHint ? <EyeOff size={16} /> : <Eye size={16} />}
+                        {frontHint ? "İpucunu Gizle" : "İpucu Göster"}
+                      </button>
                     )}
-                  <strong
-                    className={kana ? "kana" : ""}
-                    lang={jp ? "ja" : "en"}
-                  >
-                    {card.front}
-                  </strong>
-                  {(!kana || reverse) && state.romaji && card.romaji && (
-                    <p>{card.romaji}</p>
-                  )}
-                  {reverse && (
-                    <>
-                      {card.meaning && <h2>{card.meaning}</h2>}
-                      {card.hint && (
-                        <small>
-                          {!jp && !card.id.startsWith("[")
-                            ? "Yaklaşık okunuş · "
-                            : ""}
-                          {card.hint}
-                        </small>
-                      )}
-                      <hr />
-                      <p lang={jp ? "ja" : "en"}>{card.example}</p>
-                      {state.furigana &&
-                        card.exampleKana &&
-                        card.example !== card.exampleKana && (
-                          <small lang="ja">{card.exampleKana}</small>
+                    {reverse && (
+                      <>
+                        {card.meaning && <h2>{card.meaning}</h2>}
+                        {card.hint && (
+                          <small>
+                            {!jp && !card.id.startsWith("[")
+                              ? "Yaklaşık okunuş · "
+                              : ""}
+                            {card.hint}
+                          </small>
                         )}
-                      {state.romaji && card.exampleRomaji && (
-                        <small lang="ja-Latn">{card.exampleRomaji}</small>
-                      )}
-                      <small>{card.translation}</small>
-                    </>
-                  )}
+                        <hr />
+                        <p lang={jp ? "ja" : "en"}>{card.example}</p>
+                        {state.furigana &&
+                          card.exampleKana &&
+                          card.example !== card.exampleKana && (
+                            <small lang="ja">{card.exampleKana}</small>
+                          )}
+                        {state.romaji && card.exampleRomaji && (
+                          <small lang="ja-Latn">{card.exampleRomaji}</small>
+                        )}
+                        <small>{card.translation}</small>
+                      </>
+                    )}
+                  </div>
+                  <span>
+                    <RotateCw size={17} />
+                    {reverse ? "Ön yüzü göster" : "Cevabı görmek için dokun"}
+                  </span>
                 </div>
-                <span>
-                  <RotateCw size={17} />
-                  {reverse ? "Ön yüzü göster" : "Cevabı görmek için dokun"}
-                </span>
-              </button>
-            ))}
+              );
+            })}
           </div>
         </div>
       </div>

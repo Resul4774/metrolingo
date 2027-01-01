@@ -3,6 +3,12 @@ import type { State } from "../db/storage";
 import type { Round } from "../modules/flashcards/Session";
 import type { GrammarRound } from "../modules/grammar/Grammar";
 
+export type PlaylistMeta = {
+  tempo: 3 | 6 | 12;
+  items: Destination[];
+  index: number;
+};
+
 export type Destination = {
   title: string;
   path: string;
@@ -15,6 +21,9 @@ export type Destination = {
   step?: string;
   timed?: boolean;
   reverse?: boolean;
+  playlist?: PlaylistMeta;
+  recap?: boolean;
+  silentSubstitute?: boolean;
 };
 export type Run = Destination & {
   id: string;

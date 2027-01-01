@@ -1,9 +1,15 @@
 import { Canvas3D } from "../../components/Canvas3D";
 import { useFilter } from "../../components/Filter";
-import { useDraft, type Destination, type Run } from "../../engine/session";
+import { useDraft, type Run } from "../../engine/session";
 import type { Change } from "../../db/storage";
 import { useEffect, useRef, useState, type PointerEvent } from "react";
-import { ChevronLeft, ChevronRight, ChevronUp } from "lucide-react";
+import {
+  ArrowLeft,
+  ArrowRight,
+  ChevronLeft,
+  ChevronRight,
+  ChevronUp,
+} from "lucide-react";
 import {
   isJapaneseLevel,
   japaneseLevels,
@@ -180,12 +186,19 @@ export function DrawingBoard({
   state,
   change,
   run,
+  navigate,
+  onAdvance,
+  nextTitle,
 }: {
   library: WritingLibrary;
   state: State;
   change: Change;
   run?: Run;
+  navigate: (path: string) => void;
+  onAdvance?: () => void;
+  nextTitle?: string;
 }) {
+  const guidedChar = Boolean(run?.character);
   const guidedLevel = isJapaneseLevel(run?.mode) ? run.mode : undefined;
   const [level, setLevel] = useDraft<JapaneseLevel>(
     "kanjiLevel",
@@ -219,7 +232,9 @@ export function DrawingBoard({
   );
   const [index, setIndex] = useDraft("index", Math.max(0, initial));
   const [strokes, update] = useDraft<Stroke[]>("strokes", []);
-  const [compact, compactMode] = useState(false);
+  const [guidedDone, setGuidedDone] = useDraft("guidedDone", false);
+  // Default compact to true in free drawing for a clutter-free mobile canvas.
+  const [compact, compactMode] = useState(true);
   const [guide, setGuide] = useState(true);
   const [message, setMessage] = useState("");
   const [outcome, setOutcome] = useState<"correct" | "retry">();
@@ -290,17 +305,26 @@ export function DrawingBoard({
       remember(
         [character, ...recent.filter((c) => c !== character)].slice(0, 5),
       );
-      select(mastered ? (index + 1) % entries.length : index);
-      setCelebrate(mastered);
-      setOutcome(mastered ? "correct" : "retry");
-      setMessage(
-        mastered
-          ? character +
-              " tamam. Sırada " +
-              entries[(index + 1) % entries.length].character +
-              " var."
-          : character + " için bir kez daha deneyelim.",
-      );
+      if (guidedChar && mastered) {
+        update([]);
+        resetCanvas((value) => value + 1);
+        setGuidedDone(true);
+        setCelebrate(true);
+        setOutcome("correct");
+        setMessage(character + " tamam!");
+      } else {
+        select(mastered ? (index + 1) % entries.length : index);
+        setCelebrate(mastered);
+        setOutcome(mastered ? "correct" : "retry");
+        setMessage(
+          mastered
+            ? character +
+                " tamam. Sırada " +
+                entries[(index + 1) % entries.length].character +
+                " var."
+            : character + " için bir kez daha deneyelim.",
+        );
+      }
     }
     setSaving(false);
   }
@@ -308,125 +332,148 @@ export function DrawingBoard({
   return (
     <section
       className="practice-panel panel drawing"
-      data-compact={compact}
+      data-compact={guidedChar ? "guided" : compact}
       data-feedback={outcome}
     >
-      <div className="group-picker">
-        <button
-          aria-label={compact ? undefined : "Seçicileri gizle"}
-          className="audio-button compact-toggle"
-          aria-expanded={!compact}
-          onClick={() => compactMode(!compact)}
-        >
-          {compact ? (
-            groups[group] +
-            (group === "kanji" ? " · " + level : "") +
-            " · Değiştir"
-          ) : (
-            <ChevronUp size={18} />
-          )}
-        </button>
-        <h2>Japonca Çizim Tahtası</h2>
-        <div
-          className="practice-actions"
-          aria-label="Karakter türü"
-          role="group"
-        >
-          {(Object.keys(groups) as WritingGroup[]).map((key) => (
-            <button
-              className="audio-button"
-              key={key}
-              disabled={saving || !library[key].length}
-              aria-pressed={group === key}
-              onClick={() => {
-                if (key !== group) {
-                  setGroup(key);
-                  select(0);
-                }
-              }}
-            >
-              {groups[key]}
-            </button>
-          ))}
+      {guidedChar ? (
+        <div className="row guided-drawing-head">
+          <button
+            type="button"
+            className="audio-button"
+            onClick={() => navigate("/")}
+          >
+            <ArrowLeft size={16} /> Yola dön
+          </button>
+          <strong>
+            {guidedLevel ? `${guidedLevel} · ` : ""}Çizim · {character}
+          </strong>
         </div>
-      </div>
-      {group === "kanji" && (
-        <div
-          className="practice-actions"
-          aria-label="Kanji seviyesi"
-          role="group"
-        >
-          {japaneseLevels.map((option) => (
+      ) : (
+        <>
+          <div className="group-picker">
             <button
-              className="audio-button"
-              key={option}
-              aria-pressed={level === option}
-              disabled={
-                saving || !library.kanji.some((entry) => entry.level === option)
-              }
-              onClick={() => {
-                if (level !== option) {
-                  setLevel(option);
-                  select(0);
-                }
-              }}
+              aria-label={compact ? undefined : "Seçicileri gizle"}
+              className="audio-button compact-toggle"
+              aria-expanded={!compact}
+              onClick={() => compactMode(!compact)}
             >
-              {option}
+              {compact ? (
+                groups[group] +
+                (group === "kanji" ? " · " + level : "") +
+                " · Değiştir"
+              ) : (
+                <ChevronUp size={18} />
+              )}
             </button>
-          ))}
-        </div>
-      )}
-      <div className="drawing-picker">
-        {group === "kanji" && search.bar}
-        {group === "kanji" && search.active && (
-          <div className="kanji-results panel">
-            {matches.length === 0 && <p>Kanji bulunamadı.</p>}
-            {matches.map((e) => (
-              <button
-                className="audio-button"
-                disabled={saving}
-                key={e.character}
-                onClick={() => {
-                  if (e.level) setLevel(e.level);
-                  select(
-                    library.kanji.filter((k) => k.level === e.level).indexOf(e),
-                  );
-                }}
-              >
-                {e.character} · {e.level} · {e.meaning}
-              </button>
-            ))}
+            <h2>Japonca Çizim Tahtası</h2>
+            <div
+              className="practice-actions"
+              aria-label="Karakter türü"
+              role="group"
+            >
+              {(Object.keys(groups) as WritingGroup[]).map((key) => (
+                <button
+                  className="audio-button"
+                  key={key}
+                  disabled={saving || !library[key].length}
+                  aria-pressed={group === key}
+                  onClick={() => {
+                    if (key !== group) {
+                      setGroup(key);
+                      select(0);
+                    }
+                  }}
+                >
+                  {groups[key]}
+                </button>
+              ))}
+            </div>
           </div>
-        )}
-        <button
-          className="square"
-          aria-label="Önceki karakter"
-          disabled={saving}
-          onClick={() => select((index - 1 + entries.length) % entries.length)}
-        >
-          <ChevronLeft />
-        </button>
-        <select
-          aria-label="Çizilecek karakter"
-          value={index}
-          disabled={saving}
-          onChange={(event) => select(Number(event.target.value))}
-        >
-          {entries.map((entry, i) => (
-            <option value={i} key={entry.character}>
-              {entry.character} · {i + 1}/{entries.length}
-            </option>
-          ))}
-        </select>
-        <button
-          className="square"
-          aria-label="Sonraki karakter"
-          disabled={saving}
-          onClick={() => select((index + 1) % entries.length)}
-        >
-          <ChevronRight />
-        </button>
-      </div>
+          {group === "kanji" && (
+            <div
+              className="practice-actions"
+              aria-label="Kanji seviyesi"
+              role="group"
+            >
+              {japaneseLevels.map((option) => (
+                <button
+                  className="audio-button"
+                  key={option}
+                  aria-pressed={level === option}
+                  disabled={
+                    saving ||
+                    !library.kanji.some((entry) => entry.level === option)
+                  }
+                  onClick={() => {
+                    if (level !== option) {
+                      setLevel(option);
+                      select(0);
+                    }
+                  }}
+                >
+                  {option}
+                </button>
+              ))}
+            </div>
+          )}
+          <div className="drawing-picker">
+            {group === "kanji" && !compact && search.bar}
+            {group === "kanji" && !compact && search.active && (
+              <div className="kanji-results panel">
+                {matches.length === 0 && <p>Kanji bulunamadı.</p>}
+                {matches.map((e) => (
+                  <button
+                    className="audio-button"
+                    disabled={saving}
+                    key={e.character}
+                    onClick={() => {
+                      if (e.level) setLevel(e.level);
+                      select(
+                        library.kanji
+                          .filter((k) => k.level === e.level)
+                          .indexOf(e),
+                      );
+                    }}
+                  >
+                    {e.character} · {e.level} · {e.meaning}
+                  </button>
+                ))}
+              </div>
+            )}
+            <button
+              className="square"
+              aria-label="Önceki karakter"
+              disabled={saving}
+              onClick={() =>
+                select((index - 1 + entries.length) % entries.length)
+              }
+            >
+              <ChevronLeft />
+            </button>
+            <select
+              aria-label="Çizilecek karakter"
+              value={index}
+              disabled={saving}
+              onChange={(event) => select(Number(event.target.value))}
+            >
+              {entries.map((entry, i) => (
+                <option value={i} key={entry.character}>
+                  {entry.character} · {i + 1}/{entries.length}
+                </option>
+              ))}
+            </select>
+            <button
+              className="square"
+              aria-label="Sonraki karakter"
+              disabled={saving}
+              onClick={() => select((index + 1) % entries.length)}
+            >
+              <ChevronRight />
+            </button>
+          </div>
+        </>
+      )}
+
       <div key={character + message + attempt} className="drawing-meta">
         <p
           role="status"
@@ -483,7 +530,7 @@ export function DrawingBoard({
             deneme
           </small>
         )}
-        {run?.character && !run.done && (
+        {run?.character && !guidedDone && !run.done && (
           <p>
             Bu adımı tamamlamak için {run.character} karakterini çiz ve “Oldu”ya
             dokun.
@@ -491,73 +538,98 @@ export function DrawingBoard({
         )}
         <Options {...{ state, change }} />
 
-        {entries
-          .map((entry, i) => ({ entry, i }))
-          .filter(
-            ({ entry: e }) =>
-              recent.includes(e.character) ||
-              state.writing[e.character]?.mastered === false,
-          )
-          .map(({ entry: e, i }) => (
-            <button
-              key={e.character}
-              className="audio-button"
-              disabled={saving}
-              onClick={() => select(i)}
-            >
-              {e.character} ·{" "}
-              {state.writing[e.character]?.mastered === false
-                ? "Tekrar"
-                : "Son"}
-            </button>
-          ))}
+        {!guidedChar &&
+          !compact &&
+          entries
+            .map((entry, i) => ({ entry, i }))
+            .filter(
+              ({ entry: e }) =>
+                recent.includes(e.character) ||
+                state.writing[e.character]?.mastered === false,
+            )
+            .map(({ entry: e, i }) => (
+              <button
+                key={e.character}
+                className="audio-button"
+                disabled={saving}
+                onClick={() => select(i)}
+              >
+                {e.character} ·{" "}
+                {state.writing[e.character]?.mastered === false
+                  ? "Tekrar"
+                  : "Son"}
+              </button>
+            ))}
       </div>
       {celebrate && <Canvas3D key={"burst-" + attempt} burst />}
-      <DrawingCanvas
-        key={attempt}
-        {...{ character, guide, strokes, update }}
-        feedback={outcome}
-        locked={saving}
-      />
-      <div className="practice-actions drawing-tools">
-        <button
-          className="audio-button"
-          aria-pressed={guide}
-          onClick={() => setGuide(!guide)}
-        >
-          Kılavuzu {guide ? "Gizle" : "Göster"}
-        </button>
-        <button
-          className="audio-button"
-          disabled={saving || !strokes.length}
-          onClick={() => update(strokes.slice(0, -1))}
-        >
-          Geri Al
-        </button>
-        <button
-          className="audio-button"
-          disabled={saving || !strokes.length}
-          onClick={() => update([])}
-        >
-          Temizle
-        </button>
-      </div>
-      <div className="practice-actions drawing-check">
-        <button
-          className="audio-button"
-          disabled={saving || !strokes.length}
-          onClick={() => void assess(false)}
-        >
-          Tekrar Et
-        </button>
-        <button
-          className="audio-button practice-emphasis"
-          disabled={saving || !strokes.length}
-          onClick={() => void assess(true)}
-        >
-          Oldu
-        </button>
-      </div>
+
+      {guidedChar && guidedDone ? (
+        <div className="step-chain-actions">
+          {nextTitle && <p className="next-step-hint">Sırada: {nextTitle}</p>}
+          {onAdvance ? (
+            <>
+              <button className="primary" onClick={onAdvance}>
+                Sıradaki Adım <ArrowRight size={18} />
+              </button>
+              <button className="audio-button" onClick={() => navigate("/")}>
+                Şimdilik bitir
+              </button>
+            </>
+          ) : (
+            <button className="primary" onClick={() => navigate("/")}>
+              Yola dön <ArrowRight size={18} />
+            </button>
+          )}
+        </div>
+      ) : (
+        <>
+          <DrawingCanvas
+            key={attempt}
+            {...{ character, guide, strokes, update }}
+            feedback={outcome}
+            locked={saving}
+          />
+          <div className="practice-actions drawing-tools">
+            <button
+              className="audio-button"
+              aria-pressed={guide}
+              onClick={() => setGuide(!guide)}
+            >
+              Kılavuzu {guide ? "Gizle" : "Göster"}
+            </button>
+            <button
+              className="audio-button"
+              disabled={saving || !strokes.length}
+              onClick={() => update(strokes.slice(0, -1))}
+            >
+              Geri Al
+            </button>
+            <button
+              className="audio-button"
+              disabled={saving || !strokes.length}
+              onClick={() => update([])}
+            >
+              Temizle
+            </button>
+          </div>
+          <div className="practice-actions drawing-check">
+            <button
+              className="audio-button"
+              disabled={saving || !strokes.length}
+              onClick={() => void assess(false)}
+            >
+              Tekrar Et
+            </button>
+            <button
+              className="audio-button practice-emphasis"
+              disabled={saving || !strokes.length}
+              onClick={() => void assess(true)}
+            >
+              Oldu
+            </button>
+          </div>
+        </>
+      )}
     </section>
   );
 }

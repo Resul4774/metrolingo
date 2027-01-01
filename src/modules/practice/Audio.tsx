@@ -20,13 +20,16 @@ import {
 const AudioContext = createContext<{
   settings: AudioSettings;
   voices: SpeechSynthesisVoice[];
+  navigate?: (path: string) => void;
 } | null>(null);
 
 export function AudioProvider({
   settings,
+  navigate,
   children,
 }: {
   settings: AudioSettings;
+  navigate?: (path: string) => void;
   children: ReactNode;
 }) {
   const [voices, setVoices] = useState(deviceVoices);
@@ -38,7 +41,7 @@ export function AudioProvider({
     return () => engine?.removeEventListener("voiceschanged", update);
   }, []);
   return (
-    <AudioContext.Provider value={{ settings, voices }}>
+    <AudioContext.Provider value={{ settings, voices, navigate }}>
       {children}
     </AudioContext.Provider>
   );
@@ -130,7 +133,7 @@ export function ListenButton({
   label?: string;
   description?: string;
 }) {
-  const { settings } = useAudio();
+  const { settings, navigate } = useAudio();
   const [error, setError] = useState("");
   const cancel = useRef<() => void>(undefined);
   useEffect(() => {
@@ -159,7 +162,17 @@ export function ListenButton({
       {error && (
         <small role="status">
           {error}{" "}
-          <a href={import.meta.env.BASE_URL + "settings#audio"}>Ayarlar</a>
+          {navigate ? (
+            <button
+              type="button"
+              className="link-button"
+              onClick={() => navigate("/settings#audio")}
+            >
+              Ayarlar
+            </button>
+          ) : (
+            <a href={import.meta.env.BASE_URL + "settings#audio"}>Ayarlar</a>
+          )}
         </small>
       )}
     </span>

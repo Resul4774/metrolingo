@@ -1,6 +1,7 @@
 import { expect, test, type Page } from "@playwright/test";
 import { readFileSync, readdirSync } from "node:fs";
 import type { State } from "../src/db/storage";
+import { openPracticeMode, switchLang } from "./helpers";
 
 const button = (page: Page, name: string) =>
   page.getByRole("button", { name, exact: true });
@@ -152,6 +153,7 @@ test("finger strokes, undo, clear and character results persist after an offline
   await context.setOffline(true);
   const picker = page.getByRole("combobox", { name: "Çizilecek karakter" });
   await expect(picker.locator("option")).toHaveCount(46);
+  await page.getByRole("button", { name: /Değiştir/ }).click();
   await button(page, "Katakana").click();
   await expect(picker.locator("option")).toHaveCount(46);
   await button(page, "Kanji").click();
@@ -223,6 +225,7 @@ test("finger strokes, undo, clear and character results persist after an offline
   await button(page, "Oldu").click();
   await expect(page.getByText("一 tamam. Sırada 二 var.")).toBeVisible();
   await page.reload();
+  await page.getByRole("button", { name: /Değiştir/ }).click();
   await button(page, "Kanji").click();
   await expect(page.getByText("Oldu · 2 deneme")).toBeVisible();
   await button(page, "İlerleme").click();
@@ -262,8 +265,8 @@ test("Silent Metro Mode protects every speech entry point and voice status refre
   });
   await expect(page.getByText(/Japonca · Local Japanese/)).toBeVisible();
   await button(page, "Oynatma hızı · Normal (1.0x)").click();
-  await button(page, "Yol").click();
-  await button(page, "Tura Başla").click();
+  await button(page, "Tekrar").click();
+  await button(page, "10 Kartlık Metro Turu").click();
   await page.evaluate(() => {
     window.speechMock.hold = true;
   });
@@ -281,14 +284,14 @@ test("Silent Metro Mode protects every speech entry point and voice status refre
   await expect(
     page.getByRole("button", { name: /otomatik oynat/ }),
   ).toHaveCount(0);
-  await button(page, "Dil Bilgisi").click();
+  await openPracticeMode(page, "Dil Bilgisi");
   await page.getByRole("button", { name: /To Be/ }).click();
   await expect(button(page, "Dinle").first()).toBeDisabled();
   await silent(page).click();
   await expect(button(page, "Dinle").first()).toBeEnabled();
   await button(page, "Dinle").first().click();
   await button(page, "Dil bilgisi derslerine dön").click();
-  await button(page, "Okuma").click();
+  await openPracticeMode(page, "Okuma");
   await page.getByRole("button", { name: /Morning Subway/ }).click();
   await button(page, "1. cümleyi dinle").click();
   expect((await speechCalls(page)).at(-1)).toMatchObject({
@@ -342,9 +345,8 @@ test("listening works in both languages offline and v1–v4 backups restore", as
   await finishDrill("Local American", 0.75);
   await button(page, "Ayarlar").click();
   await page.getByRole("button", { name: /otomatik oynat/ }).click();
-  await button(page, "Japonca (Kana–N1)").click();
-  await button(page, "Pratik").click();
-  await button(page, "Dinleme").click();
+  await switchLang(page, "jp");
+  await openPracticeMode(page, "Dinleme");
   await expect(
     page.getByText(/Bu dil için çevrimdışı ses bulunamadı/),
   ).toBeVisible();

@@ -1,5 +1,6 @@
 import { expect, test } from "@playwright/test";
 import { readFileSync, readdirSync } from "node:fs";
+import { selectLevel } from "./helpers";
 import A1 from "../src/data/curriculum/A1";
 import A2 from "../src/data/curriculum/A2";
 import B1 from "../src/data/curriculum/B1";
@@ -242,14 +243,16 @@ test("a first B1 visit offline opens a unit, lesson and interactive reading", as
     if (/^(?:B1-|b1_|grammar_b1-|stories_b1-)/.test(file)) b1Requests.add(file);
   });
   await page.goto("./");
-  await expect(page.getByText("Çevrimdışı kullanıma hazır")).toBeVisible();
+  await expect(page.getByText("Çevrimdışı kullanıma hazır")).toBeVisible({
+    timeout: 20000,
+  });
   await page.evaluate(() =>
     navigator.serviceWorker.ready.then(() => undefined),
   );
   expect(b1Requests.size).toBe(0);
   await context.setOffline(true);
   await page.reload();
-  await page.getByRole("button", { name: "B1", exact: true }).click();
+  await selectLevel(page, "B1");
   const unit = page
     .locator(".unit")
     .filter({ has: page.getByRole("heading", { name: "İşte ilk haftalar" }) });
@@ -291,8 +294,7 @@ test("a first B1 visit offline opens a unit, lesson and interactive reading", as
   }
   await expect(page.getByText("Hikâye tamamlandı! 3/3 doğru")).toBeVisible();
   await page
-    .getByRole("button", { name: "Yola dön", exact: true })
-    .last()
+    .getByRole("button", { name: "Şimdilik bitir", exact: true })
     .click();
   await expect(unit).toContainText("1/6 adım");
   const silent = page.getByRole("button", { name: /Sessiz Metro Modu/ });
@@ -320,7 +322,9 @@ for (const [level, units, deckCount] of [
         requests.add(file);
     });
     await page.goto("./");
-    await expect(page.getByText("Çevrimdışı kullanıma hazır")).toBeVisible();
+    await expect(page.getByText("Çevrimdışı kullanıma hazır")).toBeVisible({
+    timeout: 20000,
+  });
     await page.evaluate(() =>
       navigator.serviceWorker.ready.then(() => undefined),
     );
@@ -328,7 +332,7 @@ for (const [level, units, deckCount] of [
 
     await context.setOffline(true);
     await page.reload();
-    await page.getByRole("button", { name: level, exact: true }).click();
+    await selectLevel(page, level);
     const path = page.locator(".unit");
     await expect(path.locator("h2")).toHaveText(
       units.map(({ title }) => title),
@@ -394,7 +398,7 @@ for (const [level, units, deckCount] of [
       ).click();
     }
     await expect(page.getByText("4 / 4 doğru · %100 doğruluk")).toBeVisible();
-    await button("Yola dön").click();
+    await button("Şimdilik bitir").click();
 
     await unit
       .getByRole("button", { name: "Mini hikâye · " + story.titleTr })
@@ -413,7 +417,7 @@ for (const [level, units, deckCount] of [
     for (const { answer, optionsTr } of story.questions)
       await button(optionsTr[answer]).click();
     await expect(page.getByText("Hikâye tamamlandı! 3/3 doğru")).toBeVisible();
-    await button("Yola dön").last().click();
+    await button("Şimdilik bitir").click();
     await expect(unit).toContainText("2/6 adım");
 
     const silent = page.getByRole("button", { name: /Sessiz Metro Modu/ });

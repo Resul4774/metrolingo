@@ -1,6 +1,7 @@
 import { test, expect } from "@playwright/test";
 import { review, streak } from "../src/engine/srs";
 import { readFileSync, readdirSync } from "node:fs";
+import { switchLang } from "./helpers";
 
 test("SM-2 ve günlük seri", () => {
   const a = review(undefined, 4, 0),
@@ -78,7 +79,8 @@ test("çevrimdışı tur, ayarlar ve yedek", async ({ page, context }) => {
   await page.getByText("Çevrimdışı kullanıma hazır").waitFor();
   await context.setOffline(true);
   await page.reload();
-  await click("Tura Başla");
+  await click("Tekrar");
+  await click("10 Kartlık Metro Turu");
   for (let i = 0; i < 10; i++) {
     await click("Cevabı Göster");
     await click(["Tekrar", "Zor", "İyi", "Kolay"][i % 4]);
@@ -87,7 +89,8 @@ test("çevrimdışı tur, ayarlar ve yedek", async ({ page, context }) => {
   await page.reload();
   await expect(page.locator(".goal b")).toHaveText("10");
   await expect(page.locator(".numbers b").first()).toHaveText("7");
-  await click("Japonca (Kana–N1)");
+  await switchLang(page, "jp");
+  await click("Tekrar");
   await page.locator(".decks").getByText("Hiragana", { exact: true }).click();
   await click("Romaji · Açık");
   await click("Cevabı Göster");
@@ -105,11 +108,17 @@ test("çevrimdışı tur, ayarlar ve yedek", async ({ page, context }) => {
   await expect(page.locator(".light")).toHaveCount(0);
   await page.reload();
   await expect(page).toHaveURL(/settings$/);
-  await click("Yol");
+  await click("Bugün");
   await expect(page.locator(".goal b")).toHaveText("1");
-  await page.getByText("N5 Kelimeler", { exact: true }).click();
-  await expect(page.locator(".face")).toContainText("わたし");
-  await expect(page.locator(".face")).not.toContainText("watashi");
+  await click("Tekrar");
+  // Redundant legacy N5 Kelimeler deck is removed; themed N5 decks hold all N5 cards.
+  await expect(page.getByText("N5 Kelimeler", { exact: true })).toHaveCount(0);
+  await page.getByText("N5 · Temel Fiiller", { exact: true }).click();
+  // Front hides Furigana & Romaji by default until "İpucu Göster" is tapped.
+  await expect(page.locator(".face small, .face p")).toHaveCount(0);
+  await click("İpucu Göster");
+  await expect(page.locator(".face")).toContainText("おきる");
+  await expect(page.locator(".face")).not.toContainText("okiru");
   await click("Furigana · Açık");
-  await expect(page.locator(".face")).not.toContainText("わたし");
+  await expect(page.locator(".face")).toContainText("おきる");
 });

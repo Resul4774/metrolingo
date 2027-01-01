@@ -1,5 +1,6 @@
 import { test, expect, type Page } from "@playwright/test";
 import { readFileSync, readdirSync } from "node:fs";
+import { openPracticeMode, switchLang } from "./helpers";
 import {
   isBuiltAnswer,
   isTypedAnswer,
@@ -102,7 +103,7 @@ test("ders bitirme, cümle kurma, yazma ve kalıcı hata tekrarı", async ({
   });
   await page.goto("./");
   await page.getByText("Çevrimdışı kullanıma hazır").waitFor();
-  await click(page, "Dil Bilgisi");
+  await openPracticeMode(page, "Dil Bilgisi");
   await expect(page).toHaveURL(/\/grammar$/);
   await expect(review(page, 0)).toBeDisabled();
   await lesson(page, "To Be").click();
@@ -165,11 +166,11 @@ test("ders bitirme, cümle kurma, yazma ve kalıcı hata tekrarı", async ({
     lessons: { "en/to-be": { attempts: 6, correct: 5, completions: 1 } },
     mistakes: { "en/to-be/1": { misses: 1, streak: 2 } },
   });
-  await click(offline, "Dil Bilgisi");
+  await openPracticeMode(offline, "Dil Bilgisi");
   await click(offline, "5 Dakikalık Karma Alıştırma");
   await expect(offline.getByText("1 / 10", { exact: true })).toBeVisible();
   await click(offline, "Dil bilgisi derslerine dön");
-  await click(offline, "Japonca (Kana–N1)");
+  await switchLang(offline, "jp");
   await lesson(offline, "isim cümleleri").click();
   await expect(offline.locator(".grammar-intro li").first()).toContainText(
     "わたしはがくせいです。",
@@ -281,7 +282,7 @@ test("v1 IndexedDB ve JSON yedeği yükseltilir, v2 ilerlemesi geri yüklenir", 
       activity: legacy.history,
     },
   });
-  await click(page, "Dil Bilgisi");
+  await openPracticeMode(page, "Dil Bilgisi");
   await lesson(page, "To Be").click();
   await click(page, "Alıştırmaya Başla");
   await click(page, "is");
@@ -315,22 +316,22 @@ test("v1 IndexedDB ve JSON yedeği yükseltilir, v2 ilerlemesi geri yüklenir", 
     await imported;
   }
   await importBackup(legacy, "Yedek geri yüklendi.");
-  await click(page, "Dil Bilgisi");
+  await openPracticeMode(page, "Dil Bilgisi");
   await expect(review(page, 0)).toBeDisabled();
   await click(page, "Ayarlar");
   await importBackup(
     { ...backup, grammar: {} },
     "Bu dosya geçerli bir MetroLingo yedeği değil.",
   );
-  await click(page, "Dil Bilgisi");
+  await openPracticeMode(page, "Dil Bilgisi");
   await expect(review(page, 0)).toBeDisabled();
   await click(page, "Ayarlar");
   const { reading: _reading, ...phaseTwo } = backup;
   await importBackup({ ...phaseTwo, version: 2 }, "Yedek geri yüklendi.");
-  await click(page, "Dil Bilgisi");
+  await openPracticeMode(page, "Dil Bilgisi");
   await page.reload();
   await expect(review(page, 1)).toBeEnabled();
   await expect(lesson(page, "To Be")).toContainText("%0 doğruluk");
-  await click(page, "Yol");
+  await click(page, "Bugün");
   await expect(page.locator(".goal b")).toHaveText("3");
 });

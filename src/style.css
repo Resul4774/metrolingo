@@ -106,12 +106,91 @@ nav button,
   justify-content: space-between;
 }
 header {
-  margin-bottom: 24px;
+  margin-bottom: 14px;
+}
+.topbar {
+  min-height: 52px;
+  gap: 8px;
+  position: relative;
+  z-index: 6;
+}
+.topbar-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+.topbar-pill,
+.topbar-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-width: 44px;
+  height: 44px;
+  border-radius: 13px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 700;
+  padding: 0 9px;
+}
+.topbar-icon {
+  width: 44px;
+  padding: 0;
+}
+.topbar-icon[aria-pressed="true"],
+.topbar-icon[aria-current="page"],
+.topbar-pill[aria-expanded="true"] {
+  background: var(--tint);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.lang-menu-wrap {
+  position: relative;
+}
+.lang-dropdown {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  min-width: 210px;
+  padding: 6px;
+  display: grid;
+  gap: 4px;
+  z-index: 20;
+  box-shadow: 0 12px 28px #0007;
+}
+.lang-dropdown button {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 11px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 650;
+  text-align: left;
+}
+.lang-dropdown button small {
+  display: inline;
+  font-size: 12px;
+  color: var(--muted);
+}
+.lang-dropdown button[aria-checked="true"] {
+  background: var(--tint);
+  border-color: var(--accent);
+  color: var(--accent);
 }
 .brand {
-  font-size: 25px;
+  font-size: 21px;
   font-weight: 780;
-  letter-spacing: -1px;
+  letter-spacing: -0.8px;
+  white-space: nowrap;
 }
 .brand b,
 .goal b,
@@ -123,12 +202,13 @@ footer svg,
   color: var(--accent);
 }
 .brand span {
-  width: 40px;
-  height: 40px;
-  border-radius: 13px;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
   background: #53e5c4;
   color: #092539;
-  margin-right: 10px;
+  margin-right: 8px;
+  flex: none;
 }
 .streak,
 .square,
@@ -138,14 +218,16 @@ footer svg,
   border: 1px solid var(--border);
 }
 .streak {
-  padding: 7px 13px;
-  gap: 6px;
+  padding: 0 10px;
+  height: 38px;
+  gap: 4px;
   color: #ffa856;
-  border-radius: 24px;
-  font-size: 14px;
-  font-weight: 700;
+  border-radius: 19px;
+  font-size: 13px;
+  font-weight: 750;
   background: #ff902011;
   border-color: #ff90202b;
+  white-space: nowrap;
 }
 .light .streak {
   color: #a24700;
@@ -240,15 +322,93 @@ h1 {
 .hero button,
 .primary,
 .ratings button {
-  gap: 18px;
+  gap: 14px;
   border-radius: 14px;
   padding: 0 24px;
   height: 52px;
-  margin-top: 23px;
+  margin-top: 16px;
   background: #0c1c30;
   color: white;
   font-size: 17px;
   letter-spacing: 0;
+}
+.daily-hero .heroText {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.daily-hero h1 {
+  margin: 2px 0 0;
+  max-width: none;
+}
+.playlist-preview {
+  display: grid;
+  gap: 6px;
+  margin: 2px 0;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: #09233717;
+  font-size: 14px;
+  line-height: 1.35;
+}
+.playlist-preview li {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+}
+.playlist-preview b {
+  flex: none;
+  font-weight: 800;
+}
+.playlist-preview strong {
+  display: inline;
+  max-width: none;
+  font-size: inherit;
+}
+.silent-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: 6px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: #092337;
+  color: #75efd0;
+  font-style: normal;
+  font-size: 11px;
+  font-weight: 700;
+  vertical-align: middle;
+}
+.tempo-selector {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+.hero .tempo-selector button {
+  margin-top: 0;
+  height: 44px;
+  min-height: 44px;
+  padding: 0 8px;
+  gap: 4px;
+  font-size: 14px;
+  font-weight: 700;
+  background: #ffffff66;
+  color: #092337;
+  border: 1px solid #09233728;
+  border-radius: 12px;
+}
+.hero .tempo-selector button[aria-pressed="true"] {
+  background: #092337;
+  color: #fff;
+  border-color: #092337;
+}
+.hero .hero-cta {
+  width: 100%;
+  margin-top: 4px;
+  min-height: 52px;
+  height: auto;
+  padding: 12px 18px;
+  gap: 10px;
 }
 .panel {
   border-radius: 19px;
@@ -301,10 +461,28 @@ progress::-webkit-progress-value {
   display: flex;
   flex: 1;
 }
-.numbers > div {
+.numbers > .stat-item {
   width: 50%;
   border-left: 1px solid var(--border);
-  gap: 13px;
+  gap: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 8px;
+}
+.numbers > button.stat-clickable {
+  text-align: left;
+  border-radius: 12px;
+  background: transparent;
+  color: inherit;
+}
+.numbers > button.stat-clickable:hover {
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+}
+.numbers .stat-chevron {
+  color: var(--accent);
+  margin-left: auto;
+  flex: none;
 }
 i {
   font-style: normal;
@@ -322,7 +500,7 @@ i {
   height: 42px;
   border-radius: 50%;
 }
-.numbers > div + div i {
+.numbers > .stat-item + .stat-item i {
   color: #ffbb67;
 }
 .numbers svg {
@@ -402,7 +580,7 @@ nav button {
   font-weight: 600;
 }
 nav > div {
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 .settings,
 .session {
@@ -456,6 +634,7 @@ nav > div {
   justify-content: center;
   text-align: center;
   min-height: 310px;
+  cursor: pointer;
 }
 :is(.face, .inactive) {
   margin: auto;
@@ -537,7 +716,7 @@ hr {
     margin-top: 18px;
     padding-top: 16px;
   }
-  .numbers > div:first-child {
+  .numbers > .stat-item:first-child {
     border: none;
   }
   .hero:before {
@@ -547,52 +726,48 @@ hr {
 @media (max-width: 660px) {
   main,
   .session {
-    width: 91%;
-    padding-top: max(17px, env(safe-area-inset-top));
+    width: 92%;
+    padding-top: max(12px, env(safe-area-inset-top));
   }
-  header,
-  .langs {
-    margin-bottom: 16px;
+  header {
+    margin-bottom: 12px;
   }
   .brand {
-    font-size: 21px;
+    font-size: 18px;
   }
   .brand span {
-    width: 35px;
-    height: 35px;
-    margin-right: 7px;
-    border-radius: 11px;
+    width: 30px;
+    height: 30px;
+    margin-right: 6px;
+    border-radius: 9px;
+  }
+  .topbar-controls {
+    gap: 4px;
+  }
+  .topbar-pill {
+    padding: 0 7px;
+    font-size: 12px;
+    gap: 4px;
   }
   .streak {
-    font-size: 13px;
-    padding: 6px 9px;
-  }
-  .langs button {
-    font-size: clamp(12px, 3.45vw, 15px);
-    gap: 3px;
-    height: 43px;
-  }
-  .langs svg {
-    width: 21px;
-    margin-right: 2px;
+    font-size: 12px;
+    padding: 0 8px;
+    height: 36px;
   }
   .heroText {
-    padding: 20px;
+    padding: 18px;
   }
   .hero h1 {
-    font-size: 28px;
-    max-width: 164px;
-    margin: 11px 0;
-  }
-  .hero p {
-    display: none;
+    font-size: 23px;
+    max-width: none;
+    margin: 4px 0 0;
   }
   .hero button {
     height: 46px;
     font-size: 15px;
     padding: 0 16px;
     gap: 10px;
-    margin-top: 16px;
+    margin-top: 8px;
   }
   .hero:before {
     background-size: clamp(325px, 83%, 425px) auto;
@@ -613,12 +788,12 @@ hr {
     margin-top: 14px;
     padding-top: 13px;
   }
-  .numbers > div {
+  .numbers > .stat-item {
     gap: 8px;
     justify-content: start;
   }
-  .numbers > div + div {
-    padding-left: 13px;
+  .numbers > .stat-item + .stat-item {
+    padding-left: 10px;
   }
   .numbers i {
     width: 34px;
@@ -668,6 +843,28 @@ hr {
   }
 }
 @media (max-width: 380px) {
+  .brand {
+    font-size: 16px;
+  }
+  .brand span {
+    width: 26px;
+    height: 26px;
+    margin-right: 5px;
+  }
+  .topbar {
+    gap: 4px;
+  }
+  .topbar-controls {
+    gap: 3px;
+  }
+  .topbar-pill {
+    padding: 0 6px;
+    gap: 3px;
+  }
+  .streak {
+    padding: 0 6px;
+    font-size: 12px;
+  }
   .hero:before {
     background-position: right -99px bottom;
   }
@@ -675,10 +872,7 @@ hr {
     display: none;
   }
   .heroText {
-    padding: 16px;
-  }
-  .langs svg {
-    width: 17px;
+    padding: 15px;
   }
   .ratings button {
     font-size: 14px;

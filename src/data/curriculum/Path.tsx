@@ -1,246 +1,85 @@
 import { Canvas3D } from "../../components/Canvas3D";
-import { useEffect, useState } from "react";
-import { ArrowRight, Check, ChevronRight, Route } from "lucide-react";
-import type { State } from "../../db/storage";
-import type { Deck, Library, Sound } from "..";
+import { useEffect, useRef, useState } from "react";
 import {
-  isJapaneseLevel,
-  japaneseLevels,
-  isLazyEnglishLevel,
-  type JapaneseLevel,
-  type LazyEnglishLevel,
-} from "..";
-import type { StoryLibrary } from "../../modules/reading/model";
-import type { GrammarLibrary } from "../../modules/grammar/model";
-import { loadRun, type Destination } from "../../engine/session";
+  ArrowRight,
+  Check,
+  CheckCircle2,
+  ChevronDown,
+  ChevronRight,
+  RotateCcw,
+  Route,
+  Target,
+  VolumeX,
+  X,
+} from "lucide-react";
+import type { State } from "../../db/storage";
+import type { DailyPlaylist, Tempo } from "../../engine/playlist";
+import type { Destination, Run } from "../../engine/session";
+import {
+  levelDescriptions,
+  levels,
+  type BuiltUnit,
+} from "./builder";
 
-type CardRange = {
-  deck?: string;
-  first?: number;
-  end?: number;
-};
-type Unit = CardRange & {
-  title: string;
-  modes?: string[];
-  extraCards?: CardRange[];
-  lessons?: string[];
-  stories?: string[];
-  drawing?: string;
-};
-const registry = import.meta.glob<Unit[]>("./*.ts", { import: "default" });
-const levels = {
-  en: ["A1", "A2", "B1", "B2", "C1"],
-  jp: ["Kana", ...japaneseLevels],
-};
+const tempos: { value: Tempo; label: string }[] = [
+  { value: 3, label: "3 dk" },
+  { value: 6, label: "6 dk" },
+  { value: 12, label: "12 dk" },
+];
+
 type Props = {
   state: State;
-  library: Library;
-  grammar: GrammarLibrary;
-  stories: StoryLibrary;
-  sounds: Sound[];
+  activeLevel: string;
+  onSelectLevel: (level: string) => void;
+  path: BuiltUnit[];
+  loadingContent: boolean;
+  error: boolean;
+  playlist?: DailyPlaylist;
+  tempo: Tempo;
+  onSelectTempo: (tempo: Tempo) => void;
+  onStartPlaylist: () => void;
+  pending?: Run;
   open: (d: Destination) => void;
   resume: () => void;
-  englishLevelsLoaded: Partial<Record<LazyEnglishLevel, unknown>>;
-  requestEnglishLevel: (level: LazyEnglishLevel) => void;
-  legacyN5?: Deck;
-  japaneseLevelsLoaded: Partial<Record<JapaneseLevel, unknown>>;
-  requestJapaneseLevel: (level: JapaneseLevel) => void;
+  todayActivity: number;
+  learnedCount: number;
+  dueCount: number;
+  onOpenDue: () => void;
 };
+
 export function Path({
   state,
-  library,
-  grammar,
-  stories,
-  sounds,
+  activeLevel,
+  onSelectLevel,
+  path,
+  loadingContent,
+  error,
+  playlist,
+  tempo,
+  onSelectTempo,
+  onStartPlaylist,
+  pending,
   open,
   resume,
-  englishLevelsLoaded,
-  requestEnglishLevel,
-  japaneseLevelsLoaded,
-  legacyN5,
-  requestJapaneseLevel,
+  todayActivity,
+  learnedCount,
+  dueCount,
+  onOpenDue,
 }: Props) {
   const { lang, completed } = state;
   const options = levels[lang];
-  const [level, select] = useState(() => {
-    try {
-      return (
-        options.find((l) => l === localStorage.getItem("level/" + lang)) ??
-        options[0]
-      );
-    } catch {
-      return options[0];
-    }
-  });
-  const [loaded, set] = useState<{ level: string; units: Unit[] }>();
-  const [error, fail] = useState(false);
-  const active = level;
-  const loader = registry["./" + active + ".ts"];
-  const lazyLevel = isLazyEnglishLevel(level) ? level : undefined;
-  const japaneseLevel = isJapaneseLevel(level) ? level : undefined;
-  const loadingContent =
-    (lazyLevel && !englishLevelsLoaded[lazyLevel]) ||
-    (japaneseLevel && !japaneseLevelsLoaded[japaneseLevel]);
-  useEffect(() => {
-    if (lazyLevel && loadingContent) requestEnglishLevel(lazyLevel);
-  }, [lazyLevel, loadingContent, requestEnglishLevel]);
-  useEffect(() => {
-    if (japaneseLevel && loadingContent) requestJapaneseLevel(japaneseLevel);
-  }, [japaneseLevel, loadingContent, requestJapaneseLevel]);
-  useEffect(() => {
-    let current = true;
-    fail(false);
-    loader?.()
-      .then((data) => {
-        if (current) set({ level: active, units: data });
-      })
-      .catch(() => {
-        if (current) fail(true);
-      });
-    return () => {
-      current = false;
-    };
-  }, [active, loader]);
-  const units = loaded?.level === active && !loadingContent ? loaded.units : [];
-  const path = units.map((unit, i) => {
-    const steps: Destination[] = [];
-    const prefix = lang + "/" + active + "/" + i + "/";
-    function add(d: Destination, id: string) {
-      steps.push({ ...d, step: prefix + id });
-    }
-    const cardGroups = [unit, ...(unit.extraCards ?? [])].map(
-      ({ deck, first, end }, index) => {
-        const source =
-          deck === "n5" ? legacyN5 : library[lang].find((d) => d.id === deck);
-        return {
-          index,
-          name: source?.name,
-          cards: source?.cards.slice(first, end) ?? [],
-        };
-      },
-    );
-    for (const { index, name, cards } of cardGroups) {
-      if (!cards.length) continue;
-      add(
-        {
-          path: "/cards",
-          title: `Kelime · ${name} · ${cards.length} kart`,
-          round: { name: unit.title, cards },
-        },
-        index === 0 ? "cards" : `cards-${index + 1}`,
-      );
-    }
-    const lessons = (unit.lessons ?? []).flatMap((id) =>
-      grammar[lang].filter((lesson) => lesson.id === `${lang}/${id}`),
-    );
-    const turns = lessons.flatMap((lesson) => {
-      const turns = lesson.exercises.map((exercise) => ({ lesson, exercise }));
-      add(
-        {
-          title: "Dil bilgisi · " + lesson.title,
-          path: "/grammar",
-          grammar: { kind: "lesson", title: lesson.title, turns },
-        },
-        lesson.id,
-      );
-      return turns;
-    });
-    const unitStories = stories[lang].filter((s) =>
-      unit.stories?.includes(s.id.split("/")[1]),
-    );
-    for (const story of unitStories)
-      add(
-        {
-          title: "Mini hikâye · " + story.titleTr,
-          path: "/reading",
-          story: story.id,
-        },
-        story.id,
-      );
-    const wordIds = cardGroups.flatMap(({ cards }) =>
-      cards.map(({ id }) => id),
-    );
-    if (unit.drawing && japaneseLevel)
-      add(
-        {
-          title: "Çizim · " + unit.drawing,
-          path: "/writing",
-          mode: japaneseLevel,
-          character: unit.drawing,
-        },
-        "draw",
-      );
-    if (!unit.modes && (wordIds.length || unitStories.length))
-      add(
-        {
-          title: "Dinleme · 5 soru",
-          path: "/listening",
-          mode: "start",
-          listening: { wordIds, storyIds: unitStories.map(({ id }) => id) },
-        },
-        "listen",
-      );
-    unit.modes?.forEach((mode, n) => {
-      if (
-        ["Hiragana", "Katakana"].includes(mode) &&
-        !library.jp.some((d) => d.name === mode)
-      )
-        return;
-      if (
-        [
-          "Dakuten",
-          "Handakuten",
-          "Birleşik Sesler",
-          "Gerçek Kelime Okuma",
-        ].includes(mode) &&
-        !sounds.length
-      )
-        return;
-      if (
-        !library.jp.some((d) => d.id === "hiragana" || d.id === "katakana") &&
-        (i === 0 || n >= 4)
-      )
-        return;
-      add(
-        { path: mode === "Çizim" ? "/writing" : "/kana", mode, title: mode },
-        String(n),
-      );
-    });
-    if (turns.length)
-      add(
-        {
-          title: "Ünite Testi",
-          path: "/grammar",
-          grammar: {
-            title: "Ünite Testi · " + unit.title,
-            kind: "mix",
-            turns: turns.filter(
-              (_, j) => j % 2 === i % 2 || turns.length === 4,
-            ),
-          },
-        },
-        "test",
-      );
-    return { ...unit, steps };
-  });
   const all = path.flatMap((u) => u.steps);
   const next = all.find((d) => !completed[d.step!]);
-  const last = loadRun(state, null);
-  const pending =
-    last &&
-    !last.done &&
-    (!last.step || last.step.startsWith(`${lang}/${active}/`)) &&
-    (!last.story || stories[lang].some((s) => s.id === last.story))
-      ? last
-      : undefined;
-  const target = pending ?? next ?? all[0];
   const activeStep = pending?.step ?? next?.step;
   const current = path.findIndex((u) =>
     u.steps.some((s) => s.step === activeStep),
   );
+  const allCompleted = all.length > 0 && !next;
+  const nextLevel = options[options.indexOf(activeLevel) + 1];
+
   useEffect(() => {
     const station = window.history.state?.station;
-    if (!station || !units.length) return;
+    if (!station || !path.length) return;
     const button = document.getElementById("station-" + station);
     if (button) {
       const frame = requestAnimationFrame(() => {
@@ -249,9 +88,25 @@ export function Path({
       });
       return () => cancelAnimationFrame(frame);
     }
-  }, [active, units.length]);
+  }, [activeLevel, path.length]);
+
   const [expanded, expand] = useState<Record<number, boolean>>({});
+  const [levelSheetOpen, setLevelSheetOpen] = useState(false);
+  const dialogRef = useRef<HTMLDialogElement>(null);
+
+  useEffect(() => {
+    expand({});
+  }, [activeLevel, lang]);
+
+  useEffect(() => {
+    const sheet = dialogRef.current;
+    if (!sheet) return;
+    if (levelSheetOpen && !sheet.open) sheet.showModal();
+    else if (!levelSheetOpen && sheet.open) sheet.close();
+  }, [levelSheetOpen]);
+
   function jump() {
+    if (current < 0) return;
     expand((prev) => ({ ...prev, [current]: true }));
     requestAnimationFrame(() =>
       document
@@ -259,57 +114,147 @@ export function Path({
         ?.scrollIntoView({ block: "start" }),
     );
   }
+
+  const canResume = Boolean(
+    pending && (!pending.playlist || pending.playlist.tempo === tempo),
+  );
+
   return (
     <>
-      {target && (
-        <section className="hero">
+      {playlist && (
+        <section className="hero daily-hero" aria-labelledby="daily-session-heading">
           <Canvas3D />
           <div className="heroText">
             <span className="tag">
-              <Route size={16} /> Yol Haritası
+              <Route size={15} /> {activeLevel} · {playlist.unitTitle}
             </span>
-            <h1>Kaldığın Yerden Devam Et</h1>
-            <strong>{target.title}</strong>
-            <button
-              aria-label="Kaldığın Yerden Devam Et"
-              onClick={() => (pending ? resume() : open(target))}
+            <h1 id="daily-session-heading">Bugünkü Metro Seansın</h1>
+            <ol className="playlist-preview">
+              {playlist.summaries.map((stage, idx) => (
+                <li key={stage.kind + idx}>
+                  <b>{idx + 1}.</b>
+                  <span>
+                    <strong>{stage.label}</strong> · {stage.detail}
+                    {stage.adaptedSilent && (
+                      <em className="silent-badge">
+                        <VolumeX size={13} aria-hidden /> Sessiz Mod
+                      </em>
+                    )}
+                  </span>
+                </li>
+              ))}
+            </ol>
+            <div
+              className="tempo-selector"
+              role="group"
+              aria-label="Seans süresi"
             >
-              {pending ? "Devam Et" : next ? "Adıma Başla" : "Yeniden Çalış"}{" "}
+              {tempos.map(({ value, label }) => (
+                <button
+                  key={value}
+                  type="button"
+                  aria-pressed={tempo === value}
+                  onClick={() => onSelectTempo(value)}
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
+            <button
+              className="hero-cta"
+              onClick={() => (canResume ? resume() : onStartPlaylist())}
+            >
+              {canResume
+                ? "Seansa Devam Et"
+                : `Seansa Başla (${tempo} dk)`}{" "}
               <ArrowRight size={18} />
             </button>
           </div>
         </section>
       )}
-      <div className="route-map">
-        <div className="level-bar">
-          <div className="levels" aria-label="Seviye">
-            {options.map((l) => (
-              <button
-                className="audio-button"
-                aria-pressed={l === level}
-                key={l}
-                onClick={() => {
-                  try {
-                    localStorage.setItem("level/" + lang, l);
-                  } catch {}
-                  expand({});
-                  select(l);
-                }}
-              >
-                {l}
-              </button>
-            ))}
+
+      <section className="stats panel" aria-label="Günlük hedef özeti">
+        <div className="goal">
+          <div className="row">
+            <strong>
+              <Target /> Günlük hedef
+            </strong>
+            <span>
+              <b>{todayActivity}</b> / 10 etkinlik
+            </span>
           </div>
-          {current >= 0 && (
-            <button className="jump" onClick={jump}>
-              Aktif Üniteye Git <ArrowRight size={16} />
-            </button>
-          )}
+          <small>
+            Kart, dil bilgisi, okuma, dinleme ve çizim çalışmaları hedefe
+            eklenir.
+          </small>
+          <progress max="10" value={Math.min(todayActivity, 10)} />
         </div>
+        <div className="numbers">
+          <div className="stat-item">
+            <i>
+              <CheckCircle2 />
+            </i>
+            <div>
+              <b>{learnedCount}</b>
+              <small>Çalışılan</small>
+            </div>
+          </div>
+          <button
+            type="button"
+            className="stat-item stat-clickable"
+            onClick={onOpenDue}
+          >
+            <i>
+              <RotateCcw />
+            </i>
+            <div>
+              <b>{dueCount}</b>
+              <small>Tekrar bekleyen</small>
+            </div>
+            <ChevronRight className="stat-chevron" size={17} aria-hidden />
+          </button>
+        </div>
+      </section>
+
+      <div className="route-map">
+        <div className="unit-list-head row">
+          <div className="unit-list-title">
+            <h2>{activeLevel} Yol Haritası</h2>
+            {current >= 0 && (
+              <button type="button" className="jump-pill" onClick={jump}>
+                Aktif Üniteye Git
+              </button>
+            )}
+          </div>
+          <button
+            type="button"
+            className="audio-button level-pill"
+            aria-label={`Seviye: ${activeLevel}`}
+            aria-haspopup="dialog"
+            aria-expanded={levelSheetOpen}
+            onClick={() => setLevelSheetOpen(true)}
+          >
+            <span>{activeLevel}</span>
+            <ChevronDown size={16} aria-hidden />
+          </button>
+        </div>
+
+        {allCompleted && nextLevel && (
+          <div className="panel level-complete-banner">
+            <strong>{activeLevel} tamamlandı!</strong>
+            <button
+              className="primary"
+              onClick={() => onSelectLevel(nextLevel)}
+            >
+              {nextLevel} Seviyesine Geç <ArrowRight size={18} />
+            </button>
+          </div>
+        )}
+
         {error ? (
-          <p>{level} yol haritası yüklenemedi.</p>
+          <p>{activeLevel} yol haritası yüklenemedi.</p>
         ) : loadingContent ? (
-          <p role="status">{level} içeriği yükleniyor…</p>
+          <p role="status">{activeLevel} içeriği yükleniyor…</p>
         ) : (
           path.map(({ title, steps }, i) => {
             const shown = expanded[i] ?? i === current;
@@ -325,7 +270,7 @@ export function Path({
               >
                 <div className="row">
                   <small>
-                    {level} · Ünite {i + 1}
+                    {activeLevel} · Ünite {i + 1}
                   </small>
                   <small>
                     {total}/{steps.length} adım
@@ -368,6 +313,46 @@ export function Path({
           })
         )}
       </div>
+
+      <dialog
+        ref={dialogRef}
+        className="word-sheet level-sheet"
+        aria-labelledby="level-sheet-heading"
+        onClose={() => setLevelSheetOpen(false)}
+        onClick={(event) => {
+          if (event.target === event.currentTarget) setLevelSheetOpen(false);
+        }}
+      >
+        <div className="word-sheet-content">
+          <button
+            type="button"
+            className="square"
+            aria-label="Seviye seçimini kapat"
+            onClick={() => setLevelSheetOpen(false)}
+          >
+            <X />
+          </button>
+          <h2 id="level-sheet-heading">Seviye Seç</h2>
+          <div className="level-sheet-list" role="group" aria-label="Seviye">
+            {options.map((l) => (
+              <button
+                key={l}
+                type="button"
+                className="audio-button level-option"
+                aria-pressed={l === activeLevel}
+                onClick={() => {
+                  onSelectLevel(l);
+                  setLevelSheetOpen(false);
+                }}
+              >
+                <strong>{l}</strong>
+                <small>{levelDescriptions[l] ?? l}</small>
+                {l === activeLevel && <Check size={18} aria-hidden />}
+              </button>
+            ))}
+          </div>
+        </div>
+      </dialog>
     </>
   );
 }

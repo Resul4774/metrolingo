@@ -29,7 +29,7 @@ export function Stats({
 }) {
   const activity = totalActivity(state.activity);
   const today = new Date(now);
-  const reviews = state.history[state.lang][day(today)] ?? 0;
+  const dailyDone = state.activity[state.lang][day(today)] ?? 0;
   const days = Array.from({ length: 14 }, (_, index) => {
     const date = new Date(today);
     date.setDate(date.getDate() + index - 13);
@@ -47,14 +47,14 @@ export function Stats({
           </div>
           <div>
             <Target size={21} aria-hidden />
-            <strong>{reviews} / 10 kart</strong>
+            <strong>{dailyDone} / 10 etkinlik</strong>
             <small>{titles[state.lang]} · Bugün</small>
           </div>
         </div>
         <progress
           aria-label="Bugünkü metro hedefi"
           max={10}
-          value={Math.min(reviews, 10)}
+          value={Math.min(dailyDone, 10)}
         />
       </section>
       <section className="panel dashboard-panel">

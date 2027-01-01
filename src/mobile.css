@@ -98,31 +98,71 @@ main > .filter,
   top: env(safe-area-inset-top);
   z-index: 3;
 }
-.level-bar {
-  margin: 14px -4px;
-  padding: 6px 4px 0;
-  border-radius: 16px;
+.unit-list-head {
+  gap: 8px;
+  margin: 14px 0 10px;
+  align-items: center;
 }
-.levels {
-  margin: 0;
+.unit-list-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
 }
-.levels .audio-button {
-  padding: 4px;
+.unit-list-title h2 {
+  font-size: 19px;
 }
-.jump,
+.jump-pill {
+  min-height: 44px;
+  padding: 4px 10px;
+  font-size: 13px;
+  font-weight: 650;
+  color: var(--accent);
+  border-radius: 10px;
+  background: transparent;
+}
+.level-pill {
+  flex: none;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: var(--tint);
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 750;
+}
+.level-complete-banner {
+  padding: 16px;
+  margin-bottom: 12px;
+  display: grid;
+  gap: 10px;
+  border-color: var(--accent);
+}
+.level-sheet-list {
+  display: grid;
+  gap: 8px;
+  margin-top: 14px;
+}
+.level-option {
+  justify-content: flex-start;
+  text-align: left;
+  width: 100%;
+  padding: 10px 14px;
+  gap: 10px;
+}
+.level-option strong {
+  min-width: 44px;
+  font-size: 16px;
+}
+.level-option small {
+  flex: 1;
+  font-size: 13px;
+}
 .unit-toggle {
   display: flex;
   align-items: center;
   width: 100%;
   gap: 8px;
-}
-.jump {
-  justify-content: center;
-  color: var(--accent);
-  font-weight: 650;
-  font-size: 14px;
-}
-.unit-toggle {
   justify-content: space-between;
   text-align: left;
   font-size: 18px;
@@ -424,8 +464,7 @@ main:has(:is(.drawing, .listening-active, .kana-active)) {
     calc(var(--nav-height) + 14px + env(safe-area-inset-bottom));
   max-width: 650px;
 }
-main:has(:is(.drawing, .listening-active, .kana-active)) > :is(header, .langs),
-main:has(.story-reader) > :is(header, .langs) {
+main:has(:is(.drawing, .listening-active, .kana-active)) > :is(header, .langs) {
   display: none;
 }
 main:has(:is(.drawing, .listening-active, .kana-active)) > footer {
@@ -440,15 +479,13 @@ main:has(:is(.listening-active, .kana-active)) > .silent-toggle {
   margin: 0;
 }
 main .practice-switch {
-  margin-bottom: 0;
-  flex-wrap: nowrap;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
 }
 .practice-switch .audio-button {
-  padding: 4px;
+  padding: 6px 10px;
   font-size: 13px;
-}
-.practice-switch .audio-button:last-child:nth-child(3) {
-  flex: 2;
+  flex: 1 1 auto;
 }
 .practice-panel:is(.drawing, .listening-active, .kana-active) {
   display: flex;
@@ -508,6 +545,25 @@ main .practice-switch {
 }
 .drawing-grid {
   width: min(100%, calc(100vw - 100px), 34dvh, 340px);
+}
+@media (max-height: 760px) {
+  .drawing[data-compact="false"] .drawing-grid {
+    width: min(100%, calc(100vw - 100px), 23dvh, 260px);
+  }
+}
+.drawing[data-compact="guided"] .drawing-grid {
+  width: min(100%, calc(100vw - 100px), 36dvh, 340px);
+}
+.guided-drawing-head {
+  gap: 8px;
+}
+.guided-drawing-head .audio-button {
+  flex: none;
+  padding: 6px 12px;
+}
+.guided-drawing-head strong {
+  font-size: 15px;
+  margin-right: auto;
 }
 .drawing [role="status"] {
   font-size: 13px;

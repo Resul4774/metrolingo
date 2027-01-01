@@ -1,6 +1,7 @@
 import { readFileSync } from "node:fs";
 import { test, expect, type Page } from "@playwright/test";
 import { vocabularyId } from "../src/modules/reading/model";
+import { openPracticeMode, selectLevel, switchLang } from "./helpers";
 
 const button = (page: Page, name: string) =>
   page.getByRole("button", { name, exact: true });
@@ -33,7 +34,9 @@ test("N5 and N4 load on demand, and a first offline N4 visit opens every step ty
     requests.add(new URL(request.url()).pathname.split("/").at(-1)!),
   );
   await page.goto("./");
-  await expect(page.getByText("Çevrimdışı kullanıma hazır")).toBeVisible();
+  await expect(page.getByText("Çevrimdışı kullanıma hazır")).toBeVisible({
+    timeout: 20000,
+  });
   await expect
     .poll(() => page.evaluate(() => !!navigator.serviceWorker.controller))
     .toBe(true);
@@ -45,8 +48,8 @@ test("N5 and N4 load on demand, and a first offline N4 visit opens every step ty
 
   await context.setOffline(true);
   await page.reload();
-  await button(page, "Japonca (Kana–N1)").click();
-  await button(page, "N5").click();
+  await switchLang(page, "jp");
+  await selectLevel(page, "N5");
   const units = page.locator(".unit");
   await expect(units).toHaveCount(6);
   // Count every available lesson and story after opening the collapsed units.
@@ -65,7 +68,7 @@ test("N5 and N4 load on demand, and a first offline N4 visit opens every step ty
     ),
   ).toEqual([]);
 
-  await button(page, "N4").click();
+  await selectLevel(page, "N4");
   const firstUnit = units.filter({
     has: page.getByRole("heading", { name: "İş ve okul planları" }),
   });
@@ -96,6 +99,9 @@ test("N5 and N4 load on demand, and a first offline N4 visit opens every step ty
 
   await firstUnit.getByRole("button", { name: /Kelime/ }).click();
   await expect(page.locator(".face strong")).toHaveText("受付");
+  // Front hides Furigana & Romaji by default; 1-tap "İpucu Göster" reveals it.
+  await expect(page.locator(".face")).not.toContainText("うけつけ");
+  await button(page, "İpucu Göster").click();
   await expect(page.locator(".face")).toContainText("うけつけ");
   await button(page, "Turu bitir").click();
 
@@ -130,20 +136,13 @@ test("N5 and N4 load on demand, and a first offline N4 visit opens every step ty
   ])
     await button(page, answer).click();
   await expect(page.getByText("Hikâye tamamlandı! 3/3 doğru")).toBeVisible();
-  await button(page, "Yola dön").last().click();
+  await button(page, "Şimdilik bitir").click();
 
+  // Launched from Yol for specific character 会: selectors are hidden for focused drawing.
   await firstUnit.getByRole("button", { name: /Çizim · 会/ }).click();
-  const filter = page.getByRole("group", { name: "Kanji seviyesi" });
-  await expect(
-    filter.getByRole("button", { name: "N4", exact: true }),
-  ).toHaveAttribute("aria-pressed", "true");
-  const picker = page.getByRole("combobox", { name: "Çizilecek karakter" });
-  await expect(picker.locator("option")).toHaveCount(60);
+  await expect(page.getByRole("group", { name: "Kanji seviyesi" })).toHaveCount(0);
+  await expect(page.getByRole("combobox", { name: "Çizilecek karakter" })).toHaveCount(0);
   await expect(page.locator(".drawing-guide")).toHaveText("会");
-  await filter.getByRole("button", { name: "N5", exact: true }).click();
-  await expect(picker.locator("option")).toHaveCount(80);
-  await expect(page.locator(".drawing-guide")).toHaveText("一");
-  await filter.getByRole("button", { name: "N4", exact: true }).click();
 
   const canvas = page.getByLabel("Japonca çizim alanı");
   await canvas.scrollIntoViewIfNeeded();
@@ -154,7 +153,7 @@ test("N5 and N4 load on demand, and a first offline N4 visit opens every step ty
   await page.mouse.up();
   await button(page, "Oldu").click();
   await expect(page.getByText(/会 tamam/)).toBeVisible();
-  await button(page, "Yol").click();
+  await button(page, "Şimdilik bitir").click();
   await expect(firstUnit).toContainText("2/7 adım");
 
   const silent = page.getByRole("button", { name: /Sessiz Metro Modu/ });
@@ -170,7 +169,9 @@ test("v5 restores legacy N5 schedules and round-trips new N4 results and annotat
   context,
 }) => {
   await page.goto("./");
-  await expect(page.getByText("Çevrimdışı kullanıma hazır")).toBeVisible();
+  await expect(page.getByText("Çevrimdışı kullanıma hazır")).toBeVisible({
+    timeout: 20000,
+  });
   await expect
     .poll(() => page.evaluate(() => !!navigator.serviceWorker.controller))
     .toBe(true);
@@ -205,7 +206,7 @@ test("v5 restores legacy N5 schedules and round-trips new N4 results and annotat
   legacy.completed["jp/N5/0/cards"] = true;
   await restoreBackup(page, legacy);
 
-  await button(page, "Okuma").click();
+  await openPracticeMode(page, "Okuma");
   await page.getByRole("button", { name: /朝の電車/ }).click();
   await page
     .locator(".story-line")

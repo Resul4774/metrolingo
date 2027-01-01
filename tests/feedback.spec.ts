@@ -1,5 +1,6 @@
 import { expect, test, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
+import { enableLightTheme, openPracticeMode, switchLang } from "./helpers";
 
 const button = (page: Page, name: string) =>
   page.getByRole("button", { name, exact: true });
@@ -43,8 +44,7 @@ for (const light of [false, true]) {
     await page.goto("./");
     await page.getByText("Çevrimdışı kullanıma hazır").waitFor();
     if (light) {
-      await button(page, "Açık temaya geç").click();
-      await expect(page.locator(".light")).toHaveCount(1);
+      await enableLightTheme(page);
     }
 
     // 1. Settings haptics toggle defaults to enabled, persists, and respects backup/restore
@@ -82,7 +82,7 @@ for (const light of [false, true]) {
     await expect(hapticsToggle).toHaveAttribute("aria-pressed", "true");
 
     // 2. Grammar: Fill (wrong -> red + buzz), Fill (right -> green + tap), Build (wrong), Type (right)
-    await button(page, "Dil Bilgisi").click();
+    await openPracticeMode(page, "Dil Bilgisi");
     await page.getByRole("button", { name: /To Be/ }).click();
     await button(page, "Alıştırmaya Başla").click();
     await button(page, "is").click();
@@ -136,7 +136,7 @@ for (const light of [false, true]) {
     await button(page, "Dil bilgisi derslerine dön").click();
 
     // 3. Reading quiz: wrong + right state classes & badges
-    await button(page, "Okuma").click();
+    await openPracticeMode(page, "Okuma");
     await page.getByRole("button", { name: /Morning Subway/ }).click();
     await button(page, "Altıda").click();
     await expect(page.locator('.story-question[data-feedback="incorrect"]')).toHaveCount(1);
@@ -152,9 +152,9 @@ for (const light of [false, true]) {
 
     // 4. Kana & Drawing Board feedback states
     await button(page, "Hikâyelere dön").click();
-    await button(page, "Japonca (Kana–N1)").click();
-    await button(page, "Pratik").click();
-    await button(page, "Hızlı Okuma").click();
+    await switchLang(page, "jp");
+    await openPracticeMode(page, "Kana");
+    await page.getByRole("button", { name: /Akıllı Kana Tekrarı/ }).click();
     await page.locator(".grammar-choices button").first().click();
     await expect(page.locator(".kana-active")).toHaveAttribute(
       "data-feedback",
@@ -163,7 +163,7 @@ for (const light of [false, true]) {
     await expect(page.locator(".kana-active .feedback-banner")).toBeVisible();
     await expectNoOverflow(page);
 
-    await button(page, "Çizim").click();
+    await openPracticeMode(page, "Çizim");
     const canvas = page.getByLabel("Japonca çizim alanı");
     const box = (await canvas.boundingBox())!;
     await page.mouse.move(box.x + 40, box.y + 40);
@@ -186,12 +186,13 @@ for (const light of [false, true]) {
     await expectNoOverflow(page);
 
     // Turn off haptics and confirm no further vibrate calls fire
+    await button(page, "Bugün").click();
     await button(page, "Ayarlar").click();
     await hapticsToggle.click();
     await expect(hapticsToggle).toHaveAttribute("aria-pressed", "false");
     const beforeDisabled = (await vibrateCalls(page)).length;
-    await button(page, "Pratik").click();
-    await button(page, "Hızlı Okuma").click();
+    await openPracticeMode(page, "Kana");
+    await page.getByRole("button", { name: /Akıllı Kana Tekrarı/ }).click();
     await page.locator(".grammar-choices button").first().click();
     expect((await vibrateCalls(page)).length).toBe(beforeDisabled);
   });

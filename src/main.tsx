@@ -1,6 +1,5 @@
-import { useFilter } from "./components/Filter";
 import { createRoot } from "react-dom/client";
-import { useState, useEffect, useMemo, useCallback } from "react";
+import { useState, useEffect, useMemo, useCallback, useRef } from "react";
 import { registerSW } from "virtual:pwa-register";
 import {
   TrainFront,
@@ -11,20 +10,15 @@ import {
   Layers,
   ChartNoAxesColumn,
   Settings,
+  ChevronDown,
   ChevronRight,
-  ArrowRight,
-  MessagesSquare,
-  BriefcaseBusiness,
   Download,
   Upload,
   CloudCheck,
-  Target,
-  CheckCircle2,
-  RotateCcw,
-  BookOpen,
-  Bookmark,
   PenLine,
   Vibrate,
+  Volume2,
+  VolumeX,
 } from "lucide-react";
 import {
   loadContent,
@@ -57,6 +51,21 @@ import {
 import { day, streak, queue, review, type Grade } from "./engine/srs";
 import { Path } from "./data/curriculum/Path";
 import {
+  buildLevelPath,
+  loadCurriculumUnits,
+  readSavedLevel,
+  saveLevel,
+  type Unit,
+} from "./data/curriculum/builder";
+import {
+  adaptStepForSilentMode,
+  buildDailyPlaylist,
+  readSavedTempo,
+  saveTempo,
+  type Tempo,
+} from "./engine/playlist";
+import { scopeDecksForLevel } from "./engine/scope";
+import {
   begin,
   loadRun,
   SessionContext,
@@ -68,6 +77,7 @@ import { recordActivity, totalActivity } from "./engine/activity";
 import { stopSpeech } from "./engine/tts";
 import { triggerHaptic } from "./engine/haptics";
 import { Session, Options, type Round } from "./modules/flashcards/Session";
+import { ReviewView } from "./modules/flashcards/ReviewView";
 import {
   activeRoutes,
   cardPath,
@@ -75,21 +85,17 @@ import {
   practicePaths,
 } from "./modules/routes";
 import {
-  GrammarList,
   GrammarSession,
   type GrammarRound,
 } from "./modules/grammar/Grammar";
 import type { GrammarLibrary } from "./modules/grammar/model";
-import { Reading } from "./modules/reading/Reading";
 import {
   readingDeck,
-  readingDeckId,
   type StoryLibrary,
 } from "./modules/reading/model";
 import {
   AudioProvider,
   AudioSettingsPanel,
-  SilentToggle,
 } from "./modules/practice/Audio";
 import { Practice } from "./modules/practice/Practice";
 import { Stats } from "./modules/stats/Stats";
@@ -100,7 +106,7 @@ const grammarRoute = activeRoutes.grammar;
 const readingRoute = activeRoutes.reading;
 const statsRoute = activeRoutes.stats;
 const pages = [
-  "Yol",
+  "Bugün",
   "Tekrar",
   statsRoute.title,
   "Ayarlar",
@@ -114,32 +120,26 @@ const practicePage = 6;
 const navigation = [
   [House, 0],
   [Layers, 1],
-
   [PenLine, practicePage],
   [ChartNoAxesColumn, 2],
-  [Settings, 3],
 ] as const;
 const languages = { en: "İngilizce", jp: "Japonca" };
-const deckIcons: Record<string, typeof MessagesSquare> = {
-  daily: MessagesSquare,
-  travel: TrainFront,
-  work: BriefcaseBusiness,
-  b1_workplace: BriefcaseBusiness,
-};
 const base = import.meta.env.BASE_URL;
+
 function pageFromPath(path: string) {
   if (path === cardPath) return 1;
   if (practicePaths.includes(path)) return practicePage;
   const index = pagePaths.indexOf(path);
   return index === -1 ? 0 : index;
 }
+
 function Flag({ jp }: { jp: boolean }) {
   return (
     <svg
-      width="26"
-      height="18"
+      width="20"
+      height="14"
       viewBox="0 0 26 18"
-      style={{ borderRadius: 3 }}
+      style={{ borderRadius: 2 }}
       aria-hidden
     >
       {jp ? (
@@ -171,6 +171,7 @@ function Flag({ jp }: { jp: boolean }) {
     </svg>
   );
 }
+
 function App({
   library: baseLibrary,
   grammar: baseGrammar,
@@ -189,16 +190,61 @@ function App({
   const [state, set] = useState(initial),
     [url, setUrl] = useState(() => location.href);
   const [temporary, warn] = useState(false);
+  const [langMenuOpen, setLangMenuOpen] = useState(false);
+  const langMenuRef = useRef<HTMLDivElement>(null);
+
   useEffect(() => {
     const show = () => warn(true);
     window.addEventListener("draft-unavailable", show);
     return () => window.removeEventListener("draft-unavailable", show);
   }, []);
+
+  useEffect(() => {
+    if (!langMenuOpen) return;
+    const onPointerDown = (e: PointerEvent) => {
+      if (!langMenuRef.current?.contains(e.target as Node))
+        setLangMenuOpen(false);
+    };
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setLangMenuOpen(false);
+    };
+    window.addEventListener("pointerdown", onPointerDown);
+    window.addEventListener("keydown", onKeyDown);
+    return () => {
+      window.removeEventListener("pointerdown", onPointerDown);
+      window.removeEventListener("keydown", onKeyDown);
+    };
+  }, [langMenuOpen]);
+
+  const [activeLevels, setActiveLevels] = useState<{ en: string; jp: string }>(
+    () => ({
+      en: readSavedLevel("en"),
+      jp: readSavedLevel("jp"),
+    }),
+  );
+  const activeLevel = activeLevels[state.lang];
+  const selectActiveLevel = useCallback(
+    (level: string) => {
+      saveLevel(state.lang, level);
+      setActiveLevels((prev) => ({ ...prev, [state.lang]: level }));
+    },
+    [state.lang],
+  );
+
+  const [tempo, setTempo] = useState<Tempo>(readSavedTempo);
+  const selectTempo = useCallback((next: Tempo) => {
+    saveTempo(next);
+    setTempo(next);
+  }, []);
+
   const currentUrl = new URL(url);
   const path = currentUrl.pathname.startsWith(base)
     ? "/" + currentUrl.pathname.slice(base.length).replace(/\/+$/, "")
     : "/";
   const page = pageFromPath(path);
+  const inPracticeHub =
+    page === practicePage || page === grammarPage || page === readingPage;
+
   const [englishLevelsLoaded, setEnglishLevelsLoaded] = useState<
     Partial<Record<LazyEnglishLevel, EnglishLevelContent>>
   >({});
@@ -219,6 +265,7 @@ function App({
       ),
     );
   }, []);
+
   const runId = currentUrl.searchParams.get("run");
   const run = useMemo(
     () => (runId ? loadRun(state, runId) : undefined),
@@ -245,6 +292,7 @@ function App({
       );
     }
   }, [writingPage, drawingKanji]);
+
   const waitingForJapanese = japaneseLevels.some(
     (level) => !japaneseLevelsLoaded[level],
   );
@@ -266,20 +314,59 @@ function App({
       !baseStories[state.lang].some(({ id }) => id === run.story) &&
       !isLazyEnglishLevel(runLevel) &&
       !englishLevelsLoaded.B1);
+
+  const curriculumLevel = runLevel ?? activeLevel;
+
   useEffect(() => {
     if (isLazyEnglishLevel(runLevel)) requestEnglishLevel(runLevel);
+    else if (page === 0 && state.lang === "en" && isLazyEnglishLevel(activeLevel))
+      requestEnglishLevel(activeLevel);
     else if (
       page === 2 ||
       (state.lang === "en" && !run?.step && page !== 0 && page !== 3)
     )
       lazyEnglishLevels.forEach(requestEnglishLevel);
-  }, [page, state.lang, run?.step, runLevel, requestEnglishLevel]);
+  }, [page, state.lang, run?.step, runLevel, activeLevel, requestEnglishLevel]);
+
   useEffect(() => {
     if ((state.lang === "jp" && page !== 3) || runLevel === "N5")
       requestJapaneseLevel("N5");
     if (isJapaneseLevel(runLevel)) requestJapaneseLevel(runLevel);
+    if (page === 0 && state.lang === "jp" && isJapaneseLevel(activeLevel))
+      requestJapaneseLevel(activeLevel);
     if (japaneseLibraryPage) japaneseLevels.forEach(requestJapaneseLevel);
-  }, [state.lang, page, runLevel, japaneseLibraryPage, requestJapaneseLevel]);
+  }, [
+    state.lang,
+    page,
+    runLevel,
+    activeLevel,
+    japaneseLibraryPage,
+    requestJapaneseLevel,
+  ]);
+
+  // Load active curriculum units on demand (never on Settings or unrelated levels).
+  const [loadedUnits, setLoadedUnits] = useState<{
+    level: string;
+    units: Unit[];
+  }>();
+  const [curriculumError, setCurriculumError] = useState(false);
+  const needCurriculum = page === 0 || Boolean(run?.step);
+  useEffect(() => {
+    if (!needCurriculum) return;
+    let current = true;
+    setCurriculumError(false);
+    loadCurriculumUnits(curriculumLevel)
+      .then((units) => {
+        if (current) setLoadedUnits({ level: curriculumLevel, units });
+      })
+      .catch(() => {
+        if (current) setCurriculumError(true);
+      });
+    return () => {
+      current = false;
+    };
+  }, [needCurriculum, curriculumLevel]);
+
   const {
     library,
     grammar,
@@ -322,6 +409,7 @@ function App({
     drawingKanji,
     writing,
   ]);
+
   const round = run?.round,
     grammarRound = run?.grammar;
   function sync(s: State) {
@@ -366,9 +454,10 @@ function App({
     window.addEventListener("popstate", back);
     return () => window.removeEventListener("popstate", back);
   }, []);
-  function navigate(path: string, replace = false) {
+  function navigate(targetPath: string, replace = false) {
     stopSpeech();
-    const href = base + path.slice(1);
+    setLangMenuOpen(false);
+    const href = base + targetPath.slice(1);
     if (href !== location.pathname + location.search + location.hash)
       window.history[replace ? "replaceState" : "pushState"](
         run?.step && href === base ? { station: run.step } : null,
@@ -402,30 +491,157 @@ function App({
     if (grammar.turns.length)
       open({ title: grammar.title, path: "/grammar", grammar });
   }
-  const { lang, progress, history, light } = state,
+
+  const { lang, progress, light } = state,
     jp = lang === "jp";
   const personal = readingDeck(state.reading, lang);
+  // Omit the redundant legacyN5 duplicate deck view; all 60 legacy cards live inside the 6 themed N5 decks.
   const decks = personal.cards.length
-      ? [...library[lang], personal]
-      : library[lang],
-    cards = decks.flatMap((d) => d.cards);
-  const search = useFilter("Deste veya kelime ara");
-  const filteredDecks = (jp && legacyN5 ? [legacyN5, ...decks] : decks).filter(
-    (d) =>
-      page === 0 ||
-      search.matches(d.name, d.id) ||
-      d.cards.some((c) =>
-        search.matches(c.front, c.meaning, c.romaji, c.furigana),
-      ),
-  );
+    ? [...library[lang], personal]
+    : library[lang];
+  const cards = decks.flatMap((d) => d.cards);
+
   const loadingDecks = jp
     ? waitingForJapanese
     : lazyEnglishLevels.some((l) => !englishLevelsLoaded[l]);
-  const daily = history[lang],
-    today = daily[day()] ?? 0;
+  // Unified daily goal: drive from state.activity[lang] so every activity counts.
+  const todayActivity = state.activity[lang][day(new Date(now))] ?? 0;
+  const streakCount = streak(totalActivity(state.activity));
   const learned = (c: Card) => progress[c.id]?.reps > 0;
   const count = cards.filter(learned).length,
     due = cards.filter((c) => progress[c.id]?.due <= now).length;
+
+  const loadingActiveCurriculum =
+    (isLazyEnglishLevel(curriculumLevel) &&
+      !englishLevelsLoaded[curriculumLevel]) ||
+    (isJapaneseLevel(curriculumLevel) && !japaneseLevelsLoaded[curriculumLevel]);
+
+  const builtPath = useMemo(() => {
+    if (loadedUnits?.level !== curriculumLevel || loadingActiveCurriculum)
+      return [];
+    return buildLevelPath({
+      lang,
+      active: curriculumLevel,
+      units: loadedUnits.units,
+      library,
+      grammar,
+      stories,
+      sounds,
+      legacyN5,
+    });
+  }, [
+    loadedUnits,
+    curriculumLevel,
+    loadingActiveCurriculum,
+    lang,
+    library,
+    grammar,
+    stories,
+    sounds,
+    legacyN5,
+  ]);
+
+  const dailyPlaylist = useMemo(() => {
+    if (page !== 0 || !builtPath.length) return undefined;
+    return buildDailyPlaylist({
+      state,
+      activeLevel,
+      path: builtPath,
+      library,
+      grammar,
+      stories,
+      tempo,
+      now,
+    });
+  }, [
+    page,
+    builtPath,
+    state,
+    activeLevel,
+    library,
+    grammar,
+    stories,
+    tempo,
+    now,
+  ]);
+
+  const lastRun = loadRun(state, null);
+  const pendingRun =
+    lastRun &&
+    !lastRun.done &&
+    (!lastRun.step || lastRun.step.startsWith(`${lang}/${activeLevel}/`)) &&
+    (!lastRun.story || stories[lang].some((s) => s.id === lastRun.story))
+      ? lastRun
+      : undefined;
+
+  // Resolve next chained step for either an active Daily Playlist or a guided Yol unit step.
+  const nextDestination = useMemo<Destination | undefined>(() => {
+    if (!run) return undefined;
+    if (run.playlist) {
+      const nextIdx = run.playlist.index + 1;
+      if (nextIdx >= run.playlist.items.length) return undefined;
+      const rawNext = run.playlist.items[nextIdx];
+      const nextPlaylist = { ...run.playlist, index: nextIdx };
+      if (rawNext.recap && rawNext.round) {
+        // Refresh lock-in recap cards to prioritize any cards missed during earlier stages.
+        const fallback = rawNext.round.cards;
+        const limit = fallback.length;
+        const seen = new Set<string>();
+        const refreshed: Card[] = [];
+        const addCard = (card: Card) => {
+          if (!seen.has(card.id) && refreshed.length < limit) {
+            seen.add(card.id);
+            refreshed.push(card);
+          }
+        };
+        for (const card of cards) {
+          if (state.progress[card.id]?.reps === 0) addCard(card);
+        }
+        for (const card of fallback) addCard(card);
+        return {
+          ...rawNext,
+          round: { ...rawNext.round, cards: refreshed },
+          playlist: nextPlaylist,
+        };
+      }
+      const unit = builtPath.find((u) =>
+        u.steps.some((s) => s.step === rawNext.step),
+      );
+      const adapted = adaptStepForSilentMode(
+        rawNext,
+        unit,
+        state,
+        library,
+        stories,
+        run.playlist.tempo,
+      );
+      return { ...adapted, playlist: nextPlaylist };
+    }
+    if (run.step && builtPath.length) {
+      const allSteps = builtPath.flatMap((u) => u.steps);
+      const currentIdx = allSteps.findIndex((s) => s.step === run.step);
+      if (currentIdx >= 0 && currentIdx + 1 < allSteps.length) {
+        const rawNext = allSteps[currentIdx + 1];
+        const unit = builtPath.find((u) =>
+          u.steps.some((s) => s.step === rawNext.step),
+        );
+        return adaptStepForSilentMode(
+          rawNext,
+          unit,
+          state,
+          library,
+          stories,
+          tempo,
+        );
+      }
+    }
+    return undefined;
+  }, [run, builtPath, cards, state, library, stories, tempo]);
+
+  const advanceStep = nextDestination
+    ? () => open(nextDestination)
+    : undefined;
+
   const change: Change = async (update, finish = false, turn) => {
     try {
       const next = await save(
@@ -513,53 +729,13 @@ function App({
       index,
     );
   }
-  const pending = grammar[lang].flatMap((lesson) =>
+  const pendingGrammar = grammar[lang].flatMap((lesson) =>
     lesson.exercises
       .filter((e) => state.grammar.mistakes[e.id]?.streak < masteryTarget)
       .map((exercise) => ({ lesson, exercise })),
   );
   const hard = cards.filter((c) => progress[c.id]?.reps === 0);
-  const actions = (
-    <div className="review-actions">
-      {due > 0 && (
-        <button
-          className="audio-button practice-emphasis"
-          onClick={() =>
-            start({
-              name: "Bugünkü tekrar",
-              cards: queue(
-                cards.filter((c) => progress[c.id]?.due <= now),
-                progress,
-              ),
-            })
-          }
-        >
-          {due} kartı şimdi tekrar et
-        </button>
-      )}
-      {hard.length > 0 && (
-        <button
-          className="audio-button"
-          onClick={() => start({ name: "Takıldığın kartlar", cards: hard })}
-        >
-          Takıldığın kartları yeniden dene · {hard.length}
-        </button>
-      )}
-      <button
-        className="audio-button"
-        disabled={!pending.length}
-        onClick={() =>
-          startGrammar({
-            kind: "review",
-            title: "Hatalı Soruları Tekrar Et",
-            turns: pending,
-          })
-        }
-      >
-        {pending.length} dil bilgisi hatanı tekrar et
-      </button>
-    </div>
-  );
+
   function availableCards(items: Card[]) {
     return queue(
       items.filter((c) => !progress[c.id] || progress[c.id].due <= now),
@@ -567,8 +743,8 @@ function App({
     );
   }
   function deckRound(name: string, items: Card[]) {
-    const ready = availableCards(items);
-    if (ready.length) start({ name, cards: ready });
+    const readyCards = availableCards(items);
+    if (readyCards.length) start({ name, cards: readyCards });
     else if (
       confirm(
         "Bu destede zamanı gelen kart kalmadı. Erken tekrar yapmak ister misin?",
@@ -576,15 +752,45 @@ function App({
     )
       start({ name, cards: queue(items, progress) });
   }
+  function openDueReview() {
+    if (due > 0) {
+      start({
+        name: "Bugünkü tekrar",
+        cards: queue(
+          cards.filter((c) => progress[c.id]?.due <= now),
+          progress,
+        ),
+      });
+    } else {
+      go(1);
+    }
+  }
   function tour() {
+    // Scope 10-card tour to active level (and lower/studied decks) to prevent upward level leakage.
+    const scoped = scopeDecksForLevel(lang, activeLevel, decks, state, {
+      includeKana: activeLevel === "Kana",
+      preferActive: true,
+    });
+    const sourceDecks = scoped.length ? scoped : decks;
     const mixed = Array.from(
-      { length: Math.max(...decks.map((d) => d.cards.length)) },
-      (_, i) => decks.map((d) => d.cards[i]).filter(Boolean),
+      { length: Math.max(...sourceDecks.map((d) => d.cards.length)) },
+      (_, i) => sourceDecks.map((d) => d.cards[i]).filter(Boolean),
     ).flat();
-    const today = availableCards(mixed).slice(0, 10);
-    if (today.length)
-      start({ name: today.length + " Kartlık Metro Turu", cards: today });
+    const todayCards = availableCards(mixed).slice(0, 10);
+    if (todayCards.length)
+      start({
+        name: todayCards.length + " Kartlık Metro Turu",
+        cards: todayCards,
+      });
     else deckRound("Erken tekrar", queue(mixed, progress).slice(0, 10));
+  }
+  function startDailyPlaylist() {
+    if (!dailyPlaylist?.items.length) return;
+    const [first] = dailyPlaylist.items;
+    open({
+      ...first,
+      playlist: { tempo, items: dailyPlaylist.items, index: 0 },
+    });
   }
   async function upload(file: File) {
     try {
@@ -605,15 +811,20 @@ function App({
       );
     }
   }
+
+  const activeNav = inPracticeHub ? practicePage : page;
+
   return (
     <SessionContext.Provider value={{ state, run }}>
-      <AudioProvider settings={state.audio}>
+      <AudioProvider settings={state.audio} navigate={navigate}>
         <div className={light ? "app light" : "app"}>
           {round ? (
             <Session
               key={runId}
               retry={start}
               {...{ round, state, change, rate, undoRating }}
+              onAdvance={advanceStep}
+              nextTitle={nextDestination?.title}
               close={() => {
                 go(0);
               }}
@@ -623,47 +834,111 @@ function App({
               key={runId}
               round={grammarRound}
               {...{ state, change }}
-              guided={Boolean(run?.step)}
-              close={() => navigate(run?.step ? "/" : "/grammar", true)}
+              guided={Boolean(run?.step || run?.playlist)}
+              onAdvance={advanceStep}
+              nextTitle={nextDestination?.title}
+              close={() =>
+                navigate(run?.step || run?.playlist ? "/" : "/grammar", true)
+              }
             />
           ) : (
             <>
               <main>
-                <header className="row">
+                <header className="topbar row">
                   <div className="brand">
                     <span>
-                      <TrainFront size={24} strokeWidth={2.5} />
+                      <TrainFront size={19} strokeWidth={2.5} />
                     </span>
                     Metro<b>Lingo</b>
                   </div>
-                  <div className="flex gap-3 items-center">
-                    <div className="streak">
-                      <Flame fill="#ff9138" color="#ff9138" size={19} />
-                      {streak(totalActivity(state.activity))} gün
+                  <div className="topbar-controls">
+                    <div className="lang-menu-wrap" ref={langMenuRef}>
+                      <button
+                        type="button"
+                        className="topbar-pill lang-pill"
+                        aria-label={`Dil: ${languages[lang]}`}
+                        aria-haspopup="menu"
+                        aria-expanded={langMenuOpen}
+                        onClick={() => setLangMenuOpen((v) => !v)}
+                      >
+                        <Flag jp={jp} />
+                        <span>{jp ? "JP" : "EN"}</span>
+                        <ChevronDown size={14} aria-hidden />
+                      </button>
+                      {langMenuOpen && (
+                        <div
+                          className="lang-dropdown panel"
+                          role="menu"
+                          aria-label="Dil seçimi"
+                        >
+                          {(["en", "jp"] as const).map((l) => (
+                            <button
+                              key={l}
+                              type="button"
+                              role="menuitemradio"
+                              aria-checked={lang === l}
+                              onClick={() => {
+                                setLangMenuOpen(false);
+                                if (l !== lang) void change({ ...state, lang: l });
+                              }}
+                            >
+                              <Flag jp={l === "jp"} />
+                              <span>
+                                {languages[l]}{" "}
+                                <small>
+                                  ({l === "en" ? "A1-C1" : "Kana–N1"})
+                                </small>
+                              </span>
+                            </button>
+                          ))}
+                        </div>
+                      )}
                     </div>
                     <button
-                      className="square"
-                      aria-label={light ? "Koyu temaya geç" : "Açık temaya geç"}
-                      onClick={() => change({ ...state, light: !light })}
+                      type="button"
+                      className="topbar-icon"
+                      aria-label="Sessiz Metro Modu"
+                      aria-pressed={state.audio.silent}
+                      title={
+                        state.audio.silent
+                          ? "Sessiz Metro Modu · Açık"
+                          : "Sessiz Metro Modu · Kapalı"
+                      }
+                      onClick={() => {
+                        stopSpeech();
+                        void change({
+                          ...state,
+                          audio: {
+                            ...state.audio,
+                            silent: !state.audio.silent,
+                          },
+                        });
+                      }}
                     >
-                      {light ? <Moon /> : <Sun />}
+                      {state.audio.silent ? (
+                        <VolumeX size={19} />
+                      ) : (
+                        <Volume2 size={19} />
+                      )}
+                    </button>
+                    <div
+                      className="streak"
+                      aria-label={`Günlük seri: ${streakCount} gün`}
+                    >
+                      <Flame fill="#ff9138" color="#ff9138" size={16} aria-hidden />
+                      <span>{streakCount}</span>
+                    </div>
+                    <button
+                      type="button"
+                      className="topbar-icon"
+                      aria-label="Ayarlar"
+                      aria-current={page === 3 ? "page" : undefined}
+                      onClick={() => go(3)}
+                    >
+                      <Settings size={19} />
                     </button>
                   </div>
                 </header>
-                {page !== 3 && <SilentToggle {...{ state, change }} />}
-                <div className="langs">
-                  {(["en", "jp"] as const).map((l) => (
-                    <button
-                      key={l}
-                      aria-pressed={lang === l}
-                      onClick={() => change({ ...state, lang: l })}
-                    >
-                      <Flag jp={l === "jp"} />
-                      {languages[l]}{" "}
-                      <span>({l === "en" ? "A1-C1" : "Kana–N1"})</span>
-                    </button>
-                  ))}
-                </div>
                 {temporary && (
                   <p role="alert">
                     Cihazda yer açana kadar yarım kalan turunu yalnızca bu
@@ -688,176 +963,74 @@ function App({
                 {page === 0 ? (
                   <Path
                     key={lang}
-                    {...{
-                      state,
-                      library,
-                      grammar,
-                      stories,
-                      sounds,
-                      open,
-                      resume,
-                      englishLevelsLoaded,
-                      requestEnglishLevel,
-                      japaneseLevelsLoaded,
-                      legacyN5,
-                      requestJapaneseLevel,
-                    }}
+                    state={state}
+                    activeLevel={activeLevel}
+                    onSelectLevel={selectActiveLevel}
+                    path={builtPath}
+                    loadingContent={loadingActiveCurriculum}
+                    error={curriculumError}
+                    playlist={dailyPlaylist}
+                    tempo={tempo}
+                    onSelectTempo={selectTempo}
+                    onStartPlaylist={startDailyPlaylist}
+                    pending={pendingRun}
+                    open={open}
+                    resume={resume}
+                    todayActivity={todayActivity}
+                    learnedCount={count}
+                    dueCount={due}
+                    onOpenDue={openDueReview}
                   />
                 ) : (
-                  page !== readingPage &&
-                  page !== practicePage && <h1>{pages[page]}</h1>
+                  !inPracticeHub && <h1>{pages[page]}</h1>
                 )}
                 {page === 1 && (
-                  <>
-                    {actions}
-                    {search.bar}
-                    {loadingDecks ? (
-                      <p role="status">Desteler yükleniyor…</p>
-                    ) : (
-                      !filteredDecks.length && (
-                        <p role="status">Deste bulunamadı.</p>
-                      )
-                    )}
-                  </>
-                )}
-                {page === 0 && (
-                  <button
-                    className="primary"
-                    disabled={!cards.length}
-                    onClick={tour}
-                  >
-                    Tura Başla <ArrowRight />
-                  </button>
-                )}
-                {page === 0 && (
-                  <section className="stats panel">
-                    <div className="goal">
-                      <div className="row">
-                        <strong>
-                          <Target /> Günlük hedef
-                        </strong>
-                        <span>
-                          <b>{today}</b> / 10 kart
-                        </span>
-                      </div>
-                      <small>Her değerlendirme hedefe bir kart ekler.</small>
-                      <progress max="10" value={Math.min(today, 10)} />
-                    </div>
-                    <div className="numbers">
-                      {(
-                        [
-                          [CheckCircle2, count, "Çalışılan"],
-                          [RotateCcw, due, "Tekrar bekleyen"],
-                        ] as const
-                      ).map(([Icon, n, label]) => (
-                        <div key={label}>
-                          <i>
-                            <Icon />
-                          </i>
-                          <div>
-                            <b>{n}</b>
-                            <small>{label}</small>
-                          </div>
-                        </div>
-                      ))}
-                    </div>
-                  </section>
-                )}
-                {page === 0 && (
-                  <div className="row sectionTitle">
-                    <h2>Destelerim</h2>
-                    <button onClick={() => go(1)}>
-                      Tümünü gör <ChevronRight size={17} />
-                    </button>
-                  </div>
-                )}
-                {page < 2 && (
-                  <div className="decks">
-                    {filteredDecks.map(({ id, name, cards }) => {
-                      const Icon = deckIcons[id] ?? Layers,
-                        total = cards.filter(learned).length;
-                      return (
-                        <button
-                          key={id}
-                          className="deck panel"
-                          onClick={() => deckRound(name, cards)}
-                        >
-                          <i>
-                            {id === readingDeckId ? (
-                              <Bookmark />
-                            ) : jp ? (
-                              id.startsWith("n") ? (
-                                <BookOpen />
-                              ) : id === "hiragana" ? (
-                                "あ"
-                              ) : (
-                                "ア"
-                              )
-                            ) : (
-                              <Icon />
-                            )}
-                          </i>
-                          <div>
-                            <strong>{name}</strong>
-                            <small>
-                              {cards.length} kart
-                              {page !== 0 ? " · " + total + " öğrenildi" : ""}
-                            </small>
-                            {page !== 0 && (
-                              <progress value={total} max={cards.length} />
-                            )}
-                          </div>
-                          <ChevronRight size={20} />
-                        </button>
-                      );
-                    })}
-                  </div>
-                )}
-                {page === 1 && (
-                  <button
-                    className="primary"
-                    disabled={!cards.length}
-                    onClick={tour}
-                  >
-                    10 Kartlık Metro Turu <ArrowRight />
-                  </button>
+                  <ReviewView
+                    state={state}
+                    decks={decks}
+                    activeLevel={activeLevel}
+                    loadingDecks={loadingDecks}
+                    now={now}
+                    due={due}
+                    hardCount={hard.length}
+                    pendingGrammarCount={pendingGrammar.length}
+                    onTour={tour}
+                    onReviewDue={openDueReview}
+                    onReviewHard={() =>
+                      start({ name: "Takıldığın kartlar", cards: hard })
+                    }
+                    onReviewGrammar={() =>
+                      startGrammar({
+                        kind: "review",
+                        title: "Hatalı Soruları Tekrar Et",
+                        turns: pendingGrammar,
+                      })
+                    }
+                    onOpenDeck={deckRound}
+                  />
                 )}
                 {page === 2 && (
-                  <>
-                    {actions}
-                    <Stats {...{ state, library, grammar, stories, now }} />
-                  </>
+                  <Stats {...{ state, library, grammar, stories, now }} />
                 )}
-                {(page === practicePage || page === readingPage) &&
-                  waitingForRun && <p role="status">İçerik yükleniyor…</p>}
-                {page === practicePage && !waitingForRun && (
+                {inPracticeHub && waitingForRun && (
+                  <p role="status">İçerik yükleniyor…</p>
+                )}
+                {inPracticeHub && !waitingForRun && (
                   <Practice
                     key={url + lang + state.epoch}
-                    {...{ sounds, open, run, navigate, path }}
-                    {...{ library, stories, state, change }}
-                    writing={writingContent}
-                  />
-                )}
-                {page === grammarPage && !!grammar[lang].length && (
-                  <GrammarList
-                    lessons={grammar[lang]}
-                    state={state}
-                    start={startGrammar}
-                  />
-                )}
-                {page === readingPage && !waitingForRun && (
-                  <Reading
-                    key={url + lang + state.epoch}
-                    storyId={run?.story}
-                    open={open}
-                    guided={Boolean(run?.step)}
-                    back={() => {
-                      navigate(run?.step ? "/" : "/reading", true);
-                      if (!run?.step)
-                        window.history.replaceState({ story: run?.story }, "");
+                    {...{
+                      sounds,
+                      open,
+                      startGrammar,
+                      run,
+                      navigate,
+                      path,
+                      activeLevel,
                     }}
-                    stories={stories[lang]}
-                    {...{ state, change }}
+                    {...{ library, grammar, stories, state, change }}
+                    writing={writingContent}
+                    onAdvance={advanceStep}
+                    nextTitle={nextDestination?.title}
                   />
                 )}
                 {page === 3 && (
@@ -866,6 +1039,9 @@ function App({
                     <section className="panel settings">
                       <h2>Görünüm</h2>
                       <button
+                        aria-label={
+                          light ? "Koyu temaya geç" : "Açık temaya geç"
+                        }
                         onClick={() => change({ ...state, light: !light })}
                       >
                         {light ? <Sun /> : <Moon />}
@@ -886,8 +1062,10 @@ function App({
                       </button>
                       <strong>Japonca okuma yardımı</strong>
                       <small>
-                        Bu ayarlar okunuş etiketlerini değiştirir. Kana
-                        kartlarında ipucunu yalnızca arka yüzde görürsün.
+                        Bu ayarlar kart arka yüzündeki ve okuma/dil bilgisi
+                        ekranlarındaki okunuş etiketlerini değiştirir. Kart ön
+                        yüzünde okunuşlar gizlidir; dilersen “İpucu Göster” ile
+                        açabilirsin.
                       </small>
                       <Options state={state} change={change} />
                     </section>
@@ -916,20 +1094,6 @@ function App({
                     </section>
                   </>
                 )}
-                {page !== practicePage && (
-                  <div className="shortcuts">
-                    {[grammarPage, readingPage].map((i) => (
-                      <button
-                        key={i}
-                        className="audio-button"
-                        aria-current={page === i ? "page" : undefined}
-                        onClick={() => go(i)}
-                      >
-                        {pages[i]}
-                      </button>
-                    ))}
-                  </div>
-                )}
                 <footer>
                   <CloudCheck size={17} />
                   {ready
@@ -937,16 +1101,12 @@ function App({
                     : "Çevrimdışı kullanım hazırlanıyor…"}
                 </footer>
               </main>
-              <nav>
+              <nav aria-label="Ana menü">
                 <div>
                   {navigation.map(([Icon, i]) => (
                     <button
                       key={i}
-                      aria-current={
-                        (page === 4 || page === 5 ? 0 : page) === i
-                          ? "page"
-                          : undefined
-                      }
+                      aria-current={activeNav === i ? "page" : undefined}
                       onClick={() => go(i)}
                     >
                       <Icon size={23} />

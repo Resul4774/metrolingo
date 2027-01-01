@@ -181,3 +181,194 @@ main > .silent-toggle {
 .practice-panel > [role="status"]:empty {
   display: none;
 }
+
+.link-button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 4px;
+  color: var(--accent);
+  text-decoration: underline;
+  font-weight: 650;
+  background: transparent;
+}
+
+.front-hint-toggle {
+  margin: 12px auto 0;
+  padding: 6px 14px;
+  font-size: 13px;
+}
+
+.next-step-hint {
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.step-chain-actions {
+  display: grid;
+  gap: 8px;
+  width: 100%;
+  margin-top: 8px;
+}
+
+.scope-toggle-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.scope-toggle-row .audio-button {
+  flex: 1 1 auto;
+  font-size: 13px;
+}
+
+.review-page {
+  display: grid;
+  gap: 12px;
+}
+
+.review-hero {
+  padding: 16px;
+  display: grid;
+  gap: 10px;
+}
+
+.review-hero .primary {
+  margin-top: 0;
+}
+
+.review-hero .review-actions {
+  margin: 0;
+}
+
+.review-scope-note {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.review-scope-note b {
+  color: var(--accent);
+}
+
+.level-filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.level-filter-pills .audio-button {
+  padding: 6px 12px;
+  font-size: 13px;
+}
+
+.deck-groups {
+  display: grid;
+  gap: 18px;
+}
+
+.deck-group-title {
+  font-size: 15px;
+  font-weight: 750;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 6px;
+}
+
+.deck-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.due-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  background: var(--bg);
+  color: var(--muted);
+  border: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.due-badge[data-due="true"] {
+  background: var(--tint);
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.kana-modes {
+  display: grid;
+  gap: 10px;
+}
+
+.kana-mode-card {
+  width: 100%;
+  justify-content: flex-start;
+  text-align: left;
+  padding: 12px 14px;
+  gap: 12px;
+}
+
+.kana-mode-card > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.kana-mode-card strong {
+  display: block;
+  font-size: 15px;
+}
+
+.kana-mode-card small {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.kana-group-card {
+  display: grid;
+  gap: 8px;
+  padding: 10px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+}
+
+.kana-group-card select {
+  width: 100%;
+  min-height: 44px;
+  padding: 6px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.kana-options {
+  border-top: 1px solid var(--border);
+  padding-top: 8px;
+}
+
+.kana-options summary {
+  cursor: pointer;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.kana-options .practice-actions {
+  margin-top: 6px;
+}

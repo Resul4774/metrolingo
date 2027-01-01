@@ -1,5 +1,7 @@
 import { test, expect, type Page } from "@playwright/test";
 import { readFileSync, readdirSync } from "node:fs";
+import { openPracticeMode, selectLevel, switchLang } from "./helpers";
+
 const btn = (p: Page, name: string) =>
   p.getByRole("button", { name, exact: true });
 async function backup(p: Page) {
@@ -54,14 +56,16 @@ test("concurrent theme and SM-2 changes survive both reloads", async ({
 }) => {
   await ready(page);
   const other = await context.newPage();
-  await other.goto("./");
-  await btn(page, "Tura Başla").click();
+  await other.goto("./settings");
+  await btn(page, "Tekrar").click();
+  await btn(page, "10 Kartlık Metro Turu").click();
   await btn(page, "Cevabı Göster").click();
   await Promise.all([
     btn(page, "İyi").click(),
     btn(other, "Açık temaya geç").click(),
   ]);
   await expect(page.locator(".light")).toBeVisible();
+  await btn(other, "Bugün").click();
   await expect(other.locator(".goal b")).toHaveText("1");
   await btn(page, "Turu bitir").click();
   for (const p of [other, page]) {
@@ -89,10 +93,11 @@ test("missing Japanese pack leaves English, settings and backups usable offline"
     }),
   ).toBe(true);
   await page.reload();
-  await btn(page, "Japonca (Kana–N1)").click();
+  await switchLang(page, "jp");
   await expect(page.getByText(/Kanji çizimi paketi eksik/)).toBeVisible();
-  await btn(page, "İngilizce (A1-C1)").click();
-  await btn(page, "Tura Başla").click();
+  await switchLang(page, "en");
+  await btn(page, "Tekrar").click();
+  await btn(page, "10 Kartlık Metro Turu").click();
   await btn(page, "Cevabı Göster").click();
   await btn(page, "İyi").click();
   await btn(page, "Turu bitir").click();
@@ -113,6 +118,7 @@ test("hung voice times out, retries and skips without accepting stale events", a
   await page.evaluate(() => (window as any).last.onend());
   await expect(page.getByText("2 / 5")).toBeVisible();
   await expect(page.locator(".grammar-choices button:disabled")).toHaveCount(4);
+  await btn(page, "Bugün").click();
   await btn(page, "Ayarlar").click();
   expect((await backup(page)).listening.en).toEqual({
     answered: 0,
@@ -147,29 +153,28 @@ test("offline curriculum, exact resume, lesson back and level slots", async ({
   await context.setOffline(true);
   await page.reload();
   await expect(page.locator("nav button")).toHaveText([
-    "Yol",
+    "Bugün",
     "Tekrar",
     "Pratik",
     "İlerleme",
-    "Ayarlar",
   ]);
-  await btn(page, "Kaldığın Yerden Devam Et").click();
+  await page.getByRole("button", { name: /^Seansa Başla/ }).click();
   await btn(page, "Cevabı Göster").click();
   await btn(page, "İyi").click();
   await btn(page, "Cevabı Göster").click();
   const word = await page.locator(".face strong").innerText();
   await btn(page, "Turu bitir").click();
   await page.reload();
-  await btn(page, "Kaldığın Yerden Devam Et").click();
+  await btn(page, "Seansa Devam Et").click();
   await expect(page.locator(".face strong")).toHaveText(word);
   await expect(btn(page, "İyi")).toBeVisible();
   await btn(page, "Turu bitir").click();
   await expect(page.locator(".goal b")).toHaveText("1");
-  await btn(page, "B2").click();
+  await selectLevel(page, "B2");
   await expect(page.locator(".unit").first()).toContainText(
     "Vardiyayı devralmak",
   );
-  await btn(page, "A2").click();
+  await selectLevel(page, "A2");
   await expect(page.locator(".unit").first()).toContainText("İlk iş günüm");
   await page
     .locator(".unit")
@@ -188,28 +193,37 @@ test("Kana recognition, traps, voiced sounds, words and drawing fit 390 × 844",
   page,
 }) => {
   await ready(page);
-  await btn(page, "Japonca (Kana–N1)").click();
-  await btn(page, "N4").click();
+  await switchLang(page, "jp");
+  await selectLevel(page, "N4");
   await expect(
     page.getByRole("heading", { name: "İş ve okul planları" }),
   ).toBeVisible();
   await btn(page, "Pratik").click();
-  for (const name of [
-    "Hızlı Okuma",
+  // Mode 1: Akıllı Kana Tekrarı
+  await page.getByRole("button", { name: /Akıllı Kana Tekrarı/ }).click();
+  await expect(page.locator(".glyph")).toHaveText(/^[ぁ-ヿ]+$/);
+  await expect(page.locator(".grammar-choices button")).toHaveCount(4);
+  await page.locator(".grammar-choices button").first().click();
+  await btn(page, "Sonraki Soru").click();
+  await openPracticeMode(page, "Kana");
+
+  // Mode 2: Grup Seçerek Çalış across groups
+  for (const group of [
     "Tuzak Harfler",
     "Dakuten",
     "Handakuten",
     "Birleşik Sesler",
     "Gerçek Kelime Okuma",
   ]) {
-    await btn(page, name).click();
+    await page.getByLabel("Kana grubu").selectOption(group);
+    await page.getByRole("button", { name: /Grup Seçerek Çalış/ }).click();
     await expect(page.locator(".glyph")).toHaveText(/^[ぁ-ヿ]+$/);
     await expect(page.locator(".grammar-choices button")).toHaveCount(4);
     await page.locator(".grammar-choices button").first().click();
     await btn(page, "Sonraki Soru").click();
-    await btn(page, "Kana").click();
+    await openPracticeMode(page, "Kana");
   }
-  await btn(page, "Çizim").click();
+  await openPracticeMode(page, "Çizim");
   await aboveNav(page, "canvas");
   await aboveNav(page, ".drawing-check");
   expect(
@@ -242,9 +256,8 @@ test("Japanese answer and advance remain above nav on all five questions", async
 }) => {
   await speech(page);
   await ready(page);
-  await btn(page, "Japonca (Kana–N1)").click();
-  await btn(page, "Pratik").click();
-  await btn(page, "Dinleme").click();
+  await switchLang(page, "jp");
+  await openPracticeMode(page, "Dinleme");
   await btn(page, "Dinlemeye Başla").click();
   for (let i = 0; i < 5; i++) {
     await btn(page, "Dinle").click();
@@ -294,23 +307,29 @@ test("v4 restore migrates old vocabulary IDs with schedule and rejects invalid t
   expect(await backup(page)).toEqual(current);
 });
 
-test("path completion, retry queue and v5 roundtrip", async ({ page }) => {
+test("path completion, step chaining, retry queue and v5 roundtrip", async ({
+  page,
+}) => {
   await ready(page);
-  await btn(page, "Kaldığın Yerden Devam Et").click();
+  await page
+    .locator(".unit")
+    .first()
+    .getByRole("button", { name: /Kelime · Günlük Hayat · 10 kart/ })
+    .click();
   for (let i = 0; i < 10; i++) {
     await btn(page, "Cevabı Göster").click();
     await btn(page, i ? "İyi" : "Tekrar").click();
   }
   await expect(btn(page, "Takıldığın 1 kartı yeniden dene")).toBeVisible();
-  await btn(page, "Ana sayfaya dön").click();
-  await expect(page.locator(".hero")).toContainText("15 kart");
-  await btn(page, "Kaldığın Yerden Devam Et").click();
+  // Step chaining advances directly to the next unit step (15 cards).
+  await btn(page, "Sıradaki Adım").click();
+  await expect(page.getByText("1 / 15")).toBeVisible();
   for (let i = 0; i < 15; i++) {
     await btn(page, "Cevabı Göster").click();
     await btn(page, "İyi").click();
   }
-  await btn(page, "Ana sayfaya dön").click();
-  await expect(page.locator(".hero")).toContainText("To Be");
+  await btn(page, "Şimdilik bitir").click();
+  await expect(page.locator(".daily-hero")).toContainText("To Be");
   await btn(page, "Tekrar").click();
   await expect(
     page.getByText(/Takıldığın kartları yeniden dene/),
@@ -330,7 +349,7 @@ test("path completion, retry queue and v5 roundtrip", async ({ page }) => {
     buffer: Buffer.from(JSON.stringify(saved)),
   });
   await expect.poll(() => messages.at(-1)).toContain("geri yüklendi");
-  await btn(page, "Yol").click();
+  await btn(page, "Bugün").click();
   await expect(page.locator(".station[aria-current=step]")).toContainText(
     "To Be",
   );
@@ -340,29 +359,30 @@ test("JP kana sound, timer, hints and reading token targets", async ({
 }) => {
   await speech(page);
   await ready(page);
-  await btn(page, "Japonca (Kana–N1)").click();
+  await switchLang(page, "jp");
   await btn(page, "Pratik").click();
-  await btn(page, "Ses-Harf Eşleştirme").click();
+  await page.getByRole("button", { name: /Ses-Harf Refleksi/ }).click();
   await expect(page.locator(".grammar-choices button:disabled")).toHaveCount(4);
   await btn(page, "Dinle").click();
   await expect(page.locator(".grammar-choices button:enabled")).toHaveCount(4);
-  await btn(page, "Kana").click();
+  await openPracticeMode(page, "Kana");
+  await page.getByText("Alıştırma seçenekleri").click();
   await btn(page, "Süresiz").click();
-  await btn(page, "Hızlı Okuma").click();
+  await page.getByRole("button", { name: /Akıllı Kana Tekrarı/ }).click();
   await expect(page.getByText(/saniye/)).toBeVisible();
   await btn(page, "Tekrar").click();
-  await page.getByText("N5 Kelimeler", { exact: true }).click();
+  await page.getByText("N5 · Günlük Hayat & Ev", { exact: true }).click();
+  // Front hides Furigana & Romaji by default; back shows full Furigana & Romaji.
+  await expect(page.locator(".face small, .face p")).toHaveCount(0);
   await btn(page, "Cevabı Göster").click();
-  await expect(page.locator(".face")).toContainText("わたしはがくせいです");
-  await expect(page.locator(".face")).toContainText("Watashi wa gakusei desu");
+  await expect(page.locator(".face [lang=ja-Latn]").first()).toBeVisible();
   await btn(page, "Furigana · Açık").click();
   await btn(page, "Romaji · Açık").click();
-  await expect(page.locator(".face")).not.toContainText("わたし");
-  await expect(page.locator(".face")).not.toContainText("Watashi");
+  await expect(page.locator(".face [lang=ja-Latn]")).toHaveCount(0);
   await btn(page, "Turu bitir").click();
-  for (const lang of ["Japonca (Kana–N1)", "İngilizce (A1-C1)"]) {
-    await btn(page, lang).click();
-    await btn(page, "Okuma").click();
+  for (const lang of ["jp", "en"] as const) {
+    await switchLang(page, lang);
+    await openPracticeMode(page, "Okuma");
     await page.locator(".story-tile").first().click();
     await page.locator(".story-token").first().waitFor();
     expect(

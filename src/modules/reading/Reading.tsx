@@ -5,6 +5,7 @@ import type { Change } from "../../db/storage";
 import { useEffect, useRef, useState } from "react";
 import {
   ArrowLeft,
+  ArrowRight,
   BookmarkPlus,
   Check,
   ChevronRight,
@@ -34,6 +35,8 @@ export function Reading({
   open,
   back: close,
   guided = false,
+  onAdvance,
+  nextTitle,
 }: {
   stories: Story[];
   state: State;
@@ -42,15 +45,31 @@ export function Reading({
   open: (d: Destination) => void;
   back: () => void;
   guided?: boolean;
+  onAdvance?: () => void;
+  nextTitle?: string;
 }) {
   const search = useFilter("Hikâye, seviye veya süre ara");
   const [unread, toggle] = useState(false);
   const selected = stories.find((s) => s.id === storyId);
   if (selected)
-    return <Reader {...{ story: selected, state, change, close, guided }} />;
+    return (
+      <Reader
+        {...{
+          story: selected,
+          state,
+          change,
+          close,
+          guided,
+          onAdvance,
+          nextTitle,
+        }}
+      />
+    );
   return (
     <section aria-labelledby="reading-heading">
-      <h1 id="reading-heading">Okuma</h1>
+      <h1 id="reading-heading" className="sr-only">
+        Okuma
+      </h1>
       <div className="story-filter">
         {search.bar}
         <button
@@ -127,12 +146,16 @@ function Reader({
   change,
   close,
   guided,
+  onAdvance,
+  nextTitle,
 }: {
   story: Story;
   state: State;
   change: Change;
   close: () => void;
   guided: boolean;
+  onAdvance?: () => void;
+  nextTitle?: string;
 }) {
   const [size, resize] = useDraft("size", 19);
   const [last, mark] = useDraft("sentence", 0);
@@ -423,7 +446,18 @@ function Reader({
             </strong>
           </div>
         )}
-        {finished && guided && (
+        {finished && onAdvance && (
+          <div className="step-chain-actions">
+            {nextTitle && <p className="next-step-hint">Sırada: {nextTitle}</p>}
+            <button className="primary" onClick={onAdvance}>
+              Sıradaki Adım <ArrowRight size={20} />
+            </button>
+            <button className="audio-button" onClick={close}>
+              Şimdilik bitir
+            </button>
+          </div>
+        )}
+        {finished && !onAdvance && guided && (
           <button className="primary" onClick={close}>
             Yola dön
           </button>

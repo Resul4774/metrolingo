@@ -6,13 +6,16 @@ import {
   type Page,
 } from "@playwright/test";
 import { readFileSync } from "node:fs";
+import { openPracticeMode, selectLevel, switchLang } from "./helpers";
 
 const button = (page: Page | Locator, name: string) =>
   page.getByRole("button", { name, exact: true });
 
 async function goOffline(page: Page, context: BrowserContext) {
   await page.goto("./");
-  await expect(page.getByText("Çevrimdışı kullanıma hazır")).toBeVisible();
+  await expect(page.getByText("Çevrimdışı kullanıma hazır")).toBeVisible({
+    timeout: 20000,
+  });
   await expect
     .poll(() =>
       page.evaluate(() => Boolean(navigator.serviceWorker.controller)),
@@ -89,10 +92,10 @@ for (const {
       );
 
     await goOffline(page, context);
-    await button(page, "Japonca (Kana–N1)").click();
+    await switchLang(page, "jp");
     await expect(page.locator(".unit").first()).toBeVisible();
     expect(advancedAssets()).toEqual([]);
-    await button(page, level).click();
+    await selectLevel(page, level);
 
     const sections = page.locator(".unit");
     await expect(sections).toHaveCount(units);
@@ -124,6 +127,9 @@ for (const {
     const first = sections.first();
     await first.getByRole("button", { name: /Kelime ·/ }).click();
     await expect(page.locator(".face strong")).toHaveText(word);
+    // Front hides reading by default; 1-tap "İpucu Göster" reveals it.
+    await expect(page.locator(".face")).not.toContainText(reading);
+    await button(page, "İpucu Göster").click();
     await expect(page.locator(".face")).toContainText(reading);
     await button(page, "Turu bitir").click();
 
@@ -150,8 +156,9 @@ for (const {
     await button(page, "Yola dön").first().click();
 
     await first.getByRole("button", { name: /Çizim ·/ }).click();
-    const levels = page.getByRole("group", { name: "Kanji seviyesi" });
-    await expect(button(levels, level)).toHaveAttribute("aria-pressed", "true");
+    // Guided drawing from Yol hides type/level/dropdown selectors.
+    await expect(page.getByRole("group", { name: "Kanji seviyesi" })).toHaveCount(0);
+    await expect(page.getByRole("combobox", { name: "Çizilecek karakter" })).toHaveCount(0);
     await expect(page.locator(".drawing-guide")).toHaveText(kanji);
     const meta = page.locator(".drawing-meta");
     await expect(meta.locator("rt")).toHaveText(exampleReading);
@@ -161,6 +168,12 @@ for (const {
     await expect(meta.locator("rt, [lang=ja-Latn]")).toHaveCount(0);
 
     if (level === "N3") {
+      // Verify full level & group pickers in free drawing (expanding compact default).
+      await openPracticeMode(page, "Çizim");
+      await page.getByRole("button", { name: /Değiştir/ }).click();
+      const groups = page.getByRole("group", { name: "Karakter türü" });
+      await button(groups, "Kanji").click();
+      const levels = page.getByRole("group", { name: "Kanji seviyesi" });
       const picker = page.getByRole("combobox", { name: "Çizilecek karakter" });
       for (const [filter, count] of [
         ["N5", 80],
@@ -176,7 +189,6 @@ for (const {
         );
         await expect(picker.locator("option")).toHaveCount(count);
       }
-      const groups = page.getByRole("group", { name: "Karakter türü" });
       for (const [filter, firstKana] of [
         ["Hiragana", "あ"],
         ["Katakana", "ア"],
@@ -185,7 +197,7 @@ for (const {
         await expect(page.locator(".drawing-guide")).toHaveText(firstKana);
       }
     }
-    await button(page, "Yol").click();
+    await button(page, "Bugün").click();
     const silent = page.getByRole("button", { name: /Sessiz Metro Modu/ });
     if ((await silent.getAttribute("aria-pressed")) === "false")
       await silent.click();

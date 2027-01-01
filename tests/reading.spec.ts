@@ -1,6 +1,7 @@
 import { test, expect, type Page } from "@playwright/test";
 import { readFileSync, readdirSync } from "node:fs";
 import type { Story } from "../src/modules/reading/model";
+import { openPracticeMode, switchLang } from "./helpers";
 
 const button = (page: Page, name: string) =>
   page.getByRole("button", { name, exact: true });
@@ -85,7 +86,8 @@ test("offline reader, translation controls, saved SM-2 card, and quiz", async ({
   await expect(page.getByText("Çevrimdışı kullanıma hazır")).toBeVisible();
   await context.setOffline(true);
   await page.goto("./reading");
-  await expect(button(page, "Okuma")).toHaveAttribute("aria-current", "page");
+  await expect(button(page, "Pratik")).toHaveAttribute("aria-current", "page");
+  await expect(button(page, "Okuma")).toHaveAttribute("aria-pressed", "true");
   const subway = page.getByRole("button", { name: /Morning Subway/ });
   await expect(page.getByRole("button", { name: /朝の電車/ })).toHaveCount(0);
   await subway.click();
@@ -140,9 +142,9 @@ test("offline reader, translation controls, saved SM-2 card, and quiz", async ({
   await button(page, "İyi").tap();
   await expect(page.getByText("Tur tamamlandı!")).toBeVisible();
   await button(page, "Ana sayfaya dön").tap();
-  await button(page, "Japonca (Kana–N1)").tap();
+  await switchLang(page, "jp");
   await expect(deck).toHaveCount(0);
-  await button(page, "Okuma").tap();
+  await openPracticeMode(page, "Okuma");
   await expect(subway).toHaveCount(0);
   await page.getByRole("button", { name: /朝の電車/ }).tap();
   const line = page.locator(".story-line").nth(2);
@@ -243,18 +245,18 @@ test("migrates v2 IndexedDB and round-trips reading and SM-2 data after restorin
     await imported;
   }
   await restore(phaseTwo);
-  await button(page, "Okuma").click();
+  await openPracticeMode(page, "Okuma");
   await expect(subway).not.toContainText("Tamamlandı");
   await button(page, "Tekrar").click();
   await expect(deck).toHaveCount(0);
   await button(page, "Ayarlar").click();
   await restore(backup);
-  await button(page, "Okuma").click();
+  await openPracticeMode(page, "Okuma");
   await page.reload();
   await expect(subway).toContainText("Tamamlandı · 3/3 doğru");
   await button(page, "Tekrar").click();
   await expect(deck).toContainText("1 kart · 1 öğrenildi");
-  await button(page, "Dil Bilgisi").click();
+  await openPracticeMode(page, "Dil Bilgisi");
   await expect(page.getByRole("button", { name: /To Be/ })).toContainText(
     "Tamamlandı",
   );
