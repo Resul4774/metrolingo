@@ -619,6 +619,18 @@ nav button {
 .settings label:focus-within {
   outline: 2px solid var(--accent);
 }
+.backup-details small {
+  display: block;
+}
+.backup-details small + small:not(:empty) {
+  margin-top: 6px;
+}
+.backup-settings :is(button, label) {
+  text-align: start;
+}
+.backup-settings :is(button, label) svg {
+  flex: none;
+}
 .session {
   max-width: 620px;
   min-height: 100dvh;

@@ -1,10 +1,11 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import {
   ChevronRight,
   Compass,
   Download,
   Lock,
   Moon,
+  Share2,
   Sun,
   Upload,
   Vibrate,
@@ -12,13 +13,45 @@ import {
 import { Onboarding } from "../../components/Onboarding";
 import type { Library } from "../../data";
 import { levelIndex, levels } from "../../data/curriculum/builder";
-import { download, read, type Change, type State } from "../../db/storage";
+import {
+  backupFile,
+  download,
+  readLastBackupAt,
+  recordBackup,
+  type Change,
+  type State,
+} from "../../db/storage";
+import { totalActivity } from "../../engine/activity";
 import { triggerHaptic } from "../../engine/haptics";
 import { Options } from "../flashcards/Session";
 import type { GrammarLibrary } from "../grammar/model";
 import { AudioSettingsPanel } from "../practice/Audio";
 import type { StoryLibrary } from "../reading/model";
 import { Stats } from "../stats/Stats";
+
+const backupReminderInterval = 7 * 24 * 60 * 60 * 1000;
+const backupDate = new Intl.DateTimeFormat("tr-TR", {
+  dateStyle: "medium",
+  timeStyle: "short",
+});
+
+function hasStudyProgress(state: State) {
+  return (
+    Object.values(totalActivity(state.activity)).some((count) => count > 0) ||
+    Object.keys(state.progress).length > 0 ||
+    Object.keys(state.completed).length > 0 ||
+    Object.keys(state.grammar.lessons).length > 0 ||
+    Object.keys(state.grammar.mistakes).length > 0 ||
+    Object.keys(state.reading.stories).length > 0 ||
+    Object.values(state.reading.vocabulary).some(
+      (cards) => Object.keys(cards).length > 0,
+    ) ||
+    Object.keys(state.writing).length > 0 ||
+    Object.values(state.listening).some(
+      ({ completed, answered }) => completed > 0 || answered > 0,
+    )
+  );
+}
 
 export function Profile({
   state,
@@ -44,6 +77,58 @@ export function Profile({
   onUpload: (file: File) => void;
 }) {
   const [editingPlacement, setEditingPlacement] = useState(false);
+  const [lastBackupAt, setLastBackupAt] = useState<string>();
+  const [backupStatus, setBackupStatus] = useState("");
+  const [backingUp, setBackingUp] = useState(false);
+  const lastBackupTime = lastBackupAt ? Date.parse(lastBackupAt) : NaN;
+  const showBackupReminder =
+    now - lastBackupTime >= backupReminderInterval && hasStudyProgress(state);
+
+  useEffect(() => {
+    void readLastBackupAt()
+      .then((stored) => setLastBackupAt((current) => current ?? stored))
+      .catch(() => {});
+  }, []);
+
+  async function exportBackup(share: boolean) {
+    setBackingUp(true);
+    setBackupStatus("");
+    try {
+      const file = backupFile(state);
+      let shared = false;
+      let status = "Yedek JSON olarak indirildi.";
+      if (share) {
+        try {
+          if (navigator.canShare?.({ files: [file] }) && navigator.share) {
+            await navigator.share({
+              files: [file],
+              title: "MetroLingo Yedeği",
+              text: "MetroLingo ilerleme yedeğim",
+            });
+            shared = true;
+            status = "Yedek paylaşım uygulamasına gönderildi.";
+          } else {
+            status = "Bu tarayıcı dosya paylaşımını desteklemiyor. " + status;
+          }
+        } catch (error) {
+          if (error instanceof Error && error.name === "AbortError") return;
+          status = "Yedek paylaşılamadı. " + status;
+        }
+      }
+      if (!shared) download(file);
+      try {
+        setLastBackupAt(await recordBackup());
+      } catch {
+        status += " Son yedek zamanı kaydedilemedi.";
+      }
+      setBackupStatus(status);
+    } catch {
+      setBackupStatus("Yedek oluşturulamadı. Yeniden dene.");
+    } finally {
+      setBackingUp(false);
+    }
+  }
+
   const { lang, light } = state;
   const jp = lang === "jp";
   const options = levels[lang];
@@ -149,13 +234,46 @@ export function Profile({
       </section>
 
       {/* 5. Backup & Restore */}
-      <section className="panel settings">
-        <h2>Yedekleme</h2>
+      <section
+        className="panel settings backup-settings"
+        aria-labelledby="backup-heading"
+      >
+        <h2 id="backup-heading">Yedekleme</h2>
         <small>
           Seviye yerleştirmen, yol adımların, kart, dil bilgisi, okuma, çizim ve
           dinleme ilerlemen ile ayarların JSON yedeğine dâhildir (v1–v6 uyumlu).
         </small>
-        <button onClick={async () => download(await read())}>
+        <div className="backup-details">
+          <small>
+            Son yedek:{" "}
+            {Number.isFinite(lastBackupTime) ? (
+              <time dateTime={lastBackupAt}>
+                {backupDate.format(lastBackupTime)}
+              </time>
+            ) : (
+              "Henüz yok"
+            )}
+          </small>
+          {showBackupReminder && (
+            <small>
+              İlerlemeni kaybetmemek için tek tıkla Drive veya WhatsApp'a
+              yedekle
+            </small>
+          )}
+          <small role="status">{backupStatus}</small>
+        </div>
+        <button
+          type="button"
+          disabled={backingUp}
+          onClick={() => void exportBackup(true)}
+        >
+          <Share2 /> Yedeği Paylaş (Drive / WhatsApp)
+        </button>
+        <button
+          type="button"
+          disabled={backingUp}
+          onClick={() => void exportBackup(false)}
+        >
           <Download /> İlerlemeyi Yedekle (JSON İndir)
         </button>
         <label>

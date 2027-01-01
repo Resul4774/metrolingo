@@ -6,6 +6,7 @@ import type {
   WritingResult,
 } from "../engine/activity";
 import type { Progress } from "../engine/srs";
+import { day } from "../engine/srs";
 import { defaultAudio, type AudioSettings } from "../engine/tts";
 import { masteryTarget, type GrammarProgress } from "../modules/grammar/model";
 import {
@@ -163,7 +164,9 @@ function migrate(state: StoredState): State {
       }
       if (placement[lang] && unlockedLevel[lang]) {
         const order = VALID_LEVELS[lang];
-        if (order.indexOf(unlockedLevel[lang]!) < order.indexOf(placement[lang]!)) {
+        if (
+          order.indexOf(unlockedLevel[lang]!) < order.indexOf(placement[lang]!)
+        ) {
           unlockedLevel[lang] = placement[lang];
         }
       }
@@ -289,9 +292,18 @@ const db = openDB("MetroLingo", 6, {
 
 export async function read(): Promise<State> {
   const stored = (await (await db).get("learning", "state")) as
-    | StoredState
-    | undefined;
+    StoredState | undefined;
   return stored ? migrate(stored) : initial;
+}
+
+export async function readLastBackupAt(): Promise<string | undefined> {
+  return (await db).get("learning", "lastBackupAt");
+}
+
+export async function recordBackup(): Promise<string> {
+  const lastBackupAt = new Date().toISOString();
+  await (await db).put("learning", lastBackupAt, "lastBackupAt");
+  return lastBackupAt;
 }
 
 const channel =
@@ -353,12 +365,21 @@ export async function save(
   return next;
 }
 
-export function download({ revision, epoch, ...state }: State) {
-  const a = document.createElement("a");
-  a.href = URL.createObjectURL(
-    new Blob([JSON.stringify(state, null, 2)], { type: "application/json" }),
+export function backupFile({ revision, epoch, ...state }: State) {
+  validateBackup(state);
+  return new File(
+    [JSON.stringify(state, null, 2)],
+    `metrolingo-yedek-${day()}.json`,
+    {
+      type: "application/json",
+    },
   );
-  a.download = "MetroLingo-" + Date.now() + ".json";
+}
+
+export function download(file: File) {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(file);
+  a.download = file.name;
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 30000);
 }
@@ -537,8 +558,7 @@ function validateLevelMap(map: unknown) {
   }
 }
 
-export async function restore(file: File) {
-  const s: StoredState = JSON.parse(await file.text());
+function validateBackup(s: StoredState) {
   if (
     !object(s) ||
     (s.version !== 1 &&
@@ -555,12 +575,7 @@ export async function restore(file: File) {
     throw Error();
   const ids = new Set(catalog.cards);
   if (s.version !== 1) validateGrammar(s.grammar);
-  if (
-    s.version === 3 ||
-    s.version === 4 ||
-    s.version === 5 ||
-    s.version === 6
-  )
+  if (s.version === 3 || s.version === 4 || s.version === 5 || s.version === 6)
     validateReading(s.reading, ids);
   for (const [id, p] of Object.entries(s.progress)) {
     if (
@@ -597,5 +612,10 @@ export async function restore(file: File) {
     if (s.placement !== undefined) validateLevelMap(s.placement);
     if (s.unlockedLevel !== undefined) validateLevelMap(s.unlockedLevel);
   }
-  return migrate(s);
+}
+
+export async function restore(file: File) {
+  const state: StoredState = JSON.parse(await file.text());
+  validateBackup(state);
+  return migrate(state);
 }
