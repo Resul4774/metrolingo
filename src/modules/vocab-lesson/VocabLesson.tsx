@@ -6,6 +6,7 @@ import {
   Eye,
   EyeOff,
   PenTool,
+  RotateCcw,
   Sparkles,
   X,
 } from "lucide-react";
@@ -21,8 +22,13 @@ import { triggerHaptic } from "../../engine/haptics";
 import { useDraft, type VocabLessonPayload } from "../../engine/session";
 import { playSfx } from "../../engine/sfx";
 import { day, review } from "../../engine/srs";
+import {
+  calcAccuracy,
+  isPassed,
+  LESSON_PASS_PCT,
+} from "../../engine/thresholds";
 import { stopSpeech } from "../../engine/tts";
-import { buildCloze } from "../flashcards/Session";
+import { buildCloze, type ClozeMatch } from "../flashcards/Session";
 import { ListenButton, SilentToggle } from "../practice/Audio";
 
 type VocabStep =
@@ -87,16 +93,51 @@ function deterministicShuffle<T>(items: T[], seed: number): T[] {
   return arr;
 }
 
+export function normalizeOptionKey(
+  text: string,
+  locale: "en" | "tr" = "en",
+): string {
+  const nfkc = text.normalize("NFKC");
+  const lower =
+    locale === "tr" ? nfkc.toLocaleLowerCase("tr") : nfkc.toLowerCase();
+  return lower.replace(/[\p{P}\p{S}]+/gu, " ").replace(/\s+/g, " ").trim();
+}
+
+function formatClozeDistractor(raw: string, cloze: ClozeMatch): string {
+  let s = raw.trim();
+  if (!/[?!.]$/.test(cloze.match)) {
+    s = s.replace(/[?!.]+$/, "").trim();
+  }
+  if (!s) return s;
+  const atSentenceStart =
+    cloze.before.trim().length === 0 || /[.!?]\s*$/.test(cloze.before);
+  if (!atSentenceStart && /^[a-z]/.test(cloze.match)) {
+    if (!/^I(?:\s|['’]|$)/.test(s) && /^[A-Z]/.test(s)) {
+      s = s[0].toLowerCase() + s.slice(1);
+    }
+  } else if (atSentenceStart && /^[A-Z]/.test(cloze.match) && /^[a-z]/.test(s)) {
+    s = s[0].toUpperCase() + s.slice(1);
+  }
+  return s;
+}
+
 function pickOptions(
   correct: string,
   candidates: string[],
   seed: number,
+  locale: "en" | "tr" = "en",
+  extraExcludedKeys: string[] = [],
 ): { options: string[]; answer: number } {
-  const seen = new Set<string>([correct]);
+  const seen = new Set<string>([
+    normalizeOptionKey(correct, locale),
+    ...extraExcludedKeys,
+  ]);
   const distractors: string[] = [];
   for (const item of candidates) {
-    if (!item || seen.has(item)) continue;
-    seen.add(item);
+    if (!item) continue;
+    const key = normalizeOptionKey(item, locale);
+    if (!key || seen.has(key)) continue;
+    seen.add(key);
     distractors.push(item);
     if (distractors.length === 3) break;
   }
@@ -104,7 +145,7 @@ function pickOptions(
   return { options, answer: options.indexOf(correct) };
 }
 
-function buildVocabSteps(
+export function buildVocabSteps(
   payload: VocabLessonPayload,
   fallbackCards: Card[],
   jp: boolean,
@@ -137,16 +178,19 @@ function buildVocabSteps(
     batch.forEach((card, idx) => {
       const seed = batchIndex * 41 + idx * 13 + 5;
       const cloze = !jp ? buildCloze(card.front, card.example) : null;
+      const distractorCards = [
+        ...batch,
+        ...taughtUpToBatch,
+        ...allPool,
+      ].filter((c) => c.id !== card.id);
 
       if (!jp && cloze && idx % 2 === 1) {
         const { options, answer } = pickOptions(
           cloze.match,
-          [
-            ...batch.map((c) => c.front),
-            ...taughtUpToBatch.map((c) => c.front),
-            ...allPool.map((c) => c.front),
-          ],
+          distractorCards.map((c) => formatClozeDistractor(c.front, cloze)),
           seed,
+          "en",
+          [normalizeOptionKey(card.front, "en")],
         );
         steps.push({
           kind: "practice",
@@ -160,12 +204,9 @@ function buildVocabSteps(
       } else if (idx % 3 === 2 && card.meaning) {
         const { options, answer } = pickOptions(
           card.front,
-          [
-            ...batch.map((c) => c.front),
-            ...taughtUpToBatch.map((c) => c.front),
-            ...allPool.map((c) => c.front),
-          ],
+          distractorCards.map((c) => c.front),
           seed,
+          "en",
         );
         steps.push({
           kind: "practice",
@@ -179,12 +220,9 @@ function buildVocabSteps(
         const meaning = card.meaning ?? card.translation;
         const { options, answer } = pickOptions(
           meaning,
-          [
-            ...batch.map((c) => c.meaning ?? c.translation),
-            ...taughtUpToBatch.map((c) => c.meaning ?? c.translation),
-            ...allPool.map((c) => c.meaning ?? c.translation),
-          ],
+          distractorCards.map((c) => c.meaning ?? c.translation),
           seed,
+          "tr",
         );
         steps.push({
           kind: "practice",
@@ -240,6 +278,10 @@ export function VocabLesson({
     () => buildVocabSteps(payload, fallbackCards, jp),
     [payload, fallbackCards, jp],
   );
+  const initialPracticeCount = useMemo(
+    () => initialSteps.filter((s) => s.kind === "practice").length,
+    [initialSteps],
+  );
   const [steps, setSteps] = useDraft<VocabStep[]>("vl-steps", initialSteps);
   const [index, setIndex] = useDraft("vl-index", 0);
   const [choice, setChoice] = useDraft<number | null>("vl-choice", null);
@@ -247,6 +289,14 @@ export function VocabLesson({
   const [countedIds, setCountedIds] = useDraft<string[]>("vl-counted", []);
   const [correctCount, setCorrectCount] = useDraft("vl-correct", 0);
   const [quizCount, setQuizCount] = useDraft("vl-quiz", 0);
+  const [attempt, setAttempt] = useDraft("vl-attempt", 0);
+  const [baseCorrect, setBaseCorrect] = useDraft("vl-base-correct", 0);
+  const [initialTotal] = useDraft("vl-initial-total", initialPracticeCount);
+  const [missedSteps, setMissedSteps] = useDraft<VocabStep[]>("vl-missed", []);
+  const [missedCardIds, setMissedCardIds] = useDraft<string[]>(
+    "vl-missed-ids",
+    [],
+  );
   const [strokes, setStrokes] = useState<TraceStroke[]>([]);
   const [saving, setSaving] = useState(false);
 
@@ -256,12 +306,49 @@ export function VocabLesson({
     setFrontHint(false);
     setStrokes([]);
     return () => stopSpeech();
-  }, [index]);
+  }, [index, attempt]);
 
   if (!step) {
-    const accuracy = quizCount
-      ? Math.round((correctCount / quizCount) * 100)
-      : 100;
+    const effectiveCorrect = baseCorrect + correctCount;
+    const totalTarget = initialTotal || quizCount;
+    const accuracy = calcAccuracy(effectiveCorrect, totalTarget);
+    const passed = isPassed(effectiveCorrect, totalTarget, LESSON_PASS_PCT);
+
+    if (!passed) {
+      const retryPool = missedSteps.length
+        ? missedSteps
+        : initialSteps.filter((s) => s.kind === "practice");
+      return (
+        <section className="session items-center justify-center text-center retry-threshold-screen">
+          <RotateCcw size={64} color="var(--retry)" />
+          <h1>Neredeyse oldu! Bir tur daha pekiştirelim</h1>
+          <p>
+            %{accuracy} doğruluk ({effectiveCorrect} / {totalTarget}). Sıradaki
+            adımı açmak için en az %{LESSON_PASS_PCT} gerekiyor — takıldığın{" "}
+            {retryPool.length} soruyu şimdi hızlıca tekrar dene.
+          </p>
+          <button
+            className="primary"
+            onClick={() => {
+              setSteps(retryPool.map((s) => ({ ...s, requeued: false })));
+              setBaseCorrect(effectiveCorrect);
+              setCorrectCount(0);
+              setQuizCount(0);
+              setMissedSteps([]);
+              setChoice(null);
+              setIndex(0);
+              setAttempt(attempt + 1);
+            }}
+          >
+            Takıldıklarını Tekrar Dene <RotateCcw size={18} />
+          </button>
+          <button className="audio-button" onClick={close}>
+            Yola Dön
+          </button>
+        </section>
+      );
+    }
+
     return (
       <section className="session items-center justify-center text-center">
         <Canvas3D burst />
@@ -304,7 +391,23 @@ export function VocabLesson({
     const card = step.card;
     const shouldCount = !countedIds.includes(card.id);
     const nextSteps = [...steps];
+    const nextMissedSteps = [...missedSteps];
+    const nextMissedCardIds = [...missedCardIds];
+
     if (!isCorrect && !step.requeued) {
+      if (
+        !nextMissedSteps.some(
+          (m) =>
+            m.kind === "practice" &&
+            m.card.id === card.id &&
+            m.mode === step.mode,
+        )
+      ) {
+        nextMissedSteps.push({ ...step, requeued: false });
+      }
+      if (!nextMissedCardIds.includes(card.id)) {
+        nextMissedCardIds.push(card.id);
+      }
       // Re-queue missed item at the end of the current mini-batch
       let insertAt = index + 1;
       while (insertAt < nextSteps.length) {
@@ -321,32 +424,57 @@ export function VocabLesson({
       nextSteps.splice(insertAt, 0, { ...step, requeued: true });
     }
 
+    const wasMissedThisRun =
+      !isCorrect || nextMissedCardIds.includes(card.id);
+
     setSaving(true);
+    const now = Date.now();
     const todayKey = day();
     const ok = await change(
-      (current) => ({
-        ...current,
-        progress: {
-          ...current.progress,
-          [card.id]: review(current.progress[card.id], isCorrect ? 4 : 1),
-        },
-        activity: shouldCount
-          ? recordActivity(current.activity, state.lang, todayKey)
-          : current.activity,
-        history: shouldCount
-          ? recordActivity(current.history, state.lang, todayKey)
-          : current.history,
-      }),
+      (current) => {
+        const prev = current.progress[card.id];
+        let nextSchedule;
+        if (!isCorrect) {
+          nextSchedule = { ...review(prev, 1, now), due: now };
+        } else if (step.requeued && wasMissedThisRun) {
+          // Keep missed card in "Takıldığın kartlar" & due queue until recalled in Tekrar!
+          nextSchedule = {
+            ...(prev ?? review(undefined, 1, now)),
+            reps: 0,
+            interval: 0,
+            due: now,
+          };
+        } else {
+          nextSchedule = review(prev, 4, now);
+        }
+        return {
+          ...current,
+          progress: {
+            ...current.progress,
+            [card.id]: nextSchedule,
+          },
+          activity: shouldCount
+            ? recordActivity(current.activity, state.lang, todayKey)
+            : current.activity,
+          history: shouldCount
+            ? recordActivity(current.history, state.lang, todayKey)
+            : current.history,
+        };
+      },
       false,
-      index,
+      attempt * 1000 + index,
     );
     setSaving(false);
     if (!ok) return;
 
     setSteps(nextSteps);
+    setMissedSteps(nextMissedSteps);
+    setMissedCardIds(nextMissedCardIds);
     setChoice(optionIndex);
-    setQuizCount((n) => n + 1);
-    if (isCorrect) setCorrectCount((n) => n + 1);
+    if (!step.requeued) {
+      setQuizCount((n) => n + 1);
+      if (isCorrect) setCorrectCount((n) => n + 1);
+    }
     if (shouldCount) setCountedIds([...countedIds, card.id]);
   }
 
@@ -354,6 +482,10 @@ export function VocabLesson({
     stopSpeech();
     const isLast = index + 1 >= steps.length;
     if (tracedKanji || isLast) {
+      const effectiveCorrect = baseCorrect + correctCount;
+      const totalTarget = initialTotal || quizCount;
+      const passed =
+        !isLast || isPassed(effectiveCorrect, totalTarget, LESSON_PASS_PCT);
       setSaving(true);
       const saved = await change(
         (current) => {
@@ -374,7 +506,8 @@ export function VocabLesson({
               : current.activity,
           };
         },
-        isLast,
+        isLast && passed,
+        isLast ? attempt * 1000 + 999 : undefined,
       );
       setSaving(false);
       if (!saved) return;
@@ -435,6 +568,7 @@ export function VocabLesson({
               <Sparkles size={14} aria-hidden /> {stageBadge}
             </span>
             {jp &&
+              state.furigana &&
               step.card.furigana &&
               step.card.furigana !== step.card.front && (
                 <small className="teach-furigana" lang="ja">
@@ -444,7 +578,7 @@ export function VocabLesson({
             <strong className="teach-word" lang={jp ? "ja" : "en"}>
               {step.card.front}
             </strong>
-            {jp && step.card.romaji && (
+            {jp && state.romaji && step.card.romaji && (
               <span className="teach-romaji" lang="ja-Latn">
                 {step.card.romaji}
               </span>
@@ -475,11 +609,12 @@ export function VocabLesson({
             <div className="teach-example">
               <p lang={jp ? "ja" : "en"}>{step.card.example}</p>
               {jp &&
+                state.furigana &&
                 step.card.exampleKana &&
                 step.card.exampleKana !== step.card.example && (
                   <small lang="ja">{step.card.exampleKana}</small>
                 )}
-              {jp && step.card.exampleRomaji && (
+              {jp && state.romaji && step.card.exampleRomaji && (
                 <small lang="ja-Latn">{step.card.exampleRomaji}</small>
               )}
               <small className="teach-example-tr">{step.card.translation}</small>
@@ -492,13 +627,14 @@ export function VocabLesson({
               </div>
             </div>
 
-            <p className="teach-tip">
-              {step.card.hint?.trim()
-                ? step.card.hint
-                : jp
-                  ? "Örnek cümleyi okunuşuyla birlikte incele; az sonra bu kelimeyi hemen pekiştireceğiz."
-                  : "Kalıbı örnek cümle içinde gör; birazdan boşluklu cümlede hemen kullanacağız."}
-            </p>
+            {step.card.hint?.trim() && (
+              <p className="teach-tip">
+                {!jp && !step.card.id.startsWith("[")
+                  ? "Yaklaşık okunuş · "
+                  : ""}
+                {step.card.hint}
+              </p>
+            )}
           </div>
         )}
 

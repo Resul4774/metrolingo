@@ -178,7 +178,7 @@ export function Practice({
         ) : (
           <p role="status">İçerik yükleniyor…</p>
         )
-      ) : (
+      ) : page === "/kana" && lang === "jp" ? (
         <Kana
           {...{
             state,
@@ -192,6 +192,14 @@ export function Practice({
             nextTitle,
           }}
         />
+      ) : (
+        <section className="panel practice-panel text-center">
+          <h2>Bu adım artık açık değil</h2>
+          <p>Bağlantı süresi dolmuş veya dil değiştirilmiş olabilir.</p>
+          <button className="primary" onClick={() => navigate("/")}>
+            Yola Dön
+          </button>
+        </section>
       )}
     </>
   );

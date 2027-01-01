@@ -150,6 +150,7 @@ test("Silent Metro Mode automatically substitutes a guided Listening step with s
             ...state.completed,
             "en/A1/0/cards": true,
             "en/A1/0/cards-2": true,
+            "en/A1/0/cards-3": true,
             "en/A1/0/en/to-be": true,
             "en/A1/0/en/present-simple": true,
             "en/A1/0/reflex": true,

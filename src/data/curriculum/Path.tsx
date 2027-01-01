@@ -130,16 +130,23 @@ export function Path({
     lastScrolledRef.current = scrollKey;
 
     const frame = requestAnimationFrame(() => {
+      const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+      // Keep the top header and [A1 ▾] / [N5 ▾] level pill visible on the first 2 steps
+      if (firstIncompleteIdx <= 1 || !activeStep) {
+        window.scrollTo({ top: 0, behavior: "auto" });
+        return;
+      }
       const el = document.getElementById("node-" + targetId);
       if (!el) return;
-      const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
-      el.scrollIntoView({
-        block: "center",
+      const rect = el.getBoundingClientRect();
+      const targetY = Math.max(0, window.scrollY + rect.top - 124);
+      window.scrollTo({
+        top: targetY,
         behavior: reduced ? "auto" : "smooth",
       });
     });
     return () => cancelAnimationFrame(frame);
-  }, [lang, activeLevel, activeStep, path.length, loadingContent, allSteps]);
+  }, [lang, activeLevel, activeStep, firstIncompleteIdx, path.length, loadingContent, allSteps]);
 
   function handleLockedTap(stepId: string) {
     triggerHaptic("incorrect", state.haptics);

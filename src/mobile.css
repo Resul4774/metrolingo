@@ -71,6 +71,14 @@ nav,
   box-shadow: inset 0 2px 4px #0003;
   border-bottom-color: transparent;
 }
+.app .primary:disabled {
+  opacity: 0.42;
+  filter: grayscale(0.45);
+  cursor: not-allowed;
+  box-shadow: none;
+  border-bottom-color: transparent;
+  transform: none;
+}
 .orb,
 .celebration {
   position: absolute;

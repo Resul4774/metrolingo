@@ -124,13 +124,17 @@ export function loadCurriculumUnits(level: string): Promise<Unit[]> {
   return loader();
 }
 
-function chunkCards(cards: Card[], maxPerStep = 15): Card[][] {
+function chunkCards(cards: Card[], maxPerStep = 10): Card[][] {
   if (cards.length <= maxPerStep) return cards.length ? [cards] : [];
   const chunkCount = Math.ceil(cards.length / maxPerStep);
-  const size = Math.ceil(cards.length / chunkCount);
+  const baseSize = Math.floor(cards.length / chunkCount);
+  const rem = cards.length % chunkCount;
   const out: Card[][] = [];
-  for (let i = 0; i < cards.length; i += size) {
-    out.push(cards.slice(i, i + size));
+  let cursor = 0;
+  for (let c = 0; c < chunkCount; c++) {
+    const size = baseSize + (c < rem ? 1 : 0);
+    out.push(cards.slice(cursor, cursor + size));
+    cursor += size;
   }
   return out;
 }
@@ -256,22 +260,25 @@ export function buildLevelPath({
       ? selectUnitKanji(unit, i, units.length, unitCards, levelKanji)
       : [];
 
-    // 1. Teach-First Vocabulary (EN: Günlük Kalıp & Kelime | JP: Yeni Kelime & Kanji)
-    const vocabChunks = cardGroups.flatMap(({ name, cards }) =>
-      chunkCards(cards, 16).map((chunk) => ({ name, cards: chunk })),
-    );
-    vocabChunks.forEach(({ name, cards }, chunkIdx) => {
-      if (!cards.length) return;
-      const stepId = chunkIdx === 0 ? "cards" : `cards-${chunkIdx + 1}`;
-      const partSuffix =
-        vocabChunks.length > 1 ? ` (${chunkIdx + 1}/${vocabChunks.length})` : "";
-      add(
-        {
+    // 1. Teach-First Vocabulary (bite-sized 8–10 card chunks, distributing Kanji across chunks)
+    const primaryName = cardGroups[0]?.name ?? unit.title;
+    const rawChunks = chunkCards(unitCards, 10);
+    const vocabSteps: Destination[] = rawChunks
+      .filter((cards) => cards.length > 0)
+      .map((cards, chunkIdx) => {
+        const stepId = chunkIdx === 0 ? "cards" : `cards-${chunkIdx + 1}`;
+        const partSuffix =
+          rawChunks.length > 1 ? ` (${chunkIdx + 1}/${rawChunks.length})` : "";
+        const chunkKanji = jp
+          ? unitKanji.slice(chunkIdx * 2, chunkIdx * 2 + 2)
+          : [];
+        return {
           path: "/vocab-lesson",
-          nodeKind: "vocab",
+          nodeKind: "vocab" as const,
+          step: prefix + stepId,
           title: jp
-            ? `Yeni Kelime & Kanji · ${name}${partSuffix}`
-            : `Kalıp & Kelime · ${name}${partSuffix}`,
+            ? `Yeni Kelime & Kanji · ${primaryName}${partSuffix}`
+            : `Kalıp & Kelime · ${primaryName}${partSuffix}`,
           shortLabel: jp
             ? chunkIdx === 0
               ? "Kelime & Kanji"
@@ -285,34 +292,46 @@ export function buildLevelPath({
               : `Kalıp & Kelime${partSuffix}`,
             unitTitle: unit.title,
             cards,
-            kanji: jp && chunkIdx === 0 ? unitKanji : undefined,
+            kanji: jp && chunkKanji.length > 0 ? chunkKanji : undefined,
           },
-        },
-        stepId,
-      );
-    });
+        };
+      });
 
     // 2. Grammar (EN: Mikro Gramer & SVO | JP: Edat & Dil Bilgisi)
     const lessons = (unit.lessons ?? []).flatMap((id) =>
       grammar[lang].filter((lesson) => lesson.id === `${lang}/${id}`),
     );
+    const grammarSteps: Destination[] = [];
     const turns = lessons.flatMap((lesson) => {
       const lessonTurns = lesson.exercises.map((exercise) => ({
         lesson,
         exercise,
       }));
-      add(
-        {
-          title: (jp ? "Edat & Dil Bilgisi · " : "Mikro Gramer · ") + lesson.title,
-          shortLabel: lesson.title,
-          nodeKind: "grammar",
-          path: "/grammar",
-          grammar: { kind: "lesson", title: lesson.title, turns: lessonTurns },
-        },
-        lesson.id,
-      );
+      grammarSteps.push({
+        title: (jp ? "Edat & Dil Bilgisi · " : "Mikro Gramer · ") + lesson.title,
+        shortLabel: lesson.title,
+        nodeKind: "grammar",
+        path: "/grammar",
+        step: prefix + lesson.id,
+        grammar: { kind: "lesson", title: lesson.title, turns: lessonTurns },
+      });
       return lessonTurns;
     });
+
+    // Interleave vocab chunks and grammar lessons so learners never grind 50+ words before grammar!
+    if (vocabSteps.length > 0) {
+      steps.push(vocabSteps[0]);
+      let vIdx = 1;
+      let gIdx = 0;
+      while (vIdx < vocabSteps.length || gIdx < grammarSteps.length) {
+        if (gIdx < grammarSteps.length) steps.push(grammarSteps[gIdx++]);
+        for (let k = 0; k < 2 && vIdx < vocabSteps.length; k++) {
+          steps.push(vocabSteps[vIdx++]);
+        }
+      }
+    } else {
+      steps.push(...grammarSteps);
+    }
 
     // 3. Language-Specific Reflex (JP: Çekim/Edat Refleksi | EN: Türkçe Tuzak Kontrastı)
     if (jp) {
@@ -487,6 +506,7 @@ export function buildUnitTestRound({
     return {
       kind: "vocab",
       id: `ut-vocab-${card.id}`,
+      cardId: card.id,
       front: card.front,
       furigana: card.furigana,
       romaji: card.romaji,
@@ -511,6 +531,8 @@ export function buildUnitTestRound({
       grammarItems.push({
         kind: "grammar",
         id: `ut-grammar-${ex.id}`,
+        lessonId: lesson.id,
+        exerciseId: ex.id,
         lessonTitle: lesson.title,
         prompt: ex.prompt,
         sentence: ex.sentence,
@@ -562,6 +584,7 @@ export function buildUnitTestRound({
     listeningItems.push({
       kind: "listening",
       id: `ut-listen-card-${card.id}`,
+      cardId: card.id,
       promptText: card.front,
       furigana: card.furigana,
       romaji: card.romaji,

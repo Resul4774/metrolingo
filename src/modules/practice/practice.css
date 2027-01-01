@@ -738,9 +738,53 @@ main > .silent-toggle {
 }
 .onboarding-sublevels {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(96px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(78px, 1fr));
   gap: 8px;
   padding: 4px 2px 2px;
+  scroll-margin-bottom: calc(var(--nav-height) + 18px);
+}
+@media (max-height: 760px), (max-width: 380px) {
+  .onboarding-card {
+    padding: 12px 14px;
+    gap: 8px;
+    margin-top: 0;
+  }
+  .onboarding-card h1 {
+    font-size: 20px;
+  }
+  .onboarding-subtitle {
+    font-size: 13px;
+    line-height: 1.3;
+  }
+  .onboarding-options {
+    gap: 6px;
+    margin-top: 0;
+  }
+  .onboarding-option {
+    min-height: 50px;
+    padding: 8px 10px;
+    gap: 10px;
+  }
+  .onboarding-option-icon {
+    width: 32px;
+    height: 32px;
+  }
+  .onboarding-option-text strong {
+    font-size: 14px;
+    line-height: 1.2;
+  }
+  .onboarding-option-text small {
+    font-size: 12px;
+    line-height: 1.25;
+  }
+  .onboarding-sublevels {
+    padding: 2px 0 0;
+    gap: 6px;
+  }
+  .onboarding-sub-btn {
+    min-height: 44px;
+    padding: 6px 4px;
+  }
 }
 .onboarding-sub-btn {
   flex-direction: column;
@@ -955,7 +999,8 @@ main > .silent-toggle {
   max-width: 160px;
   color: var(--text);
   text-align: center;
-  scroll-margin-block: 110px;
+  scroll-margin-top: 124px;
+  scroll-margin-bottom: 110px;
 }
 .path-node-disc {
   display: grid;
@@ -1335,6 +1380,19 @@ main > .silent-toggle {
   align-items: center;
   gap: 10px;
   width: 100%;
+}
+.free-tools-summary > span {
+  flex: 1;
+  min-width: 0;
+}
+.free-tools-chevron {
+  transition: transform 0.2s ease;
+}
+.free-tools-drawer[open] .free-tools-chevron {
+  transform: rotate(180deg);
+}
+.retry-threshold-screen {
+  gap: 14px;
 }
 .free-tools-summary svg {
   color: var(--muted);

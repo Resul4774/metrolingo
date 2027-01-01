@@ -1,18 +1,25 @@
 import { Canvas3D } from "../../components/Canvas3D";
 import { useDraft } from "../../engine/session";
 import { useEffect, useRef, useState } from "react";
-import { ArrowRight, CheckCircle2, Volume2, X } from "lucide-react";
+import { ArrowRight, CheckCircle2, RotateCcw, Volume2, X } from "lucide-react";
+import { catalogCardSet, catalogExerciseSet } from "../../data/catalog";
 import type { Change, State } from "../../db/storage";
 import { recordActivity } from "../../engine/activity";
 import { triggerHaptic } from "../../engine/haptics";
 import { playSfx } from "../../engine/sfx";
+import { review } from "../../engine/srs";
+import {
+  calcAccuracy,
+  EXAM_PASS_PCT,
+  isPassed,
+} from "../../engine/thresholds";
 import {
   offlineVoice,
   speakOffline,
   stopSpeech,
   type SpeechRate,
 } from "../../engine/tts";
-import type { GrammarText } from "../grammar/model";
+import { masteryTarget, type GrammarText } from "../grammar/model";
 import { Options } from "../flashcards/Session";
 import { ListenButton, SilentToggle, useAudio } from "../practice/Audio";
 
@@ -20,6 +27,7 @@ export type UnitTestItem =
   | {
       kind: "vocab";
       id: string;
+      cardId?: string;
       front: string;
       furigana?: string;
       romaji?: string;
@@ -34,6 +42,8 @@ export type UnitTestItem =
   | {
       kind: "grammar";
       id: string;
+      lessonId?: string;
+      exerciseId?: string;
       lessonTitle: string;
       prompt: string;
       sentence: GrammarText;
@@ -54,6 +64,7 @@ export type UnitTestItem =
   | {
       kind: "listening";
       id: string;
+      cardId?: string;
       promptText: string;
       furigana?: string;
       romaji?: string;
@@ -122,9 +133,17 @@ export function UnitTestSession({
   nextTitle?: string;
 }) {
   const { settings, voices } = useAudio();
+  const [items, setItems] = useDraft<UnitTestItem[]>("ut-items", round.items);
   const [index, setIndex] = useDraft("ut-index", 0);
   const [answers, setAnswers] = useDraft<Record<number, AnswerRecord>>(
     "ut-answers",
+    {},
+  );
+  const [attempt, setAttempt] = useDraft("ut-attempt", 0);
+  const [baseCorrect, setBaseCorrect] = useDraft("ut-base-correct", 0);
+  const [initialTotal] = useDraft("ut-initial-total", round.items.length);
+  const [allResults, setAllResults] = useDraft<Record<string, boolean>>(
+    "ut-all-results",
     {},
   );
   const [heard, setHeard] = useDraft<Record<number, boolean>>("ut-heard", {});
@@ -138,7 +157,7 @@ export function UnitTestSession({
   const heading = useRef<HTMLHeadingElement>(null);
   const nextButton = useRef<HTMLButtonElement>(null);
 
-  const item = round.items[index];
+  const item = items[index];
   const answer = answers[index];
   const jp = state.lang === "jp";
   const voiceReady = Boolean(
@@ -154,41 +173,85 @@ export function UnitTestSession({
     window.scrollTo(0, 0);
     heading.current?.focus({ preventScroll: true });
     return () => cancelSpeech.current?.();
-  }, [index]);
+  }, [index, attempt]);
 
   useEffect(() => {
     if (answer) nextButton.current?.focus({ preventScroll: true });
   }, [answer]);
 
   if (!item) {
-    const total = round.items.length;
-    const score = Object.values(answers).filter((a) => a.correct).length;
+    const total = initialTotal || items.length;
+    const roundScore = Object.values(answers).filter((a) => a.correct).length;
+    const effectiveScore = baseCorrect + roundScore;
+    const accuracy = calcAccuracy(effectiveScore, total);
+    const passed = isPassed(effectiveScore, total, EXAM_PASS_PCT);
+    const missedItems = items.filter((_, i) => !answers[i]?.correct);
+
     const breakdown: { label: string; correct: number; total: number }[] = [
       {
         label: "Kelime",
-        items: round.items
-          .map((it, i) => ({ it, i }))
-          .filter(({ it }) => it.kind === "vocab"),
+        rows: round.items.filter((it) => it.kind === "vocab"),
       },
       {
         label: "Dil Bilgisi",
-        items: round.items
-          .map((it, i) => ({ it, i }))
-          .filter(({ it }) => it.kind === "grammar"),
+        rows: round.items.filter((it) => it.kind === "grammar"),
       },
       {
         label: "Okuma & Dinleme",
-        items: round.items
-          .map((it, i) => ({ it, i }))
-          .filter(({ it }) => it.kind === "reading" || it.kind === "listening"),
+        rows: round.items.filter(
+          (it) => it.kind === "reading" || it.kind === "listening",
+        ),
       },
     ]
-      .filter((g) => g.items.length > 0)
+      .filter((g) => g.rows.length > 0)
       .map((g) => ({
         label: g.label,
-        total: g.items.length,
-        correct: g.items.filter(({ i }) => answers[i]?.correct).length,
+        total: g.rows.length,
+        correct: g.rows.filter((it) => allResults[it.id]).length,
       }));
+
+    if (!passed) {
+      const retryPool = missedItems.length ? missedItems : round.items;
+      return (
+        <section className="session items-center justify-center text-center retry-threshold-screen">
+          <RotateCcw size={64} color="var(--retry)" />
+          <h1 ref={heading} tabIndex={-1}>
+            Neredeyse oldu! Bir tur daha pekiştirelim
+          </h1>
+          <p>
+            {effectiveScore} / {total} doğru · %{accuracy} doğruluk. Ünite
+            sınavını geçip kilidi açmak için en az %{EXAM_PASS_PCT} gerekiyor.
+          </p>
+          <div className="unit-test-breakdown panel" aria-label="Kategori özeti">
+            {breakdown.map((b) => (
+              <div key={b.label} className="row">
+                <strong>{b.label}</strong>
+                <span>
+                  {b.correct} / {b.total}
+                </span>
+              </div>
+            ))}
+          </div>
+          <button
+            className="primary"
+            onClick={() => {
+              setItems(retryPool);
+              setBaseCorrect(effectiveScore);
+              setAnswers({});
+              setHeard({});
+              setRevealed({});
+              setIndex(0);
+              setAttempt(attempt + 1);
+            }}
+          >
+            Takıldıklarını Tekrar Dene <RotateCcw size={18} />
+          </button>
+          <button className="audio-button" onClick={close}>
+            Yola Dön
+          </button>
+        </section>
+      );
+    }
 
     return (
       <section className="session items-center justify-center text-center">
@@ -198,8 +261,7 @@ export function UnitTestSession({
           Ünite Sınavı tamamlandı!
         </h1>
         <p>
-          {score} / {total} doğru · %
-          {total ? Math.round((score / total) * 100) : 0} doğruluk
+          {effectiveScore} / {total} doğru · %{accuracy} doğruluk
         </p>
         <div className="unit-test-breakdown panel" aria-label="Kategori özeti">
           {breakdown.map((b) => (
@@ -255,23 +317,76 @@ export function UnitTestSession({
       ...prev,
       [index]: { choice: choiceIdx, correct },
     }));
+    setAllResults((prev) => ({
+      ...prev,
+      [item.id]: correct,
+    }));
   }
 
   async function next() {
     if (!answer || saving) return;
     cancelSpeech.current?.();
-    if (index + 1 < round.items.length) {
+    if (index + 1 < items.length) {
       setIndex(index + 1);
       return;
     }
+    const roundScore = Object.values(answers).filter((a) => a.correct).length;
+    const effectiveScore = baseCorrect + roundScore;
+    const total = initialTotal || items.length;
+    const passed = isPassed(effectiveScore, total, EXAM_PASS_PCT);
+    const now = Date.now();
+
     setSaving(true);
     const saved = await change(
-      (current) => ({
-        ...current,
-        activity: recordActivity(current.activity, state.lang),
-      }),
-      true,
-      0,
+      (current) => {
+        const progress = { ...current.progress };
+        const mistakes = { ...current.grammar.mistakes };
+
+        items.forEach((it, idx) => {
+          const rec = answers[idx];
+          if (!rec) return;
+          if (it.kind === "vocab" || it.kind === "listening") {
+            const rawCardId =
+              it.cardId ??
+              (it.id.startsWith("ut-vocab-")
+                ? it.id.slice("ut-vocab-".length)
+                : it.id.startsWith("ut-listen-card-")
+                  ? it.id.slice("ut-listen-card-".length)
+                  : undefined);
+            if (rawCardId && catalogCardSet.has(rawCardId)) {
+              progress[rawCardId] = rec.correct
+                ? review(progress[rawCardId], 4, now)
+                : { ...review(progress[rawCardId], 1, now), due: now };
+            }
+          } else if (it.kind === "grammar") {
+            const exId =
+              it.exerciseId ??
+              (it.id.startsWith("ut-grammar-")
+                ? it.id.slice("ut-grammar-".length)
+                : undefined);
+            if (exId && catalogExerciseSet.has(exId)) {
+              const prev = mistakes[exId];
+              if (!rec.correct) {
+                mistakes[exId] = { misses: (prev?.misses ?? 0) + 1, streak: 0 };
+              } else if (prev && prev.streak < masteryTarget) {
+                mistakes[exId] = { ...prev, streak: prev.streak + 1 };
+              }
+            }
+          }
+        });
+
+        return {
+          ...current,
+          progress,
+          grammar: {
+            ...current.grammar,
+            mistakes,
+          },
+          activity: recordActivity(current.activity, state.lang),
+        };
+      },
+      passed,
+      attempt * 1000 + 999,
     );
     setSaving(false);
     if (saved) setIndex(index + 1);
@@ -297,13 +412,13 @@ export function UnitTestSession({
         </button>
         <strong>{round.title}</strong>
         <span>
-          {index + 1} / {round.items.length}
+          {index + 1} / {items.length}
         </span>
       </div>
       <SilentToggle {...{ state, change }} />
       <progress
         aria-label="Ünite testi ilerlemesi"
-        max={round.items.length}
+        max={items.length}
         value={index + Number(!!answer)}
       />
       {jp && <Options state={state} change={change} />}
@@ -538,7 +653,7 @@ export function UnitTestSession({
             disabled={saving}
             onClick={() => void next()}
           >
-            {index + 1 === round.items.length ? "Sonucu Gör" : "Devam Et"}{" "}
+            {index + 1 === items.length ? "Sonucu Gör" : "Devam Et"}{" "}
             <ArrowRight size={20} />
           </button>
         )}

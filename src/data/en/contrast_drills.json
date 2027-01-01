@@ -498,5 +498,305 @@
     "options": ["in", "on", "at", "to"],
     "answer": 2,
     "tipTr": "Beceri ve uzmanlık alanını belirtirken “excel at” kalıbı kullanılır."
+  },
+  {
+    "id": "en-art-a1-3",
+    "level": "A1",
+    "category": "articles",
+    "promptTr": "Uygun artikeli seç.",
+    "sentence": "There is ___ apple on the table.",
+    "options": ["a", "an", "the", "Ø (artikel yok)"],
+    "answer": 1,
+    "tipTr": "“apple” ünlü sesle başladığı ve ilk kez söz edildiği için “an” kullanılır."
+  },
+  {
+    "id": "en-art-a1-4",
+    "level": "A1",
+    "category": "articles",
+    "promptTr": "Uygun artikeli seç.",
+    "sentence": "I have ___ dog and two cats.",
+    "options": ["a", "an", "the", "Ø (artikel yok)"],
+    "answer": 0,
+    "tipTr": "“dog” ünsüz sesle başlayan tekil bir isimdir; ilk kez bahsederken “a dog” denir."
+  },
+  {
+    "id": "en-art-a1-5",
+    "level": "A1",
+    "category": "articles",
+    "promptTr": "Uygun artikeli seç (artikel yoksa Ø).",
+    "sentence": "Do you like ___ music?",
+    "options": ["a", "an", "the", "Ø (artikel yok)"],
+    "answer": 3,
+    "tipTr": "Genel olarak müzikten bahsederken sayılamayan isim yalın kalır: “like music”."
+  },
+  {
+    "id": "en-art-a1-6",
+    "level": "A1",
+    "category": "articles",
+    "promptTr": "Uygun artikeli seç.",
+    "sentence": "Look! ___ sun is bright today.",
+    "options": ["a", "an", "the", "Ø (artikel yok)"],
+    "answer": 2,
+    "tipTr": "Dünyada tek olan güneş gibi varlıklardan söz ederken her zaman “the” gelir."
+  },
+  {
+    "id": "en-art-a2-3",
+    "level": "A2",
+    "category": "articles",
+    "promptTr": "Uygun artikeli seç.",
+    "sentence": "We stayed at ___ small hotel near the station.",
+    "options": ["a", "an", "the", "Ø (artikel yok)"],
+    "answer": 0,
+    "tipTr": "Belirli olmayan tekil bir otelden ilk kez bahsederken “a small hotel” kullanılır."
+  },
+  {
+    "id": "en-art-a2-4",
+    "level": "A2",
+    "category": "articles",
+    "promptTr": "Uygun artikeli seç (artikel yoksa Ø).",
+    "sentence": "Children usually enjoy ___ ice cream in summer.",
+    "options": ["a", "an", "the", "Ø (artikel yok)"],
+    "answer": 3,
+    "tipTr": "Genel bir yiyecekten söz ederken artikel konmaz: “enjoy ice cream”."
+  },
+  {
+    "id": "en-tense-a1-3",
+    "level": "A1",
+    "category": "tense",
+    "promptTr": "Doğru zaman biçimini seç.",
+    "sentence": "She ___ tea every morning.",
+    "options": ["drink", "drinks", "drank", "drinking"],
+    "answer": 1,
+    "tipTr": "“every morning” alışkanlık bildirir; “she” öznesiyle geniş zamanda “drinks” gelir."
+  },
+  {
+    "id": "en-tense-a1-4",
+    "level": "A1",
+    "category": "tense",
+    "promptTr": "Doğru zaman biçimini seç.",
+    "sentence": "They ___ home late last night.",
+    "options": ["come", "came", "have come", "coming"],
+    "answer": 1,
+    "tipTr": "“last night” bitmiş bir geçmiş zamandır; düzensiz fiil “come” geçmişte “came” olur."
+  },
+  {
+    "id": "en-tense-a1-5",
+    "level": "A1",
+    "category": "tense",
+    "promptTr": "Doğru zaman biçimini seç.",
+    "sentence": "He ___ a new bag two days ago.",
+    "options": ["buy", "buys", "bought", "has bought"],
+    "answer": 2,
+    "tipTr": "“two days ago” net geçmiş zaman verir; bu nedenle “bought” (Past Simple) seçilir."
+  },
+  {
+    "id": "en-tense-a1-6",
+    "level": "A1",
+    "category": "tense",
+    "promptTr": "Doğru zaman biçimini seç.",
+    "sentence": "I ___ football with my friends on Sundays.",
+    "options": ["play", "played", "have played", "am played"],
+    "answer": 0,
+    "tipTr": "“on Sundays” düzenli alışkanlık anlatır; “I” öznesiyle geniş zaman “play” kullanılır."
+  },
+  {
+    "id": "en-tense-a2-3",
+    "level": "A2",
+    "category": "tense",
+    "promptTr": "Doğru zaman biçimini seç.",
+    "sentence": "We ___ just ___ our train tickets online.",
+    "options": ["did / buy", "have / bought", "are / buying", "were / buying"],
+    "answer": 1,
+    "tipTr": "“just” az önce tamamlanan ve şimdiyi etkileyen olaylarda Present Perfect ister."
+  },
+  {
+    "id": "en-tense-a2-4",
+    "level": "A2",
+    "category": "tense",
+    "promptTr": "Doğru zaman biçimini seç.",
+    "sentence": "He ___ his cousin at the airport yesterday afternoon.",
+    "options": ["meets", "has met", "met", "is meeting"],
+    "answer": 2,
+    "tipTr": "“yesterday afternoon” geçmişte kapanmış bir zaman olduğu için Past Simple “met” gelir."
+  },
+  {
+    "id": "en-md-a1-3",
+    "level": "A1",
+    "category": "make-do",
+    "promptTr": "make mi, do mu?",
+    "sentence": "We ___ breakfast together every weekend.",
+    "options": ["do", "make", "take", "keep"],
+    "answer": 1,
+    "tipTr": "Yemek veya kahvaltı hazırlamak üretme eylemidir; doğru kalıp “make breakfast”tır."
+  },
+  {
+    "id": "en-md-a1-4",
+    "level": "A1",
+    "category": "make-do",
+    "promptTr": "make mi, do mu?",
+    "sentence": "I ___ the dishes after lunch.",
+    "options": ["make", "do", "put", "say"],
+    "answer": 1,
+    "tipTr": "Bulaşık yıkamak gibi rutin ev işleri İngilizcede “do” alır: “do the dishes”."
+  },
+  {
+    "id": "en-md-a1-5",
+    "level": "A1",
+    "category": "make-do",
+    "promptTr": "make mi, do mu?",
+    "sentence": "Please don't ___ a noise in the library.",
+    "options": ["do", "make", "give", "hold"],
+    "answer": 1,
+    "tipTr": "Gürültü çıkarmak sabit bir ifadedir: “make a noise” (do a noise denmez)."
+  },
+  {
+    "id": "en-md-a1-6",
+    "level": "A1",
+    "category": "make-do",
+    "promptTr": "make mi, do mu?",
+    "sentence": "She likes to ___ yoga in the morning.",
+    "options": ["make", "do", "build", "create"],
+    "answer": 1,
+    "tipTr": "Spor ve egzersiz etkinliklerinin çoğunda “make” değil “do” kullanılır: “do yoga”."
+  },
+  {
+    "id": "en-md-a2-3",
+    "level": "A2",
+    "category": "make-do",
+    "promptTr": "make mi, do mu?",
+    "sentence": "Can you ___ your bed before we leave?",
+    "options": ["do", "make", "work", "clean"],
+    "answer": 1,
+    "tipTr": "Yatağı toplamak kalıbı Türkçeden farklı olarak “make the bed” şeklinde söylenir."
+  },
+  {
+    "id": "en-md-a2-4",
+    "level": "A2",
+    "category": "make-do",
+    "promptTr": "make mi, do mu?",
+    "sentence": "My sister wants to ___ a short course in Spanish.",
+    "options": ["make", "do", "form", "build"],
+    "answer": 1,
+    "tipTr": "Ders veya kurs almak için doğru fiil “do”dur: “do a course”."
+  },
+  {
+    "id": "en-sf-a1-3",
+    "level": "A1",
+    "category": "since-for",
+    "promptTr": "since mi, for mu?",
+    "sentence": "We waited for the bus ___ ten minutes.",
+    "options": ["since", "for", "from", "ago"],
+    "answer": 1,
+    "tipTr": "“ten minutes” toplam süreyi gösterdiği için başlangıç değil “for” kullanılır."
+  },
+  {
+    "id": "en-sf-a1-4",
+    "level": "A1",
+    "category": "since-for",
+    "promptTr": "since mi, for mu?",
+    "sentence": "I have been at home ___ 9 o'clock.",
+    "options": ["for", "since", "during", "until"],
+    "answer": 1,
+    "tipTr": "“9 o'clock” belirli bir başlangıç saatidir; bu yüzden “since 9 o'clock” denir."
+  },
+  {
+    "id": "en-sf-a1-5",
+    "level": "A1",
+    "category": "since-for",
+    "promptTr": "since mi, for mu?",
+    "sentence": "He studies English ___ one hour every day.",
+    "options": ["since", "for", "ago", "from"],
+    "answer": 1,
+    "tipTr": "Bir saatlik süre uzunluğunu anlatmak için “for one hour” kullanılır."
+  },
+  {
+    "id": "en-sf-a1-6",
+    "level": "A1",
+    "category": "since-for",
+    "promptTr": "since mi, for mu?",
+    "sentence": "She has been tired ___ this morning.",
+    "options": ["for", "since", "in", "by"],
+    "answer": 1,
+    "tipTr": "“this morning” durumun başladığı noktadır; “since this morning” doğru kalıptır."
+  },
+  {
+    "id": "en-sf-a2-3",
+    "level": "A2",
+    "category": "since-for",
+    "promptTr": "since mi, for mu?",
+    "sentence": "They have owned this café ___ five years.",
+    "options": ["since", "for", "from", "during"],
+    "answer": 1,
+    "tipTr": "Beş yıl bir süre uzunluğu olduğu için “for five years” kullanılır."
+  },
+  {
+    "id": "en-sf-a2-4",
+    "level": "A2",
+    "category": "since-for",
+    "promptTr": "since mi, for mu?",
+    "sentence": "It has rained heavily ___ last Tuesday.",
+    "options": ["for", "since", "ago", "while"],
+    "answer": 1,
+    "tipTr": "“last Tuesday” başlangıç günüdür; “-den beri” anlamı için “since” gelir."
+  },
+  {
+    "id": "en-prep-a1-3",
+    "level": "A1",
+    "category": "prepositions",
+    "promptTr": "Doğru edatı seç (in / on / at).",
+    "sentence": "My keys are ___ the kitchen table.",
+    "options": ["in", "on", "at", "to"],
+    "answer": 1,
+    "tipTr": "Bir yüzeyin üstünde duran nesneler için “on” kullanılır: “on the table”."
+  },
+  {
+    "id": "en-prep-a1-4",
+    "level": "A1",
+    "category": "prepositions",
+    "promptTr": "Doğru edatı seç (in / on / at).",
+    "sentence": "The milk is ___ the fridge.",
+    "options": ["in", "on", "at", "by"],
+    "answer": 0,
+    "tipTr": "Kapalı bir alanın içindeki nesneler için “in” kullanılır: “in the fridge”."
+  },
+  {
+    "id": "en-prep-a1-5",
+    "level": "A1",
+    "category": "prepositions",
+    "promptTr": "Doğru edatı seç (in / on / at).",
+    "sentence": "We have breakfast ___ the morning.",
+    "options": ["in", "on", "at", "of"],
+    "answer": 0,
+    "tipTr": "Günün bölümlerinde sabit kalıp “in the morning / afternoon / evening” şeklindedir."
+  },
+  {
+    "id": "en-prep-a1-6",
+    "level": "A1",
+    "category": "prepositions",
+    "promptTr": "Doğru edatı seç (in / on / at).",
+    "sentence": "I am ___ home right now.",
+    "options": ["in", "on", "at", "with"],
+    "answer": 2,
+    "tipTr": "Evde bulunmayı anlatan sabit kalıp “at home”dur (in home denmez)."
+  },
+  {
+    "id": "en-prep-a2-3",
+    "level": "A2",
+    "category": "prepositions",
+    "promptTr": "Doğru edatı seç (in / on / at).",
+    "sentence": "Our flight arrives ___ the weekend.",
+    "options": ["in", "on", "at", "to"],
+    "answer": 2,
+    "tipTr": "Hafta sonu için yaygın kalıp “at the weekend” (İngiliz İngilizcesi) olarak kullanılır."
+  },
+  {
+    "id": "en-prep-a2-4",
+    "level": "A2",
+    "category": "prepositions",
+    "promptTr": "Doğru edatı seç (in / on / at).",
+    "sentence": "She lives ___ the second street on the left.",
+    "options": ["in", "on", "at", "of"],
+    "answer": 1,
+    "tipTr": "Cadde ve sokak adlarıyla birlikte “on” edatı kullanılır: “on the second street”."
   }
 ]

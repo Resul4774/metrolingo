@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { ArrowRight, Compass, Sparkles, X } from "lucide-react";
 import type { Lang } from "../data";
 
@@ -91,6 +91,19 @@ export function Onboarding({
     );
     return match?.id ?? null;
   });
+  const subLevelsRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!expandedId) return;
+    const frame = requestAnimationFrame(() => {
+      const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+      subLevelsRef.current?.scrollIntoView({
+        block: "nearest",
+        behavior: reduced ? "auto" : "smooth",
+      });
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [expandedId]);
 
   return (
     <section
@@ -155,6 +168,7 @@ export function Onboarding({
 
               {item.subLevels && isSubOpen && (
                 <div
+                  ref={subLevelsRef}
                   className="onboarding-sublevels"
                   role="group"
                   aria-label="İleri seviye seçimi"

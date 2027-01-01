@@ -14,14 +14,7 @@ import {
   type ReadingProgress,
 } from "../modules/reading/model";
 
-declare const __CATALOG__: {
-  cards: string[];
-  characters: string[];
-  lessons: [string, number][];
-  exercises: string[];
-  stories: [string, number][];
-};
-const catalog = __CATALOG__;
+import { catalog, isCardForLang } from "../data/catalog";
 
 const VALID_LEVELS: Record<Lang, readonly string[]> = {
   en: ["A1", "A2", "B1", "B2", "C1"],
@@ -99,18 +92,6 @@ function phaseFour(history: DailyActivity) {
       jp: { completed: 0, answered: 0, correct: 0 },
     },
   };
-}
-
-function isCardForLang(cardId: string, lang: Lang): boolean {
-  if (cardId.startsWith("[")) {
-    return cardId.includes(`"${lang}"`);
-  }
-  const deck = cardId.split("/")[0];
-  const isJpDeck =
-    deck === "hiragana" ||
-    deck === "katakana" ||
-    /^n[1-5](?:_|$)/.test(deck);
-  return lang === "jp" ? isJpDeck : !isJpDeck;
 }
 
 function inferLegacyPlacement(

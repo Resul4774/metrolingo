@@ -11,12 +11,14 @@ import {
   ChevronRight,
   Clock3,
   Languages,
+  RotateCcw,
   X,
 } from "lucide-react";
 import type { State } from "../../db/storage";
 import { recordActivity } from "../../engine/activity";
 import { triggerHaptic } from "../../engine/haptics";
 import { playSfx } from "../../engine/sfx";
+import { isPassed, STORY_PASS_PCT } from "../../engine/thresholds";
 import { Options } from "../flashcards/Session";
 import { ListenButton } from "../practice/Audio";
 import {
@@ -167,6 +169,7 @@ function Reader({
   const [visible, setVisible] = useDraft<number[]>("visible", []);
   const [selected, select] = useState<Selection>();
   const [answers, setAnswers] = useDraft<number[]>("answers", []);
+  const [attempt, setAttempt] = useDraft("story-attempt", 0);
   const [saving, setSaving] = useState(false);
   const [finished, setFinished] = useDraft("finished", false);
   const heading = useRef<HTMLHeadingElement>(null);
@@ -226,6 +229,8 @@ function Reader({
     const score = next.filter(
       (value, i) => value === story.questions[i].answer,
     ).length;
+    const passed =
+      !guided || isPassed(score, story.questions.length, STORY_PASS_PCT);
     const saved = await change(
       (current) => ({
         ...current,
@@ -238,8 +243,8 @@ function Reader({
           },
         },
       }),
-      true,
-      0,
+      !guided || passed,
+      attempt * 1000 + 999,
     );
     setSaving(false);
     if (saved) {
@@ -247,6 +252,8 @@ function Reader({
       setFinished(true);
     }
   }
+  const storyPassed =
+    !guided || isPassed(score, story.questions.length, STORY_PASS_PCT);
 
   return (
     <article className="story-reader">
@@ -444,15 +451,49 @@ function Reader({
           );
         })}
         {finished && (
-          <div className="panel story-result" role="status">
-            <Canvas3D burst />
-            <Check aria-hidden size={20} />
-            <strong>
-              Hikâye tamamlandı! {score}/{story.questions.length} doğru
-            </strong>
+          storyPassed ? (
+            <div className="panel story-result" role="status">
+              <Canvas3D burst />
+              <Check aria-hidden size={20} />
+              <strong>
+                Hikâye tamamlandı! {score}/{story.questions.length} doğru
+              </strong>
+            </div>
+          ) : (
+            <div
+              className="panel feedback-banner retry-threshold-screen"
+              data-mark="retry"
+              role="status"
+            >
+              <span className="feedback-banner-head">
+                <RotateCcw size={20} color="var(--retry)" aria-hidden />
+                <strong>Neredeyse oldu! Bir tur daha pekiştirelim</strong>
+              </span>
+              <p>
+                {score}/{story.questions.length} doğru. Hikâye adımını geçip
+                kilidi açmak için en az 2 doğru gerekiyor.
+              </p>
+            </div>
+          )
+        )}
+        {finished && !storyPassed && (
+          <div className="step-chain-actions">
+            <button
+              className="primary"
+              onClick={() => {
+                setAnswers([]);
+                setFinished(false);
+                setAttempt(attempt + 1);
+              }}
+            >
+              Takıldıklarını Tekrar Dene <RotateCcw size={18} />
+            </button>
+            <button className="audio-button" onClick={close}>
+              Yola Dön
+            </button>
           </div>
         )}
-        {finished && onAdvance && (
+        {finished && storyPassed && onAdvance && (
           <div className="step-chain-actions">
             {nextTitle && <p className="next-step-hint">Sırada: {nextTitle}</p>}
             <button className="primary" onClick={onAdvance}>
@@ -463,7 +504,7 @@ function Reader({
             </button>
           </div>
         )}
-        {finished && !onAdvance && guided && (
+        {finished && storyPassed && !onAdvance && guided && (
           <button className="primary" onClick={close}>
             Yola Dön
           </button>

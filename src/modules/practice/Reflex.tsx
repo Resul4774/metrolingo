@@ -1,21 +1,44 @@
 import { Canvas3D } from "../../components/Canvas3D";
 import { useEffect, useState } from "react";
-import { ArrowRight, CheckCircle2, RotateCw, Timer, X, Zap } from "lucide-react";
+import {
+  ArrowRight,
+  CheckCircle2,
+  RotateCcw,
+  RotateCw,
+  Timer,
+  X,
+  Zap,
+} from "lucide-react";
 import {
   loadEnglishContrastDrills,
   type ContrastDrillItem,
 } from "../../data";
+import { catalogCardSet } from "../../data/catalog";
 import type { Change, State } from "../../db/storage";
 import { recordActivity } from "../../engine/activity";
 import { triggerHaptic } from "../../engine/haptics";
+import {
+  clearReflexMistake,
+  recordReflexMistake,
+} from "../../engine/reflexQueue";
 import { playSfx } from "../../engine/sfx";
 import {
   buildJapaneseReflexQuestions,
   type ReflexCategory,
   type ReflexQuestion,
 } from "../../engine/jpConjugate";
+import {
+  buildEnglishReflexQuestions,
+  EN_CATEGORY_LABELS,
+} from "../../engine/enReflex";
 import { effectiveScopeLabel } from "../../engine/scope";
 import type { Run } from "../../engine/session";
+import { review } from "../../engine/srs";
+import {
+  calcAccuracy,
+  isPassed,
+  LESSON_PASS_PCT,
+} from "../../engine/thresholds";
 import { Options } from "../flashcards/Session";
 import { ListenButton } from "./Audio";
 
@@ -23,79 +46,21 @@ const DRILL_SECONDS = 120;
 const ROUND_SIZE = 10;
 const GUIDED_SIZE = 6;
 
-const EN_LEVELS = ["A1", "A2", "B1", "B2", "C1"] as const;
-
-const EN_CATEGORY_LABELS: Record<string, string> = {
-  all: "Karma",
-  articles: "a / an / the / Ø",
-  tense: "Past vs Perfect",
-  "make-do": "make / do",
-  "since-for": "since / for",
-  prepositions: "in / on / at",
-};
-
 const JP_CATEGORY_LABELS: Record<string, string> = {
   all: "Karma",
   conjugation: "Fiil Çekimi",
   particles: "Edatlar (は/が/を/に/で)",
 };
 
-function shuffle<T>(items: T[]): T[] {
-  const arr = [...items];
-  for (let i = arr.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [arr[i], arr[j]] = [arr[j], arr[i]];
-  }
-  return arr;
-}
+export { buildEnglishReflexQuestions };
 
-function buildEnglishReflexQuestions(
-  items: ContrastDrillItem[],
-  activeLevel: string,
-  focus: ReflexCategory,
-  allLevels: boolean,
-  limit = ROUND_SIZE,
-): ReflexQuestion[] {
-  const maxIdx = Math.max(
-    0,
-    EN_LEVELS.indexOf(activeLevel as (typeof EN_LEVELS)[number]),
-  );
-  const allowedLevels = allLevels
-    ? new Set<string>(EN_LEVELS)
-    : new Set<string>(EN_LEVELS.slice(0, maxIdx + 1));
-
-  let filtered = items.filter((it) => allowedLevels.has(it.level));
-  if (focus !== "all") {
-    filtered = filtered.filter((it) => it.category === focus);
+function findVerbCardId(verbDict?: string): string | undefined {
+  if (!verbDict) return undefined;
+  for (const deck of ["n5", "n5_expansion", "n4", "n3", "n2", "n1"]) {
+    const id = `${deck}/${verbDict}`;
+    if (catalogCardSet.has(id)) return id;
   }
-  // If filtering by category on A1 leaves fewer than limit, widen to all levels so user always gets a rich drill
-  if (filtered.length < Math.min(4, limit) && focus !== "all") {
-    filtered = items.filter((it) => it.category === focus);
-  }
-
-  return shuffle(filtered)
-    .slice(0, limit)
-    .map((it) => {
-      const correctText = it.options[it.answer];
-      const spokenReplacement = correctText.startsWith("Ø")
-        ? ""
-        : correctText.replace(/\s*\/\s*/g, " ");
-      const audioText = it.sentence
-        .replace(/___+/g, spokenReplacement)
-        .replace(/\s{2,}/g, " ")
-        .trim();
-      return {
-        id: it.id,
-        category: it.category,
-        badge: EN_CATEGORY_LABELS[it.category] ?? it.category,
-        promptTr: it.promptTr,
-        sentence: { text: it.sentence },
-        options: it.options.map((text) => ({ text })),
-        answer: it.answer,
-        tipTr: it.tipTr,
-        audioText,
-      };
-    });
+  return undefined;
 }
 
 function formatClock(seconds: number) {
@@ -123,6 +88,7 @@ export function Reflex({
 }) {
   const jp = state.lang === "jp";
   const guided = Boolean(run?.step);
+  const isMistakeReview = Boolean(run?.reflexQuestions?.length) && !guided;
   const effectiveLevel = run?.reflexLevel ?? activeLevel;
   const scopeLabel = effectiveScopeLabel(state.lang, effectiveLevel, false);
 
@@ -132,11 +98,20 @@ export function Reflex({
   const [category, setCategory] = useState<ReflexCategory>(
     run?.reflexCategory ?? "all",
   );
-  const [questions, setQuestions] = useState<ReflexQuestion[]>([]);
+  const [questions, setQuestions] = useState<ReflexQuestion[]>(
+    () => run?.reflexQuestions ?? [],
+  );
   const [index, setIndex] = useState(0);
   const [choice, setChoice] = useState<number | null>(null);
   const [score, setScore] = useState(0);
   const [answeredCount, setAnsweredCount] = useState(0);
+  const [attempt, setAttempt] = useState(0);
+  const [baseCorrect, setBaseCorrect] = useState(0);
+  const [initialTotal, setInitialTotal] = useState(
+    () => run?.reflexQuestions?.length ?? 0,
+  );
+  const [missedQuestions, setMissedQuestions] = useState<ReflexQuestion[]>([]);
+  const [missedVerbCardIds, setMissedVerbCardIds] = useState<string[]>([]);
   const [remaining, setRemaining] = useState(DRILL_SECONDS);
   const [finished, setFinished] = useState(false);
   const [timedOut, setTimedOut] = useState(false);
@@ -161,12 +136,18 @@ export function Reflex({
 
   // Reset drill state if language switches.
   useEffect(() => {
-    setQuestions([]);
+    const initial = run?.reflexQuestions ?? [];
+    setQuestions(initial);
     setCategory(run?.reflexCategory ?? "all");
     setIndex(0);
     setChoice(null);
     setScore(0);
     setAnsweredCount(0);
+    setAttempt(0);
+    setBaseCorrect(0);
+    setInitialTotal(initial.length);
+    setMissedQuestions([]);
+    setMissedVerbCardIds([]);
     setRemaining(DRILL_SECONDS);
     setFinished(false);
     setTimedOut(false);
@@ -193,10 +174,15 @@ export function Reflex({
         );
     if (nextQuestions.length > 0) {
       setQuestions(nextQuestions);
+      setInitialTotal(nextQuestions.length);
       setIndex(0);
       setChoice(null);
       setScore(0);
       setAnsweredCount(0);
+      setAttempt(0);
+      setBaseCorrect(0);
+      setMissedQuestions([]);
+      setMissedVerbCardIds([]);
       setRemaining(DRILL_SECONDS);
       setFinished(false);
       setTimedOut(false);
@@ -208,7 +194,8 @@ export function Reflex({
 
   // 2-minute live countdown timer in free mode (pauses while inspecting post-answer feedback).
   useEffect(() => {
-    if (guided || !active || !current || choice !== null) return;
+    if (guided || isMistakeReview || !active || !current || choice !== null)
+      return;
     if (remaining <= 0) {
       setTimedOut(true);
       setFinished(true);
@@ -220,7 +207,7 @@ export function Reflex({
     }
     const timer = window.setTimeout(() => setRemaining((r) => r - 1), 1000);
     return () => clearTimeout(timer);
-  }, [guided, active, current, choice, remaining]);
+  }, [guided, isMistakeReview, active, current, choice, remaining]);
 
   function startRound() {
     const size = guided ? GUIDED_SIZE : ROUND_SIZE;
@@ -241,10 +228,15 @@ export function Reflex({
           size,
         );
     setQuestions(nextQuestions);
+    setInitialTotal(nextQuestions.length);
     setIndex(0);
     setChoice(null);
     setScore(0);
     setAnsweredCount(0);
+    setAttempt(0);
+    setBaseCorrect(0);
+    setMissedQuestions([]);
+    setMissedVerbCardIds([]);
     setRemaining(DRILL_SECONDS);
     setFinished(false);
     setTimedOut(false);
@@ -258,9 +250,23 @@ export function Reflex({
       enabled: state.sfx,
       silent: state.audio.silent,
     });
+    if (correct) {
+      clearReflexMistake(state.lang, current.id);
+      setScore((n) => n + 1);
+    } else {
+      recordReflexMistake(state.lang, current);
+      setMissedQuestions((prev) =>
+        prev.some((m) => m.id === current.id) ? prev : [...prev, current],
+      );
+      const verbCardId = findVerbCardId(current.verbDict);
+      if (verbCardId) {
+        setMissedVerbCardIds((prev) =>
+          prev.includes(verbCardId) ? prev : [...prev, verbCardId],
+        );
+      }
+    }
     setChoice(optIdx);
     setAnsweredCount((n) => n + 1);
-    if (correct) setScore((n) => n + 1);
   }
 
   async function next() {
@@ -270,14 +276,29 @@ export function Reflex({
       setChoice(null);
       return;
     }
+    const effectiveCorrect = baseCorrect + score;
+    const totalTarget = initialTotal || questions.length;
+    const passed =
+      !guided || isPassed(effectiveCorrect, totalTarget, LESSON_PASS_PCT);
     setSaving(true);
+    const now = Date.now();
     await change(
-      (s) => ({
-        ...s,
-        activity: recordActivity(s.activity, state.lang),
-      }),
-      guided,
-      0,
+      (s) => {
+        const nextProgress = { ...s.progress };
+        for (const cardId of missedVerbCardIds) {
+          nextProgress[cardId] = {
+            ...review(nextProgress[cardId], 1, now),
+            due: now,
+          };
+        }
+        return {
+          ...s,
+          progress: nextProgress,
+          activity: recordActivity(s.activity, state.lang),
+        };
+      },
+      guided && passed,
+      attempt * 1000 + 999,
     );
     setSaving(false);
     setFinished(true);
@@ -395,22 +416,73 @@ export function Reflex({
 
   // Finished screen
   if (finished || !current) {
-    const total = timedOut ? Math.max(answeredCount, 1) : questions.length;
-    const accuracy = Math.round((score / total) * 100);
+    const effectiveCorrect = baseCorrect + score;
+    const total = timedOut
+      ? Math.max(answeredCount, 1)
+      : guided
+        ? initialTotal || questions.length
+        : questions.length;
+    const accuracy = calcAccuracy(
+      guided ? effectiveCorrect : score,
+      total,
+    );
+    const passed =
+      !guided || isPassed(effectiveCorrect, total, LESSON_PASS_PCT);
     const elapsed = DRILL_SECONDS - remaining;
+
+    if (guided && !passed) {
+      const retryPool = missedQuestions.length ? missedQuestions : questions;
+      return (
+        <section className="panel practice-panel reflex-done retry-threshold-screen items-center text-center">
+          <RotateCcw size={58} color="var(--retry)" />
+          <h2>Neredeyse oldu! Bir tur daha pekiştirelim</h2>
+          <p>
+            <strong>
+              {effectiveCorrect} / {total} doğru
+            </strong>{" "}
+            · %{accuracy} doğruluk. Kilidi açmak için en az %{LESSON_PASS_PCT}{" "}
+            gerekiyor.
+          </p>
+          <div className="step-chain-actions">
+            <button
+              className="primary"
+              onClick={() => {
+                setQuestions(retryPool);
+                setBaseCorrect(effectiveCorrect);
+                setMissedQuestions([]);
+                setIndex(0);
+                setChoice(null);
+                setScore(0);
+                setAnsweredCount(0);
+                setAttempt((a) => a + 1);
+                setFinished(false);
+              }}
+            >
+              Takıldıklarını Tekrar Dene <RotateCcw size={18} />
+            </button>
+            {navigate && (
+              <button className="audio-button" onClick={() => navigate("/")}>
+                Yola Dön
+              </button>
+            )}
+          </div>
+        </section>
+      );
+    }
+
     return (
       <section
         className="panel practice-panel reflex-done items-center text-center"
-        data-mark={accuracy >= 70 ? "correct" : undefined}
+        data-mark={accuracy >= LESSON_PASS_PCT ? "correct" : undefined}
       >
         <Canvas3D burst />
         {guided && <CheckCircle2 size={58} color="var(--ok)" />}
         <h2>{timedOut ? "Süre doldu!" : "Refleks turu tamamlandı!"}</h2>
         <p>
           <strong>
-            {score} / {answeredCount} doğru
+            {guided ? effectiveCorrect : score} / {guided ? total : answeredCount} doğru
           </strong>{" "}
-          · %{accuracy} doğruluk{!guided ? ` · ${elapsed} sn` : ""}
+          · %{accuracy} doğruluk{!guided && !isMistakeReview ? ` · ${elapsed} sn` : ""}
         </p>
         {guided ? (
           <div className="step-chain-actions">
@@ -441,18 +513,29 @@ export function Reflex({
           </div>
         ) : (
           <div className="practice-actions">
-            <button className="primary" onClick={startRound}>
-              <RotateCw size={18} /> Yeni Tur
-            </button>
-            <button
-              className="audio-button"
-              onClick={() => {
-                setQuestions([]);
-                setFinished(false);
-              }}
-            >
-              Konu Değiştir
-            </button>
+            {isMistakeReview && navigate ? (
+              <button
+                className="primary"
+                onClick={() => navigate("/decks")}
+              >
+                Tekrar Merkezine Dön
+              </button>
+            ) : (
+              <>
+                <button className="primary" onClick={startRound}>
+                  <RotateCw size={18} /> Yeni Tur
+                </button>
+                <button
+                  className="audio-button"
+                  onClick={() => {
+                    setQuestions([]);
+                    setFinished(false);
+                  }}
+                >
+                  Konu Değiştir
+                </button>
+              </>
+            )}
           </div>
         )}
       </section>

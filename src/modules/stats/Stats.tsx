@@ -1,10 +1,15 @@
 import { Flame, Target } from "lucide-react";
 import type { Library } from "../../data";
+import {
+  catalogCardIds,
+  catalogLessonIds,
+  catalogStoryIds,
+} from "../../data/catalog";
 import type { State } from "../../db/storage";
 import { totalActivity } from "../../engine/activity";
 import { day, streak } from "../../engine/srs";
 import type { GrammarLibrary } from "../grammar/model";
-import { readingDeck, type StoryLibrary } from "../reading/model";
+import type { StoryLibrary } from "../reading/model";
 import "./stats.css";
 
 const titles = { en: "İngilizce A1–C1", jp: "Japonca Kana–N1" };
@@ -82,15 +87,15 @@ export function Stats({
       </section>
       <div className="dashboard-languages">
         {(["en", "jp"] as const).map((lang) => {
-          const cards = [
-            ...library[lang],
-            readingDeck(state.reading, lang),
-          ].flatMap((deck) => deck.cards);
-          const mastered = cards.filter(
-            (card) => state.progress[card.id]?.reps >= 3,
+          const staticCardIds = catalogCardIds(lang);
+          const savedCardIds = Object.keys(state.reading.vocabulary[lang]);
+          const allCardIds = [...staticCardIds, ...savedCardIds];
+          const mastered = allCardIds.filter(
+            (id) => (state.progress[id]?.reps ?? 0) >= 3,
           ).length;
-          const results = grammar[lang].flatMap(
-            (lesson) => state.grammar.lessons[lesson.id] ?? [],
+          const lessonIds = catalogLessonIds(lang);
+          const results = lessonIds.flatMap(
+            (id) => state.grammar.lessons[id] ?? [],
           );
           const attempts = results.reduce(
             (sum, result) => sum + result.attempts,
@@ -103,8 +108,9 @@ export function Stats({
           const completed = results.filter(
             (result) => result.completions > 0,
           ).length;
-          const read = stories[lang].filter(
-            ({ id }) => state.reading.stories[id]?.completed,
+          const storyIds = catalogStoryIds(lang);
+          const read = storyIds.filter(
+            (id) => state.reading.stories[id]?.completed,
           ).length;
           const writing = Object.values(state.writing);
           return (
@@ -118,13 +124,13 @@ export function Stats({
                 <div>
                   <dt>Pekiştirilen kartlar</dt>
                   <dd>
-                    {mastered} / {cards.length}
+                    {mastered} / {allCardIds.length}
                   </dd>
                 </div>
                 <div>
                   <dt>Tamamlanan dil bilgisi dersleri</dt>
                   <dd>
-                    {completed} / {grammar[lang].length}
+                    {completed} / {lessonIds.length}
                   </dd>
                 </div>
                 <div>
@@ -138,7 +144,7 @@ export function Stats({
                 <div>
                   <dt>Tamamlanan hikâyeler</dt>
                   <dd>
-                    {read} / {stories[lang].length}
+                    {read} / {storyIds.length}
                   </dd>
                 </div>
                 {lang === "jp" && (

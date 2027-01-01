@@ -4,6 +4,7 @@ import {
   CheckCircle2,
   Eraser,
   PenTool,
+  RotateCcw,
   Sparkles,
   Volume2,
   X,
@@ -25,6 +26,12 @@ import { recordActivity } from "../../engine/activity";
 import { triggerHaptic } from "../../engine/haptics";
 import { useDraft } from "../../engine/session";
 import { playSfx } from "../../engine/sfx";
+import { review } from "../../engine/srs";
+import {
+  calcAccuracy,
+  isPassed,
+  LESSON_PASS_PCT,
+} from "../../engine/thresholds";
 import { offlineVoice, speakOffline, stopSpeech } from "../../engine/tts";
 import { ListenButton, SilentToggle, useAudio } from "../practice/Audio";
 
@@ -43,6 +50,7 @@ type KanaStep =
       reverse: boolean;
       choices: string[];
       answer: string;
+      requeued?: boolean;
     }
   | {
       kind: "sound";
@@ -50,6 +58,7 @@ type KanaStep =
       char: KanaTeachChar;
       choices: string[];
       answer: string;
+      requeued?: boolean;
     }
   | {
       kind: "trace";
@@ -63,6 +72,7 @@ type KanaStep =
       word: KanaReadWord;
       choices: string[];
       answer: string;
+      requeued?: boolean;
     };
 
 function deterministicOrder<T>(items: T[], seed: number): T[] {
@@ -87,9 +97,15 @@ function buildChoicePool(
 
   // Prioritize characters from the exact mini-batch just taught, then earlier taught characters of the same script.
   const sameScriptPrior = priorTaught.filter(
-    (c) => c.kana !== target.kana && c.romaji !== target.romaji,
+    (c) =>
+      c.kana !== "ー" &&
+      c.kana !== target.kana &&
+      c.romaji !== target.romaji,
   );
-  for (const candidate of [...batch, ...sameScriptPrior.reverse()]) {
+  for (const candidate of [
+    ...batch.filter((c) => c.kana !== "ー"),
+    ...sameScriptPrior.reverse(),
+  ]) {
     const val = candidate[pickField];
     if (!val || seen.has(val)) continue;
     seen.add(val);
@@ -155,24 +171,26 @@ export function buildKanaLessonSteps(lesson: KanaRowLesson): KanaStep[] {
     });
 
     // Stage 2a: Immediate recognition ONLY on this mini-batch (using strictly taught chars!)
-    batch.forEach((char, idx) => {
-      const reverse = idx % 2 === 1;
-      const choices = buildChoicePool(
-        char,
-        batch,
-        taughtSoFar,
-        reverse ? "kana" : "romaji",
-        batchIndex * 19 + idx * 7 + 3,
-      );
-      steps.push({
-        kind: "recognize",
-        batchIndex,
-        char,
-        reverse,
-        choices,
-        answer: reverse ? char.kana : char.romaji,
+    batch
+      .filter((char) => char.kana !== "ー")
+      .forEach((char, idx) => {
+        const reverse = idx % 2 === 1;
+        const choices = buildChoicePool(
+          char,
+          batch,
+          taughtSoFar,
+          reverse ? "kana" : "romaji",
+          batchIndex * 19 + idx * 7 + 3,
+        );
+        steps.push({
+          kind: "recognize",
+          batchIndex,
+          char,
+          reverse,
+          choices,
+          answer: reverse ? char.kana : char.romaji,
+        });
       });
-    });
 
     // Stage 2b: Sound (or silent romaji) match on 1–2 chars from this mini-batch
     const soundTargets = batch.filter((c) => c.kana !== "ー").slice(0, 2);
@@ -226,9 +244,29 @@ export function buildKanaLessonSteps(lesson: KanaRowLesson): KanaStep[] {
   return steps;
 }
 
-const BASIC_KANA = new Set(
-  "あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろわをんアイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワヲン",
+const BASIC_HIRAGANA = new Set(
+  "あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろわをん",
 );
+const BASIC_KATAKANA = new Set(
+  "アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワヲン",
+);
+
+function kanaCardId(ch: string): string | undefined {
+  if (BASIC_HIRAGANA.has(ch)) return `hiragana/${ch}`;
+  if (BASIC_KATAKANA.has(ch)) return `katakana/${ch}`;
+  return undefined;
+}
+
+type KanaQuizStep = Extract<
+  KanaStep,
+  { kind: "recognize" | "sound" | "word" }
+>;
+
+function isQuizStep(step: KanaStep): step is KanaQuizStep {
+  return (
+    step.kind === "recognize" || step.kind === "sound" || step.kind === "word"
+  );
+}
 
 export function KanaLesson({
   lessonId,
@@ -256,18 +294,34 @@ export function KanaLesson({
     () => (lesson ? buildKanaLessonSteps(lesson) : []),
     [lesson],
   );
+  const initialQuizTotal = useMemo(
+    () => baseSteps.filter(isQuizStep).length,
+    [baseSteps],
+  );
+  const [steps, setSteps] = useDraft<KanaStep[]>("kana-steps", baseSteps);
   const [index, setIndex] = useDraft("kana-index", 0);
   const [choice, setChoice] = useDraft<string>("kana-choice", "");
   const [heard, setHeard] = useDraft("kana-heard", false);
   const [correctCount, setCorrectCount] = useDraft("kana-correct", 0);
   const [quizCount, setQuizCount] = useDraft("kana-total", 0);
+  const [attempt, setAttempt] = useDraft("kana-attempt", 0);
+  const [baseCorrect, setBaseCorrect] = useDraft("kana-base-correct", 0);
+  const [initialTotal] = useDraft("kana-initial-total", initialQuizTotal);
+  const [missedSteps, setMissedSteps] = useDraft<KanaStep[]>(
+    "kana-missed-steps",
+    [],
+  );
+  const [missedKanaChars, setMissedKanaChars] = useDraft<string[]>(
+    "kana-missed-chars",
+    [],
+  );
   const [tracedChars, setTracedChars] = useDraft<string[]>("kana-traced", []);
   const [strokes, setStrokes] = useState<TraceStroke[]>([]);
   const [saving, setSaving] = useState(false);
   const [speechError, setSpeechError] = useState("");
   const cancelSpeech = useRef<() => void>(undefined);
 
-  const step = baseSteps[index];
+  const step = steps[index];
 
   // Auto-play pronunciation once when landing on a Teach card (unless Silent Mode is active)
   useEffect(() => {
@@ -288,7 +342,7 @@ export function KanaLesson({
       cancelSpeech.current?.();
       stopSpeech();
     };
-  }, [index]);
+  }, [index, attempt]);
 
   if (!lesson) {
     return (
@@ -301,11 +355,53 @@ export function KanaLesson({
     );
   }
 
-  // Completed celebration screen
+  // Completed / Retry screen
   if (!step) {
-    const accuracy = quizCount
-      ? Math.round((correctCount / quizCount) * 100)
-      : 100;
+    const effectiveCorrect = baseCorrect + correctCount;
+    const totalTarget = initialTotal || quizCount;
+    const accuracy = calcAccuracy(effectiveCorrect, totalTarget);
+    const passed = isPassed(effectiveCorrect, totalTarget, LESSON_PASS_PCT);
+
+    if (!passed) {
+      const retryPool = missedSteps.length
+        ? missedSteps
+        : baseSteps.filter(isQuizStep);
+      return (
+        <section className="session items-center justify-center text-center retry-threshold-screen">
+          <RotateCcw size={64} color="var(--retry)" />
+          <h1>Neredeyse oldu! Bir tur daha pekiştirelim</h1>
+          <p>
+            %{accuracy} doğruluk ({effectiveCorrect} / {totalTarget}). Sıradaki
+            adımı açmak için en az %{LESSON_PASS_PCT} gerekiyor — takıldığın{" "}
+            {retryPool.length} soruyu şimdi hızlıca tekrar dene.
+          </p>
+          <button
+            className="primary"
+            onClick={() => {
+              setSteps(
+                retryPool.map((s) =>
+                  isQuizStep(s) ? { ...s, requeued: false } : s,
+                ),
+              );
+              setBaseCorrect(effectiveCorrect);
+              setCorrectCount(0);
+              setQuizCount(0);
+              setMissedSteps([]);
+              setChoice("");
+              setHeard(false);
+              setIndex(0);
+              setAttempt(attempt + 1);
+            }}
+          >
+            Takıldıklarını Tekrar Dene <RotateCcw size={18} />
+          </button>
+          <button className="audio-button" onClick={close}>
+            Yola Dön
+          </button>
+        </section>
+      );
+    }
+
     return (
       <section className="session items-center justify-center text-center kana-complete">
         <Canvas3D burst />
@@ -347,15 +443,19 @@ export function KanaLesson({
       setTracedChars(nextTraced);
     }
 
-    const isLast = index + 1 >= baseSteps.length;
+    const isLast = index + 1 >= steps.length;
     if (isLast) {
+      const effectiveCorrect = baseCorrect + correctCount;
+      const totalTarget = initialTotal || quizCount;
+      const passed = isPassed(effectiveCorrect, totalTarget, LESSON_PASS_PCT);
+      const now = Date.now();
       setSaving(true);
       const saved = await change(
         (current) => {
           const writing = { ...current.writing };
           for (const ch of nextTraced) {
             // Only store basic Kana characters present in the backup catalog.
-            if (BASIC_KANA.has(ch)) {
+            if (BASIC_HIRAGANA.has(ch) || BASIC_KATAKANA.has(ch)) {
               const prev = writing[ch];
               writing[ch] = {
                 attempts: (prev?.attempts ?? 0) + 1,
@@ -363,14 +463,30 @@ export function KanaLesson({
               };
             }
           }
+          // Unified SRS bridge: seed/update taught basic Kana cards in state.progress
+          const progress = { ...current.progress };
+          for (const ch of lesson!.batches.flat()) {
+            const id = kanaCardId(ch.kana);
+            if (!id) continue;
+            const prev = progress[id];
+            if (missedKanaChars.includes(ch.kana)) {
+              progress[id] = { ...review(prev, 1, now), due: now };
+            } else if (!prev) {
+              // Seed newly taught Kana card as due now so Tekrar immediately picks it up
+              progress[id] = { reps: 1, interval: 1, ease: 2.5, due: now };
+            } else {
+              progress[id] = review(prev, 4, now);
+            }
+          }
           return {
             ...current,
+            progress,
             activity: recordActivity(current.activity, "jp"),
             writing,
           };
         },
-        true,
-        0,
+        passed,
+        attempt * 1000 + 999,
       );
       setSaving(false);
       if (!saved) return;
@@ -383,16 +499,67 @@ export function KanaLesson({
   }
 
   function handlePick(option: string, answer: string) {
-    if (choice || saving) return;
+    if (choice || saving || !isQuizStep(step)) return;
     const isCorrect = option === answer;
     triggerHaptic(isCorrect ? "correct" : "incorrect", state.haptics);
     playSfx(isCorrect ? "correct" : "incorrect", {
       enabled: state.sfx,
       silent: state.audio.silent,
     });
+    const isRequeued = Boolean(step.requeued);
+    if (!isCorrect && !isRequeued) {
+      const nextSteps = [...steps];
+      let insertAt = index + 1;
+      if (step.kind === "word") {
+        while (
+          insertAt < nextSteps.length &&
+          nextSteps[insertAt].kind === "word"
+        ) {
+          insertAt++;
+        }
+        const charsInWord = step.word.tokens.filter((tok) => kanaCardId(tok));
+        setMissedKanaChars((prev) => [
+          ...prev,
+          ...charsInWord.filter((tok) => !prev.includes(tok)),
+        ]);
+      } else if (step.kind === "recognize" || step.kind === "sound") {
+        const targetBatch = step.batchIndex;
+        while (insertAt < nextSteps.length) {
+          const cand = nextSteps[insertAt];
+          if (
+            (cand.kind === "recognize" || cand.kind === "sound") &&
+            cand.batchIndex === targetBatch
+          ) {
+            insertAt++;
+          } else {
+            break;
+          }
+        }
+        const ch = step.char.kana;
+        setMissedKanaChars((prev) => (prev.includes(ch) ? prev : [...prev, ch]));
+      }
+      nextSteps.splice(insertAt, 0, { ...step, requeued: true });
+      setSteps(nextSteps);
+      setMissedSteps((prev) => {
+        const stepKey =
+          step.kind === "word"
+            ? `w:${step.word.kana}`
+            : `${step.kind}:${step.char.kana}:${step.kind === "recognize" ? step.reverse : ""}`;
+        const exists = prev.some((p) => {
+          const pKey =
+            p.kind === "word"
+              ? `w:${p.word.kana}`
+              : `${p.kind}:${p.kind === "recognize" || p.kind === "sound" || p.kind === "teach" || p.kind === "trace" ? p.char.kana : ""}:${p.kind === "recognize" ? p.reverse : ""}`;
+          return pKey === stepKey;
+        });
+        return exists ? prev : [...prev, { ...step, requeued: false }];
+      });
+    }
     setChoice(option);
-    setQuizCount((n) => n + 1);
-    if (isCorrect) setCorrectCount((n) => n + 1);
+    if (!isRequeued) {
+      setQuizCount((n) => n + 1);
+      if (isCorrect) setCorrectCount((n) => n + 1);
+    }
   }
 
   const stageBadge =
@@ -431,14 +598,14 @@ export function KanaLesson({
         </button>
         <strong>{lesson.shortLabel}</strong>
         <span>
-          {index + 1} / {baseSteps.length}
+          {index + 1} / {steps.length}
         </span>
       </div>
       <SilentToggle {...{ state, change }} />
       <progress
         aria-label="Kana dersi ilerlemesi"
         value={index + Number(Boolean(choice))}
-        max={baseSteps.length}
+        max={steps.length}
       />
 
       <div className="study-content">
@@ -580,7 +747,7 @@ export function KanaLesson({
                   <strong className="glyph" lang="ja-Latn">
                     {step.char.romaji}
                   </strong>
-                  <small>{step.char.tipTr}</small>
+                  <small>Doğru karakteri seç.</small>
                 </div>
               )}
             </div>
@@ -627,6 +794,7 @@ export function KanaLesson({
                       : `Doğrusu: ${step.char.kana} (${step.char.romaji})`}
                   </strong>
                 </span>
+                <p>{step.char.tipTr}</p>
               </div>
             )}
           </>
@@ -787,7 +955,7 @@ export function KanaLesson({
               disabled={saving}
               onClick={() => void finishOrNext()}
             >
-              {index + 1 === baseSteps.length ? "Dersi Tamamla" : "Devam Et"}{" "}
+              {index + 1 === steps.length ? "Dersi Tamamla" : "Devam Et"}{" "}
               <ArrowRight size={20} />
             </button>
           )}

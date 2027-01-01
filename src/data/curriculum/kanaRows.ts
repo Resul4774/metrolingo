@@ -1291,3 +1291,20 @@ export function cumulativeTaughtChars(
   }
   return out;
 }
+
+/**
+ * Returns a deduplicated list of every character taught across all 24 Kana lessons
+ * (excluding the prolongation mark ー). Used so the Kana final exam ONLY quizzes taught items.
+ */
+export function allTaughtKanaChars(): KanaTeachChar[] {
+  const seen = new Set<string>();
+  const out: KanaTeachChar[] = [];
+  for (const lesson of KANA_ROW_LESSONS) {
+    for (const ch of lesson.batches.flat()) {
+      if (ch.kana === "ー" || seen.has(ch.kana)) continue;
+      seen.add(ch.kana);
+      out.push(ch);
+    }
+  }
+  return out;
+}

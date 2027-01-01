@@ -339,7 +339,18 @@ test("path completion, step unlocking, retry queue and v6 roundtrip", async ({
 }) => {
   await ready(page);
   await pickPlacementOption(page, "A1");
-  // Complete Step 1 via Teach-First VocabLesson (10 cards: batches 3, 3, 4)
+  const dailyCards = JSON.parse(readFileSync("src/data/en/daily.json", "utf8")) as {
+    front: string;
+    meaning: string;
+    translation: string;
+  }[];
+  const byFront = new Map(dailyCards.map((c) => [c.front, c.meaning]));
+  const byMeaning = new Map(dailyCards.map((c) => [c.meaning, c.front]));
+  const byTranslation = new Map(dailyCards.map((c) => [c.translation, c.front]));
+  const norm = (s: string) =>
+    s.toLowerCase().replace(/[\p{P}\p{S}]+/gu, " ").replace(/\s+/g, " ").trim();
+
+  // Complete Step 1 via Teach-First VocabLesson answering honestly (>= 70%)
   await page.locator('[data-node-status="active"]').click();
   for (let safety = 0; safety < 40; safety++) {
     if (
@@ -349,7 +360,34 @@ test("path completion, step unlocking, retry queue and v6 roundtrip", async ({
     }
     const choices = page.locator(".grammar-choices button");
     if ((await choices.count()) > 0 && (await choices.first().isEnabled())) {
-      await choices.first().click();
+      const heading = (
+        await page.locator(".teach-quiz-card h1").innerText()
+      ).trim();
+      let expected: string | undefined;
+      if (heading.includes("Boşluğa")) {
+        const hint = (await page.locator(".cloze-hint").innerText()).trim();
+        expected = byTranslation.get(hint);
+      } else if (heading.includes("karşılığını")) {
+        const meaning = (await page.locator(".teach-word").innerText()).trim();
+        expected = byMeaning.get(meaning);
+      } else {
+        const front = (await page.locator(".teach-word").innerText()).trim();
+        expected = byFront.get(front);
+      }
+      let clicked = false;
+      if (expected) {
+        const targetNorm = norm(expected);
+        const count = await choices.count();
+        for (let k = 0; k < count; k++) {
+          const text = await choices.nth(k).innerText();
+          if (norm(text) === targetNorm) {
+            await choices.nth(k).click();
+            clicked = true;
+            break;
+          }
+        }
+      }
+      if (!clicked) await choices.first().click();
     }
     const dockBtn = page.locator(".dock .primary");
     const finishing = (await dockBtn.innerText()).includes("Dersi Tamamla");

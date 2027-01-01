@@ -1,7 +1,7 @@
 import { createContext, useContext, useLayoutEffect, useState } from "react";
 import type { Card, WritingCharacter } from "../data";
 import type { State } from "../db/storage";
-import type { ReflexCategory } from "./jpConjugate";
+import type { ReflexCategory, ReflexQuestion } from "./jpConjugate";
 import type { Round } from "../modules/flashcards/Session";
 import type { GrammarRound } from "../modules/grammar/Grammar";
 import type { UnitTestRound } from "../modules/unit-test/UnitTest";
@@ -42,6 +42,7 @@ export type Destination = {
   listening?: { wordIds: string[]; storyIds: string[] };
   reflexCategory?: ReflexCategory;
   reflexLevel?: string;
+  reflexQuestions?: ReflexQuestion[];
   mode?: string;
   character?: string;
   step?: string;

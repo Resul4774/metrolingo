@@ -4,6 +4,7 @@ import {
   BookOpen,
   Bookmark,
   BriefcaseBusiness,
+  ChevronDown,
   ChevronRight,
   Headphones,
   Layers,
@@ -41,10 +42,12 @@ export function ReviewView({
   due,
   hardCount,
   pendingGrammarCount,
+  reflexMistakesCount,
   onTour,
   onReviewDue,
   onReviewHard,
   onReviewGrammar,
+  onReviewReflex,
   onOpenDeck,
   onOpenTool,
 }: {
@@ -56,10 +59,12 @@ export function ReviewView({
   due: number;
   hardCount: number;
   pendingGrammarCount: number;
+  reflexMistakesCount: number;
   onTour: () => void;
   onReviewDue: () => void;
   onReviewHard: () => void;
   onReviewGrammar: () => void;
+  onReviewReflex: () => void;
   onOpenDeck: (name: string, cards: Card[]) => void;
   onOpenTool: (
     tool:
@@ -173,6 +178,21 @@ export function ReviewView({
             </span>
           </button>
 
+          <button
+            type="button"
+            className="audio-button review-row-btn"
+            disabled={reflexMistakesCount === 0}
+            onClick={onReviewReflex}
+          >
+            <span>Hatalı refleks soruları</span>
+            <span
+              className="due-badge"
+              data-due={reflexMistakesCount > 0 ? "true" : "false"}
+            >
+              {reflexMistakesCount} soru
+            </span>
+          </button>
+
           {jp && retryChars > 0 && (
             <button
               type="button"
@@ -248,6 +268,7 @@ export function ReviewView({
                   : "Gölgeleme, Refleks, Dinleme, Okuma ve Desteler"}
               </small>
             </span>
+            <ChevronDown size={18} className="free-tools-chevron" aria-hidden />
           </span>
         </summary>
 

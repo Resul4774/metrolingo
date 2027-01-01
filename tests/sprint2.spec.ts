@@ -309,6 +309,7 @@ test("Mixed Unit Exam combines vocab, grammar, reading, and silent-adapted liste
             ...state.completed,
             "en/A1/0/cards": true,
             "en/A1/0/cards-2": true,
+            "en/A1/0/cards-3": true,
             "en/A1/0/en/to-be": true,
             "en/A1/0/en/present-simple": true,
             "en/A1/0/reflex": true,
@@ -330,6 +331,45 @@ test("Mixed Unit Exam combines vocab, grammar, reading, and silent-adapted liste
   });
   await page.reload();
 
+  // Build exact answer lookups from EN data packs so the exam passes honestly (>= 80%)
+  const dailyCards = JSON.parse(readFileSync("src/data/en/daily.json", "utf8")) as {
+    front: string;
+    meaning: string;
+  }[];
+  const enGrammar = JSON.parse(readFileSync("src/data/en/grammar.json", "utf8")) as {
+    exercises: {
+      type: string;
+      sentence?: { text: string };
+      options?: { text: string }[];
+      answer?: number;
+    }[];
+  }[];
+  const enStories = JSON.parse(readFileSync("src/data/en/stories.json", "utf8")) as {
+    sentences: { translationTr: string; tokens: { surface: string }[]; ending: string }[];
+    questions: { promptTr: string; optionsTr: string[]; answer: number }[];
+  }[];
+
+  const cardMeaning = new Map(dailyCards.map((c) => [c.front, c.meaning]));
+  const grammarAns = new Map<string, string>();
+  for (const lesson of enGrammar) {
+    for (const ex of lesson.exercises) {
+      if (ex.type === "fill" && ex.sentence && ex.options && ex.answer !== undefined) {
+        grammarAns.set(ex.sentence.text, ex.options[ex.answer].text);
+      }
+    }
+  }
+  const readingAns = new Map<string, string>();
+  const sentenceTr = new Map<string, string>();
+  for (const story of enStories) {
+    for (const q of story.questions) {
+      readingAns.set(q.promptTr, q.optionsTr[q.answer]);
+    }
+    for (const s of story.sentences) {
+      const text = s.tokens.map((t) => t.surface).join(" ") + s.ending;
+      sentenceTr.set(text.replace(/\s+/g, " ").trim(), s.translationTr);
+    }
+  }
+
   // Enable Silent Metro Mode so listening item cleanly adapts to context matching
   await btn(page, "Sessiz Metro Modu").click();
   await page.locator('[data-node-status="active"]').click();
@@ -344,7 +384,34 @@ test("Mixed Unit Exam combines vocab, grammar, reading, and silent-adapted liste
   for (let i = 0; i < total; i++) {
     const badge = await page.locator(".unit-test-badge").innerText();
     seenBadges.add(badge);
-    await page.locator(".grammar-choices button").first().click();
+    const choices = page.locator(".grammar-choices button");
+    let expected: string | undefined;
+    if (badge === "Kelime") {
+      const word = (await page.locator(".unit-test-prompt strong").innerText()).trim();
+      expected = cardMeaning.get(word);
+    } else if (badge === "Dil Bilgisi") {
+      const sent = (
+        await page.locator(".grammar-question > .grammar-reading span").first().innerText()
+      ).trim();
+      expected = grammarAns.get(sent);
+    } else if (badge === "Okuma") {
+      const prompt = (await page.locator(".grammar-question > p").first().innerText()).trim();
+      expected = readingAns.get(prompt);
+    } else {
+      const txt = (
+        await page.locator(".unit-test-prompt .grammar-reading span").first().innerText()
+      )
+        .replace(/\s+/g, " ")
+        .trim();
+      expected = cardMeaning.get(txt) ?? sentenceTr.get(txt);
+    }
+    if (expected) {
+      const match = choices.filter({ hasText: expected });
+      if ((await match.count()) > 0) await match.first().click();
+      else await choices.first().click();
+    } else {
+      await choices.first().click();
+    }
     await expect(page.locator(".grammar-feedback")).toBeVisible();
     await btn(page, i === total - 1 ? "Sonucu Gör" : "Devam Et").click();
   }

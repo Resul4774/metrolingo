@@ -52,6 +52,10 @@ import {
   type Unit,
 } from "./data/curriculum/builder";
 import { adaptStepForSilentMode } from "./engine/playlist";
+import {
+  loadReflexMistakes,
+  REFLEX_MISTAKES_EVENT,
+} from "./engine/reflexQueue";
 import { scopeDecksForLevel } from "./engine/scope";
 import {
   begin,
@@ -798,6 +802,28 @@ function App({
       .map((exercise) => ({ lesson, exercise })),
   );
   const hard = cards.filter((c) => progress[c.id]?.reps === 0);
+  const [reflexMistakes, setReflexMistakes] = useState(() =>
+    loadReflexMistakes(lang),
+  );
+  useEffect(() => {
+    const syncMistakes = () => setReflexMistakes(loadReflexMistakes(lang));
+    syncMistakes();
+    window.addEventListener(REFLEX_MISTAKES_EVENT, syncMistakes);
+    return () =>
+      window.removeEventListener(REFLEX_MISTAKES_EVENT, syncMistakes);
+  }, [lang, url, state.revision]);
+  const hardNotDue = hard.filter(
+    (c) => !(progress[c.id]?.due <= now),
+  ).length;
+  const retryChars = jp
+    ? Object.values(state.writing).filter((r) => !r.mastered).length
+    : 0;
+  const tekrarBadgeCount =
+    due +
+    hardNotDue +
+    pendingGrammar.length +
+    reflexMistakes.length +
+    retryChars;
 
   function availableCards(items: Card[]) {
     return queue(
@@ -1079,6 +1105,7 @@ function App({
                       due={due}
                       hardCount={hard.length}
                       pendingGrammarCount={pendingGrammar.length}
+                      reflexMistakesCount={reflexMistakes.length}
                       onTour={tour}
                       onReviewDue={openDueReview}
                       onReviewHard={() =>
@@ -1089,6 +1116,13 @@ function App({
                           kind: "review",
                           title: "Hatalı Soruları Tekrar Et",
                           turns: pendingGrammar,
+                        })
+                      }
+                      onReviewReflex={() =>
+                        open({
+                          title: "Hatalı Refleks Soruları",
+                          path: "/reflex",
+                          reflexQuestions: reflexMistakes,
                         })
                       }
                       onOpenDeck={deckRound}
@@ -1159,9 +1193,25 @@ function App({
                     <button
                       key={tabPage}
                       aria-current={activeNav === tabPage ? "page" : undefined}
+                      title={
+                        tabPage === 1 && tekrarBadgeCount > 0
+                          ? `Tekrar (${tekrarBadgeCount} bekliyor)`
+                          : undefined
+                      }
                       onClick={() => navigate(tabPath)}
                     >
-                      <Icon size={23} />
+                      <span className="nav-icon-wrap">
+                        <Icon size={23} />
+                        {tabPage === 1 && tekrarBadgeCount > 0 && (
+                          <span
+                            className="nav-badge"
+                            data-count={tekrarBadgeCount}
+                            aria-hidden="true"
+                          >
+                            {tekrarBadgeCount > 99 ? "99+" : tekrarBadgeCount}
+                          </span>
+                        )}
+                      </span>
                       {label}
                     </button>
                   ))}

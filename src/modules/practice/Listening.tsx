@@ -2,7 +2,7 @@ import { Canvas3D } from "../../components/Canvas3D";
 import { useDraft, type Destination, type Run } from "../../engine/session";
 import type { Change } from "../../db/storage";
 import { useEffect, useRef, useState } from "react";
-import { ArrowRight, AudioLines, RotateCw, Volume2 } from "lucide-react";
+import { ArrowRight, AudioLines, RotateCcw, RotateCw, Volume2 } from "lucide-react";
 import type { Deck } from "../../data";
 import type { State } from "../../db/storage";
 import { recordActivity } from "../../engine/activity";
@@ -13,6 +13,11 @@ import {
   scopeDecksForLevel,
   scopeStoriesForLevel,
 } from "../../engine/scope";
+import {
+  calcAccuracy,
+  isPassed,
+  LESSON_PASS_PCT,
+} from "../../engine/thresholds";
 import {
   offlineVoice,
   speakOffline,
@@ -141,6 +146,13 @@ export function Listening({
   const [heard, setHeard] = useDraft("heard", false);
   const [choice, setChoice] = useDraft<string | undefined>("choice", undefined);
   const [score, setScore] = useDraft("score", 0);
+  const [attempt, setAttempt] = useDraft("listen-attempt", 0);
+  const [baseCorrect, setBaseCorrect] = useDraft("listen-base", 0);
+  const [initialTotal, setInitialTotal] = useDraft("listen-total", 0);
+  const [missedQuestions, setMissedQuestions] = useDraft<Question[]>(
+    "listen-missed",
+    [],
+  );
   const [error, setError] = useState("");
   const [saving, setSaving] = useState(false);
   const [finished, setFinished] = useDraft("finished", false);
@@ -231,6 +243,10 @@ export function Listening({
     skip(false);
     const next = makeDrill(effectiveDecks, effectiveStories, jp);
     setQuestions(next);
+    setInitialTotal(next.length);
+    setBaseCorrect(0);
+    setAttempt(0);
+    setMissedQuestions([]);
     setIndex(0);
     setScore(0);
     setChoice(undefined);
@@ -256,6 +272,12 @@ export function Listening({
       setFinished(true);
       return;
     }
+    const guided = Boolean(run?.step);
+    const effectiveCorrect = baseCorrect + score;
+    const totalTarget = initialTotal || questions.length;
+    const passed =
+      !guided || isPassed(effectiveCorrect, totalTarget, LESSON_PASS_PCT);
+    const isFullDrill = questions.length === drillSize && !skipped;
     setSaving(true);
     const saved = await change(
       (current) => {
@@ -263,22 +285,32 @@ export function Listening({
         return {
           ...current,
           activity: recordActivity(current.activity, state.lang),
-          listening: {
-            ...current.listening,
-            [state.lang]: {
-              completed: previous.completed + 1,
-              answered: previous.answered + 5,
-              correct: previous.correct + score,
-            },
-          },
+          listening: isFullDrill
+            ? {
+                ...current.listening,
+                [state.lang]: {
+                  completed: previous.completed + 1,
+                  answered: previous.answered + 5,
+                  correct: previous.correct + score,
+                },
+              }
+            : current.listening,
         };
       },
-      true,
-      0,
+      guided && passed,
+      attempt * 1000 + 999,
     );
     if (saved) setFinished(true);
     setSaving(false);
   }
+
+  const guidedListening = Boolean(run?.step);
+  const listenTotal = initialTotal || questions.length;
+  const listenEffectiveCorrect = baseCorrect + score;
+  const listenPassed =
+    !guidedListening ||
+    isPassed(listenEffectiveCorrect, listenTotal, LESSON_PASS_PCT);
+  const listenAccuracy = calcAccuracy(listenEffectiveCorrect, listenTotal);
 
   const feedback =
     question && !finished && choice
@@ -298,6 +330,42 @@ export function Listening({
       <h2>Çevrimdışı Dinleme Alıştırması</h2>
       {jp && <Options {...{ state, change }} />}
       {finished ? (
+        guidedListening && !listenPassed && !skipped ? (
+          <div className="retry-threshold-screen text-center">
+            <RotateCcw size={52} color="var(--retry)" />
+            <p role="status">
+              <strong>Neredeyse oldu! Bir tur daha pekiştirelim</strong>
+              <br />
+              {listenEffectiveCorrect} / {listenTotal} doğru · %{listenAccuracy}{" "}
+              doğruluk. Kilidi açmak için en az %{LESSON_PASS_PCT} gerekiyor.
+            </p>
+            <div className="step-chain-actions">
+              <button
+                className="primary"
+                onClick={() => {
+                  const retryPool = missedQuestions.length
+                    ? missedQuestions
+                    : questions;
+                  setQuestions(retryPool);
+                  setBaseCorrect(listenEffectiveCorrect);
+                  setMissedQuestions([]);
+                  setScore(0);
+                  setIndex(0);
+                  setChoice(undefined);
+                  setHeard(false);
+                  setError("");
+                  setAttempt(attempt + 1);
+                  setFinished(false);
+                }}
+              >
+                Takıldıklarını Tekrar Dene <RotateCcw size={18} />
+              </button>
+              <button className="audio-button" onClick={() => navigate("/")}>
+                Yola Dön
+              </button>
+            </div>
+          </div>
+        ) : (
         <>
           <p role="status">
             {skipped ? (
@@ -305,8 +373,8 @@ export function Listening({
             ) : (
               <>
                 <Canvas3D burst />
-                <strong>Dinleme alıştırması tamamlandı!</strong> {score}/
-                {questions.length} doğru
+                <strong>Dinleme alıştırması tamamlandı!</strong>{" "}
+                {listenEffectiveCorrect}/{listenTotal} doğru
               </>
             )}
           </p>
@@ -341,6 +409,7 @@ export function Listening({
             </>
           )}
         </>
+        )
       ) : (
         <>
           {blocked && (
@@ -472,7 +541,17 @@ export function Listening({
                           silent: state.audio.silent,
                         });
                         setChoice(option);
-                        if (correct) setScore(score + 1);
+                        if (correct) {
+                          setScore(score + 1);
+                        } else {
+                          setMissedQuestions((prev) =>
+                            prev.some(
+                              (q) => q.prompt.text === question.prompt.text,
+                            )
+                              ? prev
+                              : [...prev, question],
+                          );
+                        }
                       }}
                     >
                       <span>{option}</span>

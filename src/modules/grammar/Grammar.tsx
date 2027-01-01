@@ -27,6 +27,12 @@ import {
   lessonLevel,
   scopeLessonsForLevel,
 } from "../../engine/scope";
+import {
+  calcAccuracy,
+  EXAM_PASS_PCT,
+  isPassed,
+  LESSON_PASS_PCT,
+} from "../../engine/thresholds";
 import { Options } from "../flashcards/Session";
 import { ListenButton, SilentToggle } from "../practice/Audio";
 import {
@@ -281,17 +287,60 @@ export function GrammarSession({
   onAdvance?: () => void;
   nextTitle?: string;
 }) {
+  const [turns, setTurns] = useDraft<Turn[]>("gr-turns", round.turns);
   const [intro, setIntro] = useDraft("intro", round.kind === "lesson");
   const [index, setIndex] = useDraft("index", 0);
   const [score, setScore] = useDraft("score", 0);
-  const turn = round.turns[index];
+  const [attempt, setAttempt] = useDraft("gr-attempt", 0);
+  const [baseCorrect, setBaseCorrect] = useDraft("gr-base-correct", 0);
+  const [initialTotal] = useDraft("gr-initial-total", round.turns.length);
+  const [missedTurns, setMissedTurns] = useDraft<Turn[]>("gr-missed", []);
+  const turn = turns[index];
+  const threshold = round.kind === "mix" ? EXAM_PASS_PCT : LESSON_PASS_PCT;
   const heading = useRef<HTMLHeadingElement>(null);
   useEffect(() => {
     window.scrollTo(0, 0);
     heading.current?.focus({ preventScroll: true });
-  }, [intro, index]);
+  }, [intro, index, attempt]);
 
-  if (!turn)
+  if (!turn) {
+    const effectiveCorrect = baseCorrect + score;
+    const totalTarget = initialTotal || turns.length;
+    const accuracy = calcAccuracy(effectiveCorrect, totalTarget);
+    const passed = !guided || isPassed(effectiveCorrect, totalTarget, threshold);
+
+    if (guided && !passed) {
+      const retryPool = missedTurns.length ? missedTurns : round.turns;
+      return (
+        <section className="session items-center justify-center text-center retry-threshold-screen">
+          <RotateCcw size={64} color="var(--retry)" />
+          <h1 ref={heading} tabIndex={-1}>
+            Neredeyse oldu! Bir tur daha pekiştirelim
+          </h1>
+          <p>
+            {effectiveCorrect} / {totalTarget} doğru · %{accuracy} doğruluk.
+            Kilidi açmak için en az %{threshold} gerekiyor.
+          </p>
+          <button
+            className="primary"
+            onClick={() => {
+              setTurns(retryPool);
+              setBaseCorrect(effectiveCorrect);
+              setMissedTurns([]);
+              setScore(0);
+              setIndex(0);
+              setAttempt(attempt + 1);
+            }}
+          >
+            Takıldıklarını Tekrar Dene <RotateCcw size={18} />
+          </button>
+          <button className="audio-button" onClick={close}>
+            Yola Dön
+          </button>
+        </section>
+      );
+    }
+
     return (
       <section className="session items-center justify-center text-center">
         <Canvas3D burst />
@@ -302,8 +351,7 @@ export function GrammarSession({
             : "Alıştırma tamamlandı!"}
         </h1>
         <p>
-          {score} / {round.turns.length} doğru · %
-          {Math.round((score / round.turns.length) * 100)} doğruluk
+          {effectiveCorrect} / {totalTarget} doğru · %{accuracy} doğruluk
         </p>
         {nextTitle && <p className="next-step-hint">Sırada: {nextTitle}</p>}
         {onAdvance ? (
@@ -322,11 +370,15 @@ export function GrammarSession({
         )}
       </section>
     );
+  }
 
   const { lesson, exercise } = turn;
   async function record(correct: boolean) {
-    const completed =
-      round.kind === "lesson" && index === round.turns.length - 1;
+    const isLast = index === turns.length - 1;
+    const finalCorrect = baseCorrect + score + Number(correct);
+    const totalTarget = initialTotal || turns.length;
+    const passed = !guided || isPassed(finalCorrect, totalTarget, threshold);
+    const completed = round.kind === "lesson" && isLast && (!guided || passed);
     if (
       !(await change(
         (current) => ({
@@ -340,12 +392,18 @@ export function GrammarSession({
           ),
           activity: recordActivity(current.activity, state.lang),
         }),
-        index === round.turns.length - 1,
-        index,
+        isLast && passed,
+        attempt * 1000 + index,
       ))
     )
       return false;
-    if (correct) setScore((score) => score + 1);
+    if (correct) {
+      setScore((score) => score + 1);
+    } else {
+      setMissedTurns((prev) =>
+        prev.some((t) => t.exercise.id === exercise.id) ? prev : [...prev, turn],
+      );
+    }
     return true;
   }
   return (
@@ -361,7 +419,7 @@ export function GrammarSession({
         <strong>{round.title}</strong>
         {!intro && (
           <span>
-            {index + 1} / {round.turns.length}
+            {index + 1} / {turns.length}
           </span>
         )}
       </div>
@@ -369,7 +427,7 @@ export function GrammarSession({
       {!intro && (
         <progress
           aria-label="Alıştırma ilerlemesi"
-          max={round.turns.length}
+          max={turns.length}
           value={index}
         />
       )}
@@ -414,10 +472,11 @@ export function GrammarSession({
         </>
       ) : (
         <Question
-          key={exercise.id}
+          key={`${attempt}:${exercise.id}`}
           {...{ exercise, state, record, heading }}
+          attempt={attempt}
           next={() => setIndex((index) => index + 1)}
-          last={index === round.turns.length - 1}
+          last={index === turns.length - 1}
           context={round.kind !== "lesson" ? lesson.title : undefined}
         />
       )}
@@ -433,6 +492,7 @@ function Question({
   heading,
   context,
   last,
+  attempt,
 }: {
   exercise: Exercise;
   state: State;
@@ -441,13 +501,18 @@ function Question({
   heading: RefObject<HTMLHeadingElement | null>;
   context?: string;
   last: boolean;
+  attempt: number;
 }) {
-  const [placed, place] = useDraft<number[]>(exercise.id + "placed", []);
-  const [typed, type] = useDraft(exercise.id + "typed", "");
+  const keyPrefix = attempt > 0 ? `${attempt}:` : "";
+  const [placed, place] = useDraft<number[]>(
+    keyPrefix + exercise.id + "placed",
+    [],
+  );
+  const [typed, type] = useDraft(keyPrefix + exercise.id + "typed", "");
   const [result, setResult] = useDraft<
     { correct: boolean; choice?: number } | undefined
-  >(exercise.id + "result", undefined);
-  const [order] = useDraft(exercise.id + "options", () =>
+  >(keyPrefix + exercise.id + "result", undefined);
+  const [order] = useDraft(keyPrefix + exercise.id + "options", () =>
     shuffled([0, 1, 2, 3]),
   );
   const [saving, setSaving] = useState(false);

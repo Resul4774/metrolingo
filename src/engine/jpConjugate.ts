@@ -31,6 +31,8 @@ export type ReflexCategory =
 
 export type ReflexQuestion = {
   id: string;
+  level?: string;
+  verbDict?: string;
   category: Exclude<ReflexCategory, "all">;
   badge: string;
   promptTr: string;
@@ -524,6 +526,22 @@ export const jpParticleDrills: ParticleDrill[] = [
     translationTr: "Toplantıda kararlaştırılan politikayı uygulayacağız.",
     tipTr: "Kararın alındığı ortam/toplantı eylem alanıdır, bu yüzden で kullanılır.",
   },
+  {
+    id: "jp-part-21",
+    level: "N5",
+    sentence: { text: "カフェ___コーヒーを飲みます。", furigana: "カフェ___コーヒーをのみます。", romaji: "Kafe ___ kōhī o nomimasu." },
+    answer: "で",
+    translationTr: "Kafede kahve içerim.",
+    tipTr: "İçmek aktif bir eylem olduğu için gerçekleştiği yer で edatıyla gösterilir.",
+  },
+  {
+    id: "jp-part-22",
+    level: "N5",
+    sentence: { text: "朝___りんごを食べます。", furigana: "あさ___りんごをたべます。", romaji: "Asa ___ ringo o tabemasu." },
+    answer: "は",
+    translationTr: "Sabahları elma yerim.",
+    tipTr: "は (wa) zaman sözcüğünü öne çıkarıp “sabaha gelince” vurgusu katar.",
+  },
 ];
 
 function shuffle<T>(items: T[]): T[] {
@@ -618,6 +636,8 @@ export function buildJapaneseReflexQuestions(
     ]);
     return {
       id: `jp-conj-${verb.dict}-${form}-${idx}`,
+      level: verb.level,
+      verbDict: verb.dict,
       category: "conjugation",
       badge: `Çekim · ${formLabels[form].short}`,
       promptTr: `${verb.meaning} → ${formLabels[form].full}?`,
@@ -646,6 +666,7 @@ export function buildJapaneseReflexQuestions(
     }));
     return {
       id: p.id,
+      level: p.level,
       category: "particles",
       badge: "Edat Refleksi",
       promptTr: `Doğru edatı seç: “${p.translationTr}”`,
