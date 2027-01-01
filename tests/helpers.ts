@@ -124,7 +124,8 @@ export async function openPracticeMode(
     | "Okuma"
     | "Dil Bilgisi"
     | "Kana"
-    | "Çizim",
+    | "Çizim"
+    | "Rol Yapma",
 ) {
   const switchBar = page.locator(".practice-switch");
   if (await switchBar.isVisible()) {
@@ -140,6 +141,7 @@ export async function openPracticeMode(
     "Dil Bilgisi": /^Dil Bilgisi$/,
     Kana: /^Kana Atölyesi$/,
     Çizim: /^Çizim Tahtası$/,
+    "Rol Yapma": /^Rol Yapma$/,
   };
   await page
     .locator(".free-tools-grid")

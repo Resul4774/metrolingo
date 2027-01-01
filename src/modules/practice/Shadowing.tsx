@@ -28,6 +28,7 @@ import {
   sentenceText,
   type Story,
 } from "../reading/model";
+import { VoiceMirror } from "../../components/VoiceMirror";
 import { Options } from "../flashcards/Session";
 import { useAudio } from "./Audio";
 
@@ -512,6 +513,17 @@ export function Shadowing({
       >
         <RotateCcw size={16} /> Bu cümleyi yeniden gölgele
       </button>
+      {current && (
+        <VoiceMirror
+          text={current.text}
+          lang={state.lang}
+          collapsible
+          toggleLabel="Kaydet & Yan Yana Dinle"
+          onStart={stopPlayback}
+          haptics={state.haptics}
+          sfx={state.sfx}
+        />
+      )}
     </section>
   );
 }

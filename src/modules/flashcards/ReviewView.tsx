@@ -74,7 +74,8 @@ export function ReviewView({
       | "/kana"
       | "/listening"
       | "/reading"
-      | "/grammar",
+      | "/grammar"
+      | "/roleplay",
   ) => void;
 }) {
   const { lang, progress } = state;
@@ -264,8 +265,8 @@ export function ReviewView({
               <strong>Serbest Araçlar</strong>
               <small>
                 {jp
-                  ? "Çizim, Gölgeleme, Refleks, Kana ve Desteler"
-                  : "Gölgeleme, Refleks, Dinleme, Okuma ve Desteler"}
+                  ? "Rol Yapma, Çizim, Gölgeleme, Refleks, Kana ve Desteler"
+                  : "Rol Yapma, Gölgeleme, Refleks, Dinleme, Okuma ve Desteler"}
               </small>
             </span>
             <ChevronDown size={18} className="free-tools-chevron" aria-hidden />
@@ -283,6 +284,13 @@ export function ReviewView({
                 <PenTool size={16} /> Çizim Tahtası
               </button>
             )}
+            <button
+              type="button"
+              className="audio-button"
+              onClick={() => onOpenTool("/roleplay")}
+            >
+              <MessagesSquare size={16} /> Rol Yapma
+            </button>
             <button
               type="button"
               className="audio-button"

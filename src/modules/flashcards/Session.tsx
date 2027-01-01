@@ -1,4 +1,5 @@
 import { Canvas3D } from "../../components/Canvas3D";
+import { VoiceMirror } from "../../components/VoiceMirror";
 import { useDraft } from "../../engine/session";
 
 import { useEffect, useState, useRef } from "react";
@@ -466,6 +467,16 @@ export function Session({
             />
           )}
         </div>
+        {back && (
+          <VoiceMirror
+            text={card.example || card.front}
+            lang={state.lang}
+            collapsible
+            toggleLabel="Sesli Söyle"
+            haptics={state.haptics}
+            sfx={state.sfx}
+          />
+        )}
         {back ? (
           <div className="ratings">
             {grades.map((g, i) => (

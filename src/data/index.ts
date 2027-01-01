@@ -1,5 +1,6 @@
 import type { GrammarLibrary, Lesson } from "../modules/grammar/model";
 import type { Story, StoryLibrary } from "../modules/reading/model";
+import type { RoleplayScenario } from "../modules/roleplay/model";
 import {
   advancedDecks,
   englishDecks,
@@ -67,6 +68,7 @@ const titles: Record<string, string> = {
   grammar_c1: "C1 Dil Bilgisi",
   stories_c1: "C1 Okuma",
   contrast_drills: "İngilizce Kontrast Refleksi",
+  roleplays: "Rol Yapma Diyalogları",
   ...englishDecks,
   ...intermediateDecks,
   ...upperIntermediateDecks,
@@ -191,6 +193,8 @@ const japanesePacks: Record<JapaneseLevel, string[]> = {
 };
 const lazyKeys = new Set([
   "./en/contrast_drills.json",
+  "./en/roleplays.json",
+  "./jp/roleplays.json",
   ...lazyEnglishLevels.flatMap((level) => levelPacks(level).keys),
   ...Object.values(japanesePacks)
     .flat()
@@ -220,6 +224,13 @@ export function loadEnglishContrastDrills(): Promise<ContrastDrillItem[]> {
   return (contrastRequest ??= loadPack("./en/contrast_drills.json") as Promise<
     ContrastDrillItem[]
   >);
+}
+
+const roleplayRequests: Partial<Record<Lang, Promise<RoleplayScenario[]>>> = {};
+export function loadRoleplays(lang: Lang): Promise<RoleplayScenario[]> {
+  return (roleplayRequests[lang] ??= loadPack(
+    `./${lang}/roleplays.json`,
+  ) as Promise<RoleplayScenario[]>);
 }
 
 async function loadEnglishLevelPacks(level: LazyEnglishLevel) {

@@ -1569,3 +1569,504 @@ main:has(.drawing) .practice-switch {
     font-size: 14px;
   }
 }
+
+/* ================= Sprint v7 Phase B: VoiceMirror & Roleplay ================= */
+
+.voice-mirror-wrap {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+}
+.card-dock > .voice-mirror-wrap {
+  grid-column: 1 / -1;
+}
+.grammar-listen-row > .voice-mirror-wrap {
+  width: auto;
+}
+.grammar-listen-row:has(.voice-mirror-panel) {
+  flex-direction: column;
+  align-items: stretch;
+}
+.grammar-listen-row:has(.voice-mirror-panel) > .voice-mirror-wrap {
+  width: 100%;
+}
+.voice-mirror-toggle {
+  padding: 6px 12px;
+  font-size: 13px;
+  min-height: 40px;
+}
+.voice-mirror-panel {
+  display: grid;
+  gap: 8px;
+  margin-top: 6px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  border: 1px solid color-mix(in srgb, var(--accent) 42%, var(--border));
+  background: color-mix(in srgb, var(--surface) 92%, var(--bg));
+  min-width: 0;
+  max-width: 100%;
+}
+.voice-mirror-head {
+  gap: 8px;
+  align-items: center;
+}
+.voice-mirror-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--accent);
+}
+.voice-mirror-head-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.voice-mirror-rate,
+.voice-mirror-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 30px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 700;
+}
+.voice-mirror-rate[aria-pressed="true"] {
+  background: var(--tint);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.voice-mirror-close {
+  width: 30px;
+  padding: 0;
+}
+.voice-mirror-actions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+.voice-mirror-btn {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 52px;
+  padding: 6px 4px;
+  font-size: 12px;
+  line-height: 1.2;
+  text-align: center;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.voice-mirror-recording-btn {
+  background: var(--err-tint);
+  border-color: var(--err);
+  color: var(--err-text);
+}
+.voice-mirror-compare-btn:not(:disabled) {
+  background: var(--tint);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.voice-mirror-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.voice-mirror-ring {
+  transform: rotate(-90deg);
+}
+.voice-mirror-ring-track {
+  stroke: color-mix(in srgb, var(--err) 28%, transparent);
+}
+.voice-mirror-ring-fill {
+  stroke: var(--err);
+  stroke-linecap: round;
+  transition: stroke-dashoffset 80ms linear;
+}
+.voice-mirror-status {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.35;
+}
+.voice-mirror-error {
+  font-size: 12px;
+  line-height: 1.4;
+  padding: 7px 9px;
+  border-radius: 10px;
+  background: var(--retry-tint);
+  border: 1px solid color-mix(in srgb, var(--retry) 55%, transparent);
+  color: var(--retry-text);
+}
+
+/* Roleplay Lesson & Hub */
+.roleplay-scroll {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow-y: auto;
+  overflow-x: clip;
+  min-height: 0;
+  padding-bottom: 10px;
+}
+.roleplay-intro {
+  padding: 12px;
+  display: grid;
+  gap: 8px;
+}
+.roleplay-intro-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+.roleplay-avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--tint);
+  border: 1px solid color-mix(in srgb, var(--accent) 40%, var(--border));
+  font-size: 22px;
+  flex: none;
+}
+.roleplay-intro-head strong {
+  display: block;
+  font-size: 15px;
+}
+.roleplay-intro-head small {
+  color: var(--muted);
+  font-weight: 500;
+}
+.roleplay-intro-head p {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 2px 0 0;
+  line-height: 1.38;
+}
+.roleplay-politeness {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  margin: 0;
+  padding: 8px 10px;
+  border-radius: 10px;
+  font-size: 12px;
+  line-height: 1.4;
+  background: var(--tint);
+  border: 1px solid color-mix(in srgb, var(--accent) 38%, transparent);
+  color: var(--text);
+}
+.roleplay-politeness svg {
+  color: var(--accent);
+  flex: none;
+  margin-top: 2px;
+}
+.roleplay-chat {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+.roleplay-bubble {
+  max-width: 90%;
+  min-width: 0;
+  padding: 10px 12px;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  display: grid;
+  gap: 6px;
+  overflow-wrap: anywhere;
+}
+.roleplay-bubble[data-sender="npc"] {
+  align-self: flex-start;
+  border-bottom-left-radius: 5px;
+}
+.roleplay-bubble[data-sender="user"] {
+  align-self: flex-end;
+  border-bottom-right-radius: 5px;
+  background: color-mix(in srgb, var(--tint) 75%, var(--surface));
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+}
+.roleplay-bubble[data-tone="natural"] {
+  background: var(--ok-tint);
+  border-color: var(--ok);
+}
+.roleplay-bubble[data-tone="awkward"] {
+  background: var(--retry-tint);
+  border-color: var(--retry);
+}
+.roleplay-bubble[data-tone="wrong"] {
+  background: var(--err-tint);
+  border-color: var(--err);
+}
+.roleplay-bubble-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.roleplay-register-tag {
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  border: 1px solid currentColor;
+}
+.roleplay-register-tag[data-mark="correct"] {
+  color: var(--ok-text);
+}
+.roleplay-register-tag[data-mark="retry"] {
+  color: var(--retry-text);
+}
+.roleplay-register-tag[data-mark="incorrect"] {
+  color: var(--err-text);
+}
+.roleplay-bubble-text {
+  display: grid;
+  gap: 2px;
+}
+.roleplay-bubble-text p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.45;
+  font-weight: 600;
+}
+.roleplay-furigana {
+  font-size: 12px;
+  color: var(--accent);
+  line-height: 1.3;
+}
+.roleplay-romaji {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.3;
+}
+.roleplay-translation {
+  margin: 0;
+  padding-top: 4px;
+  border-top: 1px dashed var(--border);
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.38;
+}
+.roleplay-bubble-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.roleplay-bubble-actions .audio-button {
+  min-height: 36px;
+  padding: 4px 10px;
+  font-size: 12px;
+}
+.roleplay-tr-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 36px;
+  padding: 4px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 650;
+}
+.roleplay-tr-toggle[aria-expanded="true"] {
+  background: var(--tint);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.roleplay-coach {
+  display: grid;
+  gap: 8px;
+  padding: 11px 12px;
+  min-width: 0;
+  max-width: 100%;
+}
+.roleplay-coach p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.45;
+}
+.roleplay-turn-box {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+.roleplay-prompt {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--accent);
+}
+.roleplay-choices {
+  display: grid;
+  gap: 8px;
+}
+.roleplay-choice {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  min-height: 52px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  border-bottom: 3px solid color-mix(in srgb, var(--accent) 20%, var(--border));
+  background: var(--surface);
+  color: var(--text);
+  text-align: left;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.roleplay-choice-text {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+  flex: 1;
+}
+.roleplay-choice-text span {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.38;
+}
+.roleplay-choice[data-mark="correct"] {
+  background: var(--ok-tint);
+  border-color: var(--ok);
+  color: var(--ok-text);
+}
+.roleplay-choice[data-mark="retry"] {
+  background: var(--retry-tint);
+  border-color: var(--retry);
+  color: var(--retry-text);
+}
+.roleplay-choice[data-mark="incorrect"] {
+  background: var(--err-tint);
+  border-color: var(--err);
+  color: var(--err-text);
+}
+.roleplay-choice:disabled:not([data-mark]) {
+  opacity: 0.55;
+}
+.roleplay-closing-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 14px;
+  display: grid;
+  gap: 8px;
+  text-align: left;
+}
+.roleplay-closing-tr {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* Roleplay Hub (Tekrar → Serbest Araçlar → Rol Yapma) */
+.roleplay-hub {
+  display: grid;
+  gap: 12px;
+}
+.roleplay-hub-subtitle {
+  margin: 0;
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.45;
+}
+.roleplay-hub-list {
+  display: grid;
+  gap: 10px;
+}
+.roleplay-hub-card {
+  padding: 12px;
+  display: grid;
+  gap: 8px;
+}
+.roleplay-hub-card[data-unlocked="false"] {
+  opacity: 0.72;
+}
+.roleplay-hub-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  min-width: 0;
+}
+.roleplay-hub-meta {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  gap: 2px;
+}
+.roleplay-hub-meta h3 {
+  margin: 2px 0 0;
+  font-size: 16px;
+}
+.roleplay-hub-meta small {
+  color: var(--muted);
+  font-size: 12px;
+}
+.roleplay-hub-setting {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.4;
+}
+.roleplay-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.roleplay-status-pill[data-state="done"] {
+  background: var(--ok-tint);
+  color: var(--ok-text);
+}
+.roleplay-status-pill[data-state="open"] {
+  background: var(--tint);
+  color: var(--accent);
+}
+.roleplay-status-pill[data-state="locked"] {
+  background: var(--bg);
+  color: var(--muted);
+}
+.roleplay-locked-note {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* Winding Path icon tint for Roleplay nodes */
+.path-node[data-node-kind="roleplay"][data-node-status="unlocked"] .path-node-disc {
+  border-color: color-mix(in srgb, #60a5fa 55%, var(--border));
+}
+
+@media (max-width: 420px) {
+  .voice-mirror-actions {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 4px;
+  }
+  .voice-mirror-btn {
+    font-size: 11px;
+    padding: 5px 2px;
+  }
+  .roleplay-bubble {
+    max-width: 96%;
+  }
+}

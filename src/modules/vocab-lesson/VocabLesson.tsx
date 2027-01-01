@@ -15,6 +15,7 @@ import {
   MiniTraceCanvas,
   type TraceStroke,
 } from "../../components/MiniTraceCanvas";
+import { VoiceMirror } from "../../components/VoiceMirror";
 import type { Card, WritingCharacter } from "../../data";
 import type { Change, State } from "../../db/storage";
 import { recordActivity } from "../../engine/activity";
@@ -624,6 +625,14 @@ export function VocabLesson({
                   lang={state.lang}
                   label="Örneği Dinle"
                 />
+                <VoiceMirror
+                  text={step.card.example || step.card.front}
+                  lang={state.lang}
+                  collapsible
+                  toggleLabel="Sesli Söyle"
+                  haptics={state.haptics}
+                  sfx={state.sfx}
+                />
               </div>
             </div>
 
@@ -762,6 +771,14 @@ export function VocabLesson({
                     text={step.card.example}
                     lang={state.lang}
                     label="Örneği Dinle"
+                  />
+                  <VoiceMirror
+                    text={step.card.example || step.card.front}
+                    lang={state.lang}
+                    collapsible
+                    toggleLabel="Sesli Söyle"
+                    haptics={state.haptics}
+                    sfx={state.sfx}
                   />
                 </div>
               </div>

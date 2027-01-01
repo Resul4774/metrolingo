@@ -17,6 +17,7 @@ import {
   loadEnglishLevel,
   loadJapaneseLevel,
   loadJapaneseWriting,
+  loadRoleplays,
   isJapaneseLevel,
   japaneseLevels,
   type JapaneseLevel,
@@ -26,6 +27,7 @@ import {
   type EnglishLevelContent,
   type LazyEnglishLevel,
   missing,
+  type Lang,
   type Sound,
   type Library,
   type Card,
@@ -92,6 +94,8 @@ import {
   readingDeck,
   type StoryLibrary,
 } from "./modules/reading/model";
+import { RoleplayLesson } from "./modules/roleplay/RoleplayLesson";
+import type { RoleplayScenario } from "./modules/roleplay/model";
 import { AudioProvider } from "./modules/practice/Audio";
 import { Practice } from "./modules/practice/Practice";
 import "./style.css";
@@ -278,6 +282,16 @@ function App({
       ),
     );
   }, []);
+  const [roleplaysLoaded, setRoleplaysLoaded] = useState<
+    Partial<Record<Lang, RoleplayScenario[]>>
+  >({});
+  const requestRoleplays = useCallback((targetLang: Lang) => {
+    void loadRoleplays(targetLang).then((items) =>
+      setRoleplaysLoaded((current) =>
+        current[targetLang] ? current : { ...current, [targetLang]: items },
+      ),
+    );
+  }, []);
 
   const runId = currentUrl.searchParams.get("run");
   const run = useMemo(
@@ -316,6 +330,8 @@ function App({
       (path === "/listening" || path === "/shadowing") &&
       !run?.step &&
       waitingForJapanese) ||
+    ((path === "/roleplay" || Boolean(run?.roleplayId)) &&
+      !roleplaysLoaded[state.lang]) ||
     (isLazyEnglishLevel(runLevel) && !englishLevelsLoaded[runLevel]) ||
     (isJapaneseLevel(runLevel) && !japaneseLevelsLoaded[runLevel]) ||
     (writingPage && !drawingKanji) ||
@@ -382,6 +398,31 @@ function App({
     activeLevel,
     japaneseLibraryPage,
     requestJapaneseLevel,
+  ]);
+
+  const needsRoleplayForLevel =
+    (state.lang === "en" &&
+      (curriculumLevel === "A1" || curriculumLevel === "A2")) ||
+    (state.lang === "jp" && curriculumLevel === "N5");
+
+  useEffect(() => {
+    if (
+      (page === 0 && needsRoleplayForLevel) ||
+      (Boolean(run?.step) && needsRoleplayForLevel) ||
+      path === "/roleplay" ||
+      Boolean(run?.roleplayId) ||
+      page === 1
+    ) {
+      requestRoleplays(state.lang);
+    }
+  }, [
+    state.lang,
+    page,
+    path,
+    run?.step,
+    run?.roleplayId,
+    needsRoleplayForLevel,
+    requestRoleplays,
   ]);
 
   const [loadedUnits, setLoadedUnits] = useState<{
@@ -561,11 +602,17 @@ function App({
   const loadingActiveCurriculum =
     (isLazyEnglishLevel(curriculumLevel) &&
       !englishLevelsLoaded[curriculumLevel]) ||
-    (isJapaneseLevel(curriculumLevel) && !japaneseLevelsLoaded[curriculumLevel]);
+    (isJapaneseLevel(curriculumLevel) && !japaneseLevelsLoaded[curriculumLevel]) ||
+    (needsRoleplayForLevel && !roleplaysLoaded[lang]);
 
   const activeKanji = isJapaneseLevel(curriculumLevel)
     ? japaneseLevelsLoaded[curriculumLevel]?.kanji ?? []
     : [];
+
+  const roleplays = roleplaysLoaded[lang] ?? [];
+  const roleplayScenario = run?.roleplayId
+    ? roleplays.find((item) => item.id === run.roleplayId)
+    : undefined;
 
   const builtPath = useMemo(() => {
     if (loadedUnits?.level !== curriculumLevel || loadingActiveCurriculum)
@@ -577,6 +624,7 @@ function App({
       library,
       grammar,
       stories,
+      roleplays,
       sounds,
       kanji: activeKanji,
       legacyN5,
@@ -589,6 +637,7 @@ function App({
     library,
     grammar,
     stories,
+    roleplays,
     sounds,
     activeKanji,
     legacyN5,
@@ -944,6 +993,20 @@ function App({
               nextTitle={nextTitle}
               close={() => navigate(run?.step ? "/" : "/grammar", true)}
             />
+          ) : run?.roleplayId && !roleplayScenario ? (
+            <section className="session items-center justify-center text-center">
+              <p role="status">Rol yapma diyaloğu yükleniyor…</p>
+            </section>
+          ) : roleplayScenario ? (
+            <RoleplayLesson
+              key={runId}
+              scenario={roleplayScenario}
+              {...{ state, change }}
+              guided={Boolean(run?.step)}
+              onAdvance={advanceStep}
+              nextTitle={nextTitle}
+              close={() => navigate(run?.step ? "/" : "/roleplay", true)}
+            />
           ) : unitTestRound ? (
             <UnitTestSession
               key={runId}
@@ -1175,6 +1238,7 @@ function App({
                     }}
                     {...{ library, grammar, stories, state, change }}
                     writing={writingContent}
+                    roleplays={roleplays}
                     onAdvance={advanceStep}
                     nextTitle={nextTitle}
                   />

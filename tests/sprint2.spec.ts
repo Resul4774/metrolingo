@@ -316,6 +316,7 @@ test("Mixed Unit Exam combines vocab, grammar, reading, and silent-adapted liste
             "en/A1/0/en/subway": true,
             "en/A1/0/en/coffee": true,
             "en/A1/0/listen": true,
+            "en/A1/0/roleplay": true,
           };
           state.revision += 1;
           store.put(state, "state");

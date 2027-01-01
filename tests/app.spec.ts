@@ -58,7 +58,7 @@ test("1522 kart ve önbellek kapsamı", () => {
     expect(sw).toContain("assets/" + file);
     if (
       file.endsWith(".json") &&
-      !/^(?:(?:grammar|stories)(?:_b[12]|_c1|_n[1-5])?|kanji_writing(?:_n[1-5])?|sounds|contrast_drills)-/.test(
+      !/^(?:(?:grammar|stories)(?:_b[12]|_c1|_n[1-5])?|kanji_writing(?:_n[1-5])?|sounds|contrast_drills|roleplays)-/.test(
         file,
       )
     ) {

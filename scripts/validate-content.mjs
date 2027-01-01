@@ -314,6 +314,154 @@ console.log(
   `Validated ${contrastDrills.length} English contrastive reflex drills across 5 categories and 5 levels.`,
 );
 
+const roleplayPacks = [
+  { lang: "en", expectedCount: 5, validLevels: new Set(["A1", "A2"]) },
+  { lang: "jp", expectedCount: 6, validLevels: new Set(["N5"]) },
+];
+const roleplayContents = new Map();
+const seenRoleplayIds = new Set();
+
+for (const cfg of roleplayPacks) {
+  const raw = readFileSync(
+    new URL(`../src/data/${cfg.lang}/roleplays.json`, import.meta.url),
+    "utf8",
+  );
+  roleplayContents.set(cfg.lang, raw);
+  const scenarios = JSON.parse(raw);
+  assert(
+    Array.isArray(scenarios) && scenarios.length === cfg.expectedCount,
+    `${cfg.lang}/roleplays.json must have ${cfg.expectedCount} scenarios`,
+  );
+
+  for (const sc of scenarios) {
+    unique(seenRoleplayIds, sc.id, "Duplicate roleplay scenario ID");
+    assert.equal(sc.lang, cfg.lang, `${sc.id}: lang mismatch`);
+    assert(
+      cfg.validLevels.has(sc.level),
+      `${sc.id}: invalid level ${sc.level}`,
+    );
+    assert(
+      Number.isInteger(sc.unitIndex) && sc.unitIndex >= 0,
+      `${sc.id}: invalid unitIndex`,
+    );
+    for (const field of [
+      "titleTr",
+      "subtitleTr",
+      "settingTr",
+      "npcName",
+      "npcRoleTr",
+      "npcAvatar",
+    ]) {
+      required(sc[field], `${sc.id}: ${field}`);
+    }
+    if (cfg.lang === "jp") {
+      required(sc.politenessNoteTr, `${sc.id}: politenessNoteTr`);
+      assert(
+        sc.politenessNoteTr.includes("丁寧語"),
+        `${sc.id}: politenessNoteTr must reference 丁寧語`,
+      );
+      annotated(
+        sc.closingLine?.furigana,
+        sc.closingLine?.romaji,
+        `${sc.id} closingLine`,
+      );
+    }
+    required(sc.closingLine?.text, `${sc.id}: closingLine.text`);
+    required(
+      sc.closingLine?.translationTr,
+      `${sc.id}: closingLine.translationTr`,
+    );
+
+    assert(
+      Array.isArray(sc.turns) && sc.turns.length >= 4 && sc.turns.length <= 6,
+      `${sc.id}: must have 4–6 turns`,
+    );
+    const turnMap = new Map();
+    for (const turn of sc.turns) {
+      assert(!turnMap.has(turn.id), `${sc.id}: duplicate turn ID ${turn.id}`);
+      turnMap.set(turn.id, turn);
+    }
+    assert(
+      turnMap.has(sc.startTurnId),
+      `${sc.id}: missing startTurnId ${sc.startTurnId}`,
+    );
+
+    const choiceIds = new Set();
+    for (const turn of sc.turns) {
+      const tLabel = `${sc.id}/${turn.id}`;
+      required(turn.npcLine?.text, `${tLabel}: npcLine.text`);
+      required(
+        turn.npcLine?.translationTr,
+        `${tLabel}: npcLine.translationTr`,
+      );
+      if (cfg.lang === "jp") {
+        annotated(
+          turn.npcLine.furigana,
+          turn.npcLine.romaji,
+          `${tLabel} npcLine`,
+        );
+      }
+      required(turn.promptTr, `${tLabel}: promptTr`);
+      assert(
+        Array.isArray(turn.choices) && turn.choices.length === 3,
+        `${tLabel}: must have 3 choices`,
+      );
+      const tones = new Set();
+      for (const ch of turn.choices) {
+        const cLabel = `${tLabel}/${ch.id}`;
+        unique(choiceIds, ch.id, `${sc.id}: duplicate choice ID`);
+        required(ch.text, `${cLabel}: text`);
+        required(ch.translationTr, `${cLabel}: translationTr`);
+        required(ch.registerTagTr, `${cLabel}: registerTagTr`);
+        required(ch.npcReaction?.text, `${cLabel}: npcReaction.text`);
+        required(
+          ch.npcReaction?.translationTr,
+          `${cLabel}: npcReaction.translationTr`,
+        );
+        explanation(ch.coachTr, `${cLabel}: coachTr`);
+        tones.add(ch.tone);
+        if (cfg.lang === "jp") {
+          annotated(ch.furigana, ch.romaji, `${cLabel} choice`);
+          annotated(
+            ch.npcReaction.furigana,
+            ch.npcReaction.romaji,
+            `${cLabel} npcReaction`,
+          );
+        }
+        assert(
+          ch.nextTurnId === null || turnMap.has(ch.nextTurnId),
+          `${cLabel}: broken nextTurnId ${ch.nextTurnId}`,
+        );
+      }
+      assert.deepEqual(
+        tones,
+        new Set(["natural", "awkward", "wrong"]),
+        `${tLabel}: choices must cover natural, awkward, wrong`,
+      );
+    }
+
+    // Walk natural branch from startTurnId and verify full reachability with no cycles
+    const visited = new Set();
+    let cursor = sc.startTurnId;
+    while (cursor !== null) {
+      assert(!visited.has(cursor), `${sc.id}: cycle detected at ${cursor}`);
+      visited.add(cursor);
+      const turn = turnMap.get(cursor);
+      assert(turn, `${sc.id}: broken turn pointer ${cursor}`);
+      const natural = turn.choices.find((c) => c.tone === "natural");
+      cursor = natural.nextTurnId;
+    }
+    assert.equal(
+      visited.size,
+      sc.turns.length,
+      `${sc.id}: orphan turn(s) unreachable from natural path`,
+    );
+  }
+  console.log(
+    `Validated ${scenarios.length} ${cfg.lang.toUpperCase()} roleplay scenarios (valid graphs, coaching, and ${cfg.lang === "jp" ? "furigana/romaji/丁寧語" : "pragmatic tones"}).`,
+  );
+}
+
 if (process.argv.includes("--precache")) {
   const dist = new URL("../dist/", import.meta.url);
   const assets = new URL("assets/", dist);
@@ -341,6 +489,18 @@ if (process.argv.includes("--precache")) {
     contrastFile && worker.includes(`url:"assets/${contrastFile}"`),
     "Missing precache entry: contrast_drills",
   );
+  for (const [lang, raw] of roleplayContents) {
+    const file = names.find(
+      (name) =>
+        name.startsWith("roleplays-") &&
+        name.endsWith(".json") &&
+        readFileSync(new URL(name, assets), "utf8") === raw,
+    );
+    assert(
+      file && worker.includes(`url:"assets/${file}"`),
+      `Missing precache entry: ${lang}/roleplays.json`,
+    );
+  }
   for (const level of Object.keys(lists)) {
     const module = names.find(
       (name) => name.startsWith(level + "-") && name.endsWith(".js"),
@@ -351,6 +511,6 @@ if (process.argv.includes("--precache")) {
     );
   }
   console.log(
-    `Workbox precaches all ${sourcePacks.size} N5–N1 JSON packs, contrast_drills.json, and ${Object.keys(lists).length} curriculum modules.`,
+    `Workbox precaches all ${sourcePacks.size} N5–N1 JSON packs, contrast_drills.json, both EN/JP roleplays.json packs, and ${Object.keys(lists).length} curriculum modules.`,
   );
 }

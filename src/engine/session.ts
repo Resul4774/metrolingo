@@ -13,6 +13,7 @@ export type NodeKind =
   | "reflex"
   | "story"
   | "listen"
+  | "roleplay"
   | "exam";
 
 export type VocabLessonPayload = {
@@ -37,6 +38,7 @@ export type Destination = {
   vocabLesson?: VocabLessonPayload;
   kanaLessonId?: string;
   grammar?: GrammarRound;
+  roleplayId?: string;
   unitTest?: UnitTestRound;
   story?: string;
   listening?: { wordIds: string[]; storyIds: string[] };

@@ -6,6 +6,8 @@ import { GrammarList, type GrammarRound } from "../grammar/Grammar";
 import type { GrammarLibrary } from "../grammar/model";
 import { Reading } from "../reading/Reading";
 import type { StoryLibrary } from "../reading/model";
+import { RoleplayHub } from "../roleplay/RoleplayLesson";
+import type { RoleplayScenario } from "../roleplay/model";
 import { DrawingBoard } from "./DrawingBoard";
 import { Listening } from "./Listening";
 import { Kana } from "./Kana";
@@ -18,6 +20,7 @@ export function Practice({
   grammar,
   stories,
   writing,
+  roleplays,
   state,
   change,
   sounds,
@@ -34,6 +37,7 @@ export function Practice({
   grammar: GrammarLibrary;
   stories: StoryLibrary;
   writing: WritingLibrary;
+  roleplays: RoleplayScenario[];
   state: State;
   change: Change;
   sounds: Sound[];
@@ -55,6 +59,7 @@ export function Practice({
       ? ([
           ["/kana", "Kana"],
           ["/writing", "Çizim"],
+          ["/roleplay", "Rol Yapma"],
           ["/listening", "Dinleme"],
           ["/reflex", "Refleks"],
           ["/shadowing", "Gölgeleme"],
@@ -62,6 +67,7 @@ export function Practice({
           ["/grammar", "Dil Bilgisi"],
         ] as const)
       : ([
+          ["/roleplay", "Rol Yapma"],
           ["/listening", "Dinleme"],
           ["/reflex", "Refleks"],
           ["/shadowing", "Gölgeleme"],
@@ -153,6 +159,13 @@ export function Practice({
           decks={decks}
           stories={passages}
           {...{ state, change, navigate, activeLevel }}
+        />
+      ) : page === "/roleplay" ? (
+        <RoleplayHub
+          scenarios={roleplays}
+          state={state}
+          open={open}
+          navigate={navigate}
         />
       ) : page === "/reading" ? (
         <Reading

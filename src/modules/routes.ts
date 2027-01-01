@@ -26,6 +26,7 @@ export const practicePaths = [
   "/vocab-lesson",
   "/reflex",
   "/shadowing",
+  "/roleplay",
   "/unit-test",
 ];
 export const cardPath = "/cards";

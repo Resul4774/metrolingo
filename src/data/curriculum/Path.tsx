@@ -8,6 +8,7 @@ import {
   GraduationCap,
   Headphones,
   Lock,
+  MessagesSquare,
   Sparkles,
   Trophy,
   X,
@@ -48,6 +49,8 @@ function NodeIcon({
       return <BookText size={size} />;
     case "listen":
       return <Headphones size={size} />;
+    case "roleplay":
+      return <MessagesSquare size={size} />;
     case "exam":
       return <Trophy size={size} />;
     default:

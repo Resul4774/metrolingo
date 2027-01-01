@@ -1,0 +1,1322 @@
+[
+  {
+    "id": "en/a1-subway-card",
+    "lang": "en",
+    "level": "A1",
+    "unitIndex": 0,
+    "titleTr": "Metro Kartı ve Yol Tarifi",
+    "subtitleTr": "Kart yükleme ve doğru peronu sorma",
+    "settingTr": "Sabah işe yetişirken metro istasyonundaki danışma gişesindesin.",
+    "npcName": "Alex",
+    "npcRoleTr": "İstasyon Görevlisi",
+    "npcAvatar": "🚇",
+    "startTurnId": "t1",
+    "turns": [
+      {
+        "id": "t1",
+        "npcLine": {
+          "text": "Good morning! How can I help you today?",
+          "translationTr": "Günaydın! Bugün size nasıl yardımcı olabilirim?"
+        },
+        "promptTr": "Metro kartına bakiye yüklemek istediğini nazikçe söyle.",
+        "choices": [
+          {
+            "id": "c1-n",
+            "text": "Good morning! Could I top up my subway card, please?",
+            "translationTr": "Günaydın! Metro kartıma bakiye yükleyebilir miyim, lütfen?",
+            "tone": "natural",
+            "registerTagTr": "Doğal & Kibar",
+            "npcReaction": {
+              "text": "Of course! How much would you like to add?",
+              "translationTr": "Tabii ki! Ne kadar yüklemek istersiniz?"
+            },
+            "coachTr": "Selam verip \"Could I..., please?\" kullanmak günlük İngilizcede hem doğal hem çok kibar duyulur.",
+            "nextTurnId": "t2"
+          },
+          {
+            "id": "c1-a",
+            "text": "Top up card now.",
+            "translationTr": "Kartı şimdi yükle.",
+            "tone": "awkward",
+            "registerTagTr": "Fazla Sert / Eksik",
+            "npcReaction": {
+              "text": "Oh, sure... Please let me know what you need.",
+              "translationTr": "Ah, tabii... Lütfen ne istediğinizi söyleyin."
+            },
+            "coachTr": "Anlam çıkıyor ama emir verir gibi duruyor; \"Could I top up my card, please?\" çok daha yumuşak bir giriş sağlar.",
+            "nextTurnId": "t1"
+          },
+          {
+            "id": "c1-w",
+            "text": "My apartment is on the third floor.",
+            "translationTr": "Dairem üçüncü katta.",
+            "tone": "wrong",
+            "registerTagTr": "Anlam Uyumsuz",
+            "npcReaction": {
+              "text": "Oh, sorry, do you need help with your subway card?",
+              "translationTr": "Ah pardon, metro kartınızla ilgili yardıma mı ihtiyacınız var?"
+            },
+            "coachTr": "Bu cümle ev adresinden bahsediyor; gişe görevlisine kart yükleme isteğini \"top up my subway card\" ile söylemelisin.",
+            "nextTurnId": "t1"
+          }
+        ]
+      },
+      {
+        "id": "t2",
+        "npcLine": {
+          "text": "How much would you like to add to your card?",
+          "translationTr": "Kartınıza ne kadar yüklemek istersiniz?"
+        },
+        "promptTr": "Kartına yirmi dolar yüklemek istediğini belirt.",
+        "choices": [
+          {
+            "id": "c2-n",
+            "text": "Twenty dollars, please.",
+            "translationTr": "Yirmi dolar, lütfen.",
+            "tone": "natural",
+            "registerTagTr": "Doğal & Kibar",
+            "npcReaction": {
+              "text": "Great, twenty dollars. Cash or card?",
+              "translationTr": "Harika, yirmi dolar. Nakit mi kart mı?"
+            },
+            "coachTr": "Kısa, net ve sonunda \"please\" olan cevaplar gişe konuşmalarında tam yerli gibi duyulur.",
+            "nextTurnId": "t3"
+          },
+          {
+            "id": "c2-a",
+            "text": "Give me twenty.",
+            "translationTr": "Bana yirmi ver.",
+            "tone": "awkward",
+            "registerTagTr": "Fazla Kaba",
+            "npcReaction": {
+              "text": "You mean you want to add twenty dollars, right?",
+              "translationTr": "Yirmi dolar yüklemek istiyorsunuz, değil mi?"
+            },
+            "coachTr": "\"Give me\" hem kaba duyulur hem sanki para istiyormuşsun gibi anlaşılır; kısaca \"Twenty dollars, please.\" demek yeterlidir.",
+            "nextTurnId": "t2"
+          },
+          {
+            "id": "c2-w",
+            "text": "It is twenty minutes past nine.",
+            "translationTr": "Saat dokuzu yirmi geçiyor.",
+            "tone": "wrong",
+            "registerTagTr": "Anlam Uyumsuz",
+            "npcReaction": {
+              "text": "Thanks for the time! How much money should I add?",
+              "translationTr": "Saat için teşekkürler! Ne kadar para yükleyeyim?"
+            },
+            "coachTr": "Görevli saati değil, yükleyeceğin tutarı soruyor; \"twenty dollars\" diyerek miktar belirtmelisin.",
+            "nextTurnId": "t2"
+          }
+        ]
+      },
+      {
+        "id": "t3",
+        "npcLine": {
+          "text": "Cash or card?",
+          "translationTr": "Nakit mi kart mı?"
+        },
+        "promptTr": "Kartla ödemek istediğini söyle.",
+        "choices": [
+          {
+            "id": "c3-n",
+            "text": "By card, please.",
+            "translationTr": "Kartla, lütfen.",
+            "tone": "natural",
+            "registerTagTr": "Doğal & Kibar",
+            "npcReaction": {
+              "text": "Perfect. Just tap your card here. All done!",
+              "translationTr": "Mükemmel. Kartınızı şuraya okutun. Tamamdır!"
+            },
+            "coachTr": "Ödeme yönteminde \"By card, please.\" veya \"Card, please.\" en sık kullanılan doğal kalıptır.",
+            "nextTurnId": "t4"
+          },
+          {
+            "id": "c3-a",
+            "text": "I pay with plastic money.",
+            "translationTr": "Plastik parayla ödüyorum.",
+            "tone": "awkward",
+            "registerTagTr": "Yapay İfade",
+            "npcReaction": {
+              "text": "Haha, okay, you can tap your bank card right here.",
+              "translationTr": "Haha, tamam, banka kartınızı buraya okutabilirsiniz."
+            },
+            "coachTr": "Anlaşılıyor ama İngilizcede \"plastic money\" doğal durmaz; günlük hayatta kısaca \"By card, please.\" kullanılır.",
+            "nextTurnId": "t3"
+          },
+          {
+            "id": "c3-w",
+            "text": "I take the bus every morning.",
+            "translationTr": "Her sabah otobüse biniyorum.",
+            "tone": "wrong",
+            "registerTagTr": "Anlam Uyumsuz",
+            "npcReaction": {
+              "text": "Got it, but do you want to pay with cash or card?",
+              "translationTr": "Anladım ama nakit mi kartla mı ödemek istersiniz?"
+            },
+            "coachTr": "Ulaşım alışkanlığından değil, ödeme şeklinden bahsetmen gerekiyor: \"By card, please.\"",
+            "nextTurnId": "t3"
+          }
+        ]
+      },
+      {
+        "id": "t4",
+        "npcLine": {
+          "text": "Here is your card. Do you know where your platform is?",
+          "translationTr": "Buyurun kartınız. Peronunuzun nerede olduğunu biliyor musunuz?"
+        },
+        "promptTr": "Şehir merkezine giden trenin hangi peronda olduğunu sor.",
+        "choices": [
+          {
+            "id": "c4-n",
+            "text": "Which platform goes to the city center?",
+            "translationTr": "Hangi peron şehir merkezine gidiyor?",
+            "tone": "natural",
+            "registerTagTr": "Doğal & Net",
+            "npcReaction": {
+              "text": "Take the stairs on your left. It is platform 2.",
+              "translationTr": "Soldaki merdivenlerden inin. 2 numaralı peron."
+            },
+            "coachTr": "Harika! \"Which platform goes to...?\" istasyonda yön sormak için en pratik ve doğrudan sorudur.",
+            "nextTurnId": "t5"
+          },
+          {
+            "id": "c4-a",
+            "text": "Train center where?",
+            "translationTr": "Tren merkez nerede?",
+            "tone": "awkward",
+            "registerTagTr": "Eksik Dil Bilgisi",
+            "npcReaction": {
+              "text": "If you mean the city center, go to platform 2 on your left.",
+              "translationTr": "Şehir merkezini kastediyorsanız soldaki 2. perona gidin."
+            },
+            "coachTr": "Kelime sırası kırık olduğu için biraz zor anlaşılıyor; \"Which platform goes to the city center?\" tam ve akıcıdır.",
+            "nextTurnId": "t4"
+          },
+          {
+            "id": "c4-w",
+            "text": "The coffee shop closes at six.",
+            "translationTr": "Kafe saat altıda kapanıyor.",
+            "tone": "wrong",
+            "registerTagTr": "Anlam Uyumsuz",
+            "npcReaction": {
+              "text": "Oh, okay... Which train line are you looking for?",
+              "translationTr": "Ah, tamam... Hangi tren hattını arıyorsunuz?"
+            },
+            "coachTr": "Bu cevap kafenin kapanış saatini söylüyor; peron bilgisi istemek için \"Which platform goes to the city center?\" demelisin.",
+            "nextTurnId": "t4"
+          }
+        ]
+      },
+      {
+        "id": "t5",
+        "npcLine": {
+          "text": "Platform 2 is downstairs on your left. The next train arrives in three minutes.",
+          "translationTr": "2. peron aşağıda solunuzda. Bir sonraki tren üç dakika içinde geliyor."
+        },
+        "promptTr": "Teşekkür edip sohbeti sıcak bir şekilde bitir.",
+        "choices": [
+          {
+            "id": "c5-n",
+            "text": "Thank you so much! Have a great day.",
+            "translationTr": "Çok teşekkür ederim! İyi günler.",
+            "tone": "natural",
+            "registerTagTr": "Doğal & Sıcak",
+            "npcReaction": {
+              "text": "You're welcome! Have a safe trip!",
+              "translationTr": "Rica ederim! İyi yolculuklar!"
+            },
+            "coachTr": "Teşekkürü \"Have a great day.\" ile tamamlamak günlük İngilizce sohbetlerini çok samimi bir şekilde kapatır.",
+            "nextTurnId": null
+          },
+          {
+            "id": "c5-a",
+            "text": "Okay, bye.",
+            "translationTr": "Tamam, bay.",
+            "tone": "awkward",
+            "registerTagTr": "Fazla Kısa / Soğuk",
+            "npcReaction": {
+              "text": "Sure, bye...",
+              "translationTr": "Peki, hoşça kalın..."
+            },
+            "coachTr": "Yardım eden birine teşekkür etmeden sadece \"Okay, bye.\" demek soğuk kaçar; \"Thank you so much!\" eklemek çok daha nazik.",
+            "nextTurnId": "t5"
+          },
+          {
+            "id": "c5-w",
+            "text": "No, I don't like tomatoes.",
+            "translationTr": "Hayır, domates sevmem.",
+            "tone": "wrong",
+            "registerTagTr": "Anlam Uyumsuz",
+            "npcReaction": {
+              "text": "Haha, fair enough! Have a nice trip on platform 2.",
+              "translationTr": "Haha, haklısın! 2. perondan iyi yolculuklar."
+            },
+            "coachTr": "Bu cümle yemek tercihi bildiriyor; yol tarifinden sonra \"Thank you so much! Have a great day.\" ile teşekkür etmelisin.",
+            "nextTurnId": "t5"
+          }
+        ]
+      }
+    ],
+    "closingLine": {
+      "text": "You're welcome! Have a safe trip to the city center!",
+      "translationTr": "Rica ederim! Şehir merkezine iyi yolculuklar!"
+    }
+  },
+  {
+    "id": "en/a1-restaurant-bill",
+    "lang": "en",
+    "level": "A1",
+    "unitIndex": 2,
+    "titleTr": "Restoranda Masa ve Hesap",
+    "subtitleTr": "Masa isteme, sipariş verme ve hesabı ödeme",
+    "settingTr": "Akşam yemeği için mahalledeki küçük bir restorana girdin.",
+    "npcName": "Sam",
+    "npcRoleTr": "Garson",
+    "npcAvatar": "🍽️",
+    "startTurnId": "t1",
+    "turns": [
+      {
+        "id": "t1",
+        "npcLine": {
+          "text": "Good evening! Welcome in. How many people?",
+          "translationTr": "İyi akşamlar! Hoş geldiniz. Kaç kişisiniz?"
+        },
+        "promptTr": "İki kişilik bir masa iste.",
+        "choices": [
+          {
+            "id": "c1-n",
+            "text": "A table for two, please.",
+            "translationTr": "İki kişilik bir masa, lütfen.",
+            "tone": "natural",
+            "registerTagTr": "Doğal & Kibar",
+            "npcReaction": {
+              "text": "Right this way, please. Here is your menu.",
+              "translationTr": "Bu taraftan lütfen. Buyurun menünüz."
+            },
+            "coachTr": "Restoranda kişi sayısı söylerken \"A table for two, please.\" altın standart kalıptır.",
+            "nextTurnId": "t2"
+          },
+          {
+            "id": "c1-a",
+            "text": "Give two chair.",
+            "translationTr": "İki sandalye ver.",
+            "tone": "awkward",
+            "registerTagTr": "Kaba & Eksik",
+            "npcReaction": {
+              "text": "Oh, a table for two? Please follow me.",
+              "translationTr": "Ah, iki kişilik masa mı? Lütfen beni takip edin."
+            },
+            "coachTr": "Hem çoğul eki eksik hem fazla buyurgan; \"A table for two, please.\" çok daha doğal ve kibardır.",
+            "nextTurnId": "t1"
+          },
+          {
+            "id": "c1-w",
+            "text": "It is raining outside today.",
+            "translationTr": "Bugün dışarıda yağmur yağıyor.",
+            "tone": "wrong",
+            "registerTagTr": "Anlam Uyumsuz",
+            "npcReaction": {
+              "text": "Yes, quite wet! And how many people are in your group?",
+              "translationTr": "Evet, epey ıslak! Peki grubunuzda kaç kişi var?"
+            },
+            "coachTr": "Hava durumunu değil, kaç kişi olduğunuzu belirtmen gerekiyor: \"A table for two, please.\"",
+            "nextTurnId": "t1"
+          }
+        ]
+      },
+      {
+        "id": "t2",
+        "npcLine": {
+          "text": "Can I start you off with something to drink?",
+          "translationTr": "Başlangıç olarak içecek bir şey getirebilir miyim?"
+        },
+        "promptTr": "Su ve limonata sipariş et.",
+        "choices": [
+          {
+            "id": "c2-n",
+            "text": "I'd like some water and a lemonade, please.",
+            "translationTr": "Biraz su ve bir limonata alabilir miyim, lütfen?",
+            "tone": "natural",
+            "registerTagTr": "Doğal & Kibar",
+            "npcReaction": {
+              "text": "Coming right up! Are you ready to order food?",
+              "translationTr": "Hemen geliyor! Yemek siparişi vermeye hazır mısınız?"
+            },
+            "coachTr": "\"I'd like...\" (I would like) siparişte \"I want\"tan çok daha nazik ve doğal duyulur.",
+            "nextTurnId": "t3"
+          },
+          {
+            "id": "c2-a",
+            "text": "I want water now.",
+            "translationTr": "Şimdi su istiyorum.",
+            "tone": "awkward",
+            "registerTagTr": "Fazla Doğrudan",
+            "npcReaction": {
+              "text": "Okay, I will bring water shortly.",
+              "translationTr": "Tamam, birazdan su getireceğim."
+            },
+            "coachTr": "\"I want\" yetişkin konuşmasında biraz sabırsız duyulur; bunun yerine \"I'd like... please.\" kullanmayı alışkanlık edin.",
+            "nextTurnId": "t2"
+          },
+          {
+            "id": "c2-w",
+            "text": "I am wearing a blue jacket.",
+            "translationTr": "Mavi bir ceket giyiyorum.",
+            "tone": "wrong",
+            "registerTagTr": "Anlam Uyumsuz",
+            "npcReaction": {
+              "text": "Nice jacket! Would you like water or juice?",
+              "translationTr": "Güzel ceket! Su mu yoksa meyve suyu mu istersiniz?"
+            },
+            "coachTr": "Kıyafetinden bahsetmiş oldun; içecek sipariş etmek için \"I'd like some water and a lemonade, please.\" demelisin.",
+            "nextTurnId": "t2"
+          }
+        ]
+      },
+      {
+        "id": "t3",
+        "npcLine": {
+          "text": "What would you like for your main course?",
+          "translationTr": "Ana yemek olarak ne istersiniz?"
+        },
+        "promptTr": "Tavuklu makarnanın nasıl olduğunu sorup onu sipariş et.",
+        "choices": [
+          {
+            "id": "c3-n",
+            "text": "Could I have the chicken pasta, please?",
+            "translationTr": "Tavuklu makarnadan alabilir miyim, lütfen?",
+            "tone": "natural",
+            "registerTagTr": "Doğal & Kibar",
+            "npcReaction": {
+              "text": "Great choice! Our chicken pasta is very popular.",
+              "translationTr": "Harika seçim! Tavuklu makarnamız çok popülerdir."
+            },
+            "coachTr": "Yemek söylerken \"Could I have the..., please?\" kalıbı dünyanın her yerinde kibar ve kusursuz çalışır.",
+            "nextTurnId": "t4"
+          },
+          {
+            "id": "c3-a",
+            "text": "Chicken pasta for me. Fast.",
+            "translationTr": "Bana tavuklu makarna. Hızlı.",
+            "tone": "awkward",
+            "registerTagTr": "Fazla Kaba",
+            "npcReaction": {
+              "text": "Sure, I will put that in right away...",
+              "translationTr": "Tabii, hemen siparişi giriyorum..."
+            },
+            "coachTr": "\"Fast.\" eklemek garsona baskı yapar ve kaba duyulur; \"Could I have the chicken pasta, please?\" çok daha sıcak bir tonda.",
+            "nextTurnId": "t3"
+          },
+          {
+            "id": "c3-w",
+            "text": "My train leaves on Monday.",
+            "translationTr": "Trenim pazartesi kalkıyor.",
+            "tone": "wrong",
+            "registerTagTr": "Anlam Uyumsuz",
+            "npcReaction": {
+              "text": "Oh, have a good trip! Which meal would you like tonight?",
+              "translationTr": "Ah, iyi yolculuklar! Bu akşam hangi yemeği istersiniz?"
+            },
+            "coachTr": "Garson tren saatini değil, ana yemek tercihini soruyor; \"Could I have the chicken pasta, please?\" ile yanıtla.",
+            "nextTurnId": "t3"
+          }
+        ]
+      },
+      {
+        "id": "t4",
+        "npcLine": {
+          "text": "How was everything tonight?",
+          "translationTr": "Bu akşam her şey nasıldı?"
+        },
+        "promptTr": "Yemeğin çok güzel olduğunu söyle ve hesabı iste.",
+        "choices": [
+          {
+            "id": "c4-n",
+            "text": "Everything was delicious! Could we have the bill, please?",
+            "translationTr": "Her şey çok lezzetliydi! Hesabı alabilir miyiz, lütfen?",
+            "tone": "natural",
+            "registerTagTr": "Doğal & Kibar",
+            "npcReaction": {
+              "text": "I'm so glad you enjoyed it! I'll bring the bill right away.",
+              "translationTr": "Beğenmenize çok sevindim! Hesabı hemen getiriyorum."
+            },
+            "coachTr": "Kısa bir övgüyle birlikte \"Could we have the bill, please?\" (ABD'de \"the check\") çok doğal bir restoran kapanışıdır.",
+            "nextTurnId": "t5"
+          },
+          {
+            "id": "c4-a",
+            "text": "Food good. Money paper please.",
+            "translationTr": "Yemek iyi. Para kâğıdı lütfen.",
+            "tone": "awkward",
+            "registerTagTr": "Yapay / Eksik",
+            "npcReaction": {
+              "text": "Thank you! You mean the bill, right? One moment.",
+              "translationTr": "Teşekkürler! Hesabı kastediyorsunuz, değil mi? Bir saniye."
+            },
+            "coachTr": "Hesap için \"money paper\" değil \"the bill\" (veya \"the check\") kelimesi kullanılır.",
+            "nextTurnId": "t4"
+          },
+          {
+            "id": "c4-w",
+            "text": "I lost my umbrella at the park.",
+            "translationTr": "Şemsiyemi parkta kaybettim.",
+            "tone": "wrong",
+            "registerTagTr": "Anlam Uyumsuz",
+            "npcReaction": {
+              "text": "Sorry to hear that! Would you like the bill now?",
+              "translationTr": "Bunu duyduğuma üzüldüm! Hesabı şimdi ister misiniz?"
+            },
+            "coachTr": "Kayıp şemsiye yerine yemeği değerlendirip hesabı istemelisin: \"Could we have the bill, please?\"",
+            "nextTurnId": "t4"
+          }
+        ]
+      },
+      {
+        "id": "t5",
+        "npcLine": {
+          "text": "Here is the bill. You can pay by cash or card.",
+          "translationTr": "Buyurun hesap. Nakit veya kartla ödeyebilirsiniz."
+        },
+        "promptTr": "Kartla ödeyeceğini ve teşekkür ettiğini söyle.",
+        "choices": [
+          {
+            "id": "c5-n",
+            "text": "We'll pay by card, thank you very much.",
+            "translationTr": "Kartla ödeyeceğiz, çok teşekkür ederiz.",
+            "tone": "natural",
+            "registerTagTr": "Doğal & Kibar",
+            "npcReaction": {
+              "text": "Thank you for dining with us! Have a wonderful evening.",
+              "translationTr": "Bizde yemek yediğiniz için teşekkürler! Harika bir akşam dilerim."
+            },
+            "coachTr": "\"We'll pay by card\" ile geleceğe yönelik doğal karar bildirdin ve kibar bir teşekkürle kapattın.",
+            "nextTurnId": null
+          },
+          {
+            "id": "c5-a",
+            "text": "Card. Take.",
+            "translationTr": "Kart. Al.",
+            "tone": "awkward",
+            "registerTagTr": "Fazla Kaba",
+            "npcReaction": {
+              "text": "Alright, thank you...",
+              "translationTr": "Pekâlâ, teşekkürler..."
+            },
+            "coachTr": "Kart uzatırken \"Take.\" emir gibi ve sert duruyor; \"We'll pay by card, thank you.\" çok daha nazik.",
+            "nextTurnId": "t5"
+          },
+          {
+            "id": "c5-w",
+            "text": "Can we order breakfast for yesterday?",
+            "translationTr": "Dün için kahvaltı sipariş edebilir miyiz?",
+            "tone": "wrong",
+            "registerTagTr": "Anlam Uyumsuz",
+            "npcReaction": {
+              "text": "Haha, I wish! Are you ready to pay with cash or card?",
+              "translationTr": "Haha, keşke! Nakit mi kartla mı ödemeye hazırsınız?"
+            },
+            "coachTr": "Zaman ve konu tamamen uyumsuz; ödeme şeklini \"We'll pay by card, thank you.\" diyerek belirt.",
+            "nextTurnId": "t5"
+          }
+        ]
+      }
+    ],
+    "closingLine": {
+      "text": "Thank you for coming tonight! Have a lovely evening!",
+      "translationTr": "Bu akşam geldiğiniz için teşekkürler! İyi akşamlar!"
+    }
+  },
+  {
+    "id": "en/a1-morning-coffee",
+    "lang": "en",
+    "level": "A1",
+    "unitIndex": 3,
+    "titleTr": "Sabah Kahve Siparişi",
+    "subtitleTr": "Boyut, süt tercihi ve paket siparişi",
+    "settingTr": "Sabah metroya binmeden önce mahalledeki kafede sıradasın.",
+    "npcName": "Maya",
+    "npcRoleTr": "Barista",
+    "npcAvatar": "☕",
+    "startTurnId": "t1",
+    "turns": [
+      {
+        "id": "t1",
+        "npcLine": {
+          "text": "Morning! What can I get for you today?",
+          "translationTr": "Günaydın! Bugün size ne hazırlayabilirim?"
+        },
+        "promptTr": "Orta boy bir latte sipariş et.",
+        "choices": [
+          {
+            "id": "c1-n",
+            "text": "Hi! Can I get a medium latte, please?",
+            "translationTr": "Merhaba! Orta boy bir latte alabilir miyim, lütfen?",
+            "tone": "natural",
+            "registerTagTr": "Doğal & Kibar",
+            "npcReaction": {
+              "text": "Sure thing! Hot or iced?",
+              "translationTr": "Tabii ki! Sıcak mı buzlu mu?"
+            },
+            "coachTr": "Kafelerde \"Can I get a medium latte, please?\" en doğal ve en sık duyulan günlük sipariş kalıbıdır.",
+            "nextTurnId": "t2"
+          },
+          {
+            "id": "c1-a",
+            "text": "Medium latte. Quickly.",
+            "translationTr": "Orta latte. Çabuk.",
+            "tone": "awkward",
+            "registerTagTr": "Fazla Kaba",
+            "npcReaction": {
+              "text": "I'll do my best... Would you like it hot or iced?",
+              "translationTr": "Elimden geleni yaparım... Sıcak mı buzlu mu istersiniz?"
+            },
+            "coachTr": "Acele etsen bile \"Quickly.\" baristaya kaba duyulur; \"please\" ile başlamak atmosferi tamamen değiştirir.",
+            "nextTurnId": "t1"
+          },
+          {
+            "id": "c1-w",
+            "text": "I live near the river.",
+            "translationTr": "Nehrin yakınında yaşıyorum.",
+            "tone": "wrong",
+            "registerTagTr": "Anlam Uyumsuz",
+            "npcReaction": {
+              "text": "That sounds nice! Which drink would you like?",
+              "translationTr": "Kulağa hoş geliyor! Hangi içeceği istersiniz?"
+            },
+            "coachTr": "Nerede yaşadığını değil, hangi kahveyi istediğini söylemelisin: \"Can I get a medium latte, please?\"",
+            "nextTurnId": "t1"
+          }
+        ]
+      },
+      {
+        "id": "t2",
+        "npcLine": {
+          "text": "Hot or iced? And what kind of milk would you like?",
+          "translationTr": "Sıcak mı buzlu mu? Ve nasıl bir süt istersiniz?"
+        },
+        "promptTr": "Sıcak ve yulaf sütlü olsun.",
+        "choices": [
+          {
+            "id": "c2-n",
+            "text": "Hot, with oat milk, please.",
+            "translationTr": "Sıcak, yulaf sütlü olsun lütfen.",
+            "tone": "natural",
+            "registerTagTr": "Doğal & Net",
+            "npcReaction": {
+              "text": "Hot oat latte, got it! For here or to go?",
+              "translationTr": "Sıcak yulaf sütlü latte, anlaşıldı! Burada mı paket mi?"
+            },
+            "coachTr": "Kısa ve net tercih cümlesi: \"Hot, with oat milk, please.\" kafede hiç duraksamadan anlaşılır.",
+            "nextTurnId": "t3"
+          },
+          {
+            "id": "c2-a",
+            "text": "Make it warm cow-no oat.",
+            "translationTr": "Ilık ineksiz yulaf yap.",
+            "tone": "awkward",
+            "registerTagTr": "Yapay İfade",
+            "npcReaction": {
+              "text": "Oh, oat milk and hot? I got you!",
+              "translationTr": "Ah, yulaf sütlü ve sıcak mı? Anladım!"
+            },
+            "coachTr": "Doğrudan \"with oat milk\" demek yeterlidir; gereksiz açıklamalar yerine kısa kalıbı kullan.",
+            "nextTurnId": "t2"
+          },
+          {
+            "id": "c2-w",
+            "text": "My shoes are very comfortable.",
+            "translationTr": "Ayakkabılarım çok rahat.",
+            "tone": "wrong",
+            "registerTagTr": "Anlam Uyumsuz",
+            "npcReaction": {
+              "text": "Always good for walking! Hot or iced latte?",
+              "translationTr": "Yürümek için hep iyidir! Sıcak mı buzlu latte mi?"
+            },
+            "coachTr": "Kahve sıcaklığını ve süt tercihini yanıtlamalıydın: \"Hot, with oat milk, please.\"",
+            "nextTurnId": "t2"
+          }
+        ]
+      },
+      {
+        "id": "t3",
+        "npcLine": {
+          "text": "Is that for here or to go?",
+          "translationTr": "Burada mı içeceksiniz, paket mi olsun?"
+        },
+        "promptTr": "Paket olarak alacağını söyle.",
+        "choices": [
+          {
+            "id": "c3-n",
+            "text": "To go, please.",
+            "translationTr": "Paket olsun, lütfen.",
+            "tone": "natural",
+            "registerTagTr": "Doğal & Kibar",
+            "npcReaction": {
+              "text": "Got it, to go. Anything to eat with that?",
+              "translationTr": "Anlaşıldı, paket. Yanında yiyecek bir şey ister misiniz?"
+            },
+            "coachTr": "Kuzey Amerika'da \"to go\", İngiltere'de \"takeaway\" denir; ikisi de günlük hayatta çok doğaldır.",
+            "nextTurnId": "t4"
+          },
+          {
+            "id": "c3-a",
+            "text": "No sit. I run away.",
+            "translationTr": "Oturmak yok. Kaçıyorum.",
+            "tone": "awkward",
+            "registerTagTr": "Fazla Kırık / Komik",
+            "npcReaction": {
+              "text": "Haha, takeaway cup it is! Anything to eat?",
+              "translationTr": "Haha, karton bardak o zaman! Yiyecek bir şey?"
+            },
+            "coachTr": "\"Run away\" kaçmak anlamına gelir! Paket servis için kısaca \"To go, please.\" demelisin.",
+            "nextTurnId": "t3"
+          },
+          {
+            "id": "c3-w",
+            "text": "Today is Wednesday morning.",
+            "translationTr": "Bugün çarşamba sabahı.",
+            "tone": "wrong",
+            "registerTagTr": "Anlam Uyumsuz",
+            "npcReaction": {
+              "text": "Indeed! Would you like your coffee for here or to go?",
+              "translationTr": "Gerçekten öyle! Kahvenizi burada mı alacaksınız, paket mi?"
+            },
+            "coachTr": "Günü söylemek soruyu yanıtlamıyor; paket için \"To go, please.\" demen gerekiyor.",
+            "nextTurnId": "t3"
+          }
+        ]
+      },
+      {
+        "id": "t4",
+        "npcLine": {
+          "text": "Would you like a croissant or a muffin with your coffee?",
+          "translationTr": "Kahvenizin yanına kruvasan veya muffin ister misiniz?"
+        },
+        "promptTr": "Nazikçe reddet ve sadece kahve istediğini söyle.",
+        "choices": [
+          {
+            "id": "c4-n",
+            "text": "No, thank you. Just the coffee today.",
+            "translationTr": "Hayır, teşekkür ederim. Bugün sadece kahve.",
+            "tone": "natural",
+            "registerTagTr": "Doğal & Kibar",
+            "npcReaction": {
+              "text": "No problem! That will be four dollars and fifty cents.",
+              "translationTr": "Sorun değil! Toplam dört dolar elli sent."
+            },
+            "coachTr": "Ek teklifleri nazikçe geri çevirmenin en temiz yolu \"No, thank you. Just the..., please/today.\" kalıbıdır.",
+            "nextTurnId": "t5"
+          },
+          {
+            "id": "c4-a",
+            "text": "No food. Stop asking.",
+            "translationTr": "Yemek yok. Sormayı bırak.",
+            "tone": "awkward",
+            "registerTagTr": "Fazla Sert",
+            "npcReaction": {
+              "text": "Sorry! Just the latte then, four fifty.",
+              "translationTr": "Kusura bakmayın! Sadece latte o zaman, dört elli."
+            },
+            "coachTr": "Barista işinin gereğini yapıyor; sert çıkmak yerine \"No, thank you. Just the coffee today.\" demek çok daha hoş.",
+            "nextTurnId": "t4"
+          },
+          {
+            "id": "c4-w",
+            "text": "My brother plays the guitar.",
+            "translationTr": "Kardeşim gitar çalıyor.",
+            "tone": "wrong",
+            "registerTagTr": "Anlam Uyumsuz",
+            "npcReaction": {
+              "text": "Cool! Do you want anything to eat with the latte?",
+              "translationTr": "Harika! Lattenin yanında yiyecek bir şey ister misiniz?"
+            },
+            "coachTr": "Bu cevap yiyecek sorusuyla ilgisiz; nazikçe reddetmek için \"No, thank you. Just the coffee today.\" kullan.",
+            "nextTurnId": "t4"
+          }
+        ]
+      },
+      {
+        "id": "t5",
+        "npcLine": {
+          "text": "Here is your hot oat latte! Careful, it's warm.",
+          "translationTr": "Buyurun sıcak yulaf sütlü latteniz! Dikkat edin, sıcak."
+        },
+        "promptTr": "Teşekkür edip iyi çalışmalar dile.",
+        "choices": [
+          {
+            "id": "c5-n",
+            "text": "Thanks a lot! Have a good morning.",
+            "translationTr": "Çok teşekkürler! İyi sabahlar.",
+            "tone": "natural",
+            "registerTagTr": "Doğal & Sıcak",
+            "npcReaction": {
+              "text": "You too! Enjoy your coffee!",
+              "translationTr": "Size de! Kahvenizin tadını çıkarın!"
+            },
+            "coachTr": "Kafede \"Thanks a lot!\" samimi ve günlük bir teşekkürdür; \"Have a good morning.\" ise harika bir veda.",
+            "nextTurnId": null
+          },
+          {
+            "id": "c5-a",
+            "text": "Yes, I know coffee is hot.",
+            "translationTr": "Evet, kahvenin sıcak olduğunu biliyorum.",
+            "tone": "awkward",
+            "registerTagTr": "Alaycı / Soğuk",
+            "npcReaction": {
+              "text": "Oh, okay... enjoy.",
+              "translationTr": "Ah, tamam... afiyet olsun."
+            },
+            "coachTr": "Barista nezaketen uyarıyor; iğneleyici yanıt vermek yerine kısaca \"Thanks a lot!\" demek çok daha doğal.",
+            "nextTurnId": "t5"
+          },
+          {
+            "id": "c5-w",
+            "text": "Where is my passport?",
+            "translationTr": "Pasaportum nerede?",
+            "tone": "wrong",
+            "registerTagTr": "Anlam Uyumsuz",
+            "npcReaction": {
+              "text": "Oh no, I hope you find it! Here's your coffee though.",
+              "translationTr": "Eyvah, umarım bulursunuz! Yine de kahveniz burada."
+            },
+            "coachTr": "Kahveni alırken vedalaşmak için \"Thanks a lot! Have a good morning.\" demelisin.",
+            "nextTurnId": "t5"
+          }
+        ]
+      }
+    ],
+    "closingLine": {
+      "text": "Enjoy your latte! See you tomorrow morning!",
+      "translationTr": "Lattenizin tadını çıkarın! Yarın sabah görüşürüz!"
+    }
+  },
+  {
+    "id": "en/a2-new-coworker",
+    "lang": "en",
+    "level": "A2",
+    "unitIndex": 0,
+    "titleTr": "Yeni İş Arkadaşıyla Tanışma",
+    "subtitleTr": "Ofiste ilk gün küçük sohbet ve kendini tanıtma",
+    "settingTr": "Yeni işindeki ilk günün; ofis mutfağında yeni bir iş arkadaşınla karşılaştın.",
+    "npcName": "Daniel",
+    "npcRoleTr": "Ürün Tasarımcısı",
+    "npcAvatar": "💼",
+    "startTurnId": "t1",
+    "turns": [
+      {
+        "id": "t1",
+        "npcLine": {
+          "text": "Hi! I don't think we've met yet. I'm Daniel from the design team.",
+          "translationTr": "Merhaba! Sanırım henüz tanışmadık. Ben tasarım ekibinden Daniel."
+        },
+        "promptTr": "Kendini tanıt ve tanıştığına memnun olduğunu söyle.",
+        "choices": [
+          {
+            "id": "c1-n",
+            "text": "Nice to meet you, Daniel! It's my first day here.",
+            "translationTr": "Tanıştığımıza memnun oldum Daniel! Burada ilk günüm.",
+            "tone": "natural",
+            "registerTagTr": "Doğal & Profesyonel",
+            "npcReaction": {
+              "text": "Welcome aboard! Which team did you join?",
+              "translationTr": "Aramıza hoş geldin! Hangi ekibe katıldın?"
+            },
+            "coachTr": "\"Nice to meet you\" + karşındakinin adını kullanmak iş yerinde sıcak ve profesyonel bir ilk izlenim bırakır.",
+            "nextTurnId": "t2"
+          },
+          {
+            "id": "c1-a",
+            "text": "Okay. I work here now.",
+            "translationTr": "Tamam. Artık burada çalışıyorum.",
+            "tone": "awkward",
+            "registerTagTr": "Fazla Mesafeli",
+            "npcReaction": {
+              "text": "Oh, welcome then! Which team are you on?",
+              "translationTr": "Ah, hoş geldin o zaman! Hangi ekiptesin?"
+            },
+            "coachTr": "Bu cevap biraz soğuk ve isteksiz duruyor; \"Nice to meet you, Daniel!\" ekleyerek sohbeti açabilirsin.",
+            "nextTurnId": "t1"
+          },
+          {
+            "id": "c1-w",
+            "text": "I bought these apples yesterday.",
+            "translationTr": "Bu elmaları dün aldım.",
+            "tone": "wrong",
+            "registerTagTr": "Anlam Uyumsuz",
+            "npcReaction": {
+              "text": "Nice snack! What's your name and which team are you on?",
+              "translationTr": "Güzel atıştırmalık! Adın ne ve hangi ekiptesin?"
+            },
+            "coachTr": "Tanışma anında elmalardan değil, kendinden ve ilk gününden bahsetmen gerekiyor.",
+            "nextTurnId": "t1"
+          }
+        ]
+      },
+      {
+        "id": "t2",
+        "npcLine": {
+          "text": "Which team are you joining, and what will you work on?",
+          "translationTr": "Hangi ekibe katılıyorsun ve ne üzerinde çalışacaksın?"
+        },
+        "promptTr": "Yazılım ekibinde mobil uygulama üzerinde çalışacağını söyle.",
+        "choices": [
+          {
+            "id": "c2-n",
+            "text": "I'm joining the software team to work on the mobile app.",
+            "translationTr": "Mobil uygulama üzerinde çalışmak için yazılım ekibine katılıyorum.",
+            "tone": "natural",
+            "registerTagTr": "Doğal & Net",
+            "npcReaction": {
+              "text": "Awesome! We actually collaborate a lot on the mobile app.",
+              "translationTr": "Harika! Aslında mobil uygulama üzerine çok sık beraber çalışıyoruz."
+            },
+            "coachTr": "Görevini \"to work on...\" kalıbıyla bağlamak A2 seviyesinde hem net hem çok profesyonel durur.",
+            "nextTurnId": "t3"
+          },
+          {
+            "id": "c2-a",
+            "text": "Software. Phone things.",
+            "translationTr": "Yazılım. Telefon şeyleri.",
+            "tone": "awkward",
+            "registerTagTr": "Fazla Belirsiz",
+            "npcReaction": {
+              "text": "Oh, the mobile app team! We work together a lot.",
+              "translationTr": "Ah, mobil uygulama ekibi! Çok sık birlikte çalışıyoruz."
+            },
+            "coachTr": "\"Phone things\" fazla amatör ve belirsiz; iş ortamında \"the mobile app\" demek çok daha doğru.",
+            "nextTurnId": "t2"
+          },
+          {
+            "id": "c2-w",
+            "text": "I usually wake up at seven.",
+            "translationTr": "Genellikle yedide uyanırım.",
+            "tone": "wrong",
+            "registerTagTr": "Anlam Uyumsuz",
+            "npcReaction": {
+              "text": "Early bird! So which team are you joining here?",
+              "translationTr": "Erkencisin! Peki burada hangi ekibe katılıyorsun?"
+            },
+            "coachTr": "Daniel uyanma saatini değil, hangi ekipte çalışacağını soruyor; \"I'm joining the software team...\" diye yanıtla.",
+            "nextTurnId": "t2"
+          }
+        ]
+      },
+      {
+        "id": "t3",
+        "npcLine": {
+          "text": "Have you had a chance to grab lunch around here yet?",
+          "translationTr": "Buralarda öğle yemeği yeme fırsatın oldu mu henüz?"
+        },
+        "promptTr": "Henüz yemediğini söyle ve iyi bir yer önermesini iste.",
+        "choices": [
+          {
+            "id": "c3-n",
+            "text": "Not yet! Do you know a good place nearby?",
+            "translationTr": "Henüz değil! Yakınlarda iyi bir yer biliyor musun?",
+            "tone": "natural",
+            "registerTagTr": "Doğal & Samimi",
+            "npcReaction": {
+              "text": "Yes, there's a great sandwich shop just around the corner!",
+              "translationTr": "Evet, hemen köşede harika bir sandviççi var!"
+            },
+            "coachTr": "Kısa \"Not yet!\" yanıtına bir soru eklemek küçük sohbeti doğal biçimde canlı tutar.",
+            "nextTurnId": "t4"
+          },
+          {
+            "id": "c3-a",
+            "text": "No. Tell me food.",
+            "translationTr": "Hayır. Bana yemek söyle.",
+            "tone": "awkward",
+            "registerTagTr": "Fazla Kaba",
+            "npcReaction": {
+              "text": "Uh, sure... There's a sandwich shop around the corner.",
+              "translationTr": "Şey, tabii... Köşede bir sandviççi var."
+            },
+            "coachTr": "\"Tell me food.\" emir verir gibi duruyor; \"Do you know a good place nearby?\" çok daha arkadaşça.",
+            "nextTurnId": "t3"
+          },
+          {
+            "id": "c3-w",
+            "text": "Yes, I watched that movie twice.",
+            "translationTr": "Evet, o filmi iki kez izledim.",
+            "tone": "wrong",
+            "registerTagTr": "Anlam Uyumsuz",
+            "npcReaction": {
+              "text": "Sounds like a good film! Have you tried lunch nearby yet?",
+              "translationTr": "Güzel filmmiş! Yakınlarda öğle yemeğini denedin mi?"
+            },
+            "coachTr": "Konu film değil öğle yemeği; öneri istemek için \"Not yet! Do you know a good place nearby?\" de.",
+            "nextTurnId": "t3"
+          }
+        ]
+      },
+      {
+        "id": "t4",
+        "npcLine": {
+          "text": "A few of us are going there at 12:30. Would you like to join us?",
+          "translationTr": "Birkaç kişi 12:30'da oraya gidiyoruz. Bize katılmak ister misin?"
+        },
+        "promptTr": "Memnuniyetle kabul et ve saat on iki buçukta buluşacağını onayla.",
+        "choices": [
+          {
+            "id": "c4-n",
+            "text": "I'd love to! I'll meet you at 12:30.",
+            "translationTr": "Çok isterim! 12:30'da görüşürüz.",
+            "tone": "natural",
+            "registerTagTr": "Doğal & Sıcak",
+            "npcReaction": {
+              "text": "Great! We usually meet by the reception desk.",
+              "translationTr": "Harika! Genellikle resepsiyon masasının orada buluşuruz."
+            },
+            "coachTr": "Bir daveti kabul ederken \"I'd love to!\" enerjik, samimi ve çok doğal bir iş yeri ifadesidir.",
+            "nextTurnId": "t5"
+          },
+          {
+            "id": "c4-a",
+            "text": "Maybe I come if I am hungry.",
+            "translationTr": "Acıkırsam belki gelirim.",
+            "tone": "awkward",
+            "registerTagTr": "Biraz İlgisiz",
+            "npcReaction": {
+              "text": "Okay, no pressure—just let me know by noon.",
+              "translationTr": "Tamam, sorun değil—öğlene kadar haber ver yeter."
+            },
+            "coachTr": "İlk gün davetini \"if I am hungry\" diye geçiştirmek biraz mesafeli durur; \"I'd love to!\" çok daha sıcak.",
+            "nextTurnId": "t4"
+          },
+          {
+            "id": "c4-w",
+            "text": "The elevator is broken last year.",
+            "translationTr": "Asansör geçen yıl bozuldu.",
+            "tone": "wrong",
+            "registerTagTr": "Anlam Uyumsuz",
+            "npcReaction": {
+              "text": "Good to know! Anyway, want to join us for lunch at 12:30?",
+              "translationTr": "Bilmek iyi oldu! Neyse, 12:30'da yemeğe katılmak ister misin?"
+            },
+            "coachTr": "Bu cevap davete yanıt vermiyor; kabul etmek için \"I'd love to! I'll meet you at 12:30.\" demelisin.",
+            "nextTurnId": "t4"
+          }
+        ]
+      },
+      {
+        "id": "t5",
+        "npcLine": {
+          "text": "Let me know if you need any help setting up your laptop. See you at lunch!",
+          "translationTr": "Bilgisayarını kurarken yardıma ihtiyacın olursa haber ver. Yemekte görüşürüz!"
+        },
+        "promptTr": "Teşekkür edip öğle yemeğinde görüşmek üzere vedalaş.",
+        "choices": [
+          {
+            "id": "c5-n",
+            "text": "Thanks, Daniel! I really appreciate it. See you at lunch!",
+            "translationTr": "Teşekkürler Daniel! Gerçekten çok naziksin. Yemekte görüşürüz!",
+            "tone": "natural",
+            "registerTagTr": "Doğal & Profesyonel",
+            "npcReaction": {
+              "text": "Anytime! Welcome to the team!",
+              "translationTr": "Her zaman! Ekibe hoş geldin!"
+            },
+            "coachTr": "\"I really appreciate it.\" A2–B1 arası geçişte teşekkürünü güçlendiren şahane bir kalıptır.",
+            "nextTurnId": null
+          },
+          {
+            "id": "c5-a",
+            "text": "I know computer myself. Bye.",
+            "translationTr": "Bilgisayarı kendim bilirim. Bay.",
+            "tone": "awkward",
+            "registerTagTr": "Fazla Savunmacı",
+            "npcReaction": {
+              "text": "Oh, sure, just trying to help. See you later.",
+              "translationTr": "Ah, tabii, sadece yardım etmek istedim. Sonra görüşürüz."
+            },
+            "coachTr": "Yardım teklifine savunmacı yaklaşmak soğuk durur; kısaca \"Thanks, I really appreciate it!\" demek daha nazik.",
+            "nextTurnId": "t5"
+          },
+          {
+            "id": "c5-w",
+            "text": "No, the kitchen is blue.",
+            "translationTr": "Hayır, mutfak mavi.",
+            "tone": "wrong",
+            "registerTagTr": "Anlam Uyumsuz",
+            "npcReaction": {
+              "text": "Haha, okay! See you by reception at 12:30.",
+              "translationTr": "Haha, tamam! 12:30'da resepsiyonda görüşürüz."
+            },
+            "coachTr": "Mutfağın renginden değil, teşekkür ve öğle yemeği buluşmasından bahsetmelisin.",
+            "nextTurnId": "t5"
+          }
+        ]
+      }
+    ],
+    "closingLine": {
+      "text": "See you at 12:30 by the reception desk. Welcome to the team!",
+      "translationTr": "12:30'da resepsiyonda görüşürüz. Ekibe hoş geldin!"
+    }
+  },
+  {
+    "id": "en/a2-market-prices",
+    "lang": "en",
+    "level": "A2",
+    "unitIndex": 4,
+    "titleTr": "Pazarda Fiyat Sorma",
+    "subtitleTr": "Fiyat, tazelik, kilo ve ödeme konuşması",
+    "settingTr": "Hafta sonu semt pazarında taze meyve alıyorsun.",
+    "npcName": "Clara",
+    "npcRoleTr": "Pazarcı",
+    "npcAvatar": "🍎",
+    "startTurnId": "t1",
+    "turns": [
+      {
+        "id": "t1",
+        "npcLine": {
+          "text": "Hello! Everything is fresh today. What are you looking for?",
+          "translationTr": "Merhaba! Bugün her şey taze. Ne arıyordunuz?"
+        },
+        "promptTr": "Elmaların kilosunun ne kadar olduğunu sor.",
+        "choices": [
+          {
+            "id": "c1-n",
+            "text": "Hi! How much are the apples per kilo?",
+            "translationTr": "Merhaba! Elmaların kilosu ne kadar?",
+            "tone": "natural",
+            "registerTagTr": "Doğal & Net",
+            "npcReaction": {
+              "text": "They are three dollars per kilo, and super sweet today!",
+              "translationTr": "Kilosu üç dolar ve bugün çok tatlılar!"
+            },
+            "coachTr": "Çoğul ürünler için \"How much are...?\" ve birim için \"per kilo\" kullanmak çok doğal ve doğrudur.",
+            "nextTurnId": "t2"
+          },
+          {
+            "id": "c1-a",
+            "text": "Apple price what?",
+            "translationTr": "Elma fiyat ne?",
+            "tone": "awkward",
+            "registerTagTr": "Eksik Dil Bilgisi",
+            "npcReaction": {
+              "text": "The apples? Three dollars a kilo.",
+              "translationTr": "Elmalar mı? Kilosu üç dolar."
+            },
+            "coachTr": "Kırık yapı yerine tam ve doğal soru kalıbını kullan: \"How much are the apples per kilo?\"",
+            "nextTurnId": "t1"
+          },
+          {
+            "id": "c1-w",
+            "text": "How tall is your brother?",
+            "translationTr": "Kardeşinin boyu kaç?",
+            "tone": "wrong",
+            "registerTagTr": "Anlam Uyumsuz",
+            "npcReaction": {
+              "text": "Haha, pretty tall! Did you want to check any fruit prices?",
+              "translationTr": "Haha, epey uzun! Meyve fiyatlarına bakmak ister miydiniz?"
+            },
+            "coachTr": "Fiyat sormak için \"How tall\" değil \"How much are the apples per kilo?\" kullanmalısın.",
+            "nextTurnId": "t1"
+          }
+        ]
+      },
+      {
+        "id": "t2",
+        "npcLine": {
+          "text": "They are three dollars a kilo. Would you like to try a slice?",
+          "translationTr": "Kilosu üç dolar. Bir dilim denemek ister misiniz?"
+        },
+        "promptTr": "Memnuniyetle dene veya bir kilo almak istediğini söyle.",
+        "choices": [
+          {
+            "id": "c2-n",
+            "text": "That sounds great! I'll take a kilo, please.",
+            "translationTr": "Harika olur! Bir kilo alayım, lütfen.",
+            "tone": "natural",
+            "registerTagTr": "Doğal & Kibar",
+            "npcReaction": {
+              "text": "Perfect! Let me pick the nicest ones for you.",
+              "translationTr": "Mükemmel! Sizin için en güzellerini seçeyim."
+            },
+            "coachTr": "Alışverişte kararını bildirirken \"I'll take...\" en doğal ve yaygın İngilizce kalıptır.",
+            "nextTurnId": "t3"
+          },
+          {
+            "id": "c2-a",
+            "text": "Put one kilo inside.",
+            "translationTr": "İçine bir kilo koy.",
+            "tone": "awkward",
+            "registerTagTr": "Fazla Buyurgan",
+            "npcReaction": {
+              "text": "Sure, putting a kilo in the bag now...",
+              "translationTr": "Tabii, şimdi poşete bir kilo koyuyorum..."
+            },
+            "coachTr": "Emir kipiyle konuşmak pazarda bile biraz sert durur; \"I'll take a kilo, please.\" çok daha sıcak.",
+            "nextTurnId": "t2"
+          },
+          {
+            "id": "c2-w",
+            "text": "I forgot my dictionary at school.",
+            "translationTr": "Sözlüğümü okulda unuttum.",
+            "tone": "wrong",
+            "registerTagTr": "Anlam Uyumsuz",
+            "npcReaction": {
+              "text": "Oh no! How many kilos of apples would you like?",
+              "translationTr": "Eyvah! Kaç kilo elma istersiniz?"
+            },
+            "coachTr": "Konu alışveriş; kaç kilo alacağını söylemek için \"I'll take a kilo, please.\" de.",
+            "nextTurnId": "t2"
+          }
+        ]
+      },
+      {
+        "id": "t3",
+        "npcLine": {
+          "text": "Would you also like some strawberries? They just arrived this morning.",
+          "translationTr": "Biraz çilek de ister misiniz? Bu sabah yeni geldi."
+        },
+        "promptTr": "Çileklerin taze olup olmadığını ya da yarım kilo fiyatını sor.",
+        "choices": [
+          {
+            "id": "c3-n",
+            "text": "Oh, how much is half a kilo of strawberries?",
+            "translationTr": "Ah, yarım kilo çilek ne kadar?",
+            "tone": "natural",
+            "registerTagTr": "Doğal & Net",
+            "npcReaction": {
+              "text": "Half a kilo is four dollars. Really juicy!",
+              "translationTr": "Yarım kilosu dört dolar. Gerçekten çok sulu!"
+            },
+            "coachTr": "Miktar sorma kalıbı olarak \"half a kilo of strawberries\" hem dil bilgisi hem ton açısından çok doğal.",
+            "nextTurnId": "t4"
+          },
+          {
+            "id": "c3-a",
+            "text": "Strawberry cost how many?",
+            "translationTr": "Çilek maliyet kaç tane?",
+            "tone": "awkward",
+            "registerTagTr": "Hatalı Soru",
+            "npcReaction": {
+              "text": "Do you mean the price? Four dollars for half a kilo.",
+              "translationTr": "Fiyatını mı soruyorsunuz? Yarım kilosu dört dolar."
+            },
+            "coachTr": "Fiyatlar sayılamaz gibi \"How much\" ile sorulur, \"how many\" değil! \"How much is half a kilo...?\"",
+            "nextTurnId": "t3"
+          },
+          {
+            "id": "c3-w",
+            "text": "Turn left at the second bridge.",
+            "translationTr": "İkinci köprüden sola dönün.",
+            "tone": "wrong",
+            "registerTagTr": "Anlam Uyumsuz",
+            "npcReaction": {
+              "text": "Haha, not going anywhere! Want any strawberries today?",
+              "translationTr": "Haha, bir yere gitmiyorum! Bugün çilek ister misiniz?"
+            },
+            "coachTr": "Yol tarifi vermiş oldun; yarım kilo çilek fiyatını \"How much is half a kilo of strawberries?\" diye sor.",
+            "nextTurnId": "t3"
+          }
+        ]
+      },
+      {
+        "id": "t4",
+        "npcLine": {
+          "text": "Would you like a plastic bag, or do you have your own?",
+          "translationTr": "Plastik poşet ister misiniz, yoksa kendi çantanız var mı?"
+        },
+        "promptTr": "Kendi bez çantan olduğunu söyle ve teşekkür et.",
+        "choices": [
+          {
+            "id": "c4-n",
+            "text": "I have my own bag, thanks! I'll add half a kilo of strawberries too.",
+            "translationTr": "Kendi çantam var, teşekkürler! Yarım kilo çilek de ekleyeyim.",
+            "tone": "natural",
+            "registerTagTr": "Doğal & Kibar",
+            "npcReaction": {
+              "text": "Awesome, thank you for bringing a bag! That's seven dollars total.",
+              "translationTr": "Harika, çanta getirdiğiniz için teşekkürler! Toplam yedi dolar."
+            },
+            "coachTr": "Çanta reddederken \"I have my own bag, thanks!\" hem nazik hem de günlük yaşamda birebir kullanılan ifadedir.",
+            "nextTurnId": "t5"
+          },
+          {
+            "id": "c4-a",
+            "text": "No bag. Bag bad.",
+            "translationTr": "Poşet yok. Poşet kötü.",
+            "tone": "awkward",
+            "registerTagTr": "Fazla Keskin",
+            "npcReaction": {
+              "text": "Okay, no bag! Seven dollars altogether.",
+              "translationTr": "Tamam, poşet yok! Toplam yedi dolar."
+            },
+            "coachTr": "Kendi çantan olduğunu söylemek için yargılayıcı \"bag bad\" yerine \"I have my own bag, thanks!\" kullan.",
+            "nextTurnId": "t4"
+          },
+          {
+            "id": "c4-w",
+            "text": "My cousin works at a hospital.",
+            "translationTr": "Kuzenim hastanede çalışıyor.",
+            "tone": "wrong",
+            "registerTagTr": "Anlam Uyumsuz",
+            "npcReaction": {
+              "text": "Nice! So, do you need a bag for your fruit?",
+              "translationTr": "Güzel! Peki meyveleriniz için poşet lazım mı?"
+            },
+            "coachTr": "Poşet sorusuna \"I have my own bag, thanks!\" diyerek doğrudan ve nazikçe yanıt ver.",
+            "nextTurnId": "t4"
+          }
+        ]
+      },
+      {
+        "id": "t5",
+        "npcLine": {
+          "text": "That comes to seven dollars. Do you have smaller change?",
+          "translationTr": "Toplam yedi dolar ediyor. Bozuk paranız var mı?"
+        },
+        "promptTr": "Kartla ödeyebilip ödeyemeyeceğini sor.",
+        "choices": [
+          {
+            "id": "c5-n",
+            "text": "Sorry, I only have a card. Do you accept cards?",
+            "translationTr": "Kusura bakmayın, sadece kartım var. Kart kabul ediyor musunuz?",
+            "tone": "natural",
+            "registerTagTr": "Doğal & Kibar",
+            "npcReaction": {
+              "text": "Yes, of course! You can tap right here. Thank you!",
+              "translationTr": "Evet, tabii ki! Şuraya okutabilirsiniz. Teşekkürler!"
+            },
+            "coachTr": "Özür dileyip \"Do you accept cards?\" diye sormak pazardaki gibi nakit ağırlıklı yerlerde en nazik yoldur.",
+            "nextTurnId": null
+          },
+          {
+            "id": "c5-a",
+            "text": "No cash. Card only.",
+            "translationTr": "Nakit yok. Sadece kart.",
+            "tone": "awkward",
+            "registerTagTr": "Fazla Sert",
+            "npcReaction": {
+              "text": "Oh, okay, we do take cards here...",
+              "translationTr": "Ah, tamam, burada kart geçiyor..."
+            },
+            "coachTr": "İki kısa emir gibi cümle sert duyuluyor; \"Sorry, do you accept cards?\" çok daha kibar ve akıcıdır.",
+            "nextTurnId": "t5"
+          },
+          {
+            "id": "c5-w",
+            "text": "It snowed heavily in January.",
+            "translationTr": "Ocak ayında çok kar yağdı.",
+            "tone": "wrong",
+            "registerTagTr": "Anlam Uyumsuz",
+            "npcReaction": {
+              "text": "Sure did! Can you pay with cash or card?",
+              "translationTr": "Gerçekten öyle! Nakit mi kartla mı ödeyebilirsiniz?"
+            },
+            "coachTr": "Kış havasından değil ödemeden bahsediyoruz; \"Sorry, I only have a card. Do you accept cards?\" de.",
+            "nextTurnId": "t5"
+          }
+        ]
+      }
+    ],
+    "closingLine": {
+      "text": "All set! Enjoy those fresh apples and strawberries!",
+      "translationTr": "Tamamdır! Taze elmaların ve çileklerin tadını çıkarın!"
+    }
+  }
+]

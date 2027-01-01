@@ -10,6 +10,7 @@ import { isJapaneseLevel, japaneseLevels } from "..";
 import type { ReflexCategory } from "../../engine/jpConjugate";
 import type { Destination } from "../../engine/session";
 import type { GrammarLibrary, Lesson } from "../../modules/grammar/model";
+import type { RoleplayScenario } from "../../modules/roleplay/model";
 import {
   sentenceReading,
   sentenceRomaji,
@@ -215,6 +216,7 @@ export function buildLevelPath({
   library,
   grammar,
   stories,
+  roleplays = [],
   kanji = [],
   legacyN5,
 }: {
@@ -224,6 +226,7 @@ export function buildLevelPath({
   library: Library;
   grammar: GrammarLibrary;
   stories: StoryLibrary;
+  roleplays?: RoleplayScenario[];
   sounds?: Sound[];
   kanji?: WritingCharacter[];
   legacyN5?: Deck;
@@ -392,6 +395,23 @@ export function buildLevelPath({
           listening: { wordIds, storyIds: unitStories.map(({ id }) => id) },
         },
         "listen",
+      );
+    }
+
+    // 5.5. Interactive Branching Roleplay (right before Unit Exam!)
+    const unitRoleplay = roleplays.find(
+      (r) => r.lang === lang && r.level === active && r.unitIndex === i,
+    );
+    if (unitRoleplay) {
+      add(
+        {
+          title: `Rol Yapma · ${unitRoleplay.titleTr}`,
+          shortLabel: `Rol · ${unitRoleplay.titleTr}`,
+          nodeKind: "roleplay",
+          path: "/roleplay",
+          roleplayId: unitRoleplay.id,
+        },
+        "roleplay",
       );
     }
 
