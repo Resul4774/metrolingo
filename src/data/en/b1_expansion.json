@@ -1,0 +1,1202 @@
+[
+  {
+    "front": "job opening",
+    "meaning": "Açık iş pozisyonu",
+    "example": "I saw your job opening online.",
+    "translation": "Açık pozisyonunuzu internette gördüm."
+  },
+  {
+    "front": "job description",
+    "meaning": "İş tanımı",
+    "example": "The job description mentions weekend shifts.",
+    "translation": "İş tanımında hafta sonu vardiyalarından söz ediliyor."
+  },
+  {
+    "front": "hire",
+    "meaning": "İşe almak",
+    "example": "They're hiring two people for the summer.",
+    "translation": "Yaz için iki kişiyi işe alıyorlar."
+  },
+  {
+    "front": "get hired",
+    "meaning": "İşe alınmak",
+    "example": "I got hired after my second interview.",
+    "translation": "İkinci görüşmemden sonra beni işe aldılar."
+  },
+  {
+    "front": "work overtime",
+    "meaning": "Fazla mesai yapmak",
+    "example": "I had to work overtime on Friday.",
+    "translation": "Cuma günü fazla mesai yapmak zorunda kaldım."
+  },
+  {
+    "front": "cover a shift",
+    "meaning": "Birinin vardiyasını üstlenmek",
+    "example": "Can you cover my shift on Saturday?",
+    "translation": "Cumartesi benim vardiyama girebilir misin?"
+  },
+  {
+    "front": "ask for time off",
+    "meaning": "İzin istemek",
+    "example": "I need to ask for time off in June.",
+    "translation": "Haziran için izin istemem gerekiyor."
+  },
+  {
+    "front": "take a day off",
+    "meaning": "Bir gün izin almak",
+    "example": "I'm taking a day off to move house.",
+    "translation": "Taşınmak için bir gün izin alıyorum."
+  },
+  {
+    "front": "be on duty",
+    "meaning": "Görevde olmak",
+    "example": "Who's on duty after six?",
+    "translation": "Altıdan sonra kim görevde?"
+  },
+  {
+    "front": "work from home",
+    "meaning": "Evden çalışmak",
+    "example": "I work from home on Wednesdays.",
+    "translation": "Çarşamba günleri evden çalışıyorum."
+  },
+  {
+    "front": "get up to speed",
+    "meaning": "İşe veya konuya hâkim olacak kadar bilgi edinmek",
+    "example": "Give me a day to get up to speed on the project.",
+    "translation": "Projeye hâkim olmak için bana bir gün ver."
+  },
+  {
+    "front": "sit in on",
+    "meaning": "Dinleyici olarak katılmak",
+    "example": "Could I sit in on your next client call?",
+    "translation": "Bir sonraki müşteri görüşmene dinleyici olarak katılabilir miyim?"
+  },
+  {
+    "front": "show up",
+    "meaning": "Gelmek, ortaya çıkmak",
+    "example": "Only five people showed up for the training.",
+    "translation": "Eğitime sadece beş kişi geldi."
+  },
+  {
+    "front": "sign in",
+    "meaning": "Giriş yapmak, geldiğini kaydetmek",
+    "example": "Please sign in at reception when you arrive.",
+    "translation": "Gelince lütfen danışmada giriş kaydı yaptır."
+  },
+  {
+    "front": "sign out",
+    "meaning": "Çıkış yapmak",
+    "example": "Don't forget to sign out of the shared computer.",
+    "translation": "Ortak bilgisayarda oturumunu kapatmayı unutma."
+  },
+  {
+    "front": "set a deadline",
+    "meaning": "Son tarih belirlemek",
+    "example": "Let's set a deadline for the first draft.",
+    "translation": "İlk taslak için bir son tarih belirleyelim."
+  },
+  {
+    "front": "meet a deadline",
+    "meaning": "İşi son tarihe yetiştirmek",
+    "example": "We'll need help to meet the deadline.",
+    "translation": "İşi zamanına yetiştirmek için yardıma ihtiyacımız olacak."
+  },
+  {
+    "front": "complete a task",
+    "meaning": "Bir işi tamamlamak",
+    "example": "I completed the last task just before lunch.",
+    "translation": "Son işi öğle yemeğinden hemen önce bitirdim."
+  },
+  {
+    "front": "put together",
+    "meaning": "Hazırlamak, bir araya getirmek",
+    "example": "Can you put together a short list of options?",
+    "translation": "Kısa bir seçenek listesi hazırlayabilir misin?"
+  },
+  {
+    "front": "pass on",
+    "meaning": "İletmek, aktarmak",
+    "example": "Could you pass this message on to Maya?",
+    "translation": "Bu mesajı Maya'ya iletebilir misin?"
+  },
+  {
+    "front": "walk someone through",
+    "meaning": "Birine adım adım göstermek",
+    "example": "I'll walk you through the booking system.",
+    "translation": "Rezervasyon sistemini sana adım adım göstereceğim."
+  },
+  {
+    "front": "get back to someone",
+    "meaning": "Birine daha sonra dönüş yapmak",
+    "example": "I'll check the dates and get back to you tomorrow.",
+    "translation": "Tarihleri kontrol edip yarın sana döneceğim."
+  },
+  {
+    "front": "be responsible for",
+    "meaning": "Bir şeyden sorumlu olmak",
+    "example": "I'm responsible for the evening bookings.",
+    "translation": "Akşam rezervasyonlarından ben sorumluyum."
+  },
+  {
+    "front": "report to",
+    "meaning": "Birine bağlı çalışmak",
+    "example": "I report to the store manager.",
+    "translation": "Mağaza müdürüne bağlı çalışıyorum."
+  },
+  {
+    "front": "pay rise",
+    "meaning": "Maaş zammı",
+    "example": "She asked for a pay rise after a year.",
+    "translation": "Bir yıl sonra maaşına zam istedi."
+  },
+  {
+    "front": "get promoted",
+    "meaning": "Terfi etmek",
+    "example": "He got promoted to team leader last month.",
+    "translation": "Geçen ay ekip liderliğine terfi etti."
+  },
+  {
+    "front": "quit a job",
+    "meaning": "İşten ayrılmak",
+    "example": "She quit her job to go back to school.",
+    "translation": "Okula dönmek için işten ayrıldı."
+  },
+  {
+    "front": "be out of work",
+    "meaning": "İşsiz olmak",
+    "example": "I was out of work for three months.",
+    "translation": "Üç ay işsiz kaldım."
+  },
+  {
+    "front": "work your way up",
+    "meaning": "Çalışarak adım adım yükselmek",
+    "example": "She worked her way up from the front desk to manager.",
+    "translation": "Danışmada başlayıp çalışa çalışa müdürlüğe yükseldi."
+  },
+  {
+    "front": "work on",
+    "meaning": "Bir şey üzerinde çalışmak",
+    "example": "I'm working on the slides this afternoon.",
+    "translation": "Bu öğleden sonra sunum slaytları üzerinde çalışıyorum."
+  },
+  {
+    "front": "on the job",
+    "meaning": "İş başında, çalışırken",
+    "example": "I learned most of it on the job.",
+    "translation": "Çoğunu çalışırken öğrendim."
+  },
+  {
+    "front": "take turns",
+    "meaning": "Sırayla yapmak",
+    "example": "We take turns opening the shop in the morning.",
+    "translation": "Sabahları dükkânı sırayla açıyoruz."
+  },
+  {
+    "front": "get up",
+    "meaning": "Yataktan kalkmak",
+    "example": "I get up at seven on weekdays.",
+    "translation": "Hafta içi yedide kalkarım."
+  },
+  {
+    "front": "sleep in",
+    "meaning": "Her zamankinden geç kalkmak",
+    "example": "I like to sleep in on Sundays.",
+    "translation": "Pazarları geç kalkmayı severim."
+  },
+  {
+    "front": "stay up",
+    "meaning": "Geç saate kadar uyumamak",
+    "example": "We stayed up late talking.",
+    "translation": "Geç saate kadar oturup konuştuk."
+  },
+  {
+    "front": "lie down",
+    "meaning": "Uzanmak",
+    "example": "I'm going to lie down for a bit.",
+    "translation": "Biraz uzanacağım."
+  },
+  {
+    "front": "go out",
+    "meaning": "Dışarı çıkmak",
+    "example": "Do you want to go out for dinner tonight?",
+    "translation": "Bu akşam dışarıda yemek ister misin?"
+  },
+  {
+    "front": "eat out",
+    "meaning": "Dışarıda yemek yemek",
+    "example": "We eat out once a week.",
+    "translation": "Haftada bir dışarıda yemek yiyoruz."
+  },
+  {
+    "front": "cut back on",
+    "meaning": "Tüketimini azaltmak",
+    "example": "I'm trying to cut back on sugar.",
+    "translation": "Şekeri azaltmaya çalışıyorum."
+  },
+  {
+    "front": "take up",
+    "meaning": "Bir hobiye başlamak",
+    "example": "I took up running last spring.",
+    "translation": "Geçen bahar koşuya başladım."
+  },
+  {
+    "front": "stick to",
+    "meaning": "Bir şeye bağlı kalmak",
+    "example": "We said fifty pounds, so let's stick to that.",
+    "translation": "Elli sterlin dedik, o sınırı aşmayalım."
+  },
+  {
+    "front": "keep at it",
+    "meaning": "Uğraşmaya devam etmek",
+    "example": "It felt hard at first, but I kept at it.",
+    "translation": "İlk başta zor geldi ama çalışmaya devam ettim."
+  },
+  {
+    "front": "give something a try",
+    "meaning": "Bir şeyi denemek",
+    "example": "I've never made bread, but I'll give it a try.",
+    "translation": "Hiç ekmek yapmadım ama deneyeceğim."
+  },
+  {
+    "front": "get used to",
+    "meaning": "Alışmak",
+    "example": "I'm still getting used to the new timetable.",
+    "translation": "Yeni saatlere hâlâ alışmaya çalışıyorum."
+  },
+  {
+    "front": "be used to",
+    "meaning": "Bir şeye alışkın olmak",
+    "example": "I'm used to sharing a kitchen.",
+    "translation": "Mutfak paylaşmaya alışkınım."
+  },
+  {
+    "front": "break down",
+    "meaning": "Arızalanmak",
+    "example": "Our washing machine broke down yesterday.",
+    "translation": "Çamaşır makinemiz dün bozuldu."
+  },
+  {
+    "front": "turn on",
+    "meaning": "Açmak, çalıştırmak",
+    "example": "Can you turn on the heating?",
+    "translation": "Kaloriferi açabilir misin?"
+  },
+  {
+    "front": "turn off",
+    "meaning": "Kapatmak, çalışmasını durdurmak",
+    "example": "Did you turn off the oven?",
+    "translation": "Fırını kapattın mı?"
+  },
+  {
+    "front": "take off",
+    "meaning": "Üzerindekini çıkarmak",
+    "example": "You can take your coat off in here.",
+    "translation": "Burada montunu çıkarabilirsin."
+  },
+  {
+    "front": "put on",
+    "meaning": "Giymek, takmak",
+    "example": "Put on a warm coat before you go out.",
+    "translation": "Dışarı çıkmadan önce kalın bir mont giy."
+  },
+  {
+    "front": "use up",
+    "meaning": "Kullanıp bitirmek",
+    "example": "I used up the last of the milk.",
+    "translation": "Kalan sütün hepsini kullandım."
+  },
+  {
+    "front": "throw away",
+    "meaning": "Çöpe atmak",
+    "example": "Don't throw away the receipt yet.",
+    "translation": "Fişi daha çöpe atma."
+  },
+  {
+    "front": "give away",
+    "meaning": "Ücretsiz vermek, bağışlamak",
+    "example": "I'm giving away some clothes that don't fit anymore.",
+    "translation": "Üzerime artık olmayan birkaç parça kıyafeti bedava veriyorum."
+  },
+  {
+    "front": "save up",
+    "meaning": "Para biriktirmek",
+    "example": "I'm saving up for a new bike.",
+    "translation": "Yeni bir bisiklet için para biriktiriyorum."
+  },
+  {
+    "front": "go ahead",
+    "meaning": "Devam etmek, buyur yapmak",
+    "example": "Go ahead and order if you're hungry.",
+    "translation": "Acıktıysan sen siparişini ver."
+  },
+  {
+    "front": "end up",
+    "meaning": "Sonunda bir durumda olmak",
+    "example": "We ended up staying home because of the rain.",
+    "translation": "Yağmur yüzünden sonunda evde kaldık."
+  },
+  {
+    "front": "turn out",
+    "meaning": "Sonradan anlaşılmak",
+    "example": "It turned out the shop was open after all.",
+    "translation": "Meğer dükkân açıkmış."
+  },
+  {
+    "front": "leave out",
+    "meaning": "Dışarıda bırakmak, eklememek",
+    "example": "Can you leave out the onions?",
+    "translation": "Soğan koymayabilir misin?"
+  },
+  {
+    "front": "come over",
+    "meaning": "Birinin yanına uğramak",
+    "example": "Do you want to come over for a cup of tea?",
+    "translation": "Bir çay içmeye bize uğramak ister misin?"
+  },
+  {
+    "front": "hang out",
+    "meaning": "Birlikte vakit geçirmek",
+    "example": "We usually hang out at the park after class.",
+    "translation": "Dersten sonra genelde parkta takılırız."
+  },
+  {
+    "front": "get together",
+    "meaning": "Bir araya gelmek",
+    "example": "Let's get together before you leave town.",
+    "translation": "Şehirden ayrılmadan önce bir araya gelelim."
+  },
+  {
+    "front": "catch up with",
+    "meaning": "Bir süredir görüşmediğin biriyle sohbet etmek",
+    "example": "I'm catching up with Sam over coffee on Friday.",
+    "translation": "Cuma günü Sam'le kahve içip laflayacağız."
+  },
+  {
+    "front": "in case",
+    "meaning": "Olur da diye",
+    "example": "Take your keys in case I'm not home.",
+    "translation": "Olur da evde olmazsam diye anahtarlarını al."
+  },
+  {
+    "front": "as long as",
+    "meaning": "Koşuluyla, yeter ki",
+    "example": "You can borrow the bike as long as you bring it back tonight.",
+    "translation": "Bu akşam geri getirdiğin sürece bisikleti alabilirsin."
+  },
+  {
+    "front": "move in",
+    "meaning": "Bir eve taşınıp yerleşmek",
+    "example": "Our new neighbours are moving in today.",
+    "translation": "Yeni komşularımız bugün taşınıyor."
+  },
+  {
+    "front": "move out",
+    "meaning": "Bir evden taşınıp çıkmak",
+    "example": "I have to move out by the end of May.",
+    "translation": "Mayıs sonuna kadar evden taşınmam lazım."
+  },
+  {
+    "front": "rent",
+    "meaning": "Kiralamak",
+    "example": "We're renting a place near campus.",
+    "translation": "Kampüsün yakınında bir yer kiralıyoruz."
+  },
+  {
+    "front": "landlord",
+    "meaning": "Ev sahibi",
+    "example": "The landlord sent someone to fix the tap.",
+    "translation": "Ev sahibi musluğu tamir etmesi için birini gönderdi."
+  },
+  {
+    "front": "roommate",
+    "meaning": "Ev arkadaşı",
+    "example": "My roommate works nights.",
+    "translation": "Ev arkadaşım geceleri çalışıyor."
+  },
+  {
+    "front": "pay the rent",
+    "meaning": "Kirayı ödemek",
+    "example": "We pay the rent on the first of each month.",
+    "translation": "Kirayı her ayın birinde ödüyoruz."
+  },
+  {
+    "front": "split the bill",
+    "meaning": "Hesabı bölüşmek",
+    "example": "Shall we split the bill between the three of us?",
+    "translation": "Hesabı üçümüz bölüşelim mi?"
+  },
+  {
+    "front": "deposit",
+    "meaning": "Depozito, güvence bedeli",
+    "example": "When will I get my deposit back?",
+    "translation": "Depozitomu ne zaman geri alacağım?"
+  },
+  {
+    "front": "lease",
+    "meaning": "Kira sözleşmesi",
+    "example": "My lease ends in August.",
+    "translation": "Kira sözleşmem ağustosta bitiyor."
+  },
+  {
+    "front": "house rules",
+    "meaning": "Ev kuralları",
+    "example": "One of the house rules is to clean up after cooking.",
+    "translation": "Ev kurallarından biri, yemek yaptıktan sonra mutfağı toplamak."
+  },
+  {
+    "front": "share a room",
+    "meaning": "Aynı odayı paylaşmak",
+    "example": "I shared a room with my brother growing up.",
+    "translation": "Büyürken kardeşimle aynı odayı paylaştım."
+  },
+  {
+    "front": "pitch in",
+    "meaning": "Yardıma el atmak",
+    "example": "If everyone pitches in, we'll be done before lunch.",
+    "translation": "Herkes el atarsa öğle yemeğinden önce bitiririz."
+  },
+  {
+    "front": "tidy up",
+    "meaning": "Toparlamak",
+    "example": "Can we tidy up before our guests arrive?",
+    "translation": "Misafirler gelmeden ortalığı toparlasak olur mu?"
+  },
+  {
+    "front": "put away",
+    "meaning": "Kaldırıp yerine koymak",
+    "example": "Can you put the clean plates away?",
+    "translation": "Temiz tabakları yerine kaldırabilir misin?"
+  },
+  {
+    "front": "lock up",
+    "meaning": "Çıkarken kapıları kilitlemek",
+    "example": "I'll lock up when everyone has gone.",
+    "translation": "Herkes gidince kapıları kilitlerim."
+  },
+  {
+    "front": "let someone in",
+    "meaning": "Birini içeri almak",
+    "example": "If the plumber comes early, can you let him in?",
+    "translation": "Tesisatçı erken gelirse onu içeri alabilir misin?"
+  },
+  {
+    "front": "turn the volume down",
+    "meaning": "Sesi kısmak",
+    "example": "Could you turn the volume down a little?",
+    "translation": "Sesi biraz kısabilir misin?"
+  },
+  {
+    "front": "get rid of",
+    "meaning": "Bir şeyden kurtulmak, elden çıkarmak",
+    "example": "We need to get rid of that old sofa.",
+    "translation": "Şu eski kanepeyi elden çıkarmamız lazım."
+  },
+  {
+    "front": "look out for",
+    "meaning": "Kollamak, koruyup gözetmek",
+    "example": "The neighbours look out for each other here.",
+    "translation": "Burada komşular birbirini kollar."
+  },
+  {
+    "front": "keep the noise down",
+    "meaning": "Fazla gürültü yapmamak",
+    "example": "Please keep the noise down after ten.",
+    "translation": "Lütfen ondan sonra fazla gürültü yapmayın."
+  },
+  {
+    "front": "be allowed to",
+    "meaning": "İzni olmak",
+    "example": "Are we allowed to use the garden?",
+    "translation": "Bahçeyi kullanabiliyor muyuz?"
+  },
+  {
+    "front": "be supposed to",
+    "meaning": "Yapması beklenmek",
+    "example": "We're supposed to leave the bins outside on Tuesdays.",
+    "translation": "Salı günleri çöp kutularını dışarı çıkarmamız gerekiyor."
+  },
+  {
+    "front": "take care of",
+    "meaning": "İlgilenmek, halletmek",
+    "example": "I'll take care of the electricity bill this month.",
+    "translation": "Bu ay elektrik faturasını ben hallederim."
+  },
+  {
+    "front": "make room for",
+    "meaning": "Yer açmak",
+    "example": "Can we make room for another chair?",
+    "translation": "Bir sandalyeye daha yer açabilir miyiz?"
+  },
+  {
+    "front": "borrow",
+    "meaning": "Ödünç almak",
+    "example": "Could I borrow your umbrella for the afternoon?",
+    "translation": "Şemsiyeni öğleden sonra kullanmak için ödünç alabilir miyim?"
+  },
+  {
+    "front": "lend",
+    "meaning": "Ödünç vermek",
+    "example": "Can you lend me a cooking pot until tomorrow?",
+    "translation": "Yarına kadar bana bir tencere verir misin?"
+  },
+  {
+    "front": "permission",
+    "meaning": "İzin",
+    "example": "You need permission to paint the walls.",
+    "translation": "Duvarları boyamak için izin alman gerekiyor."
+  },
+  {
+    "front": "take something personally",
+    "meaning": "Bir şeyi kişisel algılamak",
+    "example": "Please don't take it personally. I ask everyone to check first.",
+    "translation": "Lütfen üstüne alınma. Önce sormalarını herkesten istiyorum."
+  },
+  {
+    "front": "talk things over",
+    "meaning": "Oturup bir konuyu konuşmak",
+    "example": "Let's talk things over when we're both home.",
+    "translation": "İkimiz de evdeyken oturup konuşalım."
+  },
+  {
+    "front": "work something out",
+    "meaning": "Bir soruna birlikte çözüm bulmak",
+    "example": "I'm sure we can work something out about the rent.",
+    "translation": "Kirayla ilgili bir çözüm bulabileceğimize eminim."
+  },
+  {
+    "front": "be fair to someone",
+    "meaning": "Birine adil davranmak",
+    "example": "We need a plan that's fair to everyone.",
+    "translation": "Herkes için adil bir plana ihtiyacımız var."
+  },
+  {
+    "front": "make yourself at home",
+    "meaning": "Kendini evinde hissetmek",
+    "example": "Come in and make yourself at home.",
+    "translation": "İçeri gel, kendi evin gibi rahat ol."
+  },
+  {
+    "front": "apparently",
+    "meaning": "Duyduğuma göre, görünüşe bakılırsa",
+    "example": "Apparently the café is closed this week.",
+    "translation": "Duyduğuma göre kafe bu hafta kapalıymış."
+  },
+  {
+    "front": "probably",
+    "meaning": "Büyük ihtimalle",
+    "example": "They'll probably be here by six.",
+    "translation": "Büyük ihtimalle altıya kadar burada olurlar."
+  },
+  {
+    "front": "possibly",
+    "meaning": "Belki, muhtemelen",
+    "example": "We could possibly move the meeting to Friday.",
+    "translation": "Belki toplantıyı cumaya alabiliriz."
+  },
+  {
+    "front": "certainly",
+    "meaning": "Kesinlikle, elbette",
+    "example": "I can certainly ask for you.",
+    "translation": "Senin için tabii ki sorabilirim."
+  },
+  {
+    "front": "clearly",
+    "meaning": "Açıkça, belli ki",
+    "example": "She's clearly had a long day.",
+    "translation": "Belli ki yorucu bir gün geçirmiş."
+  },
+  {
+    "front": "actually",
+    "meaning": "Aslında",
+    "example": "I actually live just around the corner.",
+    "translation": "Aslında hemen şu köşenin ilerisinde oturuyorum."
+  },
+  {
+    "front": "according to",
+    "meaning": "…e göre",
+    "example": "According to the app, the next train is in ten minutes.",
+    "translation": "Uygulamaya göre bir sonraki tren on dakika sonra."
+  },
+  {
+    "front": "as far as I can tell",
+    "meaning": "Anlayabildiğim kadarıyla",
+    "example": "As far as I can tell, nothing has changed.",
+    "translation": "Anlayabildiğim kadarıyla bir şey değişmemiş."
+  },
+  {
+    "front": "I guess",
+    "meaning": "Sanırım",
+    "example": "I guess they're still on the train.",
+    "translation": "Sanırım hâlâ trendeler."
+  },
+  {
+    "front": "I'd imagine",
+    "meaning": "Tahminimce",
+    "example": "I'd imagine it's quieter there on weekdays.",
+    "translation": "Tahminimce hafta içi orası daha sakindir."
+  },
+  {
+    "front": "it sounds like",
+    "meaning": "Anlaşılan, kulağa … gibi geliyor",
+    "example": "It sounds like you had a good trip.",
+    "translation": "Anlaşılan güzel bir yolculuk olmuş."
+  },
+  {
+    "front": "look like",
+    "meaning": "Gibi görünmek",
+    "example": "It looks like it's about to rain.",
+    "translation": "Yağmur yağacak gibi görünüyor."
+  },
+  {
+    "front": "must be",
+    "meaning": "Herhâlde …, … olmalı",
+    "example": "That must be the delivery driver at the door.",
+    "translation": "Kapıdaki herhâlde kargo görevlisi."
+  },
+  {
+    "front": "can't be",
+    "meaning": "… olması mümkün değil",
+    "example": "It can't be that late. We just had lunch.",
+    "translation": "O kadar geç olmuş olamaz. Daha yeni öğle yemeği yedik."
+  },
+  {
+    "front": "might have",
+    "meaning": "…mış olabilir",
+    "example": "She might have left her phone at home.",
+    "translation": "Telefonunu evde unutmuş olabilir."
+  },
+  {
+    "front": "hear from",
+    "meaning": "Birinden haber almak",
+    "example": "Have you heard from Ben today?",
+    "translation": "Bugün Ben'den haber aldın mı?"
+  },
+  {
+    "front": "hear about",
+    "meaning": "Bir şeyden haberdar olmak",
+    "example": "Did you hear about the new train line?",
+    "translation": "Yeni tren hattını duydun mu?"
+  },
+  {
+    "front": "let someone know",
+    "meaning": "Birine haber vermek",
+    "example": "Let me know when you've booked your ticket.",
+    "translation": "Biletini alınca bana haber ver."
+  },
+  {
+    "front": "get the message",
+    "meaning": "Mesajı almak, ne demek istendiğini anlamak",
+    "example": "I got the message when they stopped inviting me.",
+    "translation": "Beni çağırmayı bırakınca mesajı aldım."
+  },
+  {
+    "front": "get hold of",
+    "meaning": "Birine ulaşıp konuşabilmek",
+    "example": "I couldn't get hold of the repair company.",
+    "translation": "Tamir servisine ulaşamadım."
+  },
+  {
+    "front": "leave a message",
+    "meaning": "Mesaj bırakmak",
+    "example": "I left a message asking her to call back.",
+    "translation": "Beni geri aramasını isteyen bir mesaj bıraktım."
+  },
+  {
+    "front": "keep someone posted",
+    "meaning": "Gelişmelerden birini haberdar etmek",
+    "example": "Keep me posted if the delivery time changes.",
+    "translation": "Teslimat saati değişirse bana haber ver."
+  },
+  {
+    "front": "pass along",
+    "meaning": "Başkasına ulaştırmak",
+    "example": "I'll pass along your thanks to the team.",
+    "translation": "Teşekkürünü ekibe iletirim."
+  },
+  {
+    "front": "mention",
+    "meaning": "Bahsetmek, söz etmek",
+    "example": "Did she mention what time to meet?",
+    "translation": "Buluşma saatinden bahsetti mi?"
+  },
+  {
+    "front": "bring someone up to date",
+    "meaning": "Son gelişmeleri birine anlatmak",
+    "example": "Can you bring me up to date before the call?",
+    "translation": "Görüşmeden önce bana son gelişmeleri anlatabilir misin?"
+  },
+  {
+    "front": "confirm",
+    "meaning": "Doğrulamak, teyit etmek",
+    "example": "Can you confirm which room we're meeting in?",
+    "translation": "Hangi odada buluşacağımızı teyit eder misin?"
+  },
+  {
+    "front": "check with",
+    "meaning": "Birine sorup teyit etmek",
+    "example": "I'll check with my manager before I say yes.",
+    "translation": "Evet demeden önce müdürüme soracağım."
+  },
+  {
+    "front": "believe it or not",
+    "meaning": "İster inan ister inanma",
+    "example": "Believe it or not, I found my keys in the fridge.",
+    "translation": "İster inan ister inanma, anahtarlarımı buzdolabında buldum."
+  },
+  {
+    "front": "news",
+    "meaning": "Haber",
+    "example": "Have you got any news about the move?",
+    "translation": "Taşınmayla ilgili bir haber var mı?"
+  },
+  {
+    "front": "rumour",
+    "meaning": "Söylenti",
+    "example": "There's a rumour that the shop is closing.",
+    "translation": "Dükkânın kapanacağına dair bir söylenti var."
+  },
+  {
+    "front": "be about to",
+    "meaning": "Tam bir şey yapmak üzere olmak",
+    "example": "I was about to call you.",
+    "translation": "Tam seni aramak üzereydim."
+  },
+  {
+    "front": "sooner or later",
+    "meaning": "Er ya da geç",
+    "example": "Sooner or later we'll have to replace the fridge.",
+    "translation": "Er ya da geç buzdolabını değiştirmemiz gerekecek."
+  },
+  {
+    "front": "choose between",
+    "meaning": "Seçenekler arasında seçim yapmak",
+    "example": "I can't choose between these two flats.",
+    "translation": "Bu iki daire arasında karar veremiyorum."
+  },
+  {
+    "front": "make a decision",
+    "meaning": "Karar vermek",
+    "example": "We don't have to make a decision today.",
+    "translation": "Bugün karar vermek zorunda değiliz."
+  },
+  {
+    "front": "decide on",
+    "meaning": "Bir seçenekte karar kılmak",
+    "example": "Have you decided on a date yet?",
+    "translation": "Bir tarih belirledin mi?"
+  },
+  {
+    "front": "go for",
+    "meaning": "Bir seçeneği tercih etmek",
+    "example": "I think I'll go for the cheaper ticket.",
+    "translation": "Sanırım daha ucuz bileti alacağım."
+  },
+  {
+    "front": "pick out",
+    "meaning": "Aralarından seçmek",
+    "example": "Can you help me pick out a gift for Leo?",
+    "translation": "Leo'ya hediye seçmeme yardım eder misin?"
+  },
+  {
+    "front": "look at other options",
+    "meaning": "Başka seçeneklere bakmak",
+    "example": "Let's look at other options before we book.",
+    "translation": "Rezervasyon yapmadan önce başka seçeneklere bakalım."
+  },
+  {
+    "front": "shop around",
+    "meaning": "Fiyat ve seçenekleri dolaşıp karşılaştırmak",
+    "example": "Shop around before you buy a new phone.",
+    "translation": "Yeni bir telefon almadan önce birkaç yere bak."
+  },
+  {
+    "front": "be worth it",
+    "meaning": "Değmek",
+    "example": "The direct train costs more, but it's worth it.",
+    "translation": "Aktarmasız tren daha pahalı ama buna değer."
+  },
+  {
+    "front": "be worth doing",
+    "meaning": "Yapmaya değmek",
+    "example": "That museum is worth visiting.",
+    "translation": "O müze gezmeye değer."
+  },
+  {
+    "front": "good value",
+    "meaning": "Fiyatına göre iyi",
+    "example": "The lunch menu is really good value.",
+    "translation": "Öğle menüsü fiyatına göre gerçekten iyi."
+  },
+  {
+    "front": "be on a budget",
+    "meaning": "Kısıtlı bütçesi olmak",
+    "example": "We're on a budget, so we're cooking at home.",
+    "translation": "Bütçemiz kısıtlı, o yüzden evde yemek yapıyoruz."
+  },
+  {
+    "front": "afford",
+    "meaning": "Parası yetmek, karşılayabilmek",
+    "example": "I can't afford to move right now.",
+    "translation": "Şu anda taşınmayı karşılayacak param yok."
+  },
+  {
+    "front": "cost extra",
+    "meaning": "Ek ücrete tabi olmak",
+    "example": "Does it cost extra to bring a bike on the train?",
+    "translation": "Trene bisikletle binmek için ek ücret var mı?"
+  },
+  {
+    "front": "included in the price",
+    "meaning": "Fiyata dahil",
+    "example": "Are towels included in the price?",
+    "translation": "Havlular fiyata dahil mi?"
+  },
+  {
+    "front": "free of charge",
+    "meaning": "Ücretsiz",
+    "example": "You can change your seat free of charge.",
+    "translation": "Koltuğunuzu ücretsiz değiştirebilirsiniz."
+  },
+  {
+    "front": "at least",
+    "meaning": "En azından, en az",
+    "example": "We need at least two days to pack.",
+    "translation": "Toplanmak için en az iki güne ihtiyacımız var."
+  },
+  {
+    "front": "at most",
+    "meaning": "En fazla",
+    "example": "It'll take twenty minutes at most.",
+    "translation": "En fazla yirmi dakika sürer."
+  },
+  {
+    "front": "more or less",
+    "meaning": "Aşağı yukarı",
+    "example": "The two routes take more or less the same time.",
+    "translation": "İki güzergâh aşağı yukarı aynı sürüyor."
+  },
+  {
+    "front": "rather than",
+    "meaning": "Yerine",
+    "example": "Let's take the bus rather than wait an hour for the train.",
+    "translation": "Treni bir saat beklemek yerine otobüse binelim."
+  },
+  {
+    "front": "instead of",
+    "meaning": "… yerine",
+    "example": "Can we meet on Thursday instead of Wednesday?",
+    "translation": "Çarşamba yerine perşembe buluşabilir miyiz?"
+  },
+  {
+    "front": "for now",
+    "meaning": "Şimdilik",
+    "example": "Let's leave the bags here for now.",
+    "translation": "Çantaları şimdilik burada bırakalım."
+  },
+  {
+    "front": "for a while",
+    "meaning": "Bir süreliğine",
+    "example": "I think I'll stay with my sister for a while.",
+    "translation": "Sanırım bir süre ablamda kalacağım."
+  },
+  {
+    "front": "make do with",
+    "meaning": "Elindekiyle idare etmek",
+    "example": "We'll have to make do with one bathroom.",
+    "translation": "Tek banyoyla idare etmemiz gerekecek."
+  },
+  {
+    "front": "suit",
+    "meaning": "Birine uymak, uygun olmak",
+    "example": "Would Friday morning suit you?",
+    "translation": "Cuma sabahı sana uyar mı?"
+  },
+  {
+    "front": "convenient",
+    "meaning": "Uygun, elverişli",
+    "example": "Is this a convenient place to meet?",
+    "translation": "Buluşmak için burası uygun mu?"
+  },
+  {
+    "front": "flexible",
+    "meaning": "Esnek",
+    "example": "I'm flexible about the time.",
+    "translation": "Saat konusunda esneğim."
+  },
+  {
+    "front": "benefit",
+    "meaning": "Fayda, artı",
+    "example": "One benefit of living here is that I can walk to work.",
+    "translation": "Burada yaşamanın bir artısı, işe yürüyerek gidebilmem."
+  },
+  {
+    "front": "downside",
+    "meaning": "Olumsuz yanı",
+    "example": "The only downside is the long bus ride.",
+    "translation": "Tek kötü yanı otobüs yolunun uzun olması."
+  },
+  {
+    "front": "make a difference",
+    "meaning": "Fark yaratmak",
+    "example": "Ten extra minutes would make a big difference.",
+    "translation": "Fazladan on dakika çok fark eder."
+  },
+  {
+    "front": "matter",
+    "meaning": "Önemli olmak",
+    "example": "It doesn't matter which bus we take.",
+    "translation": "Hangi otobüse bindiğimiz önemli değil."
+  },
+  {
+    "front": "depend on",
+    "meaning": "Bir şeye bağlı olmak",
+    "example": "The start time depends on the weather.",
+    "translation": "Başlangıç saati havaya bağlı."
+  },
+  {
+    "front": "be willing to",
+    "meaning": "Yapmaya razı olmak, açık olmak",
+    "example": "I'd be willing to pay a little more for a direct flight.",
+    "translation": "Aktarmasız uçuşa biraz daha fazla ödemeye razıyım."
+  },
+  {
+    "front": "take a chance",
+    "meaning": "Şansını denemek, riske girmek",
+    "example": "Let's take a chance and go without a booking.",
+    "translation": "Şansımızı deneyip rezervasyonsuz gidelim."
+  },
+  {
+    "front": "play it safe",
+    "meaning": "İşi sağlama almak",
+    "example": "Let's play it safe and book the earlier train.",
+    "translation": "İşi sağlama alıp daha erken trene bilet alalım."
+  },
+  {
+    "front": "settle for",
+    "meaning": "Daha azıyla yetinmek",
+    "example": "I'd hoped for a window seat, but I'll settle for an aisle seat.",
+    "translation": "Cam kenarı istiyordum ama koridorla da idare ederim."
+  },
+  {
+    "front": "sleep on it",
+    "meaning": "Kararı ertesi güne bırakmak",
+    "example": "It's a big decision, so I'll sleep on it.",
+    "translation": "Büyük bir karar, en iyisi sabaha kadar düşüneyim."
+  },
+  {
+    "front": "booking confirmation",
+    "meaning": "Rezervasyon onayı",
+    "example": "I have the booking confirmation on my phone.",
+    "translation": "Rezervasyon onayı telefonumda."
+  },
+  {
+    "front": "booking reference",
+    "meaning": "Rezervasyon numarası",
+    "example": "Could you read out the booking reference?",
+    "translation": "Rezervasyon numarasını sesli okuyabilir misiniz?"
+  },
+  {
+    "front": "fully booked",
+    "meaning": "Tamamen dolu",
+    "example": "The hotel is fully booked for Saturday night.",
+    "translation": "Otel cumartesi gecesi için tamamen dolu."
+  },
+  {
+    "front": "double room",
+    "meaning": "Çift kişilik yataklı oda",
+    "example": "I booked a double room for two nights.",
+    "translation": "İki geceliğine çift kişilik yataklı oda ayırttım."
+  },
+  {
+    "front": "twin room",
+    "meaning": "İki ayrı yataklı oda",
+    "example": "Do you have a twin room available?",
+    "translation": "İki ayrı yataklı boş odanız var mı?"
+  },
+  {
+    "front": "room key",
+    "meaning": "Oda anahtarı",
+    "example": "I left my room key at reception.",
+    "translation": "Oda anahtarımı resepsiyonda bırakmışım."
+  },
+  {
+    "front": "front desk",
+    "meaning": "Resepsiyon, danışma",
+    "example": "Please leave the bag at the front desk.",
+    "translation": "Lütfen çantayı resepsiyona bırakın."
+  },
+  {
+    "front": "mix-up",
+    "meaning": "Karışıklık",
+    "example": "There seems to be a mix-up with our reservation.",
+    "translation": "Rezervasyonumuzda bir karışıklık var gibi."
+  },
+  {
+    "front": "sort out",
+    "meaning": "Düzeltip halletmek",
+    "example": "Can we sort this out before I go upstairs?",
+    "translation": "Yukarı çıkmadan bunu halledebilir miyiz?"
+  },
+  {
+    "front": "look up",
+    "meaning": "Listeden ya da sistemden bakmak",
+    "example": "Could you look up the booking by my last name?",
+    "translation": "Rezervasyonu soyadımla arayabilir misiniz?"
+  },
+  {
+    "front": "wrong date",
+    "meaning": "Yanlış tarih",
+    "example": "I think the room was booked for the wrong date.",
+    "translation": "Sanırım oda yanlış tarihe ayrılmış."
+  },
+  {
+    "front": "make a complaint",
+    "meaning": "Şikâyette bulunmak",
+    "example": "I'd like to make a complaint about the noise.",
+    "translation": "Gürültüyle ilgili şikâyette bulunmak istiyorum."
+  },
+  {
+    "front": "ask for a refund",
+    "meaning": "Para iadesi istemek",
+    "example": "Can we ask for a refund if the tour is cancelled?",
+    "translation": "Tur iptal edilirse para iadesi isteyebilir miyiz?"
+  },
+  {
+    "front": "get a refund",
+    "meaning": "Parasını geri almak",
+    "example": "Did you get a refund for the cancelled flight?",
+    "translation": "İptal edilen uçuşun parasını geri aldın mı?"
+  },
+  {
+    "front": "extra charge",
+    "meaning": "Ek ücret",
+    "example": "Is there an extra charge for checking out late?",
+    "translation": "Geç çıkış için ek ücret var mı?"
+  },
+  {
+    "front": "hold a room",
+    "meaning": "Odayı ayırıp bekletmek",
+    "example": "Can you hold the room until we get there?",
+    "translation": "Biz gelene kadar odayı tutabilir misiniz?"
+  },
+  {
+    "front": "check availability",
+    "meaning": "Müsaitlik durumuna bakmak",
+    "example": "Could you check availability for tonight?",
+    "translation": "Bu gece için boş yer olup olmadığına bakabilir misiniz?"
+  },
+  {
+    "front": "look for",
+    "meaning": "Aramak",
+    "example": "We're looking for a place to stay tonight.",
+    "translation": "Bu gece kalacak yer arıyoruz."
+  },
+  {
+    "front": "make up for",
+    "meaning": "Telafi etmek",
+    "example": "Breakfast is on us to make up for the wait.",
+    "translation": "Beklemenin telafisi olarak kahvaltı bizden."
+  },
+  {
+    "front": "be stuck",
+    "meaning": "Mahsur kalmak, bir yerde takılı kalmak",
+    "example": "We're stuck at the airport until morning.",
+    "translation": "Sabaha kadar havaalanında kaldık."
+  },
+  {
+    "front": "miss a connection",
+    "meaning": "Aktarmayı kaçırmak",
+    "example": "We missed our connection because the first train was late.",
+    "translation": "İlk tren geciktiği için aktarmayı kaçırdık."
+  },
+  {
+    "front": "connecting flight",
+    "meaning": "Aktarma uçuşu",
+    "example": "Our connecting flight leaves in forty minutes.",
+    "translation": "Aktarma uçağımız kırk dakika sonra kalkıyor."
+  },
+  {
+    "front": "get through",
+    "meaning": "Telefonla ulaşabilmek",
+    "example": "I tried calling the hotel, but I couldn't get through.",
+    "translation": "Oteli aradım ama telefonda kimseye ulaşamadım."
+  },
+  {
+    "front": "hold on",
+    "meaning": "Biraz beklemek",
+    "example": "Can you hold on while I find the email?",
+    "translation": "E-postayı bulana kadar hatta bekleyebilir misiniz?"
+  },
+  {
+    "front": "hang up",
+    "meaning": "Telefonu kapatmak",
+    "example": "Don't hang up. I'm still here.",
+    "translation": "Telefonu kapatma. Hâlâ hattayım."
+  },
+  {
+    "front": "cut off",
+    "meaning": "Bağlantısını kesmek",
+    "example": "We got cut off halfway through the call.",
+    "translation": "Görüşmenin ortasında bağlantı kesildi."
+  },
+  {
+    "front": "get by",
+    "meaning": "İdare etmek",
+    "example": "I can get by with a little English when I travel.",
+    "translation": "Seyahat ederken az biraz İngilizceyle idare edebiliyorum."
+  },
+  {
+    "front": "come up",
+    "meaning": "Son anda ortaya çıkmak",
+    "example": "Something came up, so I need to change my booking.",
+    "translation": "Bir iş çıktı, o yüzden rezervasyonumu değiştirmem gerekiyor."
+  },
+  {
+    "front": "put someone through",
+    "meaning": "Telefonu birine bağlamak",
+    "example": "Could you put me through to reception?",
+    "translation": "Beni resepsiyona bağlayabilir misiniz?"
+  },
+  {
+    "front": "leave behind",
+    "meaning": "Bir yerde bırakıp unutmak",
+    "example": "I left my charger behind at the hotel.",
+    "translation": "Şarj aletimi otelde unuttum."
+  },
+  {
+    "front": "get something back",
+    "meaning": "Bir şeyi geri almak",
+    "example": "Did you get your bag back?",
+    "translation": "Çantanı geri alabildin mi?"
+  },
+  {
+    "front": "lost property",
+    "meaning": "Kayıp eşya",
+    "example": "The keys might be at the lost property office.",
+    "translation": "Anahtarlar kayıp eşya bürosunda olabilir."
+  },
+  {
+    "front": "hand back",
+    "meaning": "Geri vermek",
+    "example": "Please hand back your room key before you leave.",
+    "translation": "Ayrılmadan önce lütfen oda anahtarınızı geri verin."
+  },
+  {
+    "front": "come loose",
+    "meaning": "Gevşeyip çıkacak hâle gelmek",
+    "example": "The wheel on my suitcase has come loose.",
+    "translation": "Valizimin tekerleği gevşemiş."
+  },
+  {
+    "front": "out of order",
+    "meaning": "Arızalı, çalışmıyor",
+    "example": "The lift is out of order, so we'll take the stairs.",
+    "translation": "Asansör çalışmıyor, merdivenleri kullanacağız."
+  },
+  {
+    "front": "in working order",
+    "meaning": "Çalışır durumda",
+    "example": "Is the air conditioning in working order now?",
+    "translation": "Klima şimdi çalışıyor mu?"
+  }
+]

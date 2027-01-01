@@ -35,6 +35,7 @@ export type Unit = CardRange & {
   subtitle?: string;
   modes?: string[];
   extraCards?: CardRange[];
+  expansionCards?: CardRange;
   lessons?: string[];
   stories?: string[];
   drawing?: string;
@@ -248,57 +249,59 @@ export function buildLevelPath({
       steps.push({ ...d, step: prefix + id });
     }
 
-    const cardGroups = [unit, ...(unit.extraCards ?? [])].map(
-      ({ deck, first, end }) => {
-        const source =
-          deck === "n5" ? legacyN5 : library[lang].find((d) => d.id === deck);
-        return {
-          name: source?.name ?? unit.title,
-          cards: source?.cards.slice(first, end) ?? [],
-        };
-      },
-    );
-    const unitCards = cardGroups.flatMap(({ cards }) => cards);
+    function cardGroup({ deck, first, end }: CardRange) {
+      const source =
+        deck === "n5" ? legacyN5 : library[lang].find((d) => d.id === deck);
+      return {
+        name: source?.name ?? unit.title,
+        cards: source?.cards.slice(first, end) ?? [],
+      };
+    }
+    const cardGroups = [unit, ...(unit.extraCards ?? [])].map(cardGroup);
+    const originalCards = cardGroups.flatMap(({ cards }) => cards);
+    const expansion = unit.expansionCards && cardGroup(unit.expansionCards);
+    const unitCards = [...originalCards, ...(expansion?.cards ?? [])];
     const unitKanji = jp
       ? selectUnitKanji(unit, i, units.length, unitCards, levelKanji)
       : [];
 
-    // 1. Teach-First Vocabulary (bite-sized 8–10 card chunks, distributing Kanji across chunks)
-    const primaryName = cardGroups[0]?.name ?? unit.title;
-    const rawChunks = chunkCards(unitCards, 10);
-    const vocabSteps: Destination[] = rawChunks
-      .filter((cards) => cards.length > 0)
-      .map((cards, chunkIdx) => {
-        const stepId = chunkIdx === 0 ? "cards" : `cards-${chunkIdx + 1}`;
+    // Separate chunks keep saved vocabulary step IDs tied to the same cards.
+    function buildVocabSteps(cards: Card[], name: string, isExpansion = false) {
+      const chunks = chunkCards(cards);
+      const label = jp
+        ? "Yeni Kelime & Kanji"
+        : isExpansion ? "Günlük İngilizce" : "Kalıp & Kelime";
+      return chunks.map((cards, chunkIdx): Destination => {
+        const part = chunkIdx + 1;
+        const originalId = part === 1 ? "cards" : `cards-${part}`;
+        const stepId = isExpansion ? `cards-expansion-${part}` : originalId;
         const partSuffix =
-          rawChunks.length > 1 ? ` (${chunkIdx + 1}/${rawChunks.length})` : "";
+          chunks.length > 1 ? ` (${part}/${chunks.length})` : "";
         const chunkKanji = jp
           ? unitKanji.slice(chunkIdx * 2, chunkIdx * 2 + 2)
           : [];
+        const shortLabel = jp
+          ? part === 1 ? "Kelime & Kanji" : `Kelime ${part}`
+          : part === 1 ? "Kalıp & Kelime" : `Kalıplar ${part}`;
         return {
           path: "/vocab-lesson",
-          nodeKind: "vocab" as const,
+          nodeKind: "vocab",
           step: prefix + stepId,
-          title: jp
-            ? `Yeni Kelime & Kanji · ${primaryName}${partSuffix}`
-            : `Kalıp & Kelime · ${primaryName}${partSuffix}`,
-          shortLabel: jp
-            ? chunkIdx === 0
-              ? "Kelime & Kanji"
-              : `Kelime ${chunkIdx + 1}`
-            : chunkIdx === 0
-              ? "Kalıp & Kelime"
-              : `Kalıplar ${chunkIdx + 1}`,
+          title: `${label} · ${name}${partSuffix}`,
+          shortLabel: isExpansion ? `${label} ${part}` : shortLabel,
           vocabLesson: {
-            title: jp
-              ? `Yeni Kelime & Kanji${partSuffix}`
-              : `Kalıp & Kelime${partSuffix}`,
+            title: label + partSuffix,
             unitTitle: unit.title,
             cards,
             kanji: jp && chunkKanji.length > 0 ? chunkKanji : undefined,
           },
         };
       });
+    }
+    const vocabSteps = [
+      ...buildVocabSteps(originalCards, cardGroups[0].name),
+      ...(expansion ? buildVocabSteps(expansion.cards, expansion.name, true) : []),
+    ];
 
     // 2. Grammar (EN: Mikro Gramer & SVO | JP: Edat & Dil Bilgisi)
     const lessons = (unit.lessons ?? []).flatMap((id) =>
@@ -398,7 +401,7 @@ export function buildLevelPath({
       );
     }
 
-    // 5.5. Interactive Branching Roleplay (right before Unit Exam!)
+    // Rehearse the unit's conversation immediately before its exam.
     const unitRoleplay = roleplays.find(
       (r) => r.lang === lang && r.level === active && r.unitIndex === i,
     );

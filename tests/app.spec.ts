@@ -19,7 +19,7 @@ test("SM-2 ve günlük seri", () => {
   ).toBe(2);
 });
 
-test("1522 kart ve önbellek kapsamı", () => {
+test("2322 kart ve önbellek kapsamı", () => {
   const sw = readFileSync("dist/sw.js", "utf8");
   const sizes: Record<string, number> = {
     n5: 60,
@@ -36,22 +36,27 @@ test("1522 kart ve önbellek kapsamı", () => {
     shopping: 40,
     time: 40,
     feelings: 40,
+    a1_expansion: 75,
+    a2_expansion: 75,
     b1_phrasal: 30,
     b1_workplace: 30,
     b1_opinions: 30,
     b1_idioms: 30,
     b1_problems: 30,
+    b1_expansion: 200,
     b2_leadership: 25,
     b2_coordination: 25,
     b2_collocations: 25,
     b2_debate: 25,
     b2_idioms: 25,
     b2_recovery: 25,
+    b2_expansion: 225,
     c1_precision: 30,
     c1_executive: 30,
     c1_idioms: 30,
     c1_collocations: 30,
     c1_rhetoric: 30,
+    c1_expansion: 225,
   };
   let count = 0;
   for (const file of readdirSync("dist/assets")) {
@@ -68,7 +73,7 @@ test("1522 kart ve önbellek kapsamı", () => {
       count += rows.length;
     }
   }
-  expect(count).toBe(1522);
+  expect(count).toBe(2322);
   for (const file of [
     "index.html",
     "manifest.webmanifest",

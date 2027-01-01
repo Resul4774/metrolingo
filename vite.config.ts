@@ -4,6 +4,11 @@ import travel from "./src/data/en/travel.json";
 import shopping from "./src/data/en/shopping.json";
 import time from "./src/data/en/time.json";
 import feelings from "./src/data/en/feelings.json";
+import a1_expansion from "./src/data/en/a1_expansion.json";
+import a2_expansion from "./src/data/en/a2_expansion.json";
+import b1_expansion from "./src/data/en/b1_expansion.json";
+import b2_expansion from "./src/data/en/b2_expansion.json";
+import c1_expansion from "./src/data/en/c1_expansion.json";
 import b1_phrasal from "./src/data/en/b1_phrasal.json";
 import b1_workplace from "./src/data/en/b1_workplace.json";
 import b1_opinions from "./src/data/en/b1_opinions.json";
@@ -114,22 +119,27 @@ const cardPacks = {
   shopping,
   time,
   feelings,
+  a1_expansion,
+  a2_expansion,
   b1_phrasal,
   b1_workplace,
   b1_opinions,
   b1_idioms,
   b1_problems,
+  b1_expansion,
   b2_leadership,
   b2_coordination,
   b2_collocations,
   b2_debate,
   b2_idioms,
   b2_recovery,
+  b2_expansion,
   c1_precision,
   c1_executive,
   c1_idioms,
   c1_collocations,
   c1_rhetoric,
+  c1_expansion,
   hiragana: jphiragana,
   katakana: jpkatakana,
   n5,

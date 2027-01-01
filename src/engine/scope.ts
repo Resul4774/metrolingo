@@ -82,7 +82,7 @@ export function deckLevel(lang: Lang, deckId: string): string {
     if (deckId.startsWith("b1_")) return "B1";
     if (deckId.startsWith("b2_")) return "B2";
     if (deckId.startsWith("c1_")) return "C1";
-    if (deckId === "work") return "A2";
+    if (deckId === "work" || deckId === "a2_expansion") return "A2";
     return "A1";
   }
   if (deckId === "hiragana" || deckId === "katakana") return "Kana";
@@ -152,7 +152,7 @@ export function scopeDecksForLevel(
       if (deck.cards.length) result.push(deck);
       continue;
     }
-    if (lang === "en" && activeLevel === "A1") {
+    if (lang === "en" && activeLevel === "A1" && deck.id !== "a1_expansion") {
       const slices = A1_DECK_SLICES[deck.id];
       if (!slices) {
         // Include only cards explicitly already studied by the user if any

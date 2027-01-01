@@ -1,0 +1,1352 @@
+[
+  {
+    "front": "at face value",
+    "meaning": "İlk göründüğü hâliyle, sorgulamadan",
+    "example": "I wouldn't take those percentages at face value.",
+    "translation": "O yüzdeleri sorgulamadan kabul etmezdim."
+  },
+  {
+    "front": "read too much into",
+    "meaning": "Bir şeye gereğinden fazla anlam yüklemek",
+    "example": "I wouldn't read too much into one bad week.",
+    "translation": "Kötü geçen tek bir haftaya fazla anlam yüklemezdim."
+  },
+  {
+    "front": "read between the lines",
+    "meaning": "Satır aralarını okumak",
+    "example": "If you read between the lines, they're asking for more time.",
+    "translation": "Satır aralarını okuyunca daha fazla süre istedikleri anlaşılıyor."
+  },
+  {
+    "front": "tell the whole story",
+    "meaning": "Durumun tamamını yansıtmak",
+    "example": "The average doesn't tell the whole story.",
+    "translation": "Ortalama, durumun tamamını yansıtmıyor."
+  },
+  {
+    "front": "paint a picture of",
+    "meaning": "Bir durumun nasıl olduğunu göz önüne sermek",
+    "example": "The survey paints a picture of a team that's stretched thin.",
+    "translation": "Anket, iş yükü altında zorlanan bir ekibin durumunu göz önüne seriyor."
+  },
+  {
+    "front": "a snapshot of",
+    "meaning": "Belirli bir anın kısa görüntüsü",
+    "example": "The audit is only a snapshot of how things looked in March.",
+    "translation": "İnceleme sadece mart ayındaki durumu gösteriyor."
+  },
+  {
+    "front": "the bigger picture",
+    "meaning": "İşin bütünü",
+    "example": "Before we cut hours, let's look at the bigger picture.",
+    "translation": "Saatleri azaltmadan önce durumun bütününe bakalım."
+  },
+  {
+    "front": "put something in context",
+    "meaning": "Bir şeyi bağlamı içinde değerlendirmek",
+    "example": "To put the figures in context, we were closed for two weeks.",
+    "translation": "Rakamları doğru değerlendirelim. İki hafta kapalı kaldık."
+  },
+  {
+    "front": "put a number on",
+    "meaning": "Sayısal bir değer vermek",
+    "example": "It's hard to put a number on how much time this saves.",
+    "translation": "Bunun ne kadar zaman kazandırdığını rakama dökmek zor."
+  },
+  {
+    "front": "allow for variation",
+    "meaning": "Değişkenliği hesaba katmak",
+    "example": "We should allow for variation between stores.",
+    "translation": "Mağazalar arasındaki farklılıkları hesaba katmalıyız."
+  },
+  {
+    "front": "make allowances for",
+    "meaning": "Koşullardan kaynaklanan farkı hesaba katmak",
+    "example": "The comparison makes allowances for the shorter opening hours.",
+    "translation": "Karşılaştırma yapılırken daha kısa çalışma saatleri de hesaba katılmış."
+  },
+  {
+    "front": "take someone at their word",
+    "meaning": "Söylenene güvenip doğru kabul etmek",
+    "example": "I took the company at its word when it promised a refund.",
+    "translation": "Şirket iade sözü verince söylediklerine güvendim."
+  },
+  {
+    "front": "take a closer look",
+    "meaning": "Daha yakından incelemek",
+    "example": "Let's take a closer look at the weeks when demand dropped.",
+    "translation": "Talebin düştüğü haftalara daha yakından bakalım."
+  },
+  {
+    "front": "dig into",
+    "meaning": "Ayrıntılarına inip incelemek",
+    "example": "Can you dig into why the numbers dropped on Mondays?",
+    "translation": "Pazartesi günleri rakamların neden düştüğünü araştırabilir misin?"
+  },
+  {
+    "front": "double-check the figures",
+    "meaning": "Rakamları tekrar kontrol etmek",
+    "example": "Could you double-check the figures before we send the report?",
+    "translation": "Raporu göndermeden önce rakamları bir daha kontrol edebilir misin?"
+  },
+  {
+    "front": "make sense of",
+    "meaning": "Anlamlandırmak, işin içinden çıkmak",
+    "example": "I'm still trying to make sense of these survey results.",
+    "translation": "Bu anket sonuçlarını hâlâ anlamlandırmaya çalışıyorum."
+  },
+  {
+    "front": "separate fact from opinion",
+    "meaning": "Gerçekle görüşü birbirinden ayırmak",
+    "example": "It's hard to separate fact from opinion in some of the comments.",
+    "translation": "Bazı yorumlarda gerçeği görüşten ayırmak zor."
+  },
+  {
+    "front": "jump to conclusions",
+    "meaning": "Aceleci çıkarım yapmak",
+    "example": "Let's not jump to conclusions from a single complaint.",
+    "translation": "Tek bir şikâyetle hemen sonuca varmayalım."
+  },
+  {
+    "front": "go by",
+    "meaning": "Bir bilgiyi esas almak",
+    "example": "If we go by last year's figures, Friday will be our busiest day.",
+    "translation": "Geçen yılın rakamlarını esas alırsak en yoğun günümüz cuma olacak."
+  },
+  {
+    "front": "be borne out by",
+    "meaning": "Bir veri ya da sonuçla doğrulanmak",
+    "example": "That early impression was borne out by the survey.",
+    "translation": "İlk izlenimimiz anketle doğrulandı."
+  },
+  {
+    "front": "be consistent with",
+    "meaning": "Bir bilgiyle uyumlu olmak",
+    "example": "These results are consistent with what staff told us.",
+    "translation": "Bu sonuçlar çalışanların anlattıklarıyla uyumlu."
+  },
+  {
+    "front": "account for the difference",
+    "meaning": "Aradaki farkı açıklamak",
+    "example": "Could the holiday account for the difference in sales?",
+    "translation": "Satışlardaki farkı tatil açıklayabilir mi?"
+  },
+  {
+    "front": "hold true",
+    "meaning": "Geçerliliğini korumak",
+    "example": "That pattern doesn't always hold true on weekends.",
+    "translation": "Bu düzen hafta sonlarında her zaman geçerli olmuyor."
+  },
+  {
+    "front": "rule out a cause",
+    "meaning": "Bir ihtimali nedenler arasından elemek",
+    "example": "We can't rule out the weather as a cause.",
+    "translation": "Havanın bir etken olma ihtimalini eleyemeyiz."
+  },
+  {
+    "front": "point to a pattern",
+    "meaning": "Bir örüntüye işaret etmek",
+    "example": "Several complaints point to a pattern at closing time.",
+    "translation": "Birkaç şikâyet, kapanış saatinde tekrarlanan bir soruna işaret ediyor."
+  },
+  {
+    "front": "have reason to believe",
+    "meaning": "Bir şeye inanmak için gerekçesi olmak",
+    "example": "We have reason to believe the problem started last month.",
+    "translation": "Sorunun geçen ay başladığını düşünmek için gerekçemiz var."
+  },
+  {
+    "front": "be hard to pin down",
+    "meaning": "Tam olarak belirlenmesi zor olmak",
+    "example": "The exact cause has been hard to pin down.",
+    "translation": "Kesin nedeni bulmak zor oldu."
+  },
+  {
+    "front": "to the best of my knowledge",
+    "meaning": "Bildiğim kadarıyla",
+    "example": "To the best of my knowledge, nobody has signed the agreement.",
+    "translation": "Bildiğim kadarıyla anlaşmayı henüz kimse imzalamadı."
+  },
+  {
+    "front": "as it stands",
+    "meaning": "Mevcut hâliyle",
+    "example": "As it stands, the report doesn't show how we chose the sample.",
+    "translation": "Rapor şu hâliyle örneklemi nasıl seçtiğimizi göstermiyor."
+  },
+  {
+    "front": "at this stage",
+    "meaning": "Bu aşamada",
+    "example": "At this stage, it's too early to say if the change worked.",
+    "translation": "Bu aşamada değişikliğin işe yarayıp yaramadığını söylemek için erken."
+  },
+  {
+    "front": "for the most part",
+    "meaning": "Büyük ölçüde",
+    "example": "For the most part, customers have welcomed the change.",
+    "translation": "Müşteriler genel olarak değişikliği olumlu karşıladı."
+  },
+  {
+    "front": "broadly speaking",
+    "meaning": "Genel hatlarıyla",
+    "example": "Broadly speaking, the two stores serve the same type of customer.",
+    "translation": "Genel hatlarıyla iki mağaza da benzer müşterilere hitap ediyor."
+  },
+  {
+    "front": "strictly speaking",
+    "meaning": "Tam anlamıyla, teknik olarak",
+    "example": "Strictly speaking, this figure excludes people who paid in cash.",
+    "translation": "Tam olarak söylemek gerekirse bu rakama nakit ödeyenler dahil değil."
+  },
+  {
+    "front": "as a rule of thumb",
+    "meaning": "Pratik bir kural olarak",
+    "example": "As a rule of thumb, allow an extra day for approval.",
+    "translation": "Kabaca bir kural olarak onay için fazladan bir gün ayır."
+  },
+  {
+    "front": "to a large extent",
+    "meaning": "Büyük ölçüde",
+    "example": "The outcome will depend to a large extent on how well we train people.",
+    "translation": "Sonuç, insanları ne kadar iyi eğittiğimize büyük ölçüde bağlı olacak."
+  },
+  {
+    "front": "in relative terms",
+    "meaning": "Karşılaştırmalı olarak bakıldığında",
+    "example": "In relative terms, the smallest branch improved the most.",
+    "translation": "Oranlara baktığımızda en çok küçük şube ilerledi."
+  },
+  {
+    "front": "on a like-for-like basis",
+    "meaning": "Aynı koşulları esas alarak",
+    "example": "Can we compare the costs on a like-for-like basis?",
+    "translation": "Maliyetleri aynı koşulları esas alarak karşılaştırabilir miyiz?"
+  },
+  {
+    "front": "be in line with",
+    "meaning": "Bir şeyle uyumlu olmak",
+    "example": "The final cost was in line with our original estimate.",
+    "translation": "Son maliyet ilk tahminimizle uyumluydu."
+  },
+  {
+    "front": "fall short of",
+    "meaning": "Bir beklentinin veya hedefin altında kalmak",
+    "example": "Sign-ups fell short of our target this month.",
+    "translation": "Bu ay kayıtlar hedefimizin altında kaldı."
+  },
+  {
+    "front": "exceed expectations",
+    "meaning": "Beklentileri aşmak",
+    "example": "The turnout exceeded our expectations.",
+    "translation": "Katılım beklentilerimizi aştı."
+  },
+  {
+    "front": "a rough indication",
+    "meaning": "Kabaca fikir veren bir işaret",
+    "example": "Those numbers give us a rough indication of how busy we'll be.",
+    "translation": "O rakamlar ne kadar yoğun olacağımıza dair kabaca fikir veriyor."
+  },
+  {
+    "front": "draw a firm conclusion",
+    "meaning": "Kesin bir sonuca varmak",
+    "example": "I wouldn't draw a firm conclusion until we have more data.",
+    "translation": "Daha fazla veri olmadan kesin bir sonuca varmazdım."
+  },
+  {
+    "front": "leave something open to interpretation",
+    "meaning": "Bir şeyi yoruma açık bırakmak",
+    "example": "The last line leaves too much open to interpretation.",
+    "translation": "Son cümle gereğinden fazla şeyi yoruma açık bırakıyor."
+  },
+  {
+    "front": "there's more to it than that",
+    "meaning": "Mesele bundan daha kapsamlı",
+    "example": "Price matters, but there's more to it than that.",
+    "translation": "Fiyat önemli ama mesele sadece bundan ibaret değil."
+  },
+  {
+    "front": "the key takeaway",
+    "meaning": "Akılda kalması gereken ana nokta",
+    "example": "The key takeaway is that most people want shorter waiting times.",
+    "translation": "Akılda kalması gereken nokta, çoğu kişinin daha az beklemek istemesi."
+  },
+  {
+    "front": "make a pitch",
+    "meaning": "İkna edici bir teklif sunmak",
+    "example": "We're making a pitch for funding on Thursday.",
+    "translation": "Perşembe günü finansman almak için teklifimizi sunuyoruz."
+  },
+  {
+    "front": "make the case for investment",
+    "meaning": "Yatırımın neden gerekli olduğunu göstermek",
+    "example": "How do we make the case for investment in a second site?",
+    "translation": "İkinci bir yere yatırım yapılması gerektiğini nasıl anlatırız?"
+  },
+  {
+    "front": "win approval",
+    "meaning": "Onay almak",
+    "example": "We won approval to run a small trial in May.",
+    "translation": "Mayısta küçük bir deneme yapmak için onay aldık."
+  },
+  {
+    "front": "get the green light",
+    "meaning": "Yapmak için onay almak",
+    "example": "We got the green light to hire two more people.",
+    "translation": "İki kişiyi daha işe almak için onay aldık."
+  },
+  {
+    "front": "give something the go-ahead",
+    "meaning": "Bir işe başlama onayı vermek",
+    "example": "Finance gave the trial the go-ahead this morning.",
+    "translation": "Finans ekibi bu sabah denemeyi başlatmaya onay verdi."
+  },
+  {
+    "front": "make the numbers work",
+    "meaning": "Rakamlar açısından işi mümkün kılmak",
+    "example": "We can make the numbers work if we start with one branch.",
+    "translation": "Tek şubeyle başlarsak bütçeyi tutturabiliriz."
+  },
+  {
+    "front": "make financial sense",
+    "meaning": "Mali açıdan mantıklı olmak",
+    "example": "It only makes financial sense if enough people sign up.",
+    "translation": "Yeterince kişi kaydolursa mali açıdan mantıklı olur."
+  },
+  {
+    "front": "pay for itself",
+    "meaning": "Kendi maliyetini karşılamak",
+    "example": "The new system should pay for itself within a year.",
+    "translation": "Yeni sistem bir yıl içinde kendi maliyetini çıkarmalı."
+  },
+  {
+    "front": "return on investment",
+    "meaning": "Yatırımın getirisi",
+    "example": "How will we measure the return on investment?",
+    "translation": "Yatırımın getirisini nasıl ölçeceğiz?"
+  },
+  {
+    "front": "upfront cost",
+    "meaning": "Başta ödenen maliyet",
+    "example": "The upfront cost is high, but it should save us money later.",
+    "translation": "İlk maliyet yüksek ama ileride tasarruf etmemizi sağlamalı."
+  },
+  {
+    "front": "ongoing costs",
+    "meaning": "Sürekli devam eden giderler",
+    "example": "Have we included ongoing costs like support and training?",
+    "translation": "Destek ve eğitim gibi devam eden giderleri dahil ettik mi?"
+  },
+  {
+    "front": "break even",
+    "meaning": "Başabaş noktasına gelmek",
+    "example": "We need to sell fifty tickets to break even.",
+    "translation": "Masrafı çıkarmak için elli bilet satmamız lazım."
+  },
+  {
+    "front": "be commercially viable",
+    "meaning": "Ticari olarak yürüyebilir olmak",
+    "example": "We're testing whether the delivery service is commercially viable.",
+    "translation": "Teslimat hizmetinin ticari açıdan yürüyüp yürümeyeceğini deniyoruz."
+  },
+  {
+    "front": "a proof of concept",
+    "meaning": "Fikrin işe yaradığını gösteren ilk deneme",
+    "example": "This prototype is a proof of concept for the booking tool.",
+    "translation": "Bu ilk örnek, rezervasyon aracının çalışabileceğini gösteriyor."
+  },
+  {
+    "front": "pilot programme",
+    "meaning": "Pilot uygulama",
+    "example": "The pilot programme will run in two stores for six weeks.",
+    "translation": "Pilot uygulama iki mağazada altı hafta sürecek."
+  },
+  {
+    "front": "start small",
+    "meaning": "Küçük ölçekte başlamak",
+    "example": "I'd start small and see how the team gets on.",
+    "translation": "Ben küçük ölçekte başlayıp ekibin nasıl ilerlediğine bakardım."
+  },
+  {
+    "front": "test the waters",
+    "meaning": "Tepkiyi ölçmek için önce küçük bir adım atmak",
+    "example": "We're testing the waters with a free evening class.",
+    "translation": "Ücretsiz bir akşam dersiyle insanların ilgisini ölçüyoruz."
+  },
+  {
+    "front": "scale up",
+    "meaning": "Ölçeği büyütmek",
+    "example": "If the pilot goes well, we can scale up in September.",
+    "translation": "Pilot iyi giderse eylülde uygulamayı büyütebiliriz."
+  },
+  {
+    "front": "roll out",
+    "meaning": "Uygulamayı yaygın biçimde devreye almak",
+    "example": "We're rolling out online booking across the city.",
+    "translation": "Şehir genelinde internetten rezervasyonu devreye alıyoruz."
+  },
+  {
+    "front": "put in a bid",
+    "meaning": "Resmî teklif vermek",
+    "example": "We're putting in a bid to run the café next year.",
+    "translation": "Gelecek yıl kafeyi işletmek için teklif veriyoruz."
+  },
+  {
+    "front": "secure funding",
+    "meaning": "Finansman sağlamak",
+    "example": "We need to secure funding before we can hire anyone.",
+    "translation": "Birini işe almadan önce finansman bulmamız gerekiyor."
+  },
+  {
+    "front": "allocate resources",
+    "meaning": "Kaynak ayırmak",
+    "example": "We need to allocate more resources to customer support.",
+    "translation": "Müşteri desteğine daha fazla kaynak ayırmalıyız."
+  },
+  {
+    "front": "free up capacity",
+    "meaning": "Yeni işler için kapasite açmak",
+    "example": "The new form should free up capacity for phone calls.",
+    "translation": "Yeni form, ekibin telefonlara daha fazla zaman ayırmasını sağlamalı."
+  },
+  {
+    "front": "work within a budget",
+    "meaning": "Bütçe sınırları içinde çalışmak",
+    "example": "Can you make this work within the current budget?",
+    "translation": "Bunu mevcut bütçe içinde yapabilir misin?"
+  },
+  {
+    "front": "stay within scope",
+    "meaning": "Belirlenen iş kapsamını aşmamak",
+    "example": "Let's stay within scope and fix the booking page first.",
+    "translation": "Kapsamı aşmayalım ve önce rezervasyon sayfasını düzeltelim."
+  },
+  {
+    "front": "define success",
+    "meaning": "Başarının ölçütünü belirlemek",
+    "example": "How are we going to define success for the pilot?",
+    "translation": "Pilot uygulamanın başarılı olup olmadığını neye göre anlayacağız?"
+  },
+  {
+    "front": "set a benchmark",
+    "meaning": "Karşılaştırma ölçütü koymak",
+    "example": "Let's use last month's waiting time to set a benchmark.",
+    "translation": "Karşılaştırma ölçütü olarak geçen ayki bekleme süresini alalım."
+  },
+  {
+    "front": "hit a target",
+    "meaning": "Hedefi tutturmak",
+    "example": "We hit our target two weeks ahead of schedule.",
+    "translation": "Hedefimizi planlanandan iki hafta önce tutturduk."
+  },
+  {
+    "front": "measure up against",
+    "meaning": "Bir ölçütle kıyaslandığında seviyesini görmek",
+    "example": "How does the new service measure up against our old one?",
+    "translation": "Yeni hizmet eskisine kıyasla nasıl?"
+  },
+  {
+    "front": "deliver on a promise",
+    "meaning": "Verdiği sözü yerine getirmek",
+    "example": "We need to show we can deliver on that promise.",
+    "translation": "Verdiğimiz sözü tutabileceğimizi göstermeliyiz."
+  },
+  {
+    "front": "take a calculated risk",
+    "meaning": "Hesaplı bir risk almak",
+    "example": "Starting in one shop would be a calculated risk.",
+    "translation": "Tek mağazayla başlamak ölçülü bir risk olur."
+  },
+  {
+    "front": "reduce exposure to risk",
+    "meaning": "Riske açık olma düzeyini azaltmak",
+    "example": "A shorter contract would reduce our exposure to risk.",
+    "translation": "Daha kısa bir sözleşme alacağımız riski azaltır."
+  },
+  {
+    "front": "put safeguards in place",
+    "meaning": "Koruyucu önlemleri devreye almak",
+    "example": "We put safeguards in place before opening the system to everyone.",
+    "translation": "Sistemi herkese açmadan önce koruyucu önlemleri aldık."
+  },
+  {
+    "front": "stay accountable",
+    "meaning": "Sorumluluğunun hesabını vermeye devam etmek",
+    "example": "A short monthly update helps us stay accountable.",
+    "translation": "Aylık kısa bir bilgilendirme, üstlendiğimiz işin hesabını vermemizi kolaylaştırıyor."
+  },
+  {
+    "front": "set clear criteria",
+    "meaning": "Net ölçütler belirlemek",
+    "example": "We should set clear criteria before comparing suppliers.",
+    "translation": "Tedarikçileri karşılaştırmadan önce net ölçütler belirlemeliyiz."
+  },
+  {
+    "front": "a realistic timeline",
+    "meaning": "Gerçekçi bir iş takvimi",
+    "example": "Can you give us a realistic timeline for the first release?",
+    "translation": "İlk sürüm için bize gerçekçi bir takvim verebilir misin?"
+  },
+  {
+    "front": "put a proposal on the table",
+    "meaning": "Bir öneriyi değerlendirmeye sunmak",
+    "example": "Before we finish, I'd like to put another proposal on the table.",
+    "translation": "Bitirmeden önce bir öneriyi daha değerlendirmeye sunmak isterim."
+  },
+  {
+    "front": "sign off on",
+    "meaning": "Son onayı vermek",
+    "example": "Who needs to sign off on the budget?",
+    "translation": "Bütçeye son onayı kimin vermesi gerekiyor?"
+  },
+  {
+    "front": "seek approval",
+    "meaning": "Onay istemek",
+    "example": "We'll seek approval once the supplier confirms the cost.",
+    "translation": "Tedarikçi maliyeti teyit edince onay isteyeceğiz."
+  },
+  {
+    "front": "be conditional on",
+    "meaning": "Bir koşula bağlı olmak",
+    "example": "The offer is conditional on us starting in June.",
+    "translation": "Teklif, haziranda başlamamız koşuluna bağlı."
+  },
+  {
+    "front": "subject to approval",
+    "meaning": "Onaya bağlı",
+    "example": "The dates are subject to approval by the venue.",
+    "translation": "Tarihler mekânın onayına bağlı."
+  },
+  {
+    "front": "deliver in stages",
+    "meaning": "Aşama aşama teslim etmek",
+    "example": "We can deliver in stages so you don't have to wait for the whole project.",
+    "translation": "Tüm projeyi beklememeniz için aşama aşama teslim edebiliriz."
+  },
+  {
+    "front": "make a call",
+    "meaning": "Bir karar vermek",
+    "example": "We need to make a call by the end of the day.",
+    "translation": "Gün bitmeden bir karar vermemiz lazım."
+  },
+  {
+    "front": "go back to the drawing board",
+    "meaning": "Başa dönüp yeni bir plan yapmak",
+    "example": "If the pilot fails, we'll have to go back to the drawing board.",
+    "translation": "Pilot uygulama işe yaramazsa başa dönüp yeni bir plan yapmamız gerekecek."
+  },
+  {
+    "front": "come back with a plan",
+    "meaning": "Bir plan hazırlayıp geri dönmek",
+    "example": "We'll come back with a plan that includes costs and dates.",
+    "translation": "Maliyetleri ve tarihleri içeren bir planla döneceğiz."
+  },
+  {
+    "front": "put two and two together",
+    "meaning": "Parçaları birleştirip sonuca varmak",
+    "example": "Once I saw the empty desk, I put two and two together.",
+    "translation": "Boş masayı görünce parçaları birleştirip ne olduğunu anladım."
+  },
+  {
+    "front": "connect the dots",
+    "meaning": "İpuçları arasındaki bağı kurmak",
+    "example": "It took me a while to connect the dots between the two complaints.",
+    "translation": "İki şikâyet arasındaki bağlantıyı kurmam biraz zaman aldı."
+  },
+  {
+    "front": "fit the bill",
+    "meaning": "Aranana tam uymak",
+    "example": "We need somewhere quiet near the station, and this café fits the bill.",
+    "translation": "İstasyona yakın, sessiz bir yer lazım ve bu kafe tam aradığımız yer."
+  },
+  {
+    "front": "a telling detail",
+    "meaning": "Çok şey anlatan bir ayrıntı",
+    "example": "The fact that nobody asked about cost was a telling detail.",
+    "translation": "Kimsenin maliyeti sormaması çok şey anlatan bir ayrıntıydı."
+  },
+  {
+    "front": "shed light on",
+    "meaning": "Bir konuyu aydınlatmak",
+    "example": "The old emails might shed light on why the plan changed.",
+    "translation": "Eski e-postalar planın neden değiştiğini anlamamıza yardımcı olabilir."
+  },
+  {
+    "front": "bring to light",
+    "meaning": "Gizli kalmış bir şeyi ortaya çıkarmak",
+    "example": "The review brought several billing errors to light.",
+    "translation": "İnceleme faturalarla ilgili birkaç hatayı ortaya çıkardı."
+  },
+  {
+    "front": "have a hunch",
+    "meaning": "İçine doğmak, sezmek",
+    "example": "I have a hunch we've got the wrong date.",
+    "translation": "İçime doğdu, galiba tarih bizde yanlış."
+  },
+  {
+    "front": "ring a bell",
+    "meaning": "Tanıdık gelmek",
+    "example": "Does the name Morgan ring a bell?",
+    "translation": "Morgan adı tanıdık geliyor mu?"
+  },
+  {
+    "front": "come to mind",
+    "meaning": "Aklına gelmek",
+    "example": "Does anyone come to mind who could cover the shift?",
+    "translation": "Vardiyayı üstlenebilecek biri aklına geliyor mu?"
+  },
+  {
+    "front": "slip your mind",
+    "meaning": "Aklından çıkmak",
+    "example": "Sorry, the appointment completely slipped my mind.",
+    "translation": "Pardon, randevu aklımdan tamamen çıkmış."
+  },
+  {
+    "front": "draw a blank",
+    "meaning": "Hiçbir şey hatırlayamamak, aklına bir şey gelmemek",
+    "example": "I tried to remember the café's name and drew a blank.",
+    "translation": "Kafenin adını hatırlamaya çalıştım ama aklıma gelmedi."
+  },
+  {
+    "front": "on the tip of your tongue",
+    "meaning": "Dilinin ucunda olmak",
+    "example": "Her name is on the tip of my tongue.",
+    "translation": "Adı dilimin ucunda."
+  },
+  {
+    "front": "look back on",
+    "meaning": "Geçmişi hatırlayıp düşünmek",
+    "example": "I look back on that first job with a lot of affection.",
+    "translation": "O ilk işimi sevgiyle anıyorum."
+  },
+  {
+    "front": "in hindsight",
+    "meaning": "Geriye dönüp bakınca",
+    "example": "In hindsight, we should have asked for help earlier.",
+    "translation": "Geriye dönüp bakınca daha erken yardım istemeliymişiz."
+  },
+  {
+    "front": "know better than to",
+    "meaning": "Bir şeyi yapmaması gerektiğini bilecek kadar deneyimli olmak",
+    "example": "I know better than to book a connection that tight now.",
+    "translation": "Artık bu kadar kısa aktarmalı bilet almamam gerektiğini biliyorum."
+  },
+  {
+    "front": "get carried away",
+    "meaning": "Heyecana kapılıp ölçüyü kaçırmak",
+    "example": "I got carried away and ordered far too much food.",
+    "translation": "Kendimi kaptırıp gereğinden çok yemek söyledim."
+  },
+  {
+    "front": "get the wrong end of the stick",
+    "meaning": "Durumu yanlış anlamak",
+    "example": "I got the wrong end of the stick and thought we were meeting today.",
+    "translation": "Yanlış anlamışım, bugün buluşacağız sandım."
+  },
+  {
+    "front": "get wires crossed",
+    "meaning": "Karşılıklı yanlış anlamak",
+    "example": "I think we got our wires crossed about who was booking the room.",
+    "translation": "Sanırım odayı kimin ayıracağı konusunda birbirimizi yanlış anladık."
+  },
+  {
+    "front": "set the record straight",
+    "meaning": "Yanlış anlaşılmış bir konuyu düzeltmek",
+    "example": "I want to set the record straight about what was agreed.",
+    "translation": "Neyin kararlaştırıldığıyla ilgili yanlış anlaşılmayı düzeltmek istiyorum."
+  },
+  {
+    "front": "clear the air",
+    "meaning": "Aradaki gerginliği konuşup gidermek",
+    "example": "Can we talk after lunch and clear the air?",
+    "translation": "Öğle yemeğinden sonra konuşup aramızdaki gerginliği giderelim mi?"
+  },
+  {
+    "front": "benefit of the doubt",
+    "meaning": "Kesin bilgi yokken iyi niyetle yaklaşma",
+    "example": "I'm giving her the benefit of the doubt until I hear her side.",
+    "translation": "Onun tarafından da dinleyene kadar iyi niyetli olduğunu varsayıyorum."
+  },
+  {
+    "front": "be in two minds",
+    "meaning": "Kararsız kalmak",
+    "example": "I'm in two minds about taking the new job.",
+    "translation": "Yeni işi kabul edip etmeme konusunda kararsızım."
+  },
+  {
+    "front": "have second thoughts",
+    "meaning": "Sonradan fikrini sorgulamaya başlamak",
+    "example": "I'm having second thoughts about the move.",
+    "translation": "Taşınma kararını yeniden düşünmeye başladım."
+  },
+  {
+    "front": "get off the fence",
+    "meaning": "Kararsızlığı bırakıp tarafını belli etmek",
+    "example": "We need you to get off the fence before the vote.",
+    "translation": "Oylamadan önce neyi desteklediğini belli etmen gerekiyor."
+  },
+  {
+    "front": "go back and forth",
+    "meaning": "İki seçenek arasında gidip gelmek",
+    "example": "I keep going back and forth between staying and leaving.",
+    "translation": "Kalmakla gitmek arasında gidip geliyorum."
+  },
+  {
+    "front": "the point of no return",
+    "meaning": "Geri dönüşü olmayan nokta",
+    "example": "Once we hand back the keys, we're past the point of no return.",
+    "translation": "Anahtarları teslim ettik mi artık geri dönüş yok."
+  },
+  {
+    "front": "play out",
+    "meaning": "Zaman içinde gelişip sonuçlanmak",
+    "example": "Let's see how the next few days play out.",
+    "translation": "Önümüzdeki birkaç gün işlerin nasıl gelişeceğini görelim."
+  },
+  {
+    "front": "see it coming",
+    "meaning": "Olacağını önceden sezmek",
+    "example": "I should have seen that price increase coming.",
+    "translation": "O fiyat artışının geleceğini önceden tahmin etmeliydim."
+  },
+  {
+    "front": "catch someone off guard",
+    "meaning": "Birini hazırlıksız yakalamak",
+    "example": "The question about funding caught me off guard.",
+    "translation": "Finansman sorusu beni hazırlıksız yakaladı."
+  },
+  {
+    "front": "take someone by surprise",
+    "meaning": "Birini şaşırtmak",
+    "example": "The decision to close early took everyone by surprise.",
+    "translation": "Erken kapatma kararı herkesi şaşırttı."
+  },
+  {
+    "front": "out of character",
+    "meaning": "Birinin her zamanki davranışına uymayan",
+    "example": "Being late is really out of character for him.",
+    "translation": "Geç kalmak hiç ona göre değil."
+  },
+  {
+    "front": "by all accounts",
+    "meaning": "Herkesin anlattığına göre",
+    "example": "By all accounts, the new manager is easy to work with.",
+    "translation": "Herkesin anlattığına göre yeni müdürle çalışmak kolaymış."
+  },
+  {
+    "front": "word of mouth",
+    "meaning": "Kulaktan kulağa yayılan tavsiye",
+    "example": "Most people hear about our classes by word of mouth.",
+    "translation": "Çoğu kişi derslerimizi çevresinden duyuyor."
+  },
+  {
+    "front": "go down in history",
+    "meaning": "Tarihe geçmek, hep hatırlanmak",
+    "example": "That will go down in history as our shortest team meeting.",
+    "translation": "Bu, en kısa ekip toplantımız olarak tarihe geçecek."
+  },
+  {
+    "front": "come full circle",
+    "meaning": "Dolaşıp başladığı noktaya dönmek",
+    "example": "I started out teaching beginners, and now I've come full circle.",
+    "translation": "İşe yeni başlayanlara ders vererek başladım, şimdi dönüp dolaşıp yine oradayım."
+  },
+  {
+    "front": "a turning point",
+    "meaning": "Dönüm noktası",
+    "example": "Moving to a smaller office was a turning point for the team.",
+    "translation": "Daha küçük bir ofise taşınmak ekip için bir dönüm noktasıydı."
+  },
+  {
+    "front": "a lesson learned",
+    "meaning": "Yaşadığından çıkardığın ders",
+    "example": "One lesson learned is to always check the room before the event.",
+    "translation": "Çıkardığımız derslerden biri, etkinlikten önce odayı mutlaka kontrol etmek."
+  },
+  {
+    "front": "put something behind you",
+    "meaning": "Bir olayı geride bırakmak",
+    "example": "I want to put that argument behind us.",
+    "translation": "O tartışmayı geride bırakalım istiyorum."
+  },
+  {
+    "front": "for old times' sake",
+    "meaning": "Eski günlerin hatırına",
+    "example": "Let's go back to that café for old times' sake.",
+    "translation": "Eski günlerin hatırına o kafeye tekrar gidelim."
+  },
+  {
+    "front": "down the line",
+    "meaning": "İleride, zaman içinde",
+    "example": "That small choice could cause problems down the line.",
+    "translation": "O küçük tercih ileride sorun çıkarabilir."
+  },
+  {
+    "front": "on the cards",
+    "meaning": "Olması muhtemel olmak",
+    "example": "A second branch might be on the cards next year.",
+    "translation": "Gelecek yıl ikinci bir şube açılması gündeme gelebilir."
+  },
+  {
+    "front": "hit home",
+    "meaning": "Bir gerçeğin etkisini derinden hissettirmek",
+    "example": "It really hit home when I saw how far she had to walk.",
+    "translation": "Ne kadar yürümek zorunda kaldığını görünce durumun ağırlığını gerçekten hissettim."
+  },
+  {
+    "front": "strike a chord",
+    "meaning": "Birinde karşılık bulmak, duygusuna dokunmak",
+    "example": "Her story struck a chord with people who had moved for work.",
+    "translation": "Hikâyesi iş için taşınmış insanlara dokundu."
+  },
+  {
+    "front": "fall into place",
+    "meaning": "Parçaların yerine oturması",
+    "example": "Once we found the old receipt, everything fell into place.",
+    "translation": "Eski fişi bulunca her şey yerine oturdu."
+  },
+  {
+    "front": "stand out",
+    "meaning": "Öne çıkmak, akılda kalmak",
+    "example": "What stood out was how calmly she handled the delay.",
+    "translation": "En çok aklımda kalan, gecikmeyi ne kadar sakin karşıladığıydı."
+  },
+  {
+    "front": "manage a transition",
+    "meaning": "Bir geçiş sürecini yönetmek",
+    "example": "How are we going to manage the transition to the new hours?",
+    "translation": "Yeni saatlere geçişi nasıl yöneteceğiz?"
+  },
+  {
+    "front": "clear a backlog",
+    "meaning": "Birikmiş işleri bitirmek",
+    "example": "We need an extra person to clear the backlog this week.",
+    "translation": "Bu hafta birikmiş işleri bitirmek için bir kişi daha lazım."
+  },
+  {
+    "front": "streamline a process",
+    "meaning": "Bir süreci sadeleştirip hızlandırmak",
+    "example": "Combining the forms would streamline the booking process.",
+    "translation": "Formları birleştirmek rezervasyon sürecini sadeleştirip hızlandırır."
+  },
+  {
+    "front": "improve turnaround time",
+    "meaning": "Bir işi sonuçlandırma süresini kısaltmak",
+    "example": "We're trying to improve turnaround time on refund requests.",
+    "translation": "İade taleplerini sonuçlandırma süresini kısaltmaya çalışıyoruz."
+  },
+  {
+    "front": "remove a barrier",
+    "meaning": "Bir engeli ortadan kaldırmak",
+    "example": "Allowing cash payments removes a barrier for some visitors.",
+    "translation": "Nakit ödemeye izin vermek bazı ziyaretçiler için bir engeli kaldırıyor."
+  },
+  {
+    "front": "close a gap",
+    "meaning": "Bir açığı kapatmak",
+    "example": "The extra shift should close the gap in evening coverage.",
+    "translation": "Ek vardiya akşam saatlerindeki personel açığını kapatmalı."
+  },
+  {
+    "front": "provide continuity",
+    "meaning": "Sürekliliği sağlamak",
+    "example": "Keeping the same contact person provides continuity for clients.",
+    "translation": "İletişim kişisinin aynı kalması müşteriler için süreklilik sağlıyor."
+  },
+  {
+    "front": "build in flexibility",
+    "meaning": "Planı en baştan esnek tasarlamak",
+    "example": "We built in flexibility so staff could swap shifts.",
+    "translation": "Çalışanlar vardiya değiştirebilsin diye planı baştan esnek yaptık."
+  },
+  {
+    "front": "handle fluctuations",
+    "meaning": "İniş çıkışlarla başa çıkmak",
+    "example": "We need a way to handle fluctuations in demand.",
+    "translation": "Talepteki iniş çıkışlarla başa çıkmanın bir yolunu bulmalıyız."
+  },
+  {
+    "front": "absorb the cost",
+    "meaning": "Maliyeti müşteriye yansıtmadan karşılamak",
+    "example": "We can absorb the cost for a month, but not forever.",
+    "translation": "Maliyeti bir ay kendimiz karşılayabiliriz ama bunu sürekli yapamayız."
+  },
+  {
+    "front": "pass costs on to customers",
+    "meaning": "Maliyeti müşterilere yansıtmak",
+    "example": "We don't want to pass the extra costs on to customers.",
+    "translation": "Ek masrafları müşterilere yansıtmak istemiyoruz."
+  },
+  {
+    "front": "offer a temporary solution",
+    "meaning": "Geçici bir çözüm sunmak",
+    "example": "We can offer a temporary solution while you wait for a replacement.",
+    "translation": "Yenisi gelene kadar geçici bir çözüm sunabiliriz."
+  },
+  {
+    "front": "address the root cause",
+    "meaning": "Sorunun asıl nedenini ele almak",
+    "example": "Changing the form won't address the root cause of the delay.",
+    "translation": "Formu değiştirmek gecikmenin asıl nedenini çözmeyecek."
+  },
+  {
+    "front": "take corrective action",
+    "meaning": "Düzeltici adım atmak",
+    "example": "We took corrective action as soon as we found the error.",
+    "translation": "Hatayı bulur bulmaz düzeltmek için harekete geçtik."
+  },
+  {
+    "front": "minimise disruption",
+    "meaning": "Aksamayı en aza indirmek",
+    "example": "We'll do the work after closing to minimise disruption.",
+    "translation": "İşlerin mümkün olduğunca az aksaması için çalışmayı kapanıştan sonra yapacağız."
+  },
+  {
+    "front": "maintain a consistent standard",
+    "meaning": "Aynı kalite düzeyini korumak",
+    "example": "It's hard to maintain a consistent standard across shifts.",
+    "translation": "Bütün vardiyalarda aynı kaliteyi korumak zor."
+  },
+  {
+    "front": "set a minimum standard",
+    "meaning": "Asgari bir standart belirlemek",
+    "example": "Let's set a minimum standard for how quickly we answer emails.",
+    "translation": "E-postalara en geç ne zaman döneceğimizi belirleyelim."
+  },
+  {
+    "front": "make an exception",
+    "meaning": "Bir istisna yapmak",
+    "example": "We made an exception because her train had been cancelled.",
+    "translation": "Treni iptal edildiği için ona bir istisna yaptık."
+  },
+  {
+    "front": "make a reasonable adjustment",
+    "meaning": "İhtiyaca uygun makul bir düzenleme yapmak",
+    "example": "Moving the meeting downstairs would be a reasonable adjustment.",
+    "translation": "Toplantıyı alt kata almak ihtiyaca uygun makul bir düzenleme olur."
+  },
+  {
+    "front": "gauge the response",
+    "meaning": "Tepkinin nasıl olduğunu ölçmek",
+    "example": "Let's gauge the response before we print more leaflets.",
+    "translation": "Daha fazla broşür basmadan önce insanların tepkisine bakalım."
+  },
+  {
+    "front": "shift the focus",
+    "meaning": "Odağı başka bir konuya kaydırmak",
+    "example": "I'd shift the focus from how many calls we take to how many issues we solve.",
+    "translation": "Odağı kaç arama aldığımızdan kaç sorunu çözdüğümüze kaydırırdım."
+  },
+  {
+    "front": "strike the right note",
+    "meaning": "Doğru tonu yakalamak",
+    "example": "The apology struck the right note because it was specific.",
+    "translation": "Özür neyin yanlış gittiğini açıkça söylediği için doğru tonu yakaladı."
+  },
+  {
+    "front": "give a clear account of",
+    "meaning": "Bir olayı açık biçimde anlatmak",
+    "example": "Could you give a clear account of what happened at the desk?",
+    "translation": "Danışmada ne olduğunu açıkça anlatabilir misin?"
+  },
+  {
+    "front": "respond in a timely manner",
+    "meaning": "Gereken süre içinde yanıt vermek",
+    "example": "We need a system that helps us respond in a timely manner.",
+    "translation": "Zamanında yanıt vermemize yardımcı olacak bir sisteme ihtiyacımız var."
+  },
+  {
+    "front": "meet expectations",
+    "meaning": "Beklentileri karşılamak",
+    "example": "The new opening hours didn't meet residents' expectations.",
+    "translation": "Yeni açılış saatleri mahalle sakinlerinin beklentilerini karşılamadı."
+  },
+  {
+    "front": "balance competing demands",
+    "meaning": "Birbiriyle yarışan ihtiyaçları dengelemek",
+    "example": "It's hard to balance competing demands with a small team.",
+    "translation": "Küçük bir ekiple farklı beklentileri dengelemek zor."
+  },
+  {
+    "front": "have a knock-on effect",
+    "meaning": "Zincirleme etki yaratmak",
+    "example": "Any delay in printing will have a knock-on effect on delivery.",
+    "translation": "Baskıdaki her gecikme teslimatı da etkiler."
+  },
+  {
+    "front": "pose a challenge",
+    "meaning": "Zorluk çıkarmak",
+    "example": "Reaching customers without email poses a challenge.",
+    "translation": "E-posta kullanmayan müşterilere ulaşmak zorlayıcı oluyor."
+  },
+  {
+    "front": "place an order in bulk",
+    "meaning": "Toplu sipariş vermek",
+    "example": "We place orders in bulk to keep delivery costs down.",
+    "translation": "Teslimat masrafı düşük kalsın diye toplu sipariş veriyoruz."
+  },
+  {
+    "front": "catch a problem early",
+    "meaning": "Sorunu büyümeden fark etmek",
+    "example": "A second check helps us catch problems early.",
+    "translation": "İkinci bir kontrol, sorunları büyümeden fark etmemize yardımcı oluyor."
+  },
+  {
+    "front": "reduce the margin for error",
+    "meaning": "Hata payını azaltmak",
+    "example": "A checklist would reduce the margin for error during handovers.",
+    "translation": "Kontrol listesi devir teslimlerde hata payını azaltır."
+  },
+  {
+    "front": "take preventive measures",
+    "meaning": "Sorun çıkmadan önlem almak",
+    "example": "We're taking preventive measures to avoid another outage.",
+    "translation": "Bir daha kesinti yaşamamak için önlem alıyoruz."
+  },
+  {
+    "front": "monitor performance",
+    "meaning": "Performansı takip etmek",
+    "example": "We'll monitor performance for a month after the change.",
+    "translation": "Değişiklikten sonra bir ay boyunca performansı izleyeceğiz."
+  },
+  {
+    "front": "review the process",
+    "meaning": "Süreci gözden geçirmek",
+    "example": "We should review the process once we've handled a few requests.",
+    "translation": "Birkaç talebi işleme aldıktan sonra süreci gözden geçirmeliyiz."
+  },
+  {
+    "front": "put something on hold",
+    "meaning": "Bir işi geçici olarak durdurmak",
+    "example": "We put the furniture order on hold until the room was measured.",
+    "translation": "Oda ölçülene kadar mobilya siparişini beklemeye aldık."
+  },
+  {
+    "front": "revisit a decision",
+    "meaning": "Bir kararı yeniden ele almak",
+    "example": "We can revisit the decision once the new figures come in.",
+    "translation": "Yeni rakamlar gelince kararı yeniden ele alabiliriz."
+  },
+  {
+    "front": "make up the difference",
+    "meaning": "Aradaki farkı karşılamak",
+    "example": "The grant won't cover everything, so we'll make up the difference.",
+    "translation": "Hibe her şeyi karşılamıyor, aradaki farkı biz ödeyeceğiz."
+  },
+  {
+    "front": "keep something to a minimum",
+    "meaning": "Bir şeyi en az düzeyde tutmak",
+    "example": "We want to keep waiting times to a minimum during the move.",
+    "translation": "Taşınma sırasında bekleme sürelerini olabildiğince kısa tutmak istiyoruz."
+  },
+  {
+    "front": "have something in place",
+    "meaning": "Bir sistem veya önlemi hazır bulundurmak",
+    "example": "Do we have a backup system in place if the card reader fails?",
+    "translation": "Kart okuyucu bozulursa devreye girecek bir yedek sistemimiz var mı?"
+  },
+  {
+    "front": "put something into practice",
+    "meaning": "Bir şeyi uygulamaya geçirmek",
+    "example": "We finally put the new training plan into practice.",
+    "translation": "Sonunda yeni eğitim planını uygulamaya koyduk."
+  },
+  {
+    "front": "create an opening for",
+    "meaning": "Bir şeye fırsat yaratmak",
+    "example": "The change could create an opening for more evening classes.",
+    "translation": "Değişiklik daha fazla akşam dersi açmak için fırsat yaratabilir."
+  },
+  {
+    "front": "be equipped to handle",
+    "meaning": "Bir şeyle başa çıkabilecek donanıma sahip olmak",
+    "example": "The team is equipped to handle most routine requests.",
+    "translation": "Ekip, gelen sıradan taleplerin çoğunu karşılayabilecek durumda."
+  },
+  {
+    "front": "tailor something to",
+    "meaning": "Bir şeyi bir ihtiyaca göre uyarlamak",
+    "example": "We tailored the training to people working night shifts.",
+    "translation": "Eğitimi gece vardiyasında çalışanlara göre uyarladık."
+  },
+  {
+    "front": "keep standards up",
+    "meaning": "Kaliteyi düşürmemek",
+    "example": "It takes more than reminders to keep standards up.",
+    "translation": "Kaliteyi korumak için hatırlatmadan fazlası gerekiyor."
+  },
+  {
+    "front": "at the expense of",
+    "meaning": "Başka bir şeyden ödün verme pahasına",
+    "example": "We want faster replies, but not at the expense of accuracy.",
+    "translation": "Daha hızlı yanıt vermek istiyoruz ama doğruluktan ödün vererek değil."
+  },
+  {
+    "front": "with all due respect",
+    "meaning": "Saygımı koruyarak söyleyeyim",
+    "example": "With all due respect, that isn't what we agreed.",
+    "translation": "Saygısızlık etmek istemem ama anlaştığımız şey bu değildi."
+  },
+  {
+    "front": "if I may",
+    "meaning": "İzninizle, araya girebilirsem",
+    "example": "If I may, I'd like to clarify one point.",
+    "translation": "İzninizle bir noktayı açıklığa kavuşturmak istiyorum."
+  },
+  {
+    "front": "correct me if I'm wrong",
+    "meaning": "Yanlışım varsa düzeltin",
+    "example": "Correct me if I'm wrong, but we agreed to review this in June.",
+    "translation": "Yanlışım varsa düzeltin ama bunu haziranda gözden geçirecektik."
+  },
+  {
+    "front": "if I've understood you correctly",
+    "meaning": "Sizi doğru anladıysam",
+    "example": "If I've understood you correctly, it's the timing that worries you.",
+    "translation": "Sizi doğru anladıysam sizi düşündüren şey zamanlama."
+  },
+  {
+    "front": "just to be clear",
+    "meaning": "Yanlış anlaşılmasın diye, netleştirmek için",
+    "example": "Just to be clear, we're only discussing the trial today.",
+    "translation": "Netleştireyim, bugün sadece denemeyi konuşuyoruz."
+  },
+  {
+    "front": "let me rephrase that",
+    "meaning": "Bunu başka türlü söyleyeyim",
+    "example": "Let me rephrase that. What would make this workable for you?",
+    "translation": "Bunu başka türlü sorayım. Bu plan hangi şartlarda sizin için uygulanabilir olur?"
+  },
+  {
+    "front": "what I'm getting at is",
+    "meaning": "Asıl söylemek istediğim şu",
+    "example": "What I'm getting at is that we need someone there after six.",
+    "translation": "Demek istediğim, altıdan sonra orada birine ihtiyacımız var."
+  },
+  {
+    "front": "I take your point",
+    "meaning": "Demek istediğini anlıyorum",
+    "example": "I take your point about cost. Could we start with one location?",
+    "translation": "Maliyet konusundaki itirazını anlıyorum. Tek bir noktadan başlayabilir miyiz?"
+  },
+  {
+    "front": "that doesn't necessarily follow",
+    "meaning": "Oradan mutlaka o sonuç çıkmaz",
+    "example": "More visits don't mean more sales. That doesn't necessarily follow.",
+    "translation": "Daha çok ziyaret, daha çok satış demek olmayabilir. Oradan mutlaka o sonuç çıkmaz."
+  },
+  {
+    "front": "that's a fair point",
+    "meaning": "Bu yerinde bir nokta",
+    "example": "That's a fair point. We haven't factored in time for training.",
+    "translation": "Yerinde bir nokta. Eğitime ayrılacak süreyi hesaba katmamışız."
+  },
+  {
+    "front": "I wouldn't go that far",
+    "meaning": "Ben o kadar ileri gitmezdim",
+    "example": "I wouldn't go that far. Some parts of the old system still work well.",
+    "translation": "Ben o kadar ileri gitmezdim. Eski sistemin iyi çalışan tarafları hâlâ var."
+  },
+  {
+    "front": "I'd push back on that",
+    "meaning": "Bu noktaya itiraz ederim",
+    "example": "I'd push back on that. We did give both teams a chance to comment.",
+    "translation": "Buna itirazım var. İki ekibe de görüş bildirme fırsatı verdik."
+  },
+  {
+    "front": "I can see the logic",
+    "meaning": "Arkasındaki mantığı görebiliyorum",
+    "example": "I can see the logic, but I'm worried about the extra hours.",
+    "translation": "Mantığını anlıyorum ama ek çalışma saatleri beni düşündürüyor."
+  },
+  {
+    "front": "I share your concern",
+    "meaning": "Ben de aynı endişeyi taşıyorum",
+    "example": "I share your concern about making the change too quickly.",
+    "translation": "Değişikliği çok hızlı yapma konusunda ben de endişeliyim."
+  },
+  {
+    "front": "there's a distinction between",
+    "meaning": "İkisi arasında bir ayrım var",
+    "example": "There's a distinction between being consulted and having the final say.",
+    "translation": "Fikrine başvurulmasıyla son sözü söylemek ayrı şeyler."
+  },
+  {
+    "front": "it's one thing to",
+    "meaning": "Bir şeyi yapmak ayrı mesele",
+    "example": "It's one thing to agree in principle. Finding the money is another.",
+    "translation": "İlke olarak anlaşmak bir şey, parayı bulmak başka bir şey."
+  },
+  {
+    "front": "agree in principle",
+    "meaning": "İlke olarak anlaşmak",
+    "example": "We agree in principle, but we still need to settle the dates.",
+    "translation": "İlke olarak anlaştık ama tarihleri hâlâ netleştirmemiz gerekiyor."
+  },
+  {
+    "front": "agree on the goal",
+    "meaning": "Hedef konusunda hemfikir olmak",
+    "example": "We agree on the goal. We just disagree about how to get there.",
+    "translation": "Hedefte hemfikiriz. Sadece oraya nasıl ulaşacağımız konusunda ayrılıyoruz."
+  },
+  {
+    "front": "make a distinction",
+    "meaning": "Aradaki ayrımı gözetmek",
+    "example": "We need to make a distinction between delays and cancellations.",
+    "translation": "Gecikmelerle iptalleri ayrı değerlendirmemiz gerekiyor."
+  },
+  {
+    "front": "give some thought to",
+    "meaning": "Üzerinde biraz düşünmek",
+    "example": "Could we give some thought to what this means for the night team?",
+    "translation": "Bunun gece ekibi için ne anlama geldiğini biraz düşünsek?"
+  },
+  {
+    "front": "leave the door open",
+    "meaning": "İhtimali açık bırakmak",
+    "example": "Let's leave the door open to adding more dates later.",
+    "translation": "Sonradan tarih ekleme ihtimalini açık tutalım."
+  },
+  {
+    "front": "keep an open mind",
+    "meaning": "Peşin hüküm vermeden düşünmek",
+    "example": "I'd ask you to keep an open mind until we've tried it.",
+    "translation": "Deneyene kadar peşin hüküm vermemeni rica ederim."
+  },
+  {
+    "front": "be prepared to reconsider",
+    "meaning": "Yeniden değerlendirmeye açık olmak",
+    "example": "I'm prepared to reconsider if the numbers change.",
+    "translation": "Rakamlar değişirse konuyu yeniden değerlendirmeye açığım."
+  },
+  {
+    "front": "come at it from a different angle",
+    "meaning": "Konuya başka bir açıdan yaklaşmak",
+    "example": "Let's come at it from a different angle and start with the customer.",
+    "translation": "Başka açıdan bakalım ve işe müşteriden başlayalım."
+  },
+  {
+    "front": "put yourself in someone's shoes",
+    "meaning": "Kendini başkasının yerine koymak",
+    "example": "Put yourself in their shoes. They've already been waiting an hour.",
+    "translation": "Kendini onların yerine koy. Bir saattir bekliyorlar."
+  },
+  {
+    "front": "pick your battles",
+    "meaning": "Hangi konularda itiraz edeceğini seçmek",
+    "example": "I'd pick my battles and focus on getting a better deadline.",
+    "translation": "Her şeye itiraz etmek yerine daha iyi bir teslim tarihine odaklanırdım."
+  },
+  {
+    "front": "agree to a compromise",
+    "meaning": "Bir uzlaşmayı kabul etmek",
+    "example": "Both sides agreed to a compromise on the opening hours.",
+    "translation": "İki taraf da açılış saatleri konusunda bir uzlaşmayı kabul etti."
+  },
+  {
+    "front": "smooth things over",
+    "meaning": "Aradaki gerginliği yumuşatmak",
+    "example": "I called her afterwards to smooth things over.",
+    "translation": "Sonra arayıp aradaki gerginliği gidermeye çalıştım."
+  },
+  {
+    "front": "pick up on",
+    "meaning": "Söylenen bir noktayı yakalayıp ona değinmek",
+    "example": "Can I pick up on something you said about training?",
+    "translation": "Eğitimle ilgili söylediğin bir noktaya değinebilir miyim?"
+  },
+  {
+    "front": "dwell on",
+    "meaning": "Bir konu üzerinde gereğinden fazla durmak",
+    "example": "Let's not dwell on who missed the email.",
+    "translation": "E-postayı kimin kaçırdığına takılıp kalmayalım."
+  },
+  {
+    "front": "there's a case to be made",
+    "meaning": "Savunulabilecek bir görüş var",
+    "example": "There's a case to be made for keeping the old booking system a little longer.",
+    "translation": "Eski rezervasyon sistemini biraz daha kullanmayı savunmak mümkün."
+  },
+  {
+    "front": "it's fair to say",
+    "meaning": "Şunu söylemek yerinde olur",
+    "example": "It's fair to say the first week took longer than we expected.",
+    "translation": "İlk haftanın beklediğimizden uzun sürdüğünü söylemek yerinde olur."
+  },
+  {
+    "front": "if anything, the opposite",
+    "meaning": "Hatta tam tersi",
+    "example": "I thought the new hours would cut demand. If anything, the opposite happened.",
+    "translation": "Yeni saatlerin talebi azaltacağını düşünmüştüm. Hatta tam tersi oldu."
+  },
+  {
+    "front": "on the contrary",
+    "meaning": "Tam tersine",
+    "example": "It hasn't made things slower. On the contrary, we're answering faster.",
+    "translation": "İşleri yavaşlatmadı. Tam tersine, daha hızlı yanıt veriyoruz."
+  },
+  {
+    "front": "in any event",
+    "meaning": "Her durumda",
+    "example": "In any event, we'll need a room for Thursday.",
+    "translation": "Her durumda perşembe günü için bir odaya ihtiyacımız var."
+  },
+  {
+    "front": "to be fair",
+    "meaning": "Hakkını teslim etmek gerekirse",
+    "example": "To be fair, they only had two days to prepare.",
+    "translation": "Haklarını vermek gerek, hazırlanmak için sadece iki günleri vardı."
+  },
+  {
+    "front": "set something aside for a moment",
+    "meaning": "Bir konuyu kısa süreliğine bir kenara bırakmak",
+    "example": "If we set the cost aside for a moment, is this something people actually need?",
+    "translation": "Maliyeti bir an için bir kenara bırakırsak insanların buna gerçekten ihtiyacı var mı?"
+  },
+  {
+    "front": "I won't pretend",
+    "meaning": "Öyleymiş gibi yapmayacağım",
+    "example": "I won't pretend the change will be easy for everyone.",
+    "translation": "Değişiklik herkes için kolay olacakmış gibi yapmayacağım."
+  },
+  {
+    "front": "I'd stop short of saying",
+    "meaning": "O kadarını söylemezdim",
+    "example": "I'd stop short of saying the trial was a success.",
+    "translation": "Deneme başarılıydı diyecek kadar ileri gitmem."
+  },
+  {
+    "front": "it's not a given",
+    "meaning": "Kesin gözüyle bakmamak gerekir",
+    "example": "It's not a given that everyone can work weekends.",
+    "translation": "Herkesin hafta sonu çalışabileceğine kesin gözüyle bakmamak gerekir."
+  },
+  {
+    "front": "without getting ahead of ourselves",
+    "meaning": "Henüz kesinleşmemiş şeyleri olmuş saymadan",
+    "example": "Without getting ahead of ourselves, could we discuss what a second trial might look like?",
+    "translation": "Henüz kesinleşmiş gibi düşünmeden ikinci bir denemenin nasıl olabileceğini konuşabilir miyiz?"
+  },
+  {
+    "front": "with that in mind",
+    "meaning": "Bunu göz önünde bulundurarak",
+    "example": "Staff are already working late. With that in mind, I'd keep the pilot small.",
+    "translation": "Çalışanlar zaten geç çıkıyor. Bunu göz önünde bulundurup pilotu küçük tutardım."
+  },
+  {
+    "front": "I wouldn't rule it out",
+    "meaning": "Bu ihtimali elemezdim",
+    "example": "I wouldn't rule it out if we can find a better date.",
+    "translation": "Daha uygun bir tarih bulabilirsek bu ihtimali elemezdim."
+  },
+  {
+    "front": "where do we go from here?",
+    "meaning": "Bundan sonra nasıl ilerliyoruz?",
+    "example": "We've heard both sides. Where do we go from here?",
+    "translation": "İki tarafı da dinledik. Bundan sonra nasıl ilerliyoruz?"
+  },
+  {
+    "front": "park that for now",
+    "meaning": "O konuyu şimdilik kenara bırakmak",
+    "example": "Let's park that for now and settle the budget first.",
+    "translation": "O konuyu şimdilik kenara bırakıp önce bütçeyi netleştirelim."
+  }
+]

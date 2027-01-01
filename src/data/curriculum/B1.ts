@@ -1,12 +1,14 @@
 export default [
   {
     title: "İşte ilk haftalar",
+    expansionCards: { deck: "b1_expansion", first: 0, end: 32 },
     deck: "b1_workplace",
     lessons: ["perfect-vs-past", "past-continuous-vs-past"],
     stories: ["quiet-desk"],
   },
   {
     title: "Alışkanlıklar ve olasılıklar",
+    expansionCards: { deck: "b1_expansion", first: 32, end: 64 },
     deck: "b1_phrasal",
     end: 15,
     lessons: ["used-to-would", "conditionals"],
@@ -14,24 +16,28 @@ export default [
   },
   {
     title: "Ortak yaşam ve kurallar",
+    expansionCards: { deck: "b1_expansion", first: 64, end: 96 },
     deck: "b1_idioms",
     lessons: ["passive-basics", "relative-clauses"],
     stories: ["shared-kitchen"],
   },
   {
     title: "Haber aktarmak ve tahmin etmek",
+    expansionCards: { deck: "b1_expansion", first: 96, end: 128 },
     deck: "b1_opinions",
     lessons: ["reported-speech", "deduction"],
     stories: ["room-switch"],
   },
   {
     title: "Seçenekleri değerlendirmek",
+    expansionCards: { deck: "b1_expansion", first: 128, end: 164 },
     deck: "b1_problems",
     lessons: ["gerunds-infinitives", "comparison-degree"],
     stories: ["two-routes"],
   },
   {
     title: "Aksilikler ve çözümler",
+    expansionCards: { deck: "b1_expansion", first: 164, end: 200 },
     deck: "b1_phrasal",
     first: 15,
     lessons: ["linking-contrast", "phrasal-separability"],

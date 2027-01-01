@@ -630,7 +630,7 @@ export function RoleplayHub({
       <p className="roleplay-hub-subtitle">
         {lang === "jp"
           ? "Yol'da açtığın JLPT N5 diyaloglarını 丁寧語 kibarlık notları ve isteğe bağlı sesli tekrar ile yeniden prova et."
-          : "Yol'da açtığın A1–A2 diyaloglarını dallanan tepkiler ve isteğe bağlı sesli tekrar ile yeniden prova et."}
+          : "Yol'da açtığın A1–C1 diyaloglarını dallanan tepkiler ve isteğe bağlı sesli tekrar ile yeniden prova et."}
       </p>
 
       {!items.length ? (

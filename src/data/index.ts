@@ -4,6 +4,7 @@ import type { RoleplayScenario } from "../modules/roleplay/model";
 import {
   advancedDecks,
   englishDecks,
+  englishExpansionDecks,
   intermediateDecks,
   japaneseDecks,
   n5Themes,
@@ -70,6 +71,7 @@ const titles: Record<string, string> = {
   contrast_drills: "İngilizce Kontrast Refleksi",
   roleplays: "Rol Yapma Diyalogları",
   ...englishDecks,
+  ...englishExpansionDecks,
   ...intermediateDecks,
   ...upperIntermediateDecks,
   ...advancedDecks,
@@ -146,6 +148,8 @@ function decks(
 }
 
 const levelDecks = {
+  A1: {},
+  A2: {},
   B1: intermediateDecks,
   B2: upperIntermediateDecks,
   C1: advancedDecks,
@@ -158,10 +162,18 @@ export function isLazyEnglishLevel(level?: string): level is LazyEnglishLevel {
 
 function levelPacks(level: LazyEnglishLevel) {
   const suffix = level.toLowerCase();
-  const grammar = "grammar_" + suffix;
-  const stories = "stories_" + suffix;
-  const labels = levelDecks[level];
-  const keys = [...Object.keys(labels), grammar, stories].map(
+  const expansion = `${suffix}_expansion` as keyof typeof englishExpansionDecks;
+  const labels = {
+    ...levelDecks[level],
+    [expansion]: englishExpansionDecks[expansion],
+  };
+  const baseLevel = level === "A1" || level === "A2";
+  const grammar = baseLevel ? undefined : "grammar_" + suffix;
+  const stories = baseLevel ? undefined : "stories_" + suffix;
+  const keys = [
+    ...Object.keys(labels),
+    ...(grammar && stories ? [grammar, stories] : []),
+  ].map(
     (id) => `./en/${id}.json`,
   );
   return { labels, keys, grammar, stories };
@@ -238,8 +250,8 @@ async function loadEnglishLevelPacks(level: LazyEnglishLevel) {
   const rows = await loadPacks(keys);
   return {
     decks: decks("en", labels, rows),
-    lessons: rows<Lesson>("en", grammar),
-    stories: rows<Story>("en", stories),
+    lessons: grammar ? rows<Lesson>("en", grammar) : [],
+    stories: stories ? rows<Story>("en", stories) : [],
   };
 }
 

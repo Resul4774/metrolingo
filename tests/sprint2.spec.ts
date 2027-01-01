@@ -310,6 +310,8 @@ test("Mixed Unit Exam combines vocab, grammar, reading, and silent-adapted liste
             "en/A1/0/cards": true,
             "en/A1/0/cards-2": true,
             "en/A1/0/cards-3": true,
+            "en/A1/0/cards-expansion-1": true,
+            "en/A1/0/cards-expansion-2": true,
             "en/A1/0/en/to-be": true,
             "en/A1/0/en/present-simple": true,
             "en/A1/0/reflex": true,
@@ -333,7 +335,9 @@ test("Mixed Unit Exam combines vocab, grammar, reading, and silent-adapted liste
   await page.reload();
 
   // Build exact answer lookups from EN data packs so the exam passes honestly (>= 80%)
-  const dailyCards = JSON.parse(readFileSync("src/data/en/daily.json", "utf8")) as {
+  const dailyCards = ["daily", "a1_expansion"].flatMap((deck) =>
+    JSON.parse(readFileSync(`src/data/en/${deck}.json`, "utf8")),
+  ) as {
     front: string;
     meaning: string;
   }[];

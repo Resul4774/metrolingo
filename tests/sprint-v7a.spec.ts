@@ -5,6 +5,7 @@ import { allTaughtKanaChars, KANA_ROW_LESSONS } from "../src/data/curriculum/kan
 import {
   advancedDecks,
   englishDecks,
+  englishExpansionDecks,
   intermediateDecks,
   upperIntermediateDecks,
 } from "../src/data/decks";
@@ -55,6 +56,7 @@ test("P0-1: Zero duplicate Cloze/reverse/meaning options across ALL English deck
     ...intermediateDecks,
     ...upperIntermediateDecks,
     ...advancedDecks,
+    ...englishExpansionDecks,
   };
   const allCards: Card[] = [];
   for (const id of Object.keys(deckMap)) {
@@ -454,7 +456,7 @@ test("P1-1, P1-2, P1-3, P1-4: 360x740 Onboarding/Path fit, disabled canvas butto
   await expect(jpStats.getByText("Tamamlanan dil bilgisi dersleri").locator("..")).toContainText("0 / 58");
   await expect(jpStats.getByText("Tamamlanan hikâyeler").locator("..")).toContainText("0 / 31");
   const enStats = page.getByRole("region", { name: "İngilizce A1–C1" });
-  await expect(enStats.getByText("Pekiştirilen kartlar").locator("..")).toContainText("0 / 700");
+  await expect(enStats.getByText("Pekiştirilen kartlar").locator("..")).toContainText("0 / 1500");
   await expect(enStats.getByText("Tamamlanan dil bilgisi dersleri").locator("..")).toContainText("0 / 50");
   await expect(enStats.getByText("Tamamlanan hikâyeler").locator("..")).toContainText("0 / 29");
 

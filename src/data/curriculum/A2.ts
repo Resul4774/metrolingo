@@ -1,6 +1,7 @@
 export default [
   {
     title: "İlk iş günüm",
+    expansionCards: { deck: "a2_expansion", first: 0, end: 16 },
     deck: "work",
     first: 0,
     end: 10,
@@ -10,6 +11,7 @@ export default [
   },
   {
     title: "Hafta sonu",
+    expansionCards: { deck: "a2_expansion", first: 16, end: 32 },
     deck: "travel",
     first: 10,
     end: 20,
@@ -19,6 +21,7 @@ export default [
   },
   {
     title: "Ofiste",
+    expansionCards: { deck: "a2_expansion", first: 32, end: 48 },
     deck: "work",
     first: 10,
     end: 20,
@@ -28,6 +31,7 @@ export default [
   },
   {
     title: "Plan değişikliği",
+    expansionCards: { deck: "a2_expansion", first: 48, end: 65 },
     deck: "time",
     first: 20,
     extraCards: [{ deck: "feelings", first: 20 }],
@@ -36,6 +40,7 @@ export default [
   },
   {
     title: "Alışverişten teslimata",
+    expansionCards: { deck: "a2_expansion", first: 65, end: 75 },
     deck: "shopping",
     first: 20,
     lessons: ["obligation", "polite-requests"],

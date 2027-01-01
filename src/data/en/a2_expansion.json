@@ -1,0 +1,527 @@
+[
+  {
+    "front": "job",
+    "meaning": "İş",
+    "example": "How's your new job going?",
+    "translation": "Yeni işin nasıl gidiyor?",
+    "hint": "“Job” çalıştığın belirli işi anlatır."
+  },
+  {
+    "front": "company",
+    "meaning": "Şirket",
+    "example": "It's my first week at the company.",
+    "translation": "Şirkette ilk haftam.",
+    "hint": "İş yerinden bahsederken “at the company” diyebilirsin."
+  },
+  {
+    "front": "department",
+    "meaning": "Bölüm, departman",
+    "example": "Which department do you work in?",
+    "translation": "Hangi bölümde çalışıyorsun?",
+    "hint": "Bir şirketin ya da mağazanın bölümünü anlatabilir."
+  },
+  {
+    "front": "staff",
+    "meaning": "Çalışanlar, personel",
+    "example": "The staff were really friendly.",
+    "translation": "Çalışanlar çok güler yüzlüydü.",
+    "hint": "“Staff” çalışanlardan topluca söz etmek için kullanılır."
+  },
+  {
+    "front": "uniform",
+    "meaning": "Üniforma",
+    "example": "Do we have to wear a uniform?",
+    "translation": "Üniforma giymek zorunda mıyız?",
+    "hint": "İş kıyafeti ya da okul forması için kullan."
+  },
+  {
+    "front": "experience",
+    "meaning": "Deneyim",
+    "example": "I have some experience in sales.",
+    "translation": "Satış konusunda biraz deneyimim var.",
+    "hint": "İş görüşmesinde alanı “experience in” ile bağla."
+  },
+  {
+    "front": "apply for a job",
+    "meaning": "İşe başvurmak",
+    "example": "I'm going to apply for a job at the bank.",
+    "translation": "Bankada bir işe başvuracağım.",
+    "hint": "İşin kendisine başvururken “apply for” kullan."
+  },
+  {
+    "front": "application",
+    "meaning": "Başvuru",
+    "example": "I sent my application on Friday.",
+    "translation": "Başvurumu cuma günü gönderdim.",
+    "hint": "İş dünyasında “application” çoğu zaman başvuru demek."
+  },
+  {
+    "front": "fill out a form",
+    "meaning": "Form doldurmak",
+    "example": "Could you fill out this form before you start?",
+    "translation": "Başlamadan önce şu formu doldurabilir misin?",
+    "hint": "Amerikan İngilizcesinde form için sıkça “fill out” duyarsın."
+  },
+  {
+    "front": "introduce",
+    "meaning": "Tanıştırmak, tanıtmak",
+    "example": "Let me introduce you to the team.",
+    "translation": "Seni ekiple tanıştırayım.",
+    "hint": "“Introduce you to” seni birileriyle tanıştırmak demek."
+  },
+  {
+    "front": "show someone around",
+    "meaning": "Birine etrafı gezdirmek",
+    "example": "I'll show you around after lunch.",
+    "translation": "Öğle yemeğinden sonra sana etrafı gezdiririm.",
+    "hint": "Yeni gelen birine iş yerini ya da evi gezdirirken kullan."
+  },
+  {
+    "front": "start date",
+    "meaning": "İşe başlama tarihi",
+    "example": "Can we move my start date to Monday?",
+    "translation": "İşe başlama tarihimi pazartesiye alabilir miyiz?",
+    "hint": "İşe ne zaman başlayacağını konuşurken kullan."
+  },
+  {
+    "front": "salary",
+    "meaning": "Maaş",
+    "example": "Is the salary listed in the job ad?",
+    "translation": "İş ilanında maaş yazıyor mu?",
+    "hint": "İlanlarda “salary” çoğu zaman aylık ya da yıllık maaşı anlatır."
+  },
+  {
+    "front": "get paid",
+    "meaning": "Maaş almak",
+    "example": "We get paid at the end of the month.",
+    "translation": "Maaşımızı ay sonunda alıyoruz.",
+    "hint": "“Get paid” yaptığın işin karşılığında ödeme almak demek."
+  },
+  {
+    "front": "day shift",
+    "meaning": "Gündüz vardiyası",
+    "example": "I'm on the day shift next week.",
+    "translation": "Gelecek hafta gündüz vardiyasındayım.",
+    "hint": "Vardiyanı belirtmek için “I'm on ...” kalıbını kullan."
+  },
+  {
+    "front": "commute",
+    "meaning": "İşe gidip gelmek",
+    "example": "I commute by train three days a week.",
+    "translation": "Haftada üç gün işe trenle gidip geliyorum.",
+    "hint": "“Commute” düzenli ev ve iş yolculuğunu anlatır."
+  },
+  {
+    "front": "hotel",
+    "meaning": "Otel",
+    "example": "Is breakfast included at the hotel?",
+    "translation": "Otelde kahvaltı fiyata dahil mi?",
+    "hint": "“At the hotel” otelde demenin doğal bir yolu."
+  },
+  {
+    "front": "reservation",
+    "meaning": "Rezervasyon",
+    "example": "I have a reservation under the name Kaya.",
+    "translation": "Kaya adına rezervasyonum var.",
+    "hint": "Otel ve restoranda isim verirken “under the name ...” işine yarar."
+  },
+  {
+    "front": "stay",
+    "meaning": "Kalmak, konaklamak",
+    "example": "We're staying with friends this weekend.",
+    "translation": "Bu hafta sonu arkadaşlarımızda kalıyoruz.",
+    "hint": "Birinin evinde kalıyorsan “stay with” de."
+  },
+  {
+    "front": "guest",
+    "meaning": "Misafir",
+    "example": "The pool is only for hotel guests.",
+    "translation": "Havuz sadece otel misafirlerine açık.",
+    "hint": "Otelin müşterisi de “guest” diye geçer."
+  },
+  {
+    "front": "passport",
+    "meaning": "Pasaport",
+    "example": "May I see your passport, please?",
+    "translation": "Pasaportunuzu görebilir miyim, lütfen?",
+    "hint": "Bu soruyu otel girişinde de duyabilirsin."
+  },
+  {
+    "front": "suitcase",
+    "meaning": "Valiz",
+    "example": "Can I leave my suitcase here until noon?",
+    "translation": "Valizimi öğlene kadar burada bırakabilir miyim?",
+    "hint": "Tek bir valiz “a suitcase”, genel bagaj “luggage”."
+  },
+  {
+    "front": "return flight",
+    "meaning": "Dönüş uçuşu",
+    "example": "Our return flight leaves at six.",
+    "translation": "Dönüş uçağımız altıda kalkıyor.",
+    "hint": "Uçağın kalkış saatini “leaves at” ile söyleyebilirsin."
+  },
+  {
+    "front": "boarding pass",
+    "meaning": "Biniş kartı",
+    "example": "My boarding pass is on my phone.",
+    "translation": "Biniş kartım telefonumda.",
+    "hint": "Kapıda ve uçağa geçerken bu kartı gösterirsin."
+  },
+  {
+    "front": "gate",
+    "meaning": "Biniş kapısı",
+    "example": "The flight now leaves from Gate 12.",
+    "translation": "Uçak artık 12 numaralı kapıdan kalkıyor.",
+    "hint": "Havaalanındaki “gate” uçağa geçtiğin kapı demek."
+  },
+  {
+    "front": "terminal",
+    "meaning": "Terminal",
+    "example": "Do we need to change terminals?",
+    "translation": "Terminal değiştirmemiz gerekiyor mu?",
+    "hint": "Bir havaalanında birden fazla terminal olabilir."
+  },
+  {
+    "front": "take a trip",
+    "meaning": "Geziye çıkmak",
+    "example": "We're taking a trip to the coast next month.",
+    "translation": "Gelecek ay sahile bir geziye çıkıyoruz.",
+    "hint": "“Trip” tek bir gezi ya da yolculuk demek."
+  },
+  {
+    "front": "visit",
+    "meaning": "Ziyaret etmek, gidip görmek",
+    "example": "We visited the old market on Sunday.",
+    "translation": "Pazar günü eski çarşıyı gezdik.",
+    "hint": "Bir kişiyi ziyaret ederken de bir yeri gezerken de kullanılır."
+  },
+  {
+    "front": "beach",
+    "meaning": "Plaj",
+    "example": "How do we get to the beach from here?",
+    "translation": "Buradan plaja nasıl gideriz?",
+    "hint": "Yol sorarken “How do we get to ...?” diyebilirsin."
+  },
+  {
+    "front": "museum",
+    "meaning": "Müze",
+    "example": "The museum closes at five.",
+    "translation": "Müze beşte kapanıyor.",
+    "hint": "Çalışma saatlerinde “opens” ve “closes” fiillerini dinle."
+  },
+  {
+    "front": "weather forecast",
+    "meaning": "Hava durumu tahmini",
+    "example": "Did you check the weather forecast?",
+    "translation": "Hava durumuna baktın mı?",
+    "hint": "Hafta sonu planından önce duyabileceğin bir kalıp."
+  },
+  {
+    "front": "check out",
+    "meaning": "Otelden çıkış yapmak",
+    "example": "We need to check out by eleven.",
+    "translation": "En geç on birde otelden çıkmamız gerekiyor.",
+    "hint": "“By eleven” saat on biri son sınır olarak verir."
+  },
+  {
+    "front": "message",
+    "meaning": "Mesaj",
+    "example": "I got your message this morning.",
+    "translation": "Mesajını bu sabah aldım.",
+    "hint": "Hem yazılı mesaj hem telefon mesajı olabilir."
+  },
+  {
+    "front": "text",
+    "meaning": "Mesaj atmak",
+    "example": "Text me when you get there.",
+    "translation": "Oraya varınca bana mesaj at.",
+    "hint": "Günlük konuşmada “text me” çok pratik."
+  },
+  {
+    "front": "contact",
+    "meaning": "İletişime geçmek",
+    "example": "Who should I contact about my hours?",
+    "translation": "Çalışma saatlerim için kiminle iletişime geçmeliyim?",
+    "hint": "Kişiyi araya edat koymadan ekle: “contact Ali.”"
+  },
+  {
+    "front": "phone call",
+    "meaning": "Telefon görüşmesi",
+    "example": "I have a phone call in five minutes.",
+    "translation": "Beş dakika sonra telefon görüşmem var.",
+    "hint": "“Call” tek başına da telefon görüşmesi olabilir."
+  },
+  {
+    "front": "screen",
+    "meaning": "Ekran",
+    "example": "Can you see my screen now?",
+    "translation": "Ekranımı şimdi görebiliyor musun?",
+    "hint": "Görüntülü toplantıda ekran paylaşırken kullan."
+  },
+  {
+    "front": "keyboard",
+    "meaning": "Klavye",
+    "example": "There's a spare keyboard in the drawer.",
+    "translation": "Çekmecede yedek bir klavye var.",
+    "hint": "“Spare” gerektiğinde kullanabileceğin yedeği anlatır."
+  },
+  {
+    "front": "charger",
+    "meaning": "Şarj aleti",
+    "example": "Can I borrow your charger for a minute?",
+    "translation": "Şarj aletini kısa bir süre kullanabilir miyim?",
+    "hint": "“Borrow” ödünç almak, “lend” ödünç vermek."
+  },
+  {
+    "front": "link",
+    "meaning": "Bağlantı, link",
+    "example": "Could you send me the link again?",
+    "translation": "Bağlantıyı bana tekrar gönderir misin?",
+    "hint": "Bir sayfaya ya da toplantıya götüren bağlantıyı anlatır."
+  },
+  {
+    "front": "online",
+    "meaning": "Çevrimiçi, internet üzerinden",
+    "example": "The training is online this week.",
+    "translation": "Bu hafta eğitim internet üzerinden.",
+    "hint": "Hem internete bağlı olmayı hem internetten yapılan işi anlatabilir."
+  },
+  {
+    "front": "website",
+    "meaning": "İnternet sitesi",
+    "example": "The menu is on their website.",
+    "translation": "Menü internet sitelerinde var.",
+    "hint": "Site üzerinde derken “on their website” kullan."
+  },
+  {
+    "front": "download",
+    "meaning": "İndirmek",
+    "example": "You can download the form here.",
+    "translation": "Formu buradan indirebilirsin.",
+    "hint": "Dosya cihazına geliyorsa “download” de."
+  },
+  {
+    "front": "upload",
+    "meaning": "Yüklemek",
+    "example": "I need to upload a copy of my passport.",
+    "translation": "Pasaportumun bir kopyasını yüklemem gerekiyor.",
+    "hint": "Cihazından bir siteye dosya gönderiyorsan “upload” de."
+  },
+  {
+    "front": "save",
+    "meaning": "Kaydetmek",
+    "example": "Save the file before you close it.",
+    "translation": "Dosyayı kapatmadan önce kaydet.",
+    "hint": "Bilgisayarda “save” dosyadaki değişiklikleri saklamak demek."
+  },
+  {
+    "front": "delete",
+    "meaning": "Silmek",
+    "example": "Can I delete the old files?",
+    "translation": "Eski dosyaları silebilir miyim?",
+    "hint": "Dosya, fotoğraf ya da mesaj silerken bu düğmeyi görürsün."
+  },
+  {
+    "front": "instructions",
+    "meaning": "Talimatlar, yönergeler",
+    "example": "The instructions are in the first email.",
+    "translation": "Nasıl yapacağın ilk e-postada yazıyor.",
+    "hint": "Bir işi nasıl yapacağını anlatan adımlar için çoğul kullanılır."
+  },
+  {
+    "front": "show me how",
+    "meaning": "Nasıl yapacağımı göstermek",
+    "example": "Could you show me how to print this?",
+    "translation": "Bunu nasıl yazdıracağımı gösterir misin?",
+    "hint": "“Show me how to ...” yardım isterken çok işe yarar."
+  },
+  {
+    "front": "make an appointment",
+    "meaning": "Randevu almak",
+    "example": "I'd like to make an appointment for Tuesday.",
+    "translation": "Salı gününe randevu almak istiyorum.",
+    "hint": "Randevu gününü “for Tuesday” ile belirt."
+  },
+  {
+    "front": "doctor",
+    "meaning": "Doktor",
+    "example": "I need to see a doctor today.",
+    "translation": "Bugün doktora görünmem gerekiyor.",
+    "hint": "Muayene olmak için “see a doctor” doğal bir kalıp."
+  },
+  {
+    "front": "pharmacy",
+    "meaning": "Eczane",
+    "example": "Is there a pharmacy near the station?",
+    "translation": "İstasyonun yakınında eczane var mı?",
+    "hint": "İlaç alacağın yeri sorarken kullan."
+  },
+  {
+    "front": "medicine",
+    "meaning": "İlaç",
+    "example": "Did you take your medicine this morning?",
+    "translation": "Bu sabah ilacını aldın mı?",
+    "hint": "İlaç almak ya da içmek için “take” kullanılır."
+  },
+  {
+    "front": "headache",
+    "meaning": "Baş ağrısı",
+    "example": "I've got a headache, so I'm going home.",
+    "translation": "Başım ağrıyor, o yüzden eve gidiyorum.",
+    "hint": "“I've got a headache” başının ağrıdığını söylemenin doğal bir yolu."
+  },
+  {
+    "front": "feel sick",
+    "meaning": "Midesi bulanmak, kendini hasta hissetmek",
+    "example": "I feel sick when I read on the bus.",
+    "translation": "Otobüste bir şey okuyunca midem bulanıyor.",
+    "hint": "Yolculukta “feel sick” genellikle mide bulantısını anlatır."
+  },
+  {
+    "front": "get well soon",
+    "meaning": "Geçmiş olsun",
+    "example": "Get well soon! We miss you at work.",
+    "translation": "Geçmiş olsun! İşte seni özlüyoruz.",
+    "hint": "Hasta birine kısa bir mesaj yazarken kullan."
+  },
+  {
+    "front": "free time",
+    "meaning": "Boş zaman",
+    "example": "What do you do in your free time?",
+    "translation": "Boş zamanlarında ne yaparsın?",
+    "hint": "Hobileri sormak için bu kalıbı kullan."
+  },
+  {
+    "front": "next time",
+    "meaning": "Bir dahaki sefere",
+    "example": "Let's meet closer to the station next time.",
+    "translation": "Bir dahaki sefere istasyona daha yakın bir yerde buluşalım.",
+    "hint": "“Next time” önüne edat koymana gerek yok."
+  },
+  {
+    "front": "plan ahead",
+    "meaning": "Önceden plan yapmak",
+    "example": "We should plan ahead for the long weekend.",
+    "translation": "Uzun hafta sonu için önceden plan yapmalıyız.",
+    "hint": "Önden düşünüp hazırlık yapmayı anlatır."
+  },
+  {
+    "front": "be away",
+    "meaning": "Bir süre burada olmamak",
+    "example": "I'll be away for a few days.",
+    "translation": "Birkaç gün burada olmayacağım.",
+    "hint": "Bir süre evden ya da işten uzakta olacağını söyleyebilirsin."
+  },
+  {
+    "front": "come back",
+    "meaning": "Geri gelmek, dönmek",
+    "example": "When are you coming back?",
+    "translation": "Ne zaman dönüyorsun?",
+    "hint": "Geri döneceğin yere ya da kişiye doğru hareketi anlatır."
+  },
+  {
+    "front": "meet up",
+    "meaning": "Buluşmak",
+    "example": "Let's meet up after work.",
+    "translation": "İşten sonra buluşalım.",
+    "hint": "Arkadaşlarla buluşmak için rahat bir ifade."
+  },
+  {
+    "front": "stay home",
+    "meaning": "Evde kalmak",
+    "example": "I'll stay home and get some rest.",
+    "translation": "Evde kalıp biraz dinleneceğim.",
+    "hint": "“Stay at home” da aynı anlamda kullanılır."
+  },
+  {
+    "front": "get ready",
+    "meaning": "Hazırlanmak",
+    "example": "I need ten minutes to get ready.",
+    "translation": "Hazırlanmak için on dakikaya ihtiyacım var.",
+    "hint": "Dışarı çıkmadan önce hazırlanırken kullan."
+  },
+  {
+    "front": "in a hurry",
+    "meaning": "Acelesi olmak, aceleyle",
+    "example": "I'm in a hurry. Can we talk later?",
+    "translation": "Acelem var. Sonra konuşabilir miyiz?",
+    "hint": "“I'm in a hurry” acelen olduğunu doğal biçimde söyler."
+  },
+  {
+    "front": "on the way back",
+    "meaning": "Dönüş yolunda",
+    "example": "I'll get some bread on the way back.",
+    "translation": "Dönerken ekmek alırım.",
+    "hint": "Dönüşte araya bir iş koyarken kullan."
+  },
+  {
+    "front": "delivery",
+    "meaning": "Teslimat",
+    "example": "Is delivery free on orders over fifty pounds?",
+    "translation": "Elli sterlin üzeri siparişlerde teslimat ücretsiz mi?",
+    "hint": "Siparişin eve gelmesini anlatır."
+  },
+  {
+    "front": "parcel",
+    "meaning": "Paket, kargo",
+    "example": "Your parcel is at the front desk.",
+    "translation": "Kargon danışmada.",
+    "hint": "Birleşik Krallık'ta sıkça “parcel”, ABD'de çoğunlukla “package” duyarsın."
+  },
+  {
+    "front": "track an order",
+    "meaning": "Siparişi takip etmek",
+    "example": "Where can I track my order?",
+    "translation": "Siparişimi nereden takip edebilirim?",
+    "hint": "Kargonun nerede olduğunu görmek için kullan."
+  },
+  {
+    "front": "refund",
+    "meaning": "Para iadesi",
+    "example": "Can I get a refund for this jacket?",
+    "translation": "Bu ceket için paramı geri alabilir miyim?",
+    "hint": "Ödediğin para geri veriliyorsa “refund” denir."
+  },
+  {
+    "front": "exchange",
+    "meaning": "Değiştirmek, değişim yapmak",
+    "example": "Can I exchange this for a larger size?",
+    "translation": "Bunu daha büyük bir bedenle değiştirebilir miyim?",
+    "hint": "Mağazada bir ürünü başka bir ürünle değiştirmek için kullan."
+  },
+  {
+    "front": "broken",
+    "meaning": "Kırık, bozuk",
+    "example": "The lamp was broken when it arrived.",
+    "translation": "Lamba geldiğinde kırıktı.",
+    "hint": "Hem fiziksel olarak kırık hem çalışmayan eşya için kullanılabilir."
+  },
+  {
+    "front": "damaged",
+    "meaning": "Hasar görmüş",
+    "example": "The box arrived damaged.",
+    "translation": "Kutu hasarlı geldi.",
+    "hint": "Eşya tamamen kırılmadan da hasar görmüş olabilir."
+  },
+  {
+    "front": "be in stock",
+    "meaning": "Stokta olmak",
+    "example": "Is this jacket in stock in a medium?",
+    "translation": "Bu ceketin M bedeni stokta var mı?",
+    "hint": "Satın alınabilecek ürün için “in stock” kullanılır."
+  },
+  {
+    "front": "special offer",
+    "meaning": "Kampanya, özel indirim",
+    "example": "There's a special offer on coffee this week.",
+    "translation": "Bu hafta kahvede kampanya var.",
+    "hint": "Ürünü “an offer on coffee” diye ekleyebilirsin."
+  },
+  {
+    "front": "total",
+    "meaning": "Toplam",
+    "example": "What's the total with delivery?",
+    "translation": "Teslimat dahil toplam ne kadar?",
+    "hint": "Ödeme sırasında tüm masraflarla birlikte tutarı sorar."
+  }
+]

@@ -1,6 +1,7 @@
 export default [
   {
     title: "İlk yolculuk",
+    expansionCards: { deck: "a1_expansion", first: 0, end: 16 },
     deck: "daily",
     first: 0,
     end: 10,
@@ -10,6 +11,7 @@ export default [
   },
   {
     title: "Şehirde",
+    expansionCards: { deck: "a1_expansion", first: 16, end: 32 },
     deck: "travel",
     first: 0,
     end: 10,
@@ -19,6 +21,7 @@ export default [
   },
   {
     title: "Günlük işler",
+    expansionCards: { deck: "a1_expansion", first: 32, end: 48 },
     deck: "daily",
     first: 10,
     end: 20,
@@ -28,6 +31,7 @@ export default [
   },
   {
     title: "Fırında ve kafede",
+    expansionCards: { deck: "a1_expansion", first: 48, end: 65 },
     deck: "shopping",
     end: 20,
     lessons: ["some-any", "how-much-many"],
@@ -35,6 +39,7 @@ export default [
   },
   {
     title: "Hafta sonu evde",
+    expansionCards: { deck: "a1_expansion", first: 65, end: 75 },
     deck: "time",
     end: 20,
     extraCards: [{ deck: "feelings", end: 20 }],

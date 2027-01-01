@@ -1,5 +1,6 @@
 import { expect, test, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
+import type { Card } from "../src/data";
 import type { RoleplayScenario } from "../src/modules/roleplay/model";
 import {
   btn,
@@ -205,6 +206,117 @@ async function seedCompleted(page: Page, keys: string[]) {
   }, keys);
 }
 
+for (const [i, scenario] of loadJson<RoleplayScenario[]>("src/data/en/roleplays.json")
+  .filter(({ level }) => ["B1", "B2", "C1"].includes(level))
+  .entries()) {
+  test(`offline ${scenario.id} opens from Yol, branches, and unlocks the exam`, async ({
+    page,
+    context,
+  }) => {
+    await page.setViewportSize(i % 2 === 0
+      ? { width: 360, height: 740 }
+      : { width: 390, height: 844 });
+    await page.goto("./");
+    await page.getByText("Çevrimdışı kullanıma hazır").waitFor();
+    await expect.poll(() =>
+      page.evaluate(() => Boolean(navigator.serviceWorker.controller)),
+    ).toBe(true);
+    await context.setOffline(true);
+    await page.reload();
+    await pickPlacementOption(page, scenario.level);
+
+    const roleplay = page.locator(
+      `#unit-${scenario.unitIndex} [data-node-kind="roleplay"]`,
+    );
+    await expect(roleplay).toContainText(scenario.titleTr);
+    const allNodes = page.locator(".path-node");
+    const ids = await allNodes.evaluateAll((nodes) =>
+      nodes.map(({ id }) => id.replace(/^node-/, "")),
+    );
+    const step = `en/${scenario.level}/${scenario.unitIndex}/roleplay`;
+    const index = ids.indexOf(step);
+    expect(index).toBeGreaterThan(0);
+    expect(ids[index + 1]).toBe(step.replace(/roleplay$/, "test"));
+    await seedCompleted(page, ids.slice(0, index));
+    await page.reload();
+    await expect(roleplay).toHaveAttribute("data-node-status", "active");
+    await expectZeroOverflow(page);
+
+    await roleplay.click();
+    const scene = page.locator(".roleplay-session");
+    const coach = scene.locator(".roleplay-coach");
+    const npc = scene.locator('.roleplay-bubble[data-sender="npc"]');
+    for (const [turnIndex, turn] of scenario.turns.entries()) {
+      await expect(npc.last()).toContainText(turn.npcLine.text);
+      await expect(scene.locator(".roleplay-choice")).toHaveCount(3);
+      const choices = turnIndex === 0 ? turn.choices.slice().reverse() : [turn.choices[0]];
+      for (const choice of choices) {
+        await scene.locator(".roleplay-choice").filter({ hasText: choice.text }).click();
+        await expect(npc.last()).toContainText(choice.npcReaction.text);
+        await expect(coach).toContainText(choice.coachTr);
+        await expectZeroOverflow(page);
+      }
+      await scene.locator(".dock .primary").click();
+    }
+    await expect(page.getByRole("heading", { name: "Diyalog tamamlandı!" })).toBeVisible();
+    await expect(page.getByText("Kilidi açılan adım: Ünite Sınavı")).toBeVisible();
+    await btn(page, "Yola Dön").click();
+    await expect(page.locator(`#unit-${scenario.unitIndex} [data-node-kind="exam"]`))
+      .toHaveAttribute("data-node-status", "active");
+    await openPracticeMode(page, "Rol Yapma");
+    const hub = page.locator(".roleplay-hub");
+    await expect(hub.locator(".roleplay-hub-card")).toHaveCount(11);
+    const replay = hub.locator(".roleplay-hub-card").filter({ hasText: scenario.titleTr });
+    await replay.getByRole("button", { name: "Tekrar Oyna" }).click();
+    await expect(scene).toContainText(scenario.titleTr);
+    await expectZeroOverflow(page);
+  });
+}
+
+for (const [i, level] of ["A1", "A2"].entries()) {
+  test(`first ${level} expansion lesson loads on demand and works offline`, async ({
+    page,
+    context,
+  }) => {
+    await page.setViewportSize(i === 0
+      ? { width: 360, height: 740 }
+      : { width: 390, height: 844 });
+    const pack = `${level.toLowerCase()}_expansion`;
+    const firstCard = loadJson<Card[]>(`src/data/en/${pack}.json`)[0];
+    const requests = new Set<string>();
+    page.on("request", (request) => {
+      const name = new URL(request.url()).pathname.split("/").at(-1)!;
+      if (/^a[12]_expansion-.*\.json$/.test(name) && request.resourceType() === "fetch")
+        requests.add(name.split("-")[0]);
+    });
+    await page.goto("./");
+    await page.getByText("Çevrimdışı kullanıma hazır").waitFor();
+    await expect.poll(() =>
+      page.evaluate(() => Boolean(navigator.serviceWorker.controller)),
+    ).toBe(true);
+    expect([...requests]).toEqual([]);
+    await context.setOffline(true);
+    await page.reload();
+    await pickPlacementOption(page, level);
+    const step = `en/${level}/0/cards-expansion-1`;
+    const node = page.locator(`[id="node-${step}"]`);
+    await expect(node).toBeVisible();
+    expect([...requests]).toEqual([pack]);
+    await seedCompleted(page, await page.locator(".path-node").evaluateAll(
+      (nodes, stop) => nodes.map(({ id }) => id.slice(5)).slice(
+        0, nodes.findIndex(({ id }) => id === "node-" + stop),
+      ),
+      step,
+    ));
+    await page.reload();
+    await expect(node).toHaveAttribute("data-node-status", "active");
+    await node.click();
+    await expect(page.locator(".teach-word")).toHaveText(firstCard.front);
+    await expect(page.locator(".teach-example-tr")).toHaveText(firstCard.translation);
+    await expectZeroOverflow(page);
+  });
+}
+
 test("Roleplay nodes sit right before Ünite Sınavı, enforce >=70% threshold, coach tone, and unlock replay hub", async ({
   page,
 }) => {
@@ -218,7 +330,9 @@ test("Roleplay nodes sit right before Ünite Sınavı, enforce >=70% threshold, 
   await pickPlacementOption(page, "A1");
 
   // Confirm EN A1 Unit 0 places Roleplay node right before Ünite Sınavı
-  const enUnit0Labels = await page.locator("#unit-0 .path-node").allInnerTexts();
+  const enUnit0 = page.locator("#unit-0");
+  await expect(enUnit0.locator('[data-node-kind="roleplay"]')).toBeVisible();
+  const enUnit0Labels = await enUnit0.locator(".path-node").allInnerTexts();
   const rpIdx = enUnit0Labels.findIndex((t) => /Rol · Metro Kartı/.test(t));
   const examIdx = enUnit0Labels.findIndex((t) => /Ünite Sınavı/.test(t));
   expect(rpIdx).toBeGreaterThan(-1);
@@ -229,6 +343,8 @@ test("Roleplay nodes sit right before Ünite Sınavı, enforce >=70% threshold, 
     "en/A1/0/cards",
     "en/A1/0/cards-2",
     "en/A1/0/cards-3",
+    "en/A1/0/cards-expansion-1",
+    "en/A1/0/cards-expansion-2",
     "en/A1/0/en/to-be",
     "en/A1/0/en/present-simple",
     "en/A1/0/reflex",
@@ -522,6 +638,8 @@ test("Offline Airplane Mode reload, v1–v6 backup compatibility, and 0px overfl
     "en/A1/0/cards",
     "en/A1/0/cards-2",
     "en/A1/0/cards-3",
+    "en/A1/0/cards-expansion-1",
+    "en/A1/0/cards-expansion-2",
     "en/A1/0/en/to-be",
     "en/A1/0/en/present-simple",
     "en/A1/0/reflex",

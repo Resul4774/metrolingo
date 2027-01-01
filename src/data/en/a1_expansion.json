@@ -1,0 +1,527 @@
+[
+  {
+    "front": "hello",
+    "meaning": "Merhaba",
+    "example": "Hello, I'm here to see Anna.",
+    "translation": "Merhaba, Anna'yı görmeye geldim.",
+    "hint": "Telefonda da yüz yüze de kullanabilirsin."
+  },
+  {
+    "front": "goodbye",
+    "meaning": "Hoşça kal",
+    "example": "Goodbye, everyone. See you Monday!",
+    "translation": "Hoşça kalın, pazartesi görüşürüz!",
+    "hint": "Ayrılırken söylersin; günlük sohbette kısaca “bye” da olur."
+  },
+  {
+    "front": "first name",
+    "meaning": "Ad",
+    "example": "Please write your first name here.",
+    "translation": "Lütfen adını buraya yaz.",
+    "hint": "Formda adın soruluyor; soyadını ayrı kutuya yaz."
+  },
+  {
+    "front": "last name",
+    "meaning": "Soyad",
+    "example": "My last name is Kaya.",
+    "translation": "Soyadım Kaya.",
+    "hint": "“First name” adın, “last name” soyadın."
+  },
+  {
+    "front": "address",
+    "meaning": "Adres",
+    "example": "What's your new address?",
+    "translation": "Yeni adresin ne?",
+    "hint": "Birinin nerede yaşadığını ya da bir yerin konumunu sorarken kullan."
+  },
+  {
+    "front": "phone number",
+    "meaning": "Telefon numarası",
+    "example": "Can I have your phone number?",
+    "translation": "Telefon numaranı alabilir miyim?",
+    "hint": "Numarayı istemek için “Can I have ...?” diyebilirsin."
+  },
+  {
+    "front": "name",
+    "meaning": "İsim",
+    "example": "What's the name of this street?",
+    "translation": "Bu sokağın adı ne?",
+    "hint": "“Name” insanın da yerin de adı olabilir."
+  },
+  {
+    "front": "spell",
+    "meaning": "Harf harf söylemek",
+    "example": "Can you spell that for me?",
+    "translation": "Onu benim için harf harf söyler misin?",
+    "hint": "Bir adı duydun ama nasıl yazıldığını bilmiyorsan bu soru işine yarar."
+  },
+  {
+    "front": "live",
+    "meaning": "Yaşamak, oturmak",
+    "example": "I live near the station.",
+    "translation": "İstasyonun yakınında oturuyorum.",
+    "hint": "Nerede oturduğunu söylemek için “I live in ...” ile başla."
+  },
+  {
+    "front": "from",
+    "meaning": "…den, …dan",
+    "example": "I'm from Ankara.",
+    "translation": "Ankaralıyım.",
+    "hint": "Nereli olduğunu söylemek için “I'm from ...” de."
+  },
+  {
+    "front": "friend",
+    "meaning": "Arkadaş",
+    "example": "I'm here with a friend.",
+    "translation": "Buraya bir arkadaşımla geldim.",
+    "hint": "“With a friend” bir arkadaşla demek."
+  },
+  {
+    "front": "family",
+    "meaning": "Aile",
+    "example": "My family lives in Izmir.",
+    "translation": "Ailem İzmir'de yaşıyor.",
+    "hint": "Ailenden topluca bahsederken kullan."
+  },
+  {
+    "front": "please",
+    "meaning": "Lütfen",
+    "example": "Two tickets, please.",
+    "translation": "İki bilet, lütfen.",
+    "hint": "Sipariş ya da rica kısa olsa da sonuna “please” ekleyebilirsin."
+  },
+  {
+    "front": "yes",
+    "meaning": "Evet",
+    "example": "Yes, this is my bag.",
+    "translation": "Evet, bu benim çantam.",
+    "hint": "Yanıtını “Yes, it is” diye de verebilirsin."
+  },
+  {
+    "front": "no",
+    "meaning": "Hayır",
+    "example": "No, I'm not from here.",
+    "translation": "Hayır, buralı değilim.",
+    "hint": "Yumuşak bir ret için “No, thanks” yeter."
+  },
+  {
+    "front": "need",
+    "meaning": "İhtiyacı olmak",
+    "example": "I need a ticket to London.",
+    "translation": "Londra'ya bir bilete ihtiyacım var.",
+    "hint": "Arkasına ihtiyacın olan şeyi koy: “I need a ticket.”"
+  },
+  {
+    "front": "street",
+    "meaning": "Sokak",
+    "example": "Which street is the hotel on?",
+    "translation": "Otel hangi sokakta?",
+    "hint": "Bir yerin hangi sokakta olduğunu sorarken “on” kullanabilirsin."
+  },
+  {
+    "front": "road",
+    "meaning": "Yol",
+    "example": "This road goes to the airport.",
+    "translation": "Bu yol havaalanına gidiyor.",
+    "hint": "“Road” araçların da gittiği yol için sık kullanılır."
+  },
+  {
+    "front": "bus",
+    "meaning": "Otobüs",
+    "example": "Is this the bus to the centre?",
+    "translation": "Bu, merkeze giden otobüs mü?",
+    "hint": "Varış yerini “the bus to ...” diye ekle."
+  },
+  {
+    "front": "train",
+    "meaning": "Tren",
+    "example": "The train is here.",
+    "translation": "Tren geldi.",
+    "hint": "Bir trenin geldiğini “The train is here” diye duyabilirsin."
+  },
+  {
+    "front": "airport",
+    "meaning": "Havaalanı",
+    "example": "We're going to the airport now.",
+    "translation": "Şimdi havaalanına gidiyoruz.",
+    "hint": "“To the airport” havaalanına doğru demek."
+  },
+  {
+    "front": "taxi",
+    "meaning": "Taksi",
+    "example": "Let's take a taxi home.",
+    "translation": "Eve taksiyle gidelim.",
+    "hint": "“Take a taxi” taksiye binmek demek."
+  },
+  {
+    "front": "left",
+    "meaning": "Sol",
+    "example": "The shop is on the left.",
+    "translation": "Dükkân solda.",
+    "hint": "Konum tarifinde “on the left” kalıbını dinle."
+  },
+  {
+    "front": "right",
+    "meaning": "Sağ",
+    "example": "The bank is on your right.",
+    "translation": "Banka sağında.",
+    "hint": "“On your right” senin sağına göre tarif verir."
+  },
+  {
+    "front": "opposite",
+    "meaning": "Karşısında",
+    "example": "The pharmacy is opposite the bank.",
+    "translation": "Eczane bankanın karşısında.",
+    "hint": "Karşı karşıya duran yerleri tarif ederken kullan."
+  },
+  {
+    "front": "next to",
+    "meaning": "Yanında",
+    "example": "The café is next to the park.",
+    "translation": "Kafe parkın yanında.",
+    "hint": "İki yer yan yanaysa “next to” tam oturur."
+  },
+  {
+    "front": "near",
+    "meaning": "Yakınında",
+    "example": "Is there a bus stop near here?",
+    "translation": "Buralarda durak var mı?",
+    "hint": "“Near here” bu civarda demek."
+  },
+  {
+    "front": "far",
+    "meaning": "Uzak",
+    "example": "Is it far from here?",
+    "translation": "Buradan uzak mı?",
+    "hint": "Uzaklığın başlangıç noktasını “from” ile ekle."
+  },
+  {
+    "front": "here",
+    "meaning": "Burada, buraya",
+    "example": "Can I sit here?",
+    "translation": "Buraya oturabilir miyim?",
+    "hint": "Konuşanın bulunduğu yeri işaret eder."
+  },
+  {
+    "front": "there",
+    "meaning": "Orada, oraya",
+    "example": "I'll meet you there.",
+    "translation": "Orada buluşuruz.",
+    "hint": "Daha önce söylediğiniz bir yere dönerken kullan."
+  },
+  {
+    "front": "open",
+    "meaning": "Açık",
+    "example": "Is the supermarket open now?",
+    "translation": "Süpermarket şu an açık mı?",
+    "hint": "Dükkân çalışıyor mu diye sorarken “Is it open?” de."
+  },
+  {
+    "front": "closed",
+    "meaning": "Kapalı",
+    "example": "The bank is closed today.",
+    "translation": "Banka bugün kapalı.",
+    "hint": "Saat tabelasında tek başına “Closed” görebilirsin."
+  },
+  {
+    "front": "house",
+    "meaning": "Ev",
+    "example": "Their house is near the park.",
+    "translation": "Evleri parkın yakınında.",
+    "hint": "“House” genellikle evin binasını anlatır."
+  },
+  {
+    "front": "room",
+    "meaning": "Oda",
+    "example": "Which room is yours?",
+    "translation": "Hangi oda senin?",
+    "hint": "Otel odası için “hotel room” da diyebilirsin."
+  },
+  {
+    "front": "bed",
+    "meaning": "Yatak",
+    "example": "Is there a bed for the baby?",
+    "translation": "Bebek için yatak var mı?",
+    "hint": "Yatmaya gitmek için “go to bed” dendiğini duyarsın."
+  },
+  {
+    "front": "chair",
+    "meaning": "Sandalye",
+    "example": "Can I use this chair?",
+    "translation": "Bu sandalyeyi kullanabilir miyim?",
+    "hint": "“Seat” oturulacak yer, “chair” sandalye."
+  },
+  {
+    "front": "table",
+    "meaning": "Masa",
+    "example": "Your phone is on the table.",
+    "translation": "Telefonun masanın üstünde.",
+    "hint": "Kafede “a table” oturacağın masa anlamına da gelir."
+  },
+  {
+    "front": "door",
+    "meaning": "Kapı",
+    "example": "Could you close the door, please?",
+    "translation": "Kapıyı kapatır mısın, lütfen?",
+    "hint": "Yer tarifinde “by the door” kapının yanı demek."
+  },
+  {
+    "front": "bag",
+    "meaning": "Çanta, poşet",
+    "example": "Do you need a bag for that?",
+    "translation": "Bunun için poşet ister misin?",
+    "hint": "Markette alışveriş poşeti için de “bag” kullanılır."
+  },
+  {
+    "front": "phone",
+    "meaning": "Telefon",
+    "example": "I left my phone at home.",
+    "translation": "Telefonumu evde unuttum.",
+    "hint": "Günlük konuşmada cep telefonu için çoğu zaman “phone” yeter."
+  },
+  {
+    "front": "wear",
+    "meaning": "Giymek, üzerinde taşımak",
+    "example": "I wear jeans to work.",
+    "translation": "İşe kot pantolonla gidiyorum.",
+    "hint": "“Wear” üstünde ne olduğunu anlatır; “get dressed” giyinme eylemi."
+  },
+  {
+    "front": "shoes",
+    "meaning": "Ayakkabı",
+    "example": "Please take your shoes off here.",
+    "translation": "Lütfen ayakkabılarını burada çıkar.",
+    "hint": "Tek ayakkabı “shoe”, bir çift için “shoes” de."
+  },
+  {
+    "front": "wash",
+    "meaning": "Yıkamak",
+    "example": "I need to wash my hands.",
+    "translation": "Ellerimi yıkamam lazım.",
+    "hint": "“Wash my hands” günlük bir kalıp olarak aklında kalsın."
+  },
+  {
+    "front": "close",
+    "meaning": "Kapatmak",
+    "example": "Can you close the window?",
+    "translation": "Pencereyi kapatır mısın?",
+    "hint": "Burada fiil olarak kullanılıyor."
+  },
+  {
+    "front": "put",
+    "meaning": "Koymak",
+    "example": "Put your bag under the seat.",
+    "translation": "Çantanı koltuğun altına koy.",
+    "hint": "“Put” ile bir şeyi nereye koyduğunu da söyle."
+  },
+  {
+    "front": "take",
+    "meaning": "Almak, yanında götürmek",
+    "example": "Take an umbrella with you.",
+    "translation": "Yanına şemsiye al.",
+    "hint": "Yanında götürmeyi vurgulamak için “take ... with you” de."
+  },
+  {
+    "front": "bring",
+    "meaning": "Getirmek",
+    "example": "Can you bring me a towel?",
+    "translation": "Bana bir havlu getirir misin?",
+    "hint": "Şeye değil, geldiği yere odaklan: havlu buraya gelsin."
+  },
+  {
+    "front": "buy",
+    "meaning": "Satın almak",
+    "example": "I need to buy some milk.",
+    "translation": "Süt almam lazım.",
+    "hint": "Alışverişte “buy” çok genel ve doğal bir seçim."
+  },
+  {
+    "front": "eat",
+    "meaning": "Yemek yemek",
+    "example": "Do you want to eat here?",
+    "translation": "Burada yemek ister misin?",
+    "hint": "“Eat here” yemeği orada yiyeceğini söyler."
+  },
+  {
+    "front": "drink",
+    "meaning": "İçmek",
+    "example": "Do you drink coffee?",
+    "translation": "Kahve içer misin?",
+    "hint": "Alışkanlık sorarken “Do you drink ...?” kullan."
+  },
+  {
+    "front": "milk",
+    "meaning": "Süt",
+    "example": "Would you like milk in your coffee?",
+    "translation": "Kahvene süt ister misin?",
+    "hint": "Miktar istemek için “some milk” diyebilirsin."
+  },
+  {
+    "front": "egg",
+    "meaning": "Yumurta",
+    "example": "Do you want an egg with your toast?",
+    "translation": "Tostunun yanında yumurta ister misin?",
+    "hint": "Tek bir yumurta “an egg” olur."
+  },
+  {
+    "front": "rice",
+    "meaning": "Pirinç, pilav",
+    "example": "Can I have rice with that?",
+    "translation": "Yanında pilav alabilir miyim?",
+    "hint": "Pişmişse Türkçede çoğu zaman “pilav” daha doğal."
+  },
+  {
+    "front": "chicken",
+    "meaning": "Tavuk",
+    "example": "I'll have the chicken, please.",
+    "translation": "Tavuk alayım, lütfen.",
+    "hint": "Menüde tavuk yemeği için de sadece “chicken” denir."
+  },
+  {
+    "front": "fish",
+    "meaning": "Balık",
+    "example": "Do you have any fish today?",
+    "translation": "Bugün balığınız var mı?",
+    "hint": "Bir restoranda günün balığını sorabilirsin."
+  },
+  {
+    "front": "vegetable",
+    "meaning": "Sebze",
+    "example": "Which vegetables come with it?",
+    "translation": "Yanında hangi sebzeler geliyor?",
+    "hint": "Birden fazla çeşit varsa “vegetables” kullan."
+  },
+  {
+    "front": "fruit",
+    "meaning": "Meyve",
+    "example": "Let's get some fruit for breakfast.",
+    "translation": "Kahvaltı için biraz meyve alalım.",
+    "hint": "Genel meyve alışverişinde “some fruit” yeter."
+  },
+  {
+    "front": "apple",
+    "meaning": "Elma",
+    "example": "I take an apple to work every day.",
+    "translation": "Her gün işe bir elma götürürüm.",
+    "hint": "“An apple” bir elma, “two apples” iki elma."
+  },
+  {
+    "front": "banana",
+    "meaning": "Muz",
+    "example": "Is there a banana in your bag?",
+    "translation": "Çantanda muz var mı?",
+    "hint": "Tek bir muz için “a banana” de."
+  },
+  {
+    "front": "sugar",
+    "meaning": "Şeker",
+    "example": "No sugar for me, thanks.",
+    "translation": "Ben şeker almayayım, teşekkürler.",
+    "hint": "Çay ya da kahve söylerken böyle kısa bir cevap verebilirsin."
+  },
+  {
+    "front": "salt",
+    "meaning": "Tuz",
+    "example": "Could you pass the salt?",
+    "translation": "Tuzu uzatır mısın?",
+    "hint": "Sofrada “pass” bir şeyi elden uzatmak demek."
+  },
+  {
+    "front": "hot",
+    "meaning": "Sıcak",
+    "example": "Careful, the soup is hot.",
+    "translation": "Dikkat et, çorba sıcak.",
+    "hint": "Yemek kadar hava için de “hot” kullanılır."
+  },
+  {
+    "front": "cold",
+    "meaning": "Soğuk",
+    "example": "Can I get a glass of cold water?",
+    "translation": "Bir bardak soğuk su alabilir miyim?",
+    "hint": "“Cold water” soğuk su, “ice water” buzlu su."
+  },
+  {
+    "front": "glass",
+    "meaning": "Bardak",
+    "example": "I'd like a glass of water.",
+    "translation": "Bir bardak su alabilir miyim?",
+    "hint": "Miktarı “a glass of” ile belirt."
+  },
+  {
+    "front": "juice",
+    "meaning": "Meyve suyu",
+    "example": "Can I get an orange juice, please?",
+    "translation": "Bir portakal suyu alabilir miyim, lütfen?",
+    "hint": "Sipariş verirken meyvenin adını başa koyabilirsin: “orange juice”."
+  },
+  {
+    "front": "day",
+    "meaning": "Gün",
+    "example": "Have a nice day!",
+    "translation": "İyi günler!",
+    "hint": "Birinden ayrılırken bu dileği sık duyarsın."
+  },
+  {
+    "front": "week",
+    "meaning": "Hafta",
+    "example": "I work five days a week.",
+    "translation": "Haftada beş gün çalışıyorum.",
+    "hint": "“A week” burada “haftada” demek."
+  },
+  {
+    "front": "month",
+    "meaning": "Ay",
+    "example": "I'm moving next month.",
+    "translation": "Gelecek ay taşınıyorum.",
+    "hint": "“Next month” önüne edat almaz."
+  },
+  {
+    "front": "year",
+    "meaning": "Yıl, sene",
+    "example": "I go there once a year.",
+    "translation": "Oraya yılda bir giderim.",
+    "hint": "“Once a year” yılda bir kez demek."
+  },
+  {
+    "front": "morning",
+    "meaning": "Sabah",
+    "example": "I drink tea in the morning.",
+    "translation": "Sabah çay içerim.",
+    "hint": "Genel bir sabah alışkanlığı için “in the morning” de."
+  },
+  {
+    "front": "afternoon",
+    "meaning": "Öğleden sonra",
+    "example": "I have class in the afternoon.",
+    "translation": "Öğleden sonra dersim var.",
+    "hint": "“This afternoon” bugün öğleden sonra demek."
+  },
+  {
+    "front": "evening",
+    "meaning": "Akşam",
+    "example": "I'm free this evening.",
+    "translation": "Bu akşam boşum.",
+    "hint": "“This evening” önüne “in” koymana gerek yok."
+  },
+  {
+    "front": "night",
+    "meaning": "Gece",
+    "example": "It's quiet here at night.",
+    "translation": "Burası geceleri sessiz.",
+    "hint": "Gece vakti için “at night” kalıbını kullan."
+  },
+  {
+    "front": "minute",
+    "meaning": "Dakika",
+    "example": "Give me a minute, please.",
+    "translation": "Bana bir dakika ver, lütfen.",
+    "hint": "“A minute” bazen sadece kısa bir süre demek."
+  },
+  {
+    "front": "hour",
+    "meaning": "Saat, bir saatlik süre",
+    "example": "The bus takes an hour.",
+    "translation": "Otobüsle bir saat sürüyor.",
+    "hint": "Baştaki h okunmadığı için “an hour” denir."
+  }
+]

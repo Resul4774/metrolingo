@@ -7,6 +7,14 @@ export const englishDecks = {
   feelings: "Duygular & İletişim",
 };
 
+export const englishExpansionDecks = {
+  a1_expansion: "A1 · Günlük Temel İngilizce",
+  a2_expansion: "A2 · İş, Seyahat ve Günlük İşler",
+  b1_expansion: "B1 · Günlük Öbek Fiiller ve İletişim",
+  b2_expansion: "B2 · İş Birliği ve Tartışma",
+  c1_expansion: "C1 · Akıcı ve Ölçülü İletişim",
+};
+
 export const intermediateDecks = {
   b1_phrasal: "B1 · Öbek Fiiller",
   b1_workplace: "B1 · İş & Toplantılar",

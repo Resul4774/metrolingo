@@ -9,6 +9,7 @@ import C1 from "../src/data/curriculum/C1";
 import {
   advancedDecks,
   englishDecks,
+  englishExpansionDecks,
   intermediateDecks,
   upperIntermediateDecks,
 } from "../src/data/decks";
@@ -37,6 +38,7 @@ test("English pack schemas, unique entries and complete Yol coverage", () => {
     ...intermediateDecks,
     ...upperIntermediateDecks,
     ...advancedDecks,
+    ...englishExpansionDecks,
   };
   for (const deck of Object.keys(decks)) {
     const rows = pack<Omit<Card, "id">>(deck);
@@ -49,7 +51,7 @@ test("English pack schemas, unique entries and complete Yol coverage", () => {
         ),
         id,
       ).toBe(true);
-      if (Object.hasOwn(englishDecks, deck)) {
+      if (Object.hasOwn(englishDecks, deck) || /^a[12]_expansion$/.test(deck)) {
         expect(nonempty(card.hint), id).toBe(true);
       }
       const entry = [card.front, card.meaning!]
@@ -163,11 +165,14 @@ test("English pack schemas, unique entries and complete Yol coverage", () => {
       const groups: { deck: string; first?: number; end?: number }[] = [
         unit,
         ...("extraCards" in unit ? (unit.extraCards ?? []) : []),
+        unit.expansionCards,
       ];
       for (const group of groups) {
         const prefix =
-          level === "A1" || level === "A2" ? undefined : level.toLowerCase();
-        expect(group.deck.match(/^(b1|b2|c1)_/)?.[1]).toBe(prefix);
+          group === unit.expansionCards || (level !== "A1" && level !== "A2")
+            ? level.toLowerCase()
+            : undefined;
+        expect(group.deck.match(/^(a1|a2|b1|b2|c1)_/)?.[1]).toBe(prefix);
         const slice =
           cards.get(group.deck)?.slice(group.first, group.end) ?? [];
         expect(slice.length, unit.title).toBeGreaterThanOrEqual(5);
@@ -264,7 +269,7 @@ test("a first B1 visit offline opens Teach-First vocab, grammar and interactive 
   expect(unitTexts.some((t) => /Daha Sakin Bir Masa/.test(t))).toBe(true);
   expect(unitTexts.some((t) => /Dinleme & Gölgeleme/.test(t))).toBe(true);
   expect(unitTexts.some((t) => /Ünite Sınavı/.test(t))).toBe(true);
-  expect(b1Requests.size).toBe(8);
+  expect(b1Requests.size).toBe(9);
 
   // Active Step 1 opens Teach-First VocabLesson on "agenda"
   await unit.locator('[data-node-status="active"]').click();
@@ -302,8 +307,8 @@ test("a first B1 visit offline opens Teach-First vocab, grammar and interactive 
 });
 
 for (const [level, units, deckCount] of [
-  ["B2", B2, 6],
-  ["C1", C1, 5],
+  ["B2", B2, 7],
+  ["C1", C1, 6],
 ] as const) {
   test(`first ${level} visit and offline study work seamlessly`, async ({
     page,

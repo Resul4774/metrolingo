@@ -32,7 +32,7 @@ export type RoleplayTurn = {
 export type RoleplayScenario = {
   id: string;
   lang: Lang;
-  level: "A1" | "A2" | "N5";
+  level: "A1" | "A2" | "B1" | "B2" | "C1" | "N5";
   unitIndex: number;
   titleTr: string;
   subtitleTr: string;

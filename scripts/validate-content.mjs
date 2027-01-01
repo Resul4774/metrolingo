@@ -253,6 +253,48 @@ console.log(
   `Validated ${tokenCount} story tokens. Zero duplicate IDs, duplicate word-and-meaning pairs, generic or empty notes, or missing reading and romaji fields.`,
 );
 
+const englishCardPacks = {
+  base: { daily: 50, travel: 40, shopping: 40, work: 40, time: 40, feelings: 40, a1_expansion: 75, a2_expansion: 75 },
+  B1: { b1_phrasal: 30, b1_workplace: 30, b1_opinions: 30, b1_idioms: 30, b1_problems: 30, b1_expansion: 200 },
+  B2: { b2_leadership: 25, b2_coordination: 25, b2_collocations: 25, b2_debate: 25, b2_idioms: 25, b2_recovery: 25, b2_expansion: 225 },
+  C1: { c1_precision: 30, c1_executive: 30, c1_idioms: 30, c1_collocations: 30, c1_rhetoric: 30, c1_expansion: 225 },
+};
+const englishPairs = new Set();
+const expansionFronts = new Set();
+const existingFronts = new Set();
+const normalizeEnglish = (value) =>
+  value.normalize("NFKC").trim().replace(/\s+/gu, " ").replace(/’/g, "'").toLowerCase();
+
+for (const [name, expectedCount] of Object.entries(
+  Object.assign({}, ...Object.values(englishCardPacks)),
+)) {
+  const raw = readFileSync(new URL(`../src/data/en/${name}.json`, import.meta.url), "utf8");
+  sourcePacks.set(name, raw);
+  const cards = JSON.parse(raw);
+  assert.equal(cards.length, expectedCount, `English pack size: ${name}`);
+  for (const card of cards) {
+    const id = `${name}/${card.front}`;
+    unique(ids, id, "Duplicate card ID");
+    for (const field of ["front", "meaning", "example", "translation"]) {
+      required(card[field], `${id}: ${field}`);
+    }
+    const front = normalizeEnglish(card.front);
+    const meaning = normalize(card.meaning).replace(/\s+/gu, " ");
+    unique(englishPairs, JSON.stringify([front, meaning]), "Duplicate English word and meaning");
+    if (name.endsWith("_expansion")) {
+      unique(expansionFronts, front, "Duplicate expansion headword");
+      if (/^a[12]_expansion$/.test(name)) required(card.hint, `${id}: hint`);
+    } else {
+      existingFronts.add(front);
+    }
+  }
+}
+for (const front of expansionFronts) {
+  assert(!existingFronts.has(front), `Expansion headword already exists: ${front}`);
+}
+assert.equal(englishPairs.size, 1500);
+console.log(`Validated ${englishPairs.size} English cards, including ${expansionFronts.size} expansion cards. Zero duplicate IDs or word-and-meaning pairs.`);
+
 const contrastRaw = readFileSync(
   new URL("../src/data/en/contrast_drills.json", import.meta.url),
   "utf8",
@@ -315,11 +357,12 @@ console.log(
 );
 
 const roleplayPacks = [
-  { lang: "en", expectedCount: 5, validLevels: new Set(["A1", "A2"]) },
+  { lang: "en", expectedCount: 11, validLevels: new Set(["A1", "A2", "B1", "B2", "C1"]) },
   { lang: "jp", expectedCount: 6, validLevels: new Set(["N5"]) },
 ];
 const roleplayContents = new Map();
 const seenRoleplayIds = new Set();
+const newRoleplayCounts = new Map([["B1", 0], ["B2", 0], ["C1", 0]]);
 
 for (const cfg of roleplayPacks) {
   const raw = readFileSync(
@@ -333,8 +376,10 @@ for (const cfg of roleplayPacks) {
     `${cfg.lang}/roleplays.json must have ${cfg.expectedCount} scenarios`,
   );
 
+  const occupiedUnits = new Set();
   for (const sc of scenarios) {
     unique(seenRoleplayIds, sc.id, "Duplicate roleplay scenario ID");
+    unique(ids, sc.id, "Duplicate content ID");
     assert.equal(sc.lang, cfg.lang, `${sc.id}: lang mismatch`);
     assert(
       cfg.validLevels.has(sc.level),
@@ -344,6 +389,12 @@ for (const cfg of roleplayPacks) {
       Number.isInteger(sc.unitIndex) && sc.unitIndex >= 0,
       `${sc.id}: invalid unitIndex`,
     );
+    unique(occupiedUnits, `${sc.level}/${sc.unitIndex}`, "Multiple roleplays in one unit");
+    const newScenario = cfg.lang === "en" && newRoleplayCounts.has(sc.level);
+    if (newScenario) {
+      newRoleplayCounts.set(sc.level, newRoleplayCounts.get(sc.level) + 1);
+      assert.equal(sc.turns.length, 5, `${sc.id}: expected 5 turns`);
+    }
     for (const field of [
       "titleTr",
       "subtitleTr",
@@ -389,6 +440,7 @@ for (const cfg of roleplayPacks) {
     const choiceIds = new Set();
     for (const turn of sc.turns) {
       const tLabel = `${sc.id}/${turn.id}`;
+      if (newScenario) unique(ids, turn.id, "Duplicate turn ID");
       required(turn.npcLine?.text, `${tLabel}: npcLine.text`);
       required(
         turn.npcLine?.translationTr,
@@ -407,6 +459,7 @@ for (const cfg of roleplayPacks) {
         `${tLabel}: must have 3 choices`,
       );
       const tones = new Set();
+      const reactions = new Set();
       for (const ch of turn.choices) {
         const cLabel = `${tLabel}/${ch.id}`;
         unique(choiceIds, ch.id, `${sc.id}: duplicate choice ID`);
@@ -420,6 +473,11 @@ for (const cfg of roleplayPacks) {
         );
         explanation(ch.coachTr, `${cLabel}: coachTr`);
         tones.add(ch.tone);
+        if (newScenario) {
+          unique(ids, ch.id, "Duplicate choice ID");
+          unique(reactions, ch.npcReaction.text, `${tLabel}: repeated NPC reaction`);
+          if (ch.tone !== "natural") assert.equal(ch.nextTurnId, turn.id, cLabel);
+        }
         if (cfg.lang === "jp") {
           annotated(ch.furigana, ch.romaji, `${cLabel} choice`);
           annotated(
@@ -460,6 +518,9 @@ for (const cfg of roleplayPacks) {
   console.log(
     `Validated ${scenarios.length} ${cfg.lang.toUpperCase()} roleplay scenarios (valid graphs, coaching, and ${cfg.lang === "jp" ? "furigana/romaji/丁寧語" : "pragmatic tones"}).`,
   );
+}
+for (const [level, count] of newRoleplayCounts) {
+  assert.equal(count, 2, `${level}: expected two roleplays`);
 }
 
 if (process.argv.includes("--precache")) {
@@ -511,6 +572,6 @@ if (process.argv.includes("--precache")) {
     );
   }
   console.log(
-    `Workbox precaches all ${sourcePacks.size} N5–N1 JSON packs, contrast_drills.json, both EN/JP roleplays.json packs, and ${Object.keys(lists).length} curriculum modules.`,
+    `Workbox precaches all ${sourcePacks.size} validated content packs, contrast_drills.json, both EN/JP roleplays.json packs, and ${Object.keys(lists).length} Japanese curriculum modules.`,
   );
 }

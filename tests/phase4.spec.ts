@@ -464,7 +464,7 @@ test("listening works in both languages offline and v1–v4 backups restore", as
   const en = page.getByRole("region", { name: "İngilizce A1–C1" });
   await expect(
     en.getByText("Pekiştirilen kartlar").locator(".."),
-  ).toContainText("1 / 700");
+  ).toContainText("1 / 1500");
   await expect(
     en.getByText("Tamamlanan dil bilgisi dersleri").locator(".."),
   ).toContainText("1 /");

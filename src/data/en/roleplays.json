@@ -1318,5 +1318,1589 @@
       "text": "All set! Enjoy those fresh apples and strawberries!",
       "translationTr": "Tamamdır! Taze elmaların ve çileklerin tadını çıkarın!"
     }
+  },
+  {
+    "id": "en/b1-job-interview",
+    "lang": "en",
+    "level": "B1",
+    "unitIndex": 0,
+    "titleTr": "İlk İş Görüşmesi",
+    "subtitleTr": "Deneyimini örnekle anlat ve görüşmeyi kapat",
+    "settingTr": "Bir kafenin servis ekibindeki açık pozisyon için görüşmeye geldin. Daha önce bir fırında çalıştın.",
+    "npcName": "Maya",
+    "npcRoleTr": "Kafe Müdürü",
+    "npcAvatar": "☕",
+    "startTurnId": "b1-job-interview-t1",
+    "turns": [
+      {
+        "id": "b1-job-interview-t1",
+        "npcLine": {
+          "text": "Thanks for coming in. Could you tell me a little about yourself?",
+          "translationTr": "Geldiğin için teşekkürler. Biraz kendinden bahseder misin?"
+        },
+        "promptTr": "Önceki işini ve yeni işe neden başvurduğunu kısaca anlat.",
+        "choices": [
+          {
+            "id": "b1-job-interview-t1-n",
+            "text": "I worked in a bakery for a year, and I'd like to do more customer-facing work.",
+            "translationTr": "Bir yıl fırında çalıştım ve müşterilerle daha çok iletişim kurabileceğim bir iş istiyorum.",
+            "tone": "natural",
+            "registerTagTr": "İşe Bağlayan Tanıtım",
+            "npcReaction": {
+              "text": "That background sounds useful here.",
+              "translationTr": "Bu deneyim burada işine yarar gibi görünüyor."
+            },
+            "coachTr": "İki kısa bilgi yeter. Önce deneyimini, ardından bu işte neyi yapmak istediğini söyleyince girişin netleşiyor.",
+            "nextTurnId": "b1-job-interview-t2"
+          },
+          {
+            "id": "b1-job-interview-t1-a",
+            "text": "Well, I can tell you my whole life story if you have time.",
+            "translationTr": "Vaktiniz varsa size hayat hikâyemin tamamını anlatabilirim.",
+            "tone": "awkward",
+            "registerTagTr": "Fazla Geniş Giriş",
+            "npcReaction": {
+              "text": "Let's start with the last place you worked.",
+              "translationTr": "En son çalıştığın yerle başlayalım."
+            },
+            "coachTr": "Bu soru kısa bir iş özeti için fırsat. Son işinden başlayıp ilgini çeken bir yönü ekleyebilirsin.",
+            "nextTurnId": "b1-job-interview-t1"
+          },
+          {
+            "id": "b1-job-interview-t1-w",
+            "text": "Do I get a staff discount on coffee?",
+            "translationTr": "Çalışanlara kahvede indirim oluyor mu?",
+            "tone": "wrong",
+            "registerTagTr": "Soruya Yanıt Vermiyor",
+            "npcReaction": {
+              "text": "We can talk about benefits later. For now, tell me about yourself.",
+              "translationTr": "Yan hakları sonra konuşabiliriz. Şimdilik biraz kendinden bahset."
+            },
+            "coachTr": "Yan haklar sonraya kalabilir. İlk cevapta iş deneyimini ve neden başvurduğunu anlatman yeterli.",
+            "nextTurnId": "b1-job-interview-t1"
+          }
+        ]
+      },
+      {
+        "id": "b1-job-interview-t2",
+        "npcLine": {
+          "text": "What did you do when the bakery got really busy?",
+          "translationTr": "Fırın çok yoğunlaştığında ne yapardın?"
+        },
+        "promptTr": "Yoğun bir anda ne yaptığını tek bir somut örnekle anlat.",
+        "choices": [
+          {
+            "id": "b1-job-interview-t2-n",
+            "text": "When the queue got long, I took orders while my coworker packed them. That kept the line moving.",
+            "translationTr": "Kuyruk uzayınca ben siparişleri aldım, iş arkadaşım da paketledi. Böylece sıra ilerledi.",
+            "tone": "natural",
+            "registerTagTr": "Somut ve Kısa",
+            "npcReaction": {
+              "text": "That's a good example of working as a team.",
+              "translationTr": "Ekip çalışmasına iyi bir örnek."
+            },
+            "coachTr": "Durumu, kendi yaptığını ve sonucu sırayla söyle. Bu küçük örnek, “I work well in a team” demekten daha çok şey anlatıyor.",
+            "nextTurnId": "b1-job-interview-t3"
+          },
+          {
+            "id": "b1-job-interview-t2-a",
+            "text": "I worked harder than everyone else, honestly.",
+            "translationTr": "Açıkçası herkesten daha çok çalıştım.",
+            "tone": "awkward",
+            "registerTagTr": "Kendini Öne Çıkaran",
+            "npcReaction": {
+              "text": "What did you actually do to help with the queue?",
+              "translationTr": "Peki kuyruğun ilerlemesi için tam olarak ne yaptın?"
+            },
+            "coachTr": "Başkalarıyla kıyaslamana gerek yok. Siparişleri alman gibi gözle görülür bir adımı anlat.",
+            "nextTurnId": "b1-job-interview-t2"
+          },
+          {
+            "id": "b1-job-interview-t2-w",
+            "text": "I usually take the bus to work.",
+            "translationTr": "İşe genelde otobüsle giderim.",
+            "tone": "wrong",
+            "registerTagTr": "Konu Dışı",
+            "npcReaction": {
+              "text": "I meant what you did during a busy shift.",
+              "translationTr": "Yoğun bir vardiyada ne yaptığını sormuştum."
+            },
+            "coachTr": "Buradaki “busy” iş yerindeki yoğunluğu anlatıyor. Bir vardiyada işlerin aksamasını nasıl önlediğini söyle.",
+            "nextTurnId": "b1-job-interview-t2"
+          }
+        ]
+      },
+      {
+        "id": "b1-job-interview-t3",
+        "npcLine": {
+          "text": "We're busiest at weekends. When would you be able to work?",
+          "translationTr": "En yoğun günlerimiz hafta sonu. Ne zaman çalışabilirsin?"
+        },
+        "promptTr": "Cumartesi çalışabildiğini, pazarları ise ancak öğleden sonra gelebileceğini söyle.",
+        "choices": [
+          {
+            "id": "b1-job-interview-t3-n",
+            "text": "I can work Saturdays, and I'm free on Sundays after two.",
+            "translationTr": "Cumartesileri çalışabilirim. Pazarları da ikiden sonra müsaitim.",
+            "tone": "natural",
+            "registerTagTr": "Net Müsaitlik",
+            "npcReaction": {
+              "text": "That could work with our current rota.",
+              "translationTr": "Bu, mevcut vardiya düzenimize uyabilir."
+            },
+            "coachTr": "“I'm free ... after two” hem sınırını açıkça söyler hem de yapabileceğin vardiyayı gösterir.",
+            "nextTurnId": "b1-job-interview-t4"
+          },
+          {
+            "id": "b1-job-interview-t3-a",
+            "text": "I can probably work whenever. We'll see.",
+            "translationTr": "Herhâlde her zaman çalışabilirim. Bakarız.",
+            "tone": "awkward",
+            "registerTagTr": "Belirsiz Müsaitlik",
+            "npcReaction": {
+              "text": "I need to know which weekend shifts I can count on you for.",
+              "translationTr": "Hangi hafta sonu vardiyalarında sana güvenebileceğimi bilmem gerekiyor."
+            },
+            "coachTr": "Sana uyan gün ve saati baştan söyle. “Probably” burada karşı tarafın vardiya planlamasını zorlaştırır.",
+            "nextTurnId": "b1-job-interview-t3"
+          },
+          {
+            "id": "b1-job-interview-t3-w",
+            "text": "I can't work at weekends at all.",
+            "translationTr": "Hafta sonları hiç çalışamam.",
+            "tone": "wrong",
+            "registerTagTr": "Verilen Duruma Uymuyor",
+            "npcReaction": {
+              "text": "In that case, this role would be hard to fit around your schedule.",
+              "translationTr": "O durumda bu işi programına uydurmak zor olur."
+            },
+            "coachTr": "Hafta sonunun bir kısmı sana uyuyor. Tamamen kapatmak yerine cumartesiyi ve pazar öğleden sonrayı belirt.",
+            "nextTurnId": "b1-job-interview-t3"
+          }
+        ]
+      },
+      {
+        "id": "b1-job-interview-t4",
+        "npcLine": {
+          "text": "Is there anything you'd like to ask me about the role?",
+          "translationTr": "İşle ilgili bana sormak istediğin bir şey var mı?"
+        },
+        "promptTr": "İlk vardiyalarda nasıl eğitim alacağını sor.",
+        "choices": [
+          {
+            "id": "b1-job-interview-t4-n",
+            "text": "Could you tell me what training is like in the first week?",
+            "translationTr": "İlk hafta eğitimin nasıl olduğunu anlatabilir misiniz?",
+            "tone": "natural",
+            "registerTagTr": "İşe Dair Açık Soru",
+            "npcReaction": {
+              "text": "You'll shadow an experienced server for your first two shifts.",
+              "translationTr": "İlk iki vardiyada deneyimli bir çalışanın yanında işi izleyeceksin."
+            },
+            "coachTr": "“What training is like” karşı tarafa nasıl bir süreç olduğunu anlatma alanı tanıyor. Tek soruya odaklanman da iyi.",
+            "nextTurnId": "b1-job-interview-t5"
+          },
+          {
+            "id": "b1-job-interview-t4-a",
+            "text": "So you're going to train me, right?",
+            "translationTr": "Yani bana eğitim vereceksiniz, değil mi?",
+            "tone": "awkward",
+            "registerTagTr": "Onay Bekleyen Soru",
+            "npcReaction": {
+              "text": "Yes. Is there anything specific you'd like to know?",
+              "translationTr": "Evet. Özellikle merak ettiğin bir şey var mı?"
+            },
+            "coachTr": "“Right?” ile sadece onay alırsın. Eğitimde ne yapacağını öğrenmek için açık bir soru sor.",
+            "nextTurnId": "b1-job-interview-t4"
+          },
+          {
+            "id": "b1-job-interview-t4-w",
+            "text": "What time does the last bus leave?",
+            "translationTr": "Son otobüs kaçta kalkıyor?",
+            "tone": "wrong",
+            "registerTagTr": "İşle İlgili Soruyu Kaçırıyor",
+            "npcReaction": {
+              "text": "I'm not sure about buses, but I can explain how our shifts work.",
+              "translationTr": "Otobüsleri bilmiyorum ama vardiyalarımızın nasıl işlediğini anlatabilirim."
+            },
+            "coachTr": "Ulaşım da önemli olabilir. Şu anda işin ilk günlerinde nasıl destek alacağını soruyorsun.",
+            "nextTurnId": "b1-job-interview-t4"
+          }
+        ]
+      },
+      {
+        "id": "b1-job-interview-t5",
+        "npcLine": {
+          "text": "We're finishing interviews on Thursday. Is there anything else before we wrap up?",
+          "translationTr": "Görüşmeleri perşembe bitiriyoruz. Kapatmadan önce başka bir şey var mı?"
+        },
+        "promptTr": "Teşekkür et ve ne zaman haber bekleyebileceğini kibarca sor.",
+        "choices": [
+          {
+            "id": "b1-job-interview-t5-n",
+            "text": "Thanks for your time. When should I expect to hear back?",
+            "translationTr": "Vakit ayırdığınız için teşekkür ederim. Ne zaman haber bekleyebilirim?",
+            "tone": "natural",
+            "registerTagTr": "Nazik Kapanış",
+            "npcReaction": {
+              "text": "I'll call or email you by Friday afternoon.",
+              "translationTr": "Cuma öğleden sonraya kadar ararım ya da e-posta gönderirim."
+            },
+            "coachTr": "Önce teşekkür etmen iyi bir kapanış. “Hear back” bu bağlamda başvuruna dönüş almak demek.",
+            "nextTurnId": null
+          },
+          {
+            "id": "b1-job-interview-t5-a",
+            "text": "So, am I hired or not?",
+            "translationTr": "Eee, işe alındım mı alınmadım mı?",
+            "tone": "awkward",
+            "registerTagTr": "Sonucu Zorluyor",
+            "npcReaction": {
+              "text": "We haven't made a decision yet. A few interviews are still coming up.",
+              "translationTr": "Henüz karar vermedik. Birkaç görüşmemiz daha var."
+            },
+            "coachTr": "Kararı hemen istemek yerine takvimi sor. Böylece ne zaman dönüş olacağını öğrenirsin.",
+            "nextTurnId": "b1-job-interview-t5"
+          },
+          {
+            "id": "b1-job-interview-t5-w",
+            "text": "Great, I'll start tomorrow morning.",
+            "translationTr": "Harika, yarın sabah başlarım.",
+            "tone": "wrong",
+            "registerTagTr": "Onay Var Sayıyor",
+            "npcReaction": {
+              "text": "We haven't offered the job yet. We'll let you know after Thursday.",
+              "translationTr": "Henüz iş teklif etmedik. Perşembeden sonra haber vereceğiz."
+            },
+            "coachTr": "Görüşmenin bittiğini duydun, işe alındığını değil. Karşı tarafın ne zaman dönüş yapacağını sorabilirsin.",
+            "nextTurnId": "b1-job-interview-t5"
+          }
+        ]
+      }
+    ],
+    "closingLine": {
+      "text": "Thanks for coming in. I'll be in touch on Friday.",
+      "translationTr": "Geldiğin için teşekkürler. Cuma günü sana döneceğim."
+    }
+  },
+  {
+    "id": "en/b1-hotel-mix-up",
+    "lang": "en",
+    "level": "B1",
+    "unitIndex": 5,
+    "titleTr": "Otelde Rezervasyon Karışıklığı",
+    "subtitleTr": "Tarihi teyit et ve çözüm iste",
+    "settingTr": "Akşam otele vardın. Bu gece için iki ayrı yataklı oda ayırttın ama resepsiyonda rezervasyon yarın görünüyor.",
+    "npcName": "Sam",
+    "npcRoleTr": "Resepsiyon Görevlisi",
+    "npcAvatar": "🏨",
+    "startTurnId": "b1-hotel-mix-up-t1",
+    "turns": [
+      {
+        "id": "b1-hotel-mix-up-t1",
+        "npcLine": {
+          "text": "Good evening. I can see a booking in your name, but it's for tomorrow.",
+          "translationTr": "İyi akşamlar. Adınıza bir rezervasyon görüyorum ama yarın için."
+        },
+        "promptTr": "Karışıklığı suçlamadan belirt ve onay e-postanı göstermeyi teklif et.",
+        "choices": [
+          {
+            "id": "b1-hotel-mix-up-t1-n",
+            "text": "I think there may be a mix-up. My confirmation says tonight. Can I show you the email?",
+            "translationTr": "Sanırım bir karışıklık olmuş olabilir. Onayda bu gece yazıyor. E-postayı gösterebilir miyim?",
+            "tone": "natural",
+            "registerTagTr": "Nazik ve Somut",
+            "npcReaction": {
+              "text": "Of course. Let's check what it says.",
+              "translationTr": "Elbette. Bakalım ne yazıyor."
+            },
+            "coachTr": "“There may be a mix-up” sorunu kişiselleştirmeden açar. Onayı göstermek de çözüm için somut bir adım.",
+            "nextTurnId": "b1-hotel-mix-up-t2"
+          },
+          {
+            "id": "b1-hotel-mix-up-t1-a",
+            "text": "You've got it wrong. Fix it, please.",
+            "translationTr": "Yanlış yapmışsınız. Düzeltin lütfen.",
+            "tone": "awkward",
+            "registerTagTr": "Suçlayıcı Açılış",
+            "npcReaction": {
+              "text": "I'll check the booking, but could you show me the dates you were given?",
+              "translationTr": "Rezervasyona bakacağım. Size verilen tarihleri gösterir misiniz?"
+            },
+            "coachTr": "“Please” eklesen de “You've got it wrong” suçlama gibi gelebilir. Kendi onayında gördüğün tarihi paylaşarak başla.",
+            "nextTurnId": "b1-hotel-mix-up-t1"
+          },
+          {
+            "id": "b1-hotel-mix-up-t1-w",
+            "text": "Tomorrow is fine. We'll come back tomorrow.",
+            "translationTr": "Yarın olur. Yarın geri geliriz.",
+            "tone": "wrong",
+            "registerTagTr": "Bu Geceyi Atlıyor",
+            "npcReaction": {
+              "text": "Are you sure? Do you already have somewhere to stay tonight?",
+              "translationTr": "Emin misiniz? Bu gece kalacak başka yeriniz var mı?"
+            },
+            "coachTr": "Hedefin bu gece kalmak. Tarihi kabul etmeden önce elindeki onayı göster.",
+            "nextTurnId": "b1-hotel-mix-up-t1"
+          }
+        ]
+      },
+      {
+        "id": "b1-hotel-mix-up-t2",
+        "npcLine": {
+          "text": "I see tonight's date here. What type of room did you book?",
+          "translationTr": "Burada bu gecenin tarihini görüyorum. Ne tür bir oda ayırtmıştınız?"
+        },
+        "promptTr": "İki ayrı yataklı oda istediğini açıkla.",
+        "choices": [
+          {
+            "id": "b1-hotel-mix-up-t2-n",
+            "text": "A twin room, please. We're travelling together and need two separate beds.",
+            "translationTr": "İki ayrı yataklı oda, lütfen. Birlikte seyahat ediyoruz ve ayrı yataklara ihtiyacımız var.",
+            "tone": "natural",
+            "registerTagTr": "Net Oda Talebi",
+            "npcReaction": {
+              "text": "Thanks, I'll check for a twin for tonight.",
+              "translationTr": "Teşekkürler, bu gece boş iki ayrı yataklı oda var mı bakayım."
+            },
+            "coachTr": "“Twin room” iki ayrı yatak demek. “Two separate beds” diyerek talebini iyice netleştirdin.",
+            "nextTurnId": "b1-hotel-mix-up-t3"
+          },
+          {
+            "id": "b1-hotel-mix-up-t2-a",
+            "text": "Any room is fine, as long as it's the one I booked.",
+            "translationTr": "Ayırttığım oda olduğu sürece herhangi bir oda olur.",
+            "tone": "awkward",
+            "registerTagTr": "Çelişkili Talep",
+            "npcReaction": {
+              "text": "Could you tell me what was in the room you booked?",
+              "translationTr": "Ayırttığınız odanın özelliklerini söyler misiniz?"
+            },
+            "coachTr": "“Any room” esneklik bildiriyor ama iki yatak senin için önemli. İhtiyacını doğrudan söyle.",
+            "nextTurnId": "b1-hotel-mix-up-t2"
+          },
+          {
+            "id": "b1-hotel-mix-up-t2-w",
+            "text": "A double room is what we need.",
+            "translationTr": "Çift kişilik yataklı oda istiyoruz.",
+            "tone": "wrong",
+            "registerTagTr": "Oda Tipi Karışıyor",
+            "npcReaction": {
+              "text": "A double has one large bed. Is that what you want?",
+              "translationTr": "Çift kişilik odada tek büyük yatak var. İstediğiniz bu mu?"
+            },
+            "coachTr": "“Double” genellikle bir çift kişilik yatak, “twin” ise iki ayrı yatak demek. Burada “twin” kullan.",
+            "nextTurnId": "b1-hotel-mix-up-t2"
+          }
+        ]
+      },
+      {
+        "id": "b1-hotel-mix-up-t3",
+        "npcLine": {
+          "text": "Our twin rooms are full, but we could put a folding bed in a double room.",
+          "translationTr": "İki ayrı yataklı odalar dolu ama çift kişilik odaya katlanır yatak koyabiliriz."
+        },
+        "promptTr": "Geçici çözümü değerlendir ve ek ücret olup olmadığını sor.",
+        "choices": [
+          {
+            "id": "b1-hotel-mix-up-t3-n",
+            "text": "That could work. Would there be an extra charge for the folding bed?",
+            "translationTr": "Olabilir. Katlanır yatak için ek ücret alınır mı?",
+            "tone": "natural",
+            "registerTagTr": "Çözüme Açık ve Net",
+            "npcReaction": {
+              "text": "No, we can add it at no extra charge because of the mix-up.",
+              "translationTr": "Hayır, karışıklık nedeniyle ücretsiz ekleyebiliriz."
+            },
+            "coachTr": "“That could work” seçeneğe açık olduğunu gösteriyor. Ücret sorusu da kabul etmeden önce koşulu netleştiriyor.",
+            "nextTurnId": "b1-hotel-mix-up-t4"
+          },
+          {
+            "id": "b1-hotel-mix-up-t3-a",
+            "text": "Sure, whatever. Just give us a room.",
+            "translationTr": "Olur, neyse işte. Yeter ki bir oda verin.",
+            "tone": "awkward",
+            "registerTagTr": "Aceleci Kabul",
+            "npcReaction": {
+              "text": "I can do that. Is there anything you want to check before I confirm it?",
+              "translationTr": "Olur. Onaylamadan önce sormak istediğiniz bir şey var mı?"
+            },
+            "coachTr": "Yorgun olman anlaşılır. Yine de “extra charge” diye sormak sonradan sürprizle karşılaşmanı engeller.",
+            "nextTurnId": "b1-hotel-mix-up-t3"
+          },
+          {
+            "id": "b1-hotel-mix-up-t3-w",
+            "text": "Could you put both beds in the lobby?",
+            "translationTr": "İki yatağı da lobiye koyabilir misiniz?",
+            "tone": "wrong",
+            "registerTagTr": "Çözümle İlgisiz",
+            "npcReaction": {
+              "text": "The folding bed would go in your room, not in the lobby.",
+              "translationTr": "Katlanır yatak lobide değil, odanızda olacak."
+            },
+            "coachTr": "Teklif, odaya ek bir yatak koymak. Şimdi bunun fiyata dahil olup olmadığını sor.",
+            "nextTurnId": "b1-hotel-mix-up-t3"
+          }
+        ]
+      },
+      {
+        "id": "b1-hotel-mix-up-t4",
+        "npcLine": {
+          "text": "I can keep you in this room for both nights. Does that work for you?",
+          "translationTr": "İki gece de bu odada kalabilirsiniz. Size uyar mı?"
+        },
+        "promptTr": "Odayı kabul et ve ilk rezervasyon fiyatının değişmediğini teyit et.",
+        "choices": [
+          {
+            "id": "b1-hotel-mix-up-t4-n",
+            "text": "Yes, that works. Can you confirm that the total is the same as in my original booking?",
+            "translationTr": "Evet, bize uyar. Toplam tutarın ilk rezervasyonumla aynı olduğunu teyit eder misiniz?",
+            "tone": "natural",
+            "registerTagTr": "Yazılı Fiyatı Netleştiriyor",
+            "npcReaction": {
+              "text": "Yes. The total for both nights is the same as on your confirmation.",
+              "translationTr": "Evet. İki gecelik toplam onay belgenizdekiyle aynı."
+            },
+            "coachTr": "“Total” diyerek sadece oda fiyatını değil, iki gecenin tamamını netleştiriyorsun.",
+            "nextTurnId": "b1-hotel-mix-up-t5"
+          },
+          {
+            "id": "b1-hotel-mix-up-t4-a",
+            "text": "I assume it's the same price, then.",
+            "translationTr": "O zaman fiyat aynıdır herhâlde.",
+            "tone": "awkward",
+            "registerTagTr": "Varsayım Yapıyor",
+            "npcReaction": {
+              "text": "Let me confirm it for you so there are no surprises.",
+              "translationTr": "Sürpriz yaşanmaması için hemen teyit edeyim."
+            },
+            "coachTr": "Varsaymak yerine “Can you confirm ...?” demek daha rahat bir kapanış sağlar. Toplam ücreti sormak çok doğal.",
+            "nextTurnId": "b1-hotel-mix-up-t4"
+          },
+          {
+            "id": "b1-hotel-mix-up-t4-w",
+            "text": "Perfect, so both nights are free.",
+            "translationTr": "Harika, demek iki gece de ücretsiz.",
+            "tone": "wrong",
+            "registerTagTr": "Ücretsiz Olanı Karıştırıyor",
+            "npcReaction": {
+              "text": "Only the extra bed is free. The room still costs what you originally booked.",
+              "translationTr": "Sadece ek yatak ücretsiz. Odanın fiyatı ilk rezervasyondakiyle aynı."
+            },
+            "coachTr": "Ücretsiz olan ek yataktı. Odanın iki gecelik toplamını ayrıca teyit et.",
+            "nextTurnId": "b1-hotel-mix-up-t4"
+          }
+        ]
+      },
+      {
+        "id": "b1-hotel-mix-up-t5",
+        "npcLine": {
+          "text": "I've updated the reservation. Is there anything else I can do?",
+          "translationTr": "Rezervasyonu güncelledim. Yapabileceğim başka bir şey var mı?"
+        },
+        "promptTr": "Çözüm için teşekkür et ve güncel onayın e-postayla gönderilmesini iste.",
+        "choices": [
+          {
+            "id": "b1-hotel-mix-up-t5-n",
+            "text": "Thanks for sorting that out. Could you email me the updated confirmation, please?",
+            "translationTr": "Bunu çözdüğünüz için teşekkür ederim. Güncel onayı e-postayla gönderebilir misiniz, lütfen?",
+            "tone": "natural",
+            "registerTagTr": "Nazik ve Kayıt İstiyor",
+            "npcReaction": {
+              "text": "Certainly. I'll send it now and give you the room keys.",
+              "translationTr": "Elbette. Şimdi gönderip oda anahtarlarını vereceğim."
+            },
+            "coachTr": "“Thanks for sorting that out” yardımını takdir ettiğini gösteriyor. E-posta istemek de anlaştığınız koşulları kayda geçirir.",
+            "nextTurnId": null
+          },
+          {
+            "id": "b1-hotel-mix-up-t5-a",
+            "text": "Print everything about the booking for me.",
+            "translationTr": "Rezervasyonla ilgili her şeyi benim için yazdırın.",
+            "tone": "awkward",
+            "registerTagTr": "Fazla Buyurgan",
+            "npcReaction": {
+              "text": "I can send the updated confirmation. Would email be easier?",
+              "translationTr": "Güncel onayı gönderebilirim. E-posta daha kolay olur mu?"
+            },
+            "coachTr": "Tek ihtiyacın güncel onay. “Could you email me ...?” diyerek istediğin belgeyi ve yöntemi açıkça söyle.",
+            "nextTurnId": "b1-hotel-mix-up-t5"
+          },
+          {
+            "id": "b1-hotel-mix-up-t5-w",
+            "text": "I'd like to cancel both nights.",
+            "translationTr": "İki geceyi de iptal etmek istiyorum.",
+            "tone": "wrong",
+            "registerTagTr": "Bulunan Çözümü İptal Ediyor",
+            "npcReaction": {
+              "text": "Have you changed your mind about staying with us?",
+              "translationTr": "Burada kalma konusunda fikrinizi mi değiştirdiniz?"
+            },
+            "coachTr": "Sorun çözüldü ve kalmak istiyorsun. Bu noktada iptal istemek yerine güncel onayı al.",
+            "nextTurnId": "b1-hotel-mix-up-t5"
+          }
+        ]
+      }
+    ],
+    "closingLine": {
+      "text": "You're all set. Enjoy your stay!",
+      "translationTr": "Her şey tamam. İyi konaklamalar!"
+    }
+  },
+  {
+    "id": "en/b2-constructive-feedback",
+    "lang": "en",
+    "level": "B2",
+    "unitIndex": 0,
+    "titleTr": "İş Yerinde Yapıcı Geri Bildirim",
+    "subtitleTr": "Gözlemini paylaş ve birlikte bir sonraki adımı belirle",
+    "settingTr": "Vardiya raporunda açık müşteri talepleri görünmüyordu. Raporu hazırlayan Lena'yla bir sonraki vardiyadan önce baş başa konuşuyorsun.",
+    "npcName": "Lena",
+    "npcRoleTr": "Ekip Arkadaşı",
+    "npcAvatar": "📝",
+    "startTurnId": "b2-constructive-feedback-t1",
+    "turns": [
+      {
+        "id": "b2-constructive-feedback-t1",
+        "npcLine": {
+          "text": "You wanted to talk before my shift. Is everything okay?",
+          "translationTr": "Vardiyamdan önce konuşmak istemiştin. Her şey yolunda mı?"
+        },
+        "promptTr": "Vardiya notuyla ilgili kısa bir geri bildirim vermek için uygun zaman olup olmadığını sor.",
+        "choices": [
+          {
+            "id": "b2-constructive-feedback-t1-n",
+            "text": "Yes. Do you have a minute to go over yesterday's handover note with me?",
+            "translationTr": "Evet. Dünkü devir teslim notuna birlikte bakmak için bir dakikan var mı?",
+            "tone": "natural",
+            "registerTagTr": "Özel ve İzinli Giriş",
+            "npcReaction": {
+              "text": "Sure. We can talk here before I get started.",
+              "translationTr": "Tabii. İşe başlamadan burada konuşabiliriz."
+            },
+            "coachTr": "Konuyu adını koyarak ve zamanı sorarak açman, karşı tarafın hazırlıksız hissetmesini önler.",
+            "nextTurnId": "b2-constructive-feedback-t2"
+          },
+          {
+            "id": "b2-constructive-feedback-t1-a",
+            "text": "We need to talk about your work right now.",
+            "translationTr": "İşin hakkında hemen konuşmamız gerekiyor.",
+            "tone": "awkward",
+            "registerTagTr": "Gergin Açılış",
+            "npcReaction": {
+              "text": "That sounds serious. Is there something specific?",
+              "translationTr": "Kulağa ciddi geliyor. Belirli bir konu mu var?"
+            },
+            "coachTr": "“Your work” çok geniş ve kaygı uyandırabilir. Konunun dünkü not olduğunu ve kısa süreceğini belirt.",
+            "nextTurnId": "b2-constructive-feedback-t1"
+          },
+          {
+            "id": "b2-constructive-feedback-t1-w",
+            "text": "No, nothing. I just forgot why I called you over.",
+            "translationTr": "Yok, bir şey yok. Seni niye çağırdığımı unuttum.",
+            "tone": "wrong",
+            "registerTagTr": "Konuyu Açmıyor",
+            "npcReaction": {
+              "text": "Okay, I'll get back to the desk then.",
+              "translationTr": "Peki, o zaman masama döneyim."
+            },
+            "coachTr": "Kısa ve özel bir görüşme uygun. Geri bildirimi saklamak yerine konuya sakin bir giriş yap.",
+            "nextTurnId": "b2-constructive-feedback-t1"
+          }
+        ]
+      },
+      {
+        "id": "b2-constructive-feedback-t2",
+        "npcLine": {
+          "text": "Was there something missing from the note?",
+          "translationTr": "Notta eksik bir şey mi vardı?"
+        },
+        "promptTr": "Gözlemlediğin eksikliği ve sonraki vardiyaya etkisini kişiyi suçlamadan anlat.",
+        "choices": [
+          {
+            "id": "b2-constructive-feedback-t2-n",
+            "text": "I couldn't see the two open requests in the note, so the next shift had to call both customers again.",
+            "translationTr": "Bekleyen iki talebi notta göremedim. Bu yüzden sonraki vardiya iki müşteriyi de yeniden aramak zorunda kaldı.",
+            "tone": "natural",
+            "registerTagTr": "Gözlem ve Etki",
+            "npcReaction": {
+              "text": "I see how that would create extra work.",
+              "translationTr": "Bunun nasıl ek iş çıkardığını anlıyorum."
+            },
+            "coachTr": "“Notta göremedim” gözlemini tarif ediyor. Tekrar arama örneği de eksikliğin iş üzerindeki etkisini gösteriyor.",
+            "nextTurnId": "b2-constructive-feedback-t3"
+          },
+          {
+            "id": "b2-constructive-feedback-t2-a",
+            "text": "Your notes are always too vague.",
+            "translationTr": "Notların hep çok belirsiz.",
+            "tone": "awkward",
+            "registerTagTr": "Genelleyici Eleştiri",
+            "npcReaction": {
+              "text": "Always? Which part of yesterday's note do you mean?",
+              "translationTr": "Hep mi? Dünkü notun hangi kısmını kastediyorsun?"
+            },
+            "coachTr": "“Always” kişiyi savunmaya itebilir. Dünkü iki açık talep gibi gözle görülür bir noktayı anlat.",
+            "nextTurnId": "b2-constructive-feedback-t2"
+          },
+          {
+            "id": "b2-constructive-feedback-t2-w",
+            "text": "The customers should have called us again themselves.",
+            "translationTr": "Müşteriler bizi kendileri tekrar aramalıydı.",
+            "tone": "wrong",
+            "registerTagTr": "Konunun Odağını Kaybediyor",
+            "npcReaction": {
+              "text": "Maybe, but what was missing from our handover?",
+              "translationTr": "Olabilir ama bizim devir teslim notunda ne eksikti?"
+            },
+            "coachTr": "Müşterinin ne yapması gerektiği şu an konuştuğun konu değil. Notta eksik olan bilgiyi ve sonucunu tarif et.",
+            "nextTurnId": "b2-constructive-feedback-t2"
+          }
+        ]
+      },
+      {
+        "id": "b2-constructive-feedback-t3",
+        "npcLine": {
+          "text": "I thought those requests were already marked as open in the system.",
+          "translationTr": "O taleplerin sistemde zaten açık olarak işaretlendiğini sanmıştım."
+        },
+        "promptTr": "Lena'nın bakışını kabul et ve bekleyen işlerin nasıl kontrol edildiğini sor.",
+        "choices": [
+          {
+            "id": "b2-constructive-feedback-t3-n",
+            "text": "That makes sense. Could you show me how you checked so we can see where the two lists differ?",
+            "translationTr": "Anladım. İki listenin nerede ayrıldığını görmek için nasıl kontrol ettiğini gösterebilir misin?",
+            "tone": "natural",
+            "registerTagTr": "Merakla Yaklaşıyor",
+            "npcReaction": {
+              "text": "Of course. I only looked at the requests assigned to me.",
+              "translationTr": "Tabii. Sadece bana atanan taleplere baktım."
+            },
+            "coachTr": "Önce açıklamasını duyduğunu göster. Ardından kontrol adımını birlikte incelemeyi önerince asıl fark ortaya çıkabilir.",
+            "nextTurnId": "b2-constructive-feedback-t4"
+          },
+          {
+            "id": "b2-constructive-feedback-t3-a",
+            "text": "That's just an excuse. You should have checked everything.",
+            "translationTr": "Bu sadece bir bahane. Her şeyi kontrol etmeliydin.",
+            "tone": "awkward",
+            "registerTagTr": "Savunmaya İtiyor",
+            "npcReaction": {
+              "text": "I can show you what I saw, but I didn't know there was a second list.",
+              "translationTr": "Ne gördüğümü gösterebilirim ama ikinci bir liste olduğunu bilmiyordum."
+            },
+            "coachTr": "Niyeti hakkında varsayım yapma. Hangi ekranı kontrol ettiğini sorarak eksik bilgiyi bulabilirsin.",
+            "nextTurnId": "b2-constructive-feedback-t3"
+          },
+          {
+            "id": "b2-constructive-feedback-t3-w",
+            "text": "Then it must have been a customer mistake.",
+            "translationTr": "O zaman müşteriler hata yapmış olmalı.",
+            "tone": "wrong",
+            "registerTagTr": "Dayanaksız Sonuç",
+            "npcReaction": {
+              "text": "I don't think the customers could see our list.",
+              "translationTr": "Müşterilerin bizim listeyi görebildiğini sanmıyorum."
+            },
+            "coachTr": "Elindeki bilgi müşterinin hata yaptığını göstermiyor. İki listenin neden farklı olduğuna odaklan.",
+            "nextTurnId": "b2-constructive-feedback-t3"
+          }
+        ]
+      },
+      {
+        "id": "b2-constructive-feedback-t4",
+        "npcLine": {
+          "text": "What should I change in tonight's handover?",
+          "translationTr": "Bu akşamki devir teslimde neyi değiştireyim?"
+        },
+        "promptTr": "Notun başına “Open requests” bölümü eklemeyi ve her talebin sorumlusunu yazmayı öner.",
+        "choices": [
+          {
+            "id": "b2-constructive-feedback-t4-n",
+            "text": "Could you add an “Open requests” section at the top and put a name next to each request?",
+            "translationTr": "Notun başına “Bekleyen talepler” bölümü ekleyip her talebin yanına bir isim yazabilir misin?",
+            "tone": "natural",
+            "registerTagTr": "Uygulanabilir Öneri",
+            "npcReaction": {
+              "text": "Yes. That would make it clear who needs to follow up.",
+              "translationTr": "Evet. Kimin takibi üstleneceği belli olur."
+            },
+            "coachTr": "İstenen değişikliği iki somut adımla anlattın. Böylece “biraz daha uzun yaz” gibi belirsiz bir talep kalmıyor.",
+            "nextTurnId": "b2-constructive-feedback-t5"
+          },
+          {
+            "id": "b2-constructive-feedback-t4-a",
+            "text": "Just make it clearer next time.",
+            "translationTr": "Bir dahaki sefere daha açık yaz işte.",
+            "tone": "awkward",
+            "registerTagTr": "Nasıl Yapılacağı Belirsiz",
+            "npcReaction": {
+              "text": "Could you tell me what clearer would look like?",
+              "translationTr": "Daha açık olması için ne yapmam gerektiğini söyleyebilir misin?"
+            },
+            "coachTr": "“Clearer” tek başına yol göstermiyor. Başlık ve sorumlu kişi gibi notta görünmesi gereken bilgiyi belirt.",
+            "nextTurnId": "b2-constructive-feedback-t4"
+          },
+          {
+            "id": "b2-constructive-feedback-t4-w",
+            "text": "Let's stop writing handover notes altogether.",
+            "translationTr": "Devir teslim notu tutmayı tamamen bırakalım.",
+            "tone": "wrong",
+            "registerTagTr": "Çözümü Ortadan Kaldırıyor",
+            "npcReaction": {
+              "text": "Then the next shift would have even less to go on.",
+              "translationTr": "O zaman sonraki vardiyaya daha da az bilgi kalır."
+            },
+            "coachTr": "Amaç notu kaldırmak değil, kullanışlı kılmak. Bekleyen talepleri görünür yapacak küçük bir değişiklik öner.",
+            "nextTurnId": "b2-constructive-feedback-t4"
+          }
+        ]
+      },
+      {
+        "id": "b2-constructive-feedback-t5",
+        "npcLine": {
+          "text": "I'll try that tonight. How will we know if it helps?",
+          "translationTr": "Bu akşam deneyeceğim. İşe yarayıp yaramadığını nasıl anlayacağız?"
+        },
+        "promptTr": "Yarın iki dakika birlikte kontrol etmeyi öner ve teşekkür et.",
+        "choices": [
+          {
+            "id": "b2-constructive-feedback-t5-n",
+            "text": "Let's take two minutes tomorrow to check whether the next shift could pick up the requests. Thanks for trying it.",
+            "translationTr": "Yarın iki dakika ayırıp sonraki vardiya talepleri devralabilmiş mi bakalım. Deneyeceğin için teşekkürler.",
+            "tone": "natural",
+            "registerTagTr": "Birlikte İzleme",
+            "npcReaction": {
+              "text": "That works. I'll bring tonight's note with me.",
+              "translationTr": "Olur. Bu akşamın notunu da yanıma alırım."
+            },
+            "coachTr": "Yarın için küçük bir takip adımı koydun. Teşekkür de geri bildirimin ortak bir iyileştirme olarak kalmasını sağlıyor.",
+            "nextTurnId": null
+          },
+          {
+            "id": "b2-constructive-feedback-t5-a",
+            "text": "We'll know if nobody complains again.",
+            "translationTr": "Bir daha kimse şikâyet etmezse anlarız.",
+            "tone": "awkward",
+            "registerTagTr": "Pasif Takip",
+            "npcReaction": {
+              "text": "I'd rather check directly with the next shift.",
+              "translationTr": "Bence sonraki vardiyaya doğrudan soralım."
+            },
+            "coachTr": "Şikâyet gelmemesi tek başına yeterli bir işaret olmayabilir. Sonraki vardiyanın notu kullanıp kullanamadığına bak.",
+            "nextTurnId": "b2-constructive-feedback-t5"
+          },
+          {
+            "id": "b2-constructive-feedback-t5-w",
+            "text": "You can send me a written apology instead.",
+            "translationTr": "Onun yerine bana yazılı özür gönderebilirsin.",
+            "tone": "wrong",
+            "registerTagTr": "Sorunu Kişiselleştiriyor",
+            "npcReaction": {
+              "text": "I thought we were trying to improve the handover.",
+              "translationTr": "Devir teslimi iyileştirmeye çalışıyoruz diye düşünmüştüm."
+            },
+            "coachTr": "Burada mesele özür almak değil, yeni düzeni test etmek. Kısa bir takip konuşması öner.",
+            "nextTurnId": "b2-constructive-feedback-t5"
+          }
+        ]
+      }
+    ],
+    "closingLine": {
+      "text": "Thanks for talking it through. I'll try the new format tonight.",
+      "translationTr": "Konuyu birlikte konuştuğumuz iyi oldu. Yeni düzeni bu akşam deneyeceğim."
+    }
+  },
+  {
+    "id": "en/b2-project-deadline",
+    "lang": "en",
+    "level": "B2",
+    "unitIndex": 1,
+    "titleTr": "Proje Teslim Tarihini Müzakere Etmek",
+    "subtitleTr": "Riskleri anlat, seçenek sun ve takvimi teyit et",
+    "settingTr": "Müşteri ekibine cuma günü bir rapor sözü verdiniz. Son iki veri dosyası geç geldi. Proje sorumlusu Jordan'la takvimi konuşuyorsun.",
+    "npcName": "Jordan",
+    "npcRoleTr": "Proje Sorumlusu",
+    "npcAvatar": "📅",
+    "startTurnId": "b2-project-deadline-t1",
+    "turns": [
+      {
+        "id": "b2-project-deadline-t1",
+        "npcLine": {
+          "text": "Are we still on track to send the full report on Friday?",
+          "translationTr": "Raporun tamamını cuma göndermek için hâlâ plana uygun ilerliyor muyuz?"
+        },
+        "promptTr": "Gecikmenin nedenini ve cuma tesliminin kalite riskini netçe söyle.",
+        "choices": [
+          {
+            "id": "b2-project-deadline-t1-n",
+            "text": "The last two files arrived late. If we send the full report on Friday, we'll have to skip part of the review.",
+            "translationTr": "Son iki dosya geç geldi. Raporun tamamını cuma gönderirsek incelemenin bir kısmını atlamak zorunda kalırız.",
+            "tone": "natural",
+            "registerTagTr": "Somut Risk Açıklaması",
+            "npcReaction": {
+              "text": "Thanks for flagging that. I'd rather keep the review in place.",
+              "translationTr": "Bunu önceden söylediğin iyi oldu. İncelemenin kalmasını tercih ederim."
+            },
+            "coachTr": "Önce gecikmenin kaynağını, sonra teslim tarihini zorlamanın sonucunu söyle. Karşı taraf böylece hangi riskten söz ettiğini anlar.",
+            "nextTurnId": "b2-project-deadline-t2"
+          },
+          {
+            "id": "b2-project-deadline-t1-a",
+            "text": "Friday is impossible. The data team really messed this up.",
+            "translationTr": "Cuma imkânsız. Veri ekibi işi gerçekten berbat etti.",
+            "tone": "awkward",
+            "registerTagTr": "Suçlayıcı ve Kesin",
+            "npcReaction": {
+              "text": "What's left to do, and how much time do we need?",
+              "translationTr": "Geriye ne kaldı ve ne kadar zamana ihtiyacımız var?"
+            },
+            "coachTr": "Bir ekibi suçlamak görüşmeyi dağıtabilir. Eksik incelemeyi ve buna bağlı kalite riskini somutlaştır.",
+            "nextTurnId": "b2-project-deadline-t1"
+          },
+          {
+            "id": "b2-project-deadline-t1-w",
+            "text": "Yes, Friday's fine. We can check the numbers after the client sees them.",
+            "translationTr": "Evet, cuma olur. Rakamları müşteri gördükten sonra kontrol ederiz.",
+            "tone": "wrong",
+            "registerTagTr": "Kalite Riskini Gizliyor",
+            "npcReaction": {
+              "text": "We can't send unchecked figures as final. What are the real options?",
+              "translationTr": "Kontrol edilmemiş rakamları kesinmiş gibi gönderemeyiz. Gerçek seçenekler neler?"
+            },
+            "coachTr": "Müşteri raporuna doğrulanmamış veriler girmesin. Takvimin neresinde zorlandığını açıkça söyle.",
+            "nextTurnId": "b2-project-deadline-t1"
+          }
+        ]
+      },
+      {
+        "id": "b2-project-deadline-t2",
+        "npcLine": {
+          "text": "The client has a check-in on Friday afternoon. What could we give them by then?",
+          "translationTr": "Müşterinin cuma öğleden sonra bir durum toplantısı var. O zamana kadar ne verebiliriz?"
+        },
+        "promptTr": "Cuma günü doğrulanmış kısa bir özet, pazartesi tam rapor öner.",
+        "choices": [
+          {
+            "id": "b2-project-deadline-t2-n",
+            "text": "We could send a short summary of the verified figures on Friday and deliver the full report on Monday.",
+            "translationTr": "Cuma günü doğrulanmış rakamların kısa özetini, pazartesi de raporun tamamını gönderebiliriz.",
+            "tone": "natural",
+            "registerTagTr": "İki Aşamalı Teslim",
+            "npcReaction": {
+              "text": "That gives them something useful for the meeting.",
+              "translationTr": "Böylece toplantıda işlerine yarayacak bir şey olur."
+            },
+            "coachTr": "“Verified figures” cuma günkü özetin sınırını belirliyor. Tam teslim için ikinci bir tarih ekleyerek uygulanabilir bir seçenek sunuyorsun.",
+            "nextTurnId": "b2-project-deadline-t3"
+          },
+          {
+            "id": "b2-project-deadline-t2-a",
+            "text": "Maybe we could send something on Friday and the rest whenever it's done.",
+            "translationTr": "Belki cuma bir şey göndeririz, kalanını da ne zaman biterse.",
+            "tone": "awkward",
+            "registerTagTr": "Takvim Belirsiz",
+            "npcReaction": {
+              "text": "I'd need to tell the client what they'll get and when.",
+              "translationTr": "Müşteriye neyi ne zaman alacaklarını söylemem gerekiyor."
+            },
+            "coachTr": "“Something” ve “whenever” belirsiz kalıyor. Her tarihin karşısına somut bir çıktı koy.",
+            "nextTurnId": "b2-project-deadline-t2"
+          },
+          {
+            "id": "b2-project-deadline-t2-w",
+            "text": "We should send the raw files and ask the client to check them.",
+            "translationTr": "Ham dosyaları gönderip müşteriden kontrol etmesini isteyelim.",
+            "tone": "wrong",
+            "registerTagTr": "Sorumluluğu Müşteriye Atıyor",
+            "npcReaction": {
+              "text": "The client needs a usable summary, not the raw files.",
+              "translationTr": "Müşterinin ham dosyalara değil, kullanabileceği bir özete ihtiyacı var."
+            },
+            "coachTr": "Müşteriye veri kontrolü yükleme. Ekibin doğruladığı bulguları kısa bir özetle paylaşmayı öner.",
+            "nextTurnId": "b2-project-deadline-t2"
+          }
+        ]
+      },
+      {
+        "id": "b2-project-deadline-t3",
+        "npcLine": {
+          "text": "What if the client asks us to add a breakdown by location on Friday as well?",
+          "translationTr": "Müşteri cuma günü ayrıca lokasyonlara göre bir döküm isterse ne yapacağız?"
+        },
+        "promptTr": "Lokasyon dökümünün pazartesiye kalacağını söylerken cuma özetinin kapsamını savun.",
+        "choices": [
+          {
+            "id": "b2-project-deadline-t3-n",
+            "text": "We can include the overall figures on Friday. I'd keep the location breakdown for Monday so we can check it properly.",
+            "translationTr": "Cuma genel rakamları paylaşabiliriz. Lokasyon dökümünü pazartesiye bırakalım ki düzgünce kontrol edebilelim.",
+            "tone": "natural",
+            "registerTagTr": "Kapsamı Gerekçelendiriyor",
+            "npcReaction": {
+              "text": "That's a clear boundary. I can explain it that way.",
+              "translationTr": "Sınır net. Bunu böyle açıklayabilirim."
+            },
+            "coachTr": "“Keep it for Monday” deyip nedenini eklediğinde bu bir ret gibi kalmıyor. Cuma ne sunacağını da hatırlatıyorsun.",
+            "nextTurnId": "b2-project-deadline-t4"
+          },
+          {
+            "id": "b2-project-deadline-t3-a",
+            "text": "I'd prefer not to do the breakdown at all if that's okay.",
+            "translationTr": "Mümkünse dökümü hiç yapmamayı tercih ederim.",
+            "tone": "awkward",
+            "registerTagTr": "Teslim Planını Değiştiriyor",
+            "npcReaction": {
+              "text": "We still owe them that breakdown. Can we move it to Monday?",
+              "translationTr": "O dökümü yine de teslim etmemiz gerekiyor. Pazartesiye alabilir miyiz?"
+            },
+            "coachTr": "Dökümü iptal etmek gerekmiyor. İnceleme süresini kazanmak için pazartesi teslimini öner.",
+            "nextTurnId": "b2-project-deadline-t3"
+          },
+          {
+            "id": "b2-project-deadline-t3-w",
+            "text": "We'll just add it on Friday and hope it's right.",
+            "translationTr": "Cumaya ekleriz, umarız doğru çıkar.",
+            "tone": "wrong",
+            "registerTagTr": "Kontrolü Atlıyor",
+            "npcReaction": {
+              "text": "We shouldn't send a breakdown we haven't checked.",
+              "translationTr": "Kontrol etmediğimiz bir dökümü göndermemeliyiz."
+            },
+            "coachTr": "Bu seçenek baştaki kalite sorununu geri getiriyor. Kontrolü tamamlayabileceğin tarihi söyle.",
+            "nextTurnId": "b2-project-deadline-t3"
+          }
+        ]
+      },
+      {
+        "id": "b2-project-deadline-t4",
+        "npcLine": {
+          "text": "How can we make sure Monday doesn't slip too?",
+          "translationTr": "Pazartesinin de sarkmamasını nasıl sağlarız?"
+        },
+        "promptTr": "İç kontrol için bir ara tarih ve risk çıkarsa haber verme sözü ver.",
+        "choices": [
+          {
+            "id": "b2-project-deadline-t4-n",
+            "text": "I'll have the review done by Monday at noon and flag any new risk as soon as it comes up.",
+            "translationTr": "İncelemeyi pazartesi öğlene kadar tamamlarım. Yeni bir risk çıkarsa hemen haber veririm.",
+            "tone": "natural",
+            "registerTagTr": "Ara Kontrol ve Erken Uyarı",
+            "npcReaction": {
+              "text": "Good. That gives us the afternoon to deal with any final changes.",
+              "translationTr": "Güzel. Son değişiklikleri halletmek için öğleden sonra vaktimiz kalır."
+            },
+            "coachTr": "Öğlen kontrolü, gün sonu tesliminden önce zaman bırakır. Riski erken söyleyeceğini belirtmen de güven verir.",
+            "nextTurnId": "b2-project-deadline-t5"
+          },
+          {
+            "id": "b2-project-deadline-t4-a",
+            "text": "I'll do my best. I'm sure it'll probably be fine.",
+            "translationTr": "Elimden geleni yaparım. Büyük ihtimalle bir şey olmaz.",
+            "tone": "awkward",
+            "registerTagTr": "Takip Adımı Eksik",
+            "npcReaction": {
+              "text": "When will you know that the review is done?",
+              "translationTr": "İncelemenin bittiğini ne zaman bileceksin?"
+            },
+            "coachTr": "İyi niyet tek başına takvimi yönetmez. Bir kontrol saati ve sorun çıkarsa ne yapacağını söyle.",
+            "nextTurnId": "b2-project-deadline-t4"
+          },
+          {
+            "id": "b2-project-deadline-t4-w",
+            "text": "Let's wait until Monday evening to see where we are.",
+            "translationTr": "Pazartesi akşama kadar bekleyip ne durumdayız bakalım.",
+            "tone": "wrong",
+            "registerTagTr": "Uyarıyı Geç Bırakıyor",
+            "npcReaction": {
+              "text": "By then we'll have no time to fix anything.",
+              "translationTr": "O saate kadar bir şeyi düzeltmeye vaktimiz kalmaz."
+            },
+            "coachTr": "Gün bitmeden önce bir ara kontrol koy. Böylece ekip gerekirse müdahale edebilir.",
+            "nextTurnId": "b2-project-deadline-t4"
+          }
+        ]
+      },
+      {
+        "id": "b2-project-deadline-t5",
+        "npcLine": {
+          "text": "Sounds workable. Could you send me the agreed dates and what's included?",
+          "translationTr": "Uygulanabilir görünüyor. Anlaştığımız tarihleri ve her teslimin içeriğini bana yollar mısın?"
+        },
+        "promptTr": "Kararı kısa bir şekilde özetle ve yazılı olarak ileteceğini söyle.",
+        "choices": [
+          {
+            "id": "b2-project-deadline-t5-n",
+            "text": "I'll email the plan now: verified summary on Friday, full report with the location breakdown on Monday.",
+            "translationTr": "Planı hemen e-postayla gönderiyorum. Cuma doğrulanmış özet, pazartesi lokasyon dökümüyle birlikte tam rapor.",
+            "tone": "natural",
+            "registerTagTr": "Yazılı ve Net Kapanış",
+            "npcReaction": {
+              "text": "Perfect. I'll use that wording in my note to the client.",
+              "translationTr": "Harika. Müşteriye yazarken aynı ifadeyi kullanırım."
+            },
+            "coachTr": "İki çıktıyı karşılarına tarih koyarak toparladın. Yazıya dökmek herkesin aynı planı referans almasını sağlar.",
+            "nextTurnId": null
+          },
+          {
+            "id": "b2-project-deadline-t5-a",
+            "text": "I'll send something about the dates later.",
+            "translationTr": "Tarihlerle ilgili bir şeyleri sonra gönderirim.",
+            "tone": "awkward",
+            "registerTagTr": "Kapsamı ve Zamanı Belirsiz",
+            "npcReaction": {
+              "text": "Could you send the exact split before I write to the client?",
+              "translationTr": "Müşteriye yazmadan önce hangi gün ne çıkacağını net olarak gönderebilir misin?"
+            },
+            "coachTr": "“Something” yerine iki teslimi adıyla belirt. “Now” ya da gerçekçi bir saat de karşı tarafın bekleyişini netleştirir.",
+            "nextTurnId": "b2-project-deadline-t5"
+          },
+          {
+            "id": "b2-project-deadline-t5-w",
+            "text": "I'll tell the client the full report is ready on Friday.",
+            "translationTr": "Müşteriye tam raporun cuma hazır olduğunu söylerim.",
+            "tone": "wrong",
+            "registerTagTr": "Anlaşmayı Tersine Çeviriyor",
+            "npcReaction": {
+              "text": "That's not the plan we agreed. Friday is for the summary.",
+              "translationTr": "Anlaştığımız plan bu değil. Cuma günü özet gidecek."
+            },
+            "coachTr": "Son cevabın, sözleşilen iki aşamayı doğru yansıtmalı. Tam rapor için pazartesiyi teyit et.",
+            "nextTurnId": "b2-project-deadline-t5"
+          }
+        ]
+      }
+    ],
+    "closingLine": {
+      "text": "Thanks. I'll let the client know what to expect on Friday and Monday.",
+      "translationTr": "Teşekkürler. Cuma ve pazartesi ne bekleyebileceklerini müşteriye bildireceğim."
+    }
+  },
+  {
+    "id": "en/c1-executive-pitch",
+    "lang": "en",
+    "level": "C1",
+    "unitIndex": 1,
+    "titleTr": "Yönetim Sunumu ve Soru-Cevap",
+    "subtitleTr": "Küçük bir pilot öner, başarı ölçütünü ve sınırları savun",
+    "settingTr": "Yönetim toplantısında bir şubede randevu hatırlatma mesajları denemek için bütçe istiyorsun. Operasyon Direktörü Aisha teklifi değerlendiriyor.",
+    "npcName": "Aisha",
+    "npcRoleTr": "Operasyon Direktörü",
+    "npcAvatar": "🎯",
+    "startTurnId": "c1-executive-pitch-t1",
+    "turns": [
+      {
+        "id": "c1-executive-pitch-t1",
+        "npcLine": {
+          "text": "You've got two minutes. What decision are you asking us to make today?",
+          "translationTr": "İki dakikan var. Bugün bizden hangi kararı vermemizi istiyorsun?"
+        },
+        "promptTr": "Bir şubede dört haftalık deneme için onay iste ve amacını söyle.",
+        "choices": [
+          {
+            "id": "c1-executive-pitch-t1-n",
+            "text": "I'm asking you to approve a four-week pilot at one branch to see whether reminder texts reduce missed appointments.",
+            "translationTr": "Randevu hatırlatmaları gelinmeyen randevuları azaltıyor mu görmek için tek şubede dört haftalık bir denemeye onay istiyorum.",
+            "tone": "natural",
+            "registerTagTr": "Net Karar Talebi",
+            "npcReaction": {
+              "text": "That's a manageable ask. What makes you think it'll work?",
+              "translationTr": "Bu, yönetilebilir bir talep. Sence neden işe yarar?"
+            },
+            "coachTr": "Karar talebini ilk cümlede söyle. Süreyi, kapsamı ve amacı birlikte verdiğinde neye onay istendiği açık.",
+            "nextTurnId": "c1-executive-pitch-t2"
+          },
+          {
+            "id": "c1-executive-pitch-t1-a",
+            "text": "I'd like to walk you through everything we've learned since January.",
+            "translationTr": "Ocaktan beri öğrendiğimiz her şeyi baştan sona anlatmak istiyorum.",
+            "tone": "awkward",
+            "registerTagTr": "Talebi Geciktiriyor",
+            "npcReaction": {
+              "text": "We can come back to the background. What are you asking us to approve?",
+              "translationTr": "Arka plana sonra döneriz. Neye onay vermemizi istiyorsun?"
+            },
+            "coachTr": "Arka plan sonra gelebilir. Önce onay istediğin küçük denemeyi ve hedefini söyle.",
+            "nextTurnId": "c1-executive-pitch-t1"
+          },
+          {
+            "id": "c1-executive-pitch-t1-w",
+            "text": "We need to roll this out to every branch next week.",
+            "translationTr": "Gelecek hafta bunu bütün şubelerde uygulamalıyız.",
+            "tone": "wrong",
+            "registerTagTr": "Pilot Kapsamını Aşıyor",
+            "npcReaction": {
+              "text": "That's a rollout, not a pilot. What could we test first?",
+              "translationTr": "Bu deneme değil, yaygın uygulama. Önce neyi test edebiliriz?"
+            },
+            "coachTr": "Tam yayılım için henüz sonuç yok. İsteğini bir şube ve dört haftayla sınırlandır.",
+            "nextTurnId": "c1-executive-pitch-t1"
+          }
+        ]
+      },
+      {
+        "id": "c1-executive-pitch-t2",
+        "npcLine": {
+          "text": "What makes you think reminders will help, and where's the uncertainty?",
+          "translationTr": "Hatırlatmaların işe yarayacağını neden düşünüyorsun, belirsizlik nerede?"
+        },
+        "promptTr": "Müşteri gözlemini bir işaret olarak göster ve etkisinin henüz ölçülmediğini kabul et.",
+        "choices": [
+          {
+            "id": "c1-executive-pitch-t2-n",
+            "text": "Several customers told us they'd simply forgotten. That's a useful signal, but the pilot will tell us whether reminders make a difference.",
+            "translationTr": "Birkaç müşteri randevuyu unuttuğunu söyledi. Bu bir işaret ama hatırlatmaların fark yaratıp yaratmadığını denemeyle göreceğiz.",
+            "tone": "natural",
+            "registerTagTr": "Ölçülü Kanıt",
+            "npcReaction": {
+              "text": "Good. You're treating the comments as a starting point.",
+              "translationTr": "Güzel. Yorumları bir başlangıç noktası olarak görüyorsun."
+            },
+            "coachTr": "Gözlemin değerini koruyup sınırını söyledin. “A useful signal” bir işaret sunuyor, kesin sonuç iddia etmiyor.",
+            "nextTurnId": "c1-executive-pitch-t3"
+          },
+          {
+            "id": "c1-executive-pitch-t2-a",
+            "text": "People forget things all the time, so it should work.",
+            "translationTr": "İnsanlar sürekli bir şeyleri unutur, o yüzden işe yaramalı.",
+            "tone": "awkward",
+            "registerTagTr": "Gerekçe Fazla Genel",
+            "npcReaction": {
+              "text": "Do we have anything more specific from our customers?",
+              "translationTr": "Kendi müşterilerimizden daha somut bir bilgi var mı?"
+            },
+            "coachTr": "Genel bir sezgi yerine müşteriden ne duyduğunu söyle. Sonra denemenin yanıtlayacağı soruyu ekle.",
+            "nextTurnId": "c1-executive-pitch-t2"
+          },
+          {
+            "id": "c1-executive-pitch-t2-w",
+            "text": "We've already proved that reminders halve missed appointments.",
+            "translationTr": "Hatırlatmaların gelinmeyen randevuları yarıya indirdiğini zaten kanıtladık.",
+            "tone": "wrong",
+            "registerTagTr": "Desteksiz Kesinlik",
+            "npcReaction": {
+              "text": "Where did that number come from? We haven't run the pilot yet.",
+              "translationTr": "O rakam nereden geldi? Denemeyi henüz yapmadık."
+            },
+            "coachTr": "Oran vermek için ölçüm gerekir. Bildiğin gözlemi paylaş ve sonucu ölçmeye açık bırak.",
+            "nextTurnId": "c1-executive-pitch-t2"
+          }
+        ]
+      },
+      {
+        "id": "c1-executive-pitch-t3",
+        "npcLine": {
+          "text": "What would count as success, and what will you compare it with?",
+          "translationTr": "Neyi başarı sayacaksın, neyle karşılaştıracaksın?"
+        },
+        "promptTr": "Gelinmeyen randevu oranını önceki dört haftayla karşılaştıracağını ve iş yükünü izleyeceğini söyle.",
+        "choices": [
+          {
+            "id": "c1-executive-pitch-t3-n",
+            "text": "We'll compare the missed-appointment rate with the previous four weeks and check whether reminders add work for the front desk.",
+            "translationTr": "Gelinmeyen randevu oranını önceki dört haftayla karşılaştıracağız. Hatırlatmalar danışmaya ek iş çıkarıyor mu ona da bakacağız.",
+            "tone": "natural",
+            "registerTagTr": "Ölçülebilir Sonuç",
+            "npcReaction": {
+              "text": "That covers the customer outcome and the impact on staff.",
+              "translationTr": "Böylece hem müşteri sonucunu hem çalışanlara etkisini görürüz."
+            },
+            "coachTr": "Önceki dönemi referans göstermen işe yarıyor. Ekip yüküne de bakınca kararın tek bir rakama bağlı kalmıyor.",
+            "nextTurnId": "c1-executive-pitch-t4"
+          },
+          {
+            "id": "c1-executive-pitch-t3-a",
+            "text": "We'll collect lots of data and see what looks good.",
+            "translationTr": "Bir sürü veri toplar, ne iyi görünüyor bakarız.",
+            "tone": "awkward",
+            "registerTagTr": "Başarı Ölçütü Eksik",
+            "npcReaction": {
+              "text": "I'd like to know what you'll measure before you start.",
+              "translationTr": "Başlamadan önce neyi ölçeceğini bilmek isterim."
+            },
+            "coachTr": "Ölçütü baştan koyarsan sonradan sadece iyi görünen rakamları seçmiş olmazsın. Oranı ve dönemi belirt.",
+            "nextTurnId": "c1-executive-pitch-t3"
+          },
+          {
+            "id": "c1-executive-pitch-t3-w",
+            "text": "If the staff like the new texts, we'll call it a success.",
+            "translationTr": "Çalışanlar yeni mesajları beğenirse başarılı sayarız.",
+            "tone": "wrong",
+            "registerTagTr": "Ana Hedefi Ölçmüyor",
+            "npcReaction": {
+              "text": "Staff feedback matters, but the main goal is fewer missed appointments.",
+              "translationTr": "Çalışanların görüşü önemli ama asıl hedef gelinmeyen randevuları azaltmak."
+            },
+            "coachTr": "Çalışan deneyimi ikinci bir ölçüt olabilir. İlk ölçüt denemenin çözmek istediği randevu sorununa cevap vermeli.",
+            "nextTurnId": "c1-executive-pitch-t3"
+          }
+        ]
+      },
+      {
+        "id": "c1-executive-pitch-t4",
+        "npcLine": {
+          "text": "What's the downside if the pilot doesn't go as planned?",
+          "translationTr": "Pilot planlandığı gibi gitmezse olumsuz tarafı ne?"
+        },
+        "promptTr": "Masraf sınırını ve şikâyetler artarsa denemeyi durduracağınızı belirt.",
+        "choices": [
+          {
+            "id": "c1-executive-pitch-t4-n",
+            "text": "The cost is capped at five hundred pounds. If complaints rise, we'll pause the texts and review what happened.",
+            "translationTr": "Maliyet üst sınırı beş yüz sterlin. Şikâyetler artarsa mesajları durdurup ne olduğunu inceleyeceğiz.",
+            "tone": "natural",
+            "registerTagTr": "Sınır ve Durdurma Koşulu",
+            "npcReaction": {
+              "text": "That gives finance a clear limit and gives staff a way to act.",
+              "translationTr": "Bu, finansa net bir sınır ve çalışanlara harekete geçebilecekleri bir yol veriyor."
+            },
+            "coachTr": "Mali sınırı ve durdurma koşulunu belirtmek, risk yönetimini soyut bir söz olmaktan çıkarıyor.",
+            "nextTurnId": "c1-executive-pitch-t5"
+          },
+          {
+            "id": "c1-executive-pitch-t4-a",
+            "text": "I don't think anything serious will happen.",
+            "translationTr": "Ciddi bir şey olacağını sanmıyorum.",
+            "tone": "awkward",
+            "registerTagTr": "Önlem Tarif Etmiyor",
+            "npcReaction": {
+              "text": "What would trigger a pause if you were wrong?",
+              "translationTr": "Yanılırsan hangi durumda duracaksınız?"
+            },
+            "coachTr": "Tahminin yanında bir sınır gerekiyor. Sorun artarsa hangi adımı atacağınızı önceden belirt.",
+            "nextTurnId": "c1-executive-pitch-t4"
+          },
+          {
+            "id": "c1-executive-pitch-t4-w",
+            "text": "If it goes badly, we can still extend it to more branches.",
+            "translationTr": "Kötü giderse yine de daha fazla şubeye yayabiliriz.",
+            "tone": "wrong",
+            "registerTagTr": "Riski Büyütüyor",
+            "npcReaction": {
+              "text": "Extending a poor result would increase the risk.",
+              "translationTr": "Kötü sonuçlanan bir uygulamayı genişletmek riski artırır."
+            },
+            "coachTr": "Pilotun amacı küçük ölçekte öğrenmek. Önce durdurup neyin ters gittiğini incelemeyi öner.",
+            "nextTurnId": "c1-executive-pitch-t4"
+          }
+        ]
+      },
+      {
+        "id": "c1-executive-pitch-t5",
+        "npcLine": {
+          "text": "I'm willing to approve it in principle. What happens before we spend anything?",
+          "translationTr": "İlke olarak onaylamaya açığım. Para harcamadan önce ne olacak?"
+        },
+        "promptTr": "Finanstan son onay alacağını ve dört hafta sonra sonuçları değerlendireceğini söyle.",
+        "choices": [
+          {
+            "id": "c1-executive-pitch-t5-n",
+            "text": "I'll get finance to sign off on the cap before we start. After four weeks, we'll review the results before asking to expand.",
+            "translationTr": "Başlamadan önce üst sınır için finanstan son onayı alırım. Dört hafta sonra sonuçları inceler, ancak ondan sonra genişletme talebinde bulunuruz.",
+            "tone": "natural",
+            "registerTagTr": "Koşullu Onayı Netleştiriyor",
+            "npcReaction": {
+              "text": "Agreed. That's the decision I'll record.",
+              "translationTr": "Anlaştık. Kararı bu şekilde kayda geçireceğim."
+            },
+            "coachTr": "“Approve in principle” ilk adımı açıyor. Harcamadan önceki onayı ve sonraki değerlendirmeyi net söylemen önemli.",
+            "nextTurnId": null
+          },
+          {
+            "id": "c1-executive-pitch-t5-a",
+            "text": "Great, I'll sort out the paperwork at some point.",
+            "translationTr": "Harika, bir ara evrak işlerini hallederim.",
+            "tone": "awkward",
+            "registerTagTr": "Sonraki Adım Belirsiz",
+            "npcReaction": {
+              "text": "I need the spending limit signed off before anything is ordered.",
+              "translationTr": "Bir şey sipariş edilmeden harcama sınırının onaylanması gerekiyor."
+            },
+            "coachTr": "“Paperwork” geçiştiriyormuş gibi duyulabilir. Kimin onay vereceğini ve ne zaman gerektiğini belirt.",
+            "nextTurnId": "c1-executive-pitch-t5"
+          },
+          {
+            "id": "c1-executive-pitch-t5-w",
+            "text": "Thanks. I'll tell the other branches to get ready for launch.",
+            "translationTr": "Teşekkürler. Diğer şubelere uygulamaya hazırlanmalarını söylerim.",
+            "tone": "wrong",
+            "registerTagTr": "Onayın Kapsamını Aşıyor",
+            "npcReaction": {
+              "text": "We're only considering one branch right now.",
+              "translationTr": "Şu anda sadece bir şubeyi değerlendiriyoruz."
+            },
+            "coachTr": "İlke onayı yalnızca pilot için. Sonucu görmeden yayılım sözü verme.",
+            "nextTurnId": "c1-executive-pitch-t5"
+          }
+        ]
+      }
+    ],
+    "closingLine": {
+      "text": "Send me the one-page plan and I'll take it to finance today.",
+      "translationTr": "Tek sayfalık planı gönder. Bugün finans ekibine ileteceğim."
+    }
+  },
+  {
+    "id": "en/c1-nuanced-disagreement",
+    "lang": "en",
+    "level": "C1",
+    "unitIndex": 4,
+    "titleTr": "İnce Bir Fikir Ayrılığını Yönetmek",
+    "subtitleTr": "Ortak hedefi koru ve itirazını gerekçelendir",
+    "settingTr": "Ellis, telefon yükünü azaltmak için her randevunun internetten alınmasını öneriyor. Dijital seçeneği güçlendirmekten yanasın ama erişim konusunda çekincen var.",
+    "npcName": "Ellis",
+    "npcRoleTr": "Bölge Yöneticisi",
+    "npcAvatar": "💬",
+    "startTurnId": "c1-nuanced-disagreement-t1",
+    "turns": [
+      {
+        "id": "c1-nuanced-disagreement-t1",
+        "npcLine": {
+          "text": "I'd like to move all bookings online next month. What do you think?",
+          "translationTr": "Gelecek ay bütün rezervasyonları internete taşımak istiyorum. Ne düşünüyorsun?"
+        },
+        "promptTr": "Telefon yükünü azaltma hedefini kabul et ve erişimle ilgili çekinceni paylaş.",
+        "choices": [
+          {
+            "id": "c1-nuanced-disagreement-t1-n",
+            "text": "I share the goal of reducing calls. My concern is what happens to people who can't book online.",
+            "translationTr": "Telefonları azaltma hedefini paylaşıyorum. Beni düşündüren, internetten randevu alamayanlara ne olacağı.",
+            "tone": "natural",
+            "registerTagTr": "Ortak Hedef ve Net Çekince",
+            "npcReaction": {
+              "text": "That's worth discussing. Is access your main concern?",
+              "translationTr": "Bunu konuşmaya değer. Asıl çekincen erişim mi?"
+            },
+            "coachTr": "Hedefe katıldığın kısmı başta söylemen konuşmayı açıyor. Ardından yönteme dair tek bir çekinceye odaklanıyorsun.",
+            "nextTurnId": "c1-nuanced-disagreement-t2"
+          },
+          {
+            "id": "c1-nuanced-disagreement-t1-a",
+            "text": "I don't know. It feels like a bad idea to me.",
+            "translationTr": "Bilmiyorum. Bana kötü bir fikir gibi geliyor.",
+            "tone": "awkward",
+            "registerTagTr": "Gerekçeyi Saklıyor",
+            "npcReaction": {
+              "text": "Which part of the proposal doesn't work for you?",
+              "translationTr": "Önerinin hangi kısmı sana uymuyor?"
+            },
+            "coachTr": "“Bad idea” çekincenin ne olduğunu söylemiyor. Hangi gruba ne olabileceğini somutlaştır.",
+            "nextTurnId": "c1-nuanced-disagreement-t1"
+          },
+          {
+            "id": "c1-nuanced-disagreement-t1-w",
+            "text": "No. People should never have to book online.",
+            "translationTr": "Hayır. İnsanlar hiçbir zaman internetten randevu almak zorunda kalmamalı.",
+            "tone": "wrong",
+            "registerTagTr": "Fazla Keskin",
+            "npcReaction": {
+              "text": "I'm trying to ease pressure on the phone team. Can we talk about options?",
+              "translationTr": "Telefon ekibinin yükünü hafifletmeye çalışıyorum. Seçenekleri konuşabilir miyiz?"
+            },
+            "coachTr": "Çekincen internetin tek seçenek olması. Ortak hedefi kabul edip itirazını bu noktaya odakla.",
+            "nextTurnId": "c1-nuanced-disagreement-t1"
+          }
+        ]
+      },
+      {
+        "id": "c1-nuanced-disagreement-t2",
+        "npcLine": {
+          "text": "Most customers already use the website. Are we making too much of the access issue?",
+          "translationTr": "Müşterilerin çoğu siteyi zaten kullanıyor. Erişime fazla mı takılıyoruz?"
+        },
+        "promptTr": "Çoğunluk verisini kabul et ve ziyaretle randevu tamamlamak arasındaki ayrımı yap.",
+        "choices": [
+          {
+            "id": "c1-nuanced-disagreement-t2-n",
+            "text": "That may be true, but visiting the website and completing a booking without help are two different things.",
+            "translationTr": "Doğru olabilir ama siteye girmekle yardım almadan randevu almak ayrı şeyler.",
+            "tone": "natural",
+            "registerTagTr": "Önemli Ayrımı Açıyor",
+            "npcReaction": {
+              "text": "Fair point. Visitor figures don't tell us how many people finish a booking.",
+              "translationTr": "Haklısın. Ziyaret rakamları kaç kişinin randevuyu tamamladığını göstermiyor."
+            },
+            "coachTr": "Veriyi reddetmeden neyi ölçtüğünü netleştirdin. Böylece itiraz kişiye değil, çıkarıma yöneliyor.",
+            "nextTurnId": "c1-nuanced-disagreement-t3"
+          },
+          {
+            "id": "c1-nuanced-disagreement-t2-a",
+            "text": "Well, there are always exceptions, aren't there?",
+            "translationTr": "Her zaman istisnalar olur, değil mi?",
+            "tone": "awkward",
+            "registerTagTr": "Üstü Kapalı İtiraz",
+            "npcReaction": {
+              "text": "Yes, but we still need to know whether that matters here.",
+              "translationTr": "Evet ama burada bunun önemli olup olmadığını bilmemiz lazım."
+            },
+            "coachTr": "“Exceptions” deyip geçmek yerine hangi iki davranışın birbirinden farklı olduğunu anlat.",
+            "nextTurnId": "c1-nuanced-disagreement-t2"
+          },
+          {
+            "id": "c1-nuanced-disagreement-t2-w",
+            "text": "The website data is made up, obviously.",
+            "translationTr": "Site verileri uydurma, belli.",
+            "tone": "wrong",
+            "registerTagTr": "Kanıtsız İtham",
+            "npcReaction": {
+              "text": "I don't see evidence of that. What do you think the figures are missing?",
+              "translationTr": "Buna dair kanıt görmüyorum. Sence rakamlar neyi göstermiyor?"
+            },
+            "coachTr": "Veriyi suçlamak yerine ölçmediği noktayı sor. Site ziyareti bir randevunun tamamlandığı anlamına gelmez.",
+            "nextTurnId": "c1-nuanced-disagreement-t2"
+          }
+        ]
+      },
+      {
+        "id": "c1-nuanced-disagreement-t3",
+        "npcLine": {
+          "text": "What would you suggest instead that still frees up staff time?",
+          "translationTr": "Çalışanlara zaman kazandırmaya devam edecek ne önerirsin?"
+        },
+        "promptTr": "İnternet seçeneğini öne çıkarıp bir süre telefon desteği sunmayı öner.",
+        "choices": [
+          {
+            "id": "c1-nuanced-disagreement-t3-n",
+            "text": "I'd make online booking the default and keep a short daily phone window for people who need help.",
+            "translationTr": "İnternetten randevuyu ana seçenek yapar, yardıma ihtiyacı olanlar için her gün kısa bir telefon saati bırakırdım.",
+            "tone": "natural",
+            "registerTagTr": "Uygulanabilir Orta Yol",
+            "npcReaction": {
+              "text": "A shorter phone window might give us most of the time savings.",
+              "translationTr": "Daha kısa bir telefon aralığı bize zaman tasarrufunun büyük kısmını sağlayabilir."
+            },
+            "coachTr": "“The default” ana seçeneği belirtir. Kısa bir telefon aralığı, erişimi koruyup ekip yükünü azaltabilir.",
+            "nextTurnId": "c1-nuanced-disagreement-t4"
+          },
+          {
+            "id": "c1-nuanced-disagreement-t3-a",
+            "text": "We could just keep everything the way it is for now.",
+            "translationTr": "Her şeyi şimdilik olduğu gibi bırakabiliriz.",
+            "tone": "awkward",
+            "registerTagTr": "Ortak Hedefi Açıkta Bırakıyor",
+            "npcReaction": {
+              "text": "That wouldn't help the staff who are spending hours on calls.",
+              "translationTr": "Bu, saatlerini telefonda geçiren çalışanlara yardımcı olmaz."
+            },
+            "coachTr": "Mevcut düzeni aynen savunmak diğer hedefi açıkta bırakır. Erişimi korurken iş yükünü azaltacak bir değişiklik öner.",
+            "nextTurnId": "c1-nuanced-disagreement-t3"
+          },
+          {
+            "id": "c1-nuanced-disagreement-t3-w",
+            "text": "Let's disconnect the phones today and see who complains.",
+            "translationTr": "Telefonları bugün kapatalım da kim şikâyet edecek görelim.",
+            "tone": "wrong",
+            "registerTagTr": "Erişim Riskini Artırıyor",
+            "npcReaction": {
+              "text": "That would cut people off without warning.",
+              "translationTr": "Bu, insanları haber vermeden desteksiz bırakır."
+            },
+            "coachTr": "Tepkiyi ölçmek için küçük bir deneme yapabilirsin. Yardıma ihtiyacı olanlara kısa bir telefon aralığı bırak.",
+            "nextTurnId": "c1-nuanced-disagreement-t3"
+          }
+        ]
+      },
+      {
+        "id": "c1-nuanced-disagreement-t4",
+        "npcLine": {
+          "text": "What would persuade you to shorten the phone window further?",
+          "translationTr": "Telefon saatini daha da kısaltmaya seni ne ikna eder?"
+        },
+        "promptTr": "Fikrini gözden geçirmeye açık olduğunu göster ve hangi işaretlere bakacağınızı söyle.",
+        "choices": [
+          {
+            "id": "c1-nuanced-disagreement-t4-n",
+            "text": "I'd reconsider if most bookings went through unaided and we weren't seeing more missed appointments or requests for help.",
+            "translationTr": "Randevuların çoğu yardımsız tamamlanır, kaçırılan randevular ve yardım talepleri artmazsa yeniden düşünürüm.",
+            "tone": "natural",
+            "registerTagTr": "Ölçüte Bağlı Esneklik",
+            "npcReaction": {
+              "text": "That's reasonable. We can track those signals during the trial.",
+              "translationTr": "Makul. Deneme boyunca o işaretleri takip edebiliriz."
+            },
+            "coachTr": "Koşulunu somut söylüyorsun. Bu, fikrini değiştirmeye açık olduğunu gösterirken erişimi de ölçülebilir tutuyor.",
+            "nextTurnId": "c1-nuanced-disagreement-t5"
+          },
+          {
+            "id": "c1-nuanced-disagreement-t4-a",
+            "text": "I might change my mind if it seems to be going well.",
+            "translationTr": "İyi gidiyor gibi görünürse fikrimi değiştirebilirim.",
+            "tone": "awkward",
+            "registerTagTr": "Başarı Belirsiz",
+            "npcReaction": {
+              "text": "What would going well look like in practice?",
+              "translationTr": "İyi gitmesi uygulamada nasıl görünür?"
+            },
+            "coachTr": "“Going well” herkese başka bir şey ifade edebilir. Yardımsız tamamlanan randevu ve yardım talepleri gibi ölçütleri say.",
+            "nextTurnId": "c1-nuanced-disagreement-t4"
+          },
+          {
+            "id": "c1-nuanced-disagreement-t4-w",
+            "text": "Nothing would persuade me. The phone hours stay as they are.",
+            "translationTr": "Hiçbir şey beni ikna edemez. Telefon saatleri aynı kalır.",
+            "tone": "wrong",
+            "registerTagTr": "Uzlaşma Kapısını Kapatıyor",
+            "npcReaction": {
+              "text": "Then it's hard to see how we'd evaluate any change fairly.",
+              "translationTr": "O zaman herhangi bir değişikliği adil biçimde nasıl değerlendireceğimizi görmek zor."
+            },
+            "coachTr": "Çekinceni korurken veriye göre değişebilecek tarafı da söyle. Böylece konuşma bir denemeye dönüşebilir.",
+            "nextTurnId": "c1-nuanced-disagreement-t4"
+          }
+        ]
+      },
+      {
+        "id": "c1-nuanced-disagreement-t5",
+        "npcLine": {
+          "text": "Could we try that for a month and agree now when we'll review it?",
+          "translationTr": "Bunu bir ay deneyip ne zaman değerlendireceğimize şimdiden karar verebilir miyiz?"
+        },
+        "promptTr": "Bir aylık denemeyi onayla ve kalıcı karardan önce ölçütlere birlikte bakmayı öner.",
+        "choices": [
+          {
+            "id": "c1-nuanced-disagreement-t5-n",
+            "text": "Yes. Let's keep the phone window for the full month, then review those measures together before changing it permanently.",
+            "translationTr": "Evet. Telefon saatini ay boyunca açık tutalım. Kalıcı değişiklikten önce de bu ölçütleri birlikte değerlendirelim.",
+            "tone": "natural",
+            "registerTagTr": "Koşullu Ortak Karar",
+            "npcReaction": {
+              "text": "Agreed. I'll put the review in the calendar for the first Monday afterwards.",
+              "translationTr": "Anlaştık. Değerlendirmeyi denemeden sonraki ilk pazartesiye takvime eklerim."
+            },
+            "coachTr": "Süreyi, geçici düzeni ve karar adımını topladın. Böylece deneme ile kalıcı karar birbirine karışmıyor.",
+            "nextTurnId": null
+          },
+          {
+            "id": "c1-nuanced-disagreement-t5-a",
+            "text": "Fine, let's just see what happens.",
+            "translationTr": "Peki, bakalım ne olacak.",
+            "tone": "awkward",
+            "registerTagTr": "Takip Kararı Belirsiz",
+            "npcReaction": {
+              "text": "I'd like to book a review now so it doesn't get missed.",
+              "translationTr": "Arada kaynamasın diye değerlendirme tarihini şimdiden ayarlamak isterim."
+            },
+            "coachTr": "Bir aylık süreyi kabul ederken değerlendirme adımını da sabitle. “Then review ... together” ortak kararı netleştirir.",
+            "nextTurnId": "c1-nuanced-disagreement-t5"
+          },
+          {
+            "id": "c1-nuanced-disagreement-t5-w",
+            "text": "Yes, this means we can close the phone line permanently tomorrow.",
+            "translationTr": "Evet, o zaman yarın telefon hattını tamamen kapatabiliriz.",
+            "tone": "wrong",
+            "registerTagTr": "Geçici Denemeyi Yanlış Okuyor",
+            "npcReaction": {
+              "text": "We're keeping the phone window during the trial.",
+              "translationTr": "Deneme sırasında telefon saatini açık tutuyoruz."
+            },
+            "coachTr": "Anlaşma hattı hemen kapatmıyor. Kalıcı karardan önce bir ay deneme ve ortak değerlendirmeyi teyit et.",
+            "nextTurnId": "c1-nuanced-disagreement-t5"
+          }
+        ]
+      }
+    ],
+    "closingLine": {
+      "text": "Let's review the first month's figures together before we make a permanent change.",
+      "translationTr": "Kalıcı bir değişiklik yapmadan önce ilk ayın rakamlarına birlikte bakalım."
+    }
   }
 ]

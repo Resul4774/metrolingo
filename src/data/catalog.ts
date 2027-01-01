@@ -26,8 +26,14 @@ export function isCardForLang(cardId: string, lang: Lang): boolean {
   return lang === "jp" ? isJpDeck : !isJpDeck;
 }
 
-export function catalogCardIds(lang: Lang): string[] {
-  return catalog.cards.filter((id) => isCardForLang(id, lang));
+// These IDs are injected by Vite, so totals are ready before any deck loads.
+const cardIdsByLang = {
+  en: catalog.cards.filter((id) => isCardForLang(id, "en")),
+  jp: catalog.cards.filter((id) => isCardForLang(id, "jp")),
+};
+
+export function catalogCardIds(lang: Lang): readonly string[] {
+  return cardIdsByLang[lang];
 }
 
 export function catalogLessonIds(lang: Lang): string[] {

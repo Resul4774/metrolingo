@@ -401,8 +401,7 @@ function App({
   ]);
 
   const needsRoleplayForLevel =
-    (state.lang === "en" &&
-      (curriculumLevel === "A1" || curriculumLevel === "A2")) ||
+    (state.lang === "en" && isLazyEnglishLevel(curriculumLevel)) ||
     (state.lang === "jp" && curriculumLevel === "N5");
 
   useEffect(() => {
