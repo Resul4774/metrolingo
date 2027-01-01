@@ -6,6 +6,7 @@ import { AudioLines, RotateCw, Volume2 } from "lucide-react";
 import type { Deck } from "../../data";
 import type { State } from "../../db/storage";
 import { recordActivity } from "../../engine/activity";
+import { triggerHaptic } from "../../engine/haptics";
 import {
   offlineVoice,
   speakOffline,
@@ -246,12 +247,20 @@ export function Listening({
     setSaving(false);
   }
 
+  const feedback =
+    question && !finished && choice
+      ? choice === question.prompt.translation
+        ? "correct"
+        : "incorrect"
+      : undefined;
+
   return (
     <section
       className={
         "panel practice-panel" +
         (question && !finished ? " listening-active" : "")
       }
+      data-feedback={feedback}
     >
       <h2>Çevrimdışı Dinleme Alıştırması</h2>
       {jp && <Options {...{ state, change }} />}
@@ -344,39 +353,58 @@ export function Listening({
                   </a>
                 </p>
               )}
-              <div key={index} className="grammar-choices" hidden={!!choice}>
-                {question.options.map((option) => (
-                  <button
-                    key={option}
-                    disabled={!heard || !!choice || blocked}
-                    data-mark={
-                      choice
-                        ? option === question.prompt.translation
-                          ? "correct"
-                          : option === choice
-                            ? "incorrect"
-                            : undefined
+              <div key={index} className="grammar-choices">
+                {question.options.map((option) => {
+                  const mark = choice
+                    ? option === question.prompt.translation
+                      ? "correct"
+                      : option === choice
+                        ? "incorrect"
                         : undefined
-                    }
-                    onClick={() => {
-                      stopSpeech();
-                      setChoice(option);
-                      if (option === question.prompt.translation)
-                        setScore(score + 1);
-                    }}
-                  >
-                    {option}
-                  </button>
-                ))}
+                    : undefined;
+                  return (
+                    <button
+                      key={option}
+                      disabled={!heard || !!choice || blocked}
+                      data-mark={mark}
+                      onClick={() => {
+                        stopSpeech();
+                        const correct = option === question.prompt.translation;
+                        triggerHaptic(
+                          correct ? "correct" : "incorrect",
+                          state.haptics,
+                        );
+                        setChoice(option);
+                        if (correct) setScore(score + 1);
+                      }}
+                    >
+                      <span>{option}</span>
+                      {mark && (
+                        <span className="feedback-badge" aria-hidden="true">
+                          {mark === "correct" ? "✓" : "✕"}
+                        </span>
+                      )}
+                    </button>
+                  );
+                })}
               </div>
               {choice && (
                 <>
-                  <div role="status" className="practice-notice">
-                    <strong>
-                      {choice === question.prompt.translation
-                        ? "Doğru!"
-                        : "Doğru cevap: " + question.prompt.translation}
-                    </strong>
+                  <div
+                    role="status"
+                    className="practice-notice feedback-banner"
+                    data-mark={feedback}
+                  >
+                    <span className="feedback-banner-head">
+                      <span className="feedback-icon" aria-hidden="true">
+                        {choice === question.prompt.translation ? "✓" : "✕"}
+                      </span>
+                      <strong>
+                        {choice === question.prompt.translation
+                          ? "Doğru!"
+                          : "Doğru cevap: " + question.prompt.translation}
+                      </strong>
+                    </span>
                     <p lang={jp ? "ja" : "en"}>
                       {jp &&
                       state.furigana &&

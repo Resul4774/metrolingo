@@ -13,6 +13,7 @@ import {
 } from "../../data";
 import type { State } from "../../db/storage";
 import { recordActivity } from "../../engine/activity";
+import { triggerHaptic } from "../../engine/haptics";
 import { Options } from "../flashcards/Session";
 
 type Point = { x: number; y: number };
@@ -24,12 +25,14 @@ function DrawingCanvas({
   strokes,
   update,
   locked,
+  feedback,
 }: {
   character: string;
   guide: boolean;
   strokes: Stroke[];
   update: (strokes: Stroke[]) => void;
   locked: boolean;
+  feedback?: "correct" | "retry";
 }) {
   const canvas = useRef<HTMLCanvasElement>(null);
   const pointer = useRef<{ id: number; stroke: Stroke } | null>(null);
@@ -138,7 +141,7 @@ function DrawingCanvas({
   }
 
   return (
-    <div className="drawing-grid">
+    <div className="drawing-grid" data-feedback={feedback}>
       {guide && (
         <span className="drawing-guide" lang="ja" aria-hidden>
           {character}
@@ -219,6 +222,7 @@ export function DrawingBoard({
   const [compact, compactMode] = useState(false);
   const [guide, setGuide] = useState(true);
   const [message, setMessage] = useState("");
+  const [outcome, setOutcome] = useState<"correct" | "retry">();
   const [saving, setSaving] = useState(false);
   const [celebrate, setCelebrate] = useState(false);
   const [attempt, resetCanvas] = useState(0);
@@ -260,11 +264,13 @@ export function DrawingBoard({
     update([]);
     resetCanvas((value) => value + 1);
     setMessage("");
+    setOutcome(undefined);
     setCelebrate(false);
   }
 
   async function assess(mastered: boolean) {
     if (saving || !strokes.length) return;
+    triggerHaptic(mastered ? "correct" : "incorrect", state.haptics);
     setSaving(true);
     const saved = await change(
       (current) => ({
@@ -286,6 +292,7 @@ export function DrawingBoard({
       );
       select(mastered ? (index + 1) % entries.length : index);
       setCelebrate(mastered);
+      setOutcome(mastered ? "correct" : "retry");
       setMessage(
         mastered
           ? character +
@@ -299,7 +306,11 @@ export function DrawingBoard({
   }
 
   return (
-    <section className="practice-panel panel drawing" data-compact={compact}>
+    <section
+      className="practice-panel panel drawing"
+      data-compact={compact}
+      data-feedback={outcome}
+    >
       <div className="group-picker">
         <button
           aria-label={compact ? undefined : "Seçicileri gizle"}
@@ -416,8 +427,23 @@ export function DrawingBoard({
           <ChevronRight />
         </button>
       </div>
-      <div key={character + message} className="drawing-meta">
-        <p role="status">{message}</p>
+      <div key={character + message + attempt} className="drawing-meta">
+        <p
+          role="status"
+          className={message && outcome ? "feedback-banner" : undefined}
+          data-mark={message ? outcome : undefined}
+        >
+          {message && (
+            <span className="feedback-banner-head">
+              {outcome && (
+                <span className="feedback-icon" aria-hidden="true">
+                  {outcome === "correct" ? "✓" : "↺"}
+                </span>
+              )}
+              <span>{message}</span>
+            </span>
+          )}
+        </p>
         <strong lang="ja">{character}</strong>
         {state.romaji && romaji && <span lang="ja-Latn">{romaji}</span>}
         {meaning && (
@@ -490,6 +516,7 @@ export function DrawingBoard({
       <DrawingCanvas
         key={attempt}
         {...{ character, guide, strokes, update }}
+        feedback={outcome}
         locked={saving}
       />
       <div className="practice-actions drawing-tools">

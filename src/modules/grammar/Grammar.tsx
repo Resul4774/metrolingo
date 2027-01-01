@@ -20,6 +20,7 @@ import {
 } from "lucide-react";
 import type { State } from "../../db/storage";
 import { recordActivity } from "../../engine/activity";
+import { triggerHaptic } from "../../engine/haptics";
 import { Options } from "../flashcards/Session";
 import { ListenButton, SilentToggle } from "../practice/Audio";
 import {
@@ -392,6 +393,7 @@ function Question({
 
   async function submit(correct: boolean, choice?: number) {
     if (submitting.current || result) return;
+    triggerHaptic(correct ? "correct" : "incorrect", state.haptics);
     submitting.current = true;
     setSaving(true);
     try {
@@ -536,10 +538,75 @@ function Question({
     );
   }
 
+  let answeredView: ReactNode;
+  if (result) {
+    if (exercise.type === "fill") {
+      answeredView = (
+        <div className="grammar-choices">
+          {order.map((index) => {
+            const mark =
+              index === exercise.answer
+                ? "correct"
+                : !result.correct && index === result.choice
+                  ? "incorrect"
+                  : undefined;
+            return (
+              <button key={index} disabled data-mark={mark}>
+                <Reading value={exercise.options[index]} settings={state} />
+                {mark && (
+                  <span className="feedback-badge" aria-hidden="true">
+                    {mark === "correct" ? "✓" : "✕"}
+                  </span>
+                )}
+              </button>
+            );
+          })}
+        </div>
+      );
+    } else if (exercise.type === "build") {
+      const mark = result.correct ? "correct" : "incorrect";
+      answeredView = (
+        <div
+          className="grammar-built"
+          role="group"
+          aria-label="Kurulan cümle"
+          data-mark={mark}
+        >
+          {placed.map((id) => (
+            <button key={id} disabled>
+              <Reading value={exercise.chips[id]} settings={state} />
+            </button>
+          ))}
+          <span
+            className="feedback-badge grammar-built-badge"
+            aria-hidden="true"
+          >
+            {result.correct ? "✓" : "✕"}
+          </span>
+        </div>
+      );
+    } else {
+      const mark = result.correct ? "correct" : "incorrect";
+      answeredView = (
+        <div className="grammar-typed-box" data-mark={mark}>
+          <span>{typed}</span>
+          <span className="feedback-badge" aria-hidden="true">
+            {result.correct ? "✓" : "✕"}
+          </span>
+        </div>
+      );
+    }
+  }
+
   return (
     <>
       <div className="study-content" key={String(!!result)}>
-        <div className="panel grammar-question">
+        <div
+          className="panel grammar-question"
+          data-feedback={
+            result ? (result.correct ? "correct" : "incorrect") : undefined
+          }
+        >
           {context && <small>{context}</small>}
           <h1 ref={heading} tabIndex={-1}>
             {exerciseTitles[exercise.type]}
@@ -551,13 +618,19 @@ function Question({
         </div>
         <div className="grammar-controls">
           {!result && controls}
+          {answeredView}
           <div aria-live="polite" aria-atomic="true">
             {result && (
               <div
                 className="panel grammar-feedback"
                 data-mark={result.correct ? "correct" : "incorrect"}
               >
-                <strong>{result.correct ? "Doğru!" : "Bu kez olmadı."}</strong>
+                <span className="feedback-banner-head">
+                  <span className="feedback-icon" aria-hidden="true">
+                    {result.correct ? "✓" : "✕"}
+                  </span>
+                  <strong>{result.correct ? "Doğru!" : "Bu kez olmadı."}</strong>
+                </span>
                 {!result.correct &&
                   exercise.type === "fill" &&
                   result.choice !== undefined && (

@@ -6,6 +6,7 @@ import { X, RotateCw, CheckCircle2, ArrowRight } from "lucide-react";
 import type { Card } from "../../data";
 import type { State } from "../../db/storage";
 import type { Grade } from "../../engine/srs";
+import { triggerHaptic } from "../../engine/haptics";
 import { ListenButton, SilentToggle } from "../practice/Audio";
 export type Round = { name: string; cards: Card[] };
 export function Options({
@@ -107,6 +108,7 @@ export function Session({
   const kana = jp && !card.meaning;
   async function submit(grade: Grade) {
     if (saving) return;
+    triggerHaptic(grade === 1 ? "incorrect" : "correct", state.haptics);
     lock(true);
     const leaving = matchMedia("(prefers-reduced-motion: reduce)").matches
       ? undefined

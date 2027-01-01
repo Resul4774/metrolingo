@@ -373,7 +373,7 @@ main > .filter,
   padding: 12px;
 }
 .grammar-controls {
-  gap: 0;
+  gap: 8px;
 }
 .study-content:has(.grammar-feedback) .grammar-controls {
   margin-top: 0;
@@ -513,6 +513,14 @@ main .practice-switch {
   font-size: 13px;
   color: var(--accent);
 }
+.drawing [role="status"].feedback-banner {
+  width: 100%;
+  padding: 6px 10px;
+  color: var(--text);
+}
+.drawing [role="status"].feedback-banner .feedback-banner-head {
+  margin-bottom: 0;
+}
 .drawing [role="status"]:empty {
   display: none;
 }
@@ -559,6 +567,11 @@ main .practice-switch {
   margin-top: auto;
   grid-template-columns: 1fr;
 }
+.listening-active:has(.feedback-banner) .grammar-choices {
+  margin-top: 0;
+  flex: 1 1 0;
+  min-height: 58px;
+}
 .listening-active .grammar-choices button {
   padding: 6px 10px;
   font-size: 15px;
@@ -566,6 +579,11 @@ main .practice-switch {
 }
 .listening-active .practice-notice {
   margin-top: auto;
+}
+.listening-active .practice-notice.feedback-banner {
+  margin-top: 0;
+  flex: 0 1 auto;
+  max-height: 38%;
 }
 .listening-active .practice-notice ruby {
   display: inline;

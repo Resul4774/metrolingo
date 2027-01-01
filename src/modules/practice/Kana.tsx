@@ -4,6 +4,7 @@ import type { Sound, WritingLibrary } from "../../data";
 import type { Change, State } from "../../db/storage";
 import { useDraft, type Run, type Destination } from "../../engine/session";
 import { recordActivity } from "../../engine/activity";
+import { triggerHaptic } from "../../engine/haptics";
 import { speakOffline, stopSpeech, offlineVoice } from "../../engine/tts";
 import { useAudio } from "./Audio";
 
@@ -103,6 +104,7 @@ export function Kana({ state, change, open, run, sounds, writing }: Props) {
   useEffect(() => {
     if (!q || choice || !timed || listening) return;
     if (!left) {
+      triggerHaptic("incorrect", state.haptics);
       choose("timeout");
       return;
     }
@@ -192,8 +194,16 @@ export function Kana({ state, change, open, run, sounds, writing }: Props) {
     fail("");
     tick(8);
   }
+  const feedback = choice
+    ? choice === q.answer
+      ? "correct"
+      : "incorrect"
+    : undefined;
   return (
-    <section className="panel practice-panel kana-active">
+    <section
+      className="panel practice-panel kana-active"
+      data-feedback={feedback}
+    >
       <div className="row">
         <h2>{mode}</h2>
         <b>
@@ -241,39 +251,56 @@ export function Kana({ state, change, open, run, sounds, writing }: Props) {
         <strong className="glyph">{q.front}</strong>
       )}
       <div className="grammar-choices">
-        {q.choices.map((c) => (
-          <button
-            key={c}
-            disabled={!!choice || (listening && !heard)}
-            data-mark={
-              choice
-                ? c === q.answer
-                  ? "correct"
-                  : c === choice
-                    ? "incorrect"
-                    : undefined
+        {q.choices.map((c) => {
+          const mark = choice
+            ? c === q.answer
+              ? "correct"
+              : c === choice
+                ? "incorrect"
                 : undefined
-            }
-            onClick={() => {
-              choose(c);
-              if (c === q.answer) point(score + 1);
-            }}
-          >
-            {c}
-          </button>
-        ))}
+            : undefined;
+          return (
+            <button
+              key={c}
+              disabled={!!choice || (listening && !heard)}
+              data-mark={mark}
+              onClick={() => {
+                const correct = c === q.answer;
+                triggerHaptic(correct ? "correct" : "incorrect", state.haptics);
+                choose(c);
+                if (correct) point(score + 1);
+              }}
+            >
+              <span>{c}</span>
+              {mark && (
+                <span className="feedback-badge" aria-hidden="true">
+                  {mark === "correct" ? "✓" : "✕"}
+                </span>
+              )}
+            </button>
+          );
+        })}
       </div>
       {choice && (
         <>
-          <p role="status">
-            {choice === q.answer
-              ? "Doğru!"
-              : choice === "timeout"
-                ? "Süren doldu."
-                : "Bir daha bakalım."}{" "}
-            {q.item.kana} · {q.item.romaji}{" "}
-            {q.item.meaning && " · " + q.item.meaning}
-          </p>
+          <div role="status" className="feedback-banner" data-mark={feedback}>
+            <span className="feedback-banner-head">
+              <span className="feedback-icon" aria-hidden="true">
+                {choice === q.answer ? "✓" : "✕"}
+              </span>
+              <strong>
+                {choice === q.answer
+                  ? "Doğru!"
+                  : choice === "timeout"
+                    ? "Süren doldu."
+                    : "Bir daha bakalım."}
+              </strong>
+            </span>{" "}
+            <span>
+              {q.item.kana} · {q.item.romaji}
+              {q.item.meaning ? " · " + q.item.meaning : ""}
+            </span>
+          </div>
           <button className="audio-button practice-emphasis" onClick={advance}>
             {index + 1 === list.length ? "Sonucu Gör" : "Sonraki Soru"}
           </button>

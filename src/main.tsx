@@ -24,6 +24,7 @@ import {
   BookOpen,
   Bookmark,
   PenLine,
+  Vibrate,
 } from "lucide-react";
 import {
   loadContent,
@@ -65,6 +66,7 @@ import {
 import { masteryTarget } from "./modules/grammar/model";
 import { recordActivity, totalActivity } from "./engine/activity";
 import { stopSpeech } from "./engine/tts";
+import { triggerHaptic } from "./engine/haptics";
 import { Session, Options, type Round } from "./modules/flashcards/Session";
 import {
   activeRoutes,
@@ -434,7 +436,13 @@ function App({
           else {
             // Settings buttons submit snapshots. Only copy fields the button changed.
             result = { ...current, audio: { ...current.audio } };
-            for (const k of ["light", "romaji", "furigana", "lang"] as const)
+            for (const k of [
+              "light",
+              "romaji",
+              "furigana",
+              "lang",
+              "haptics",
+            ] as const)
               if (update[k] !== state[k])
                 Object.assign(result, { [k]: update[k] });
             for (const k of ["silent", "autoplay", "rate"] as const)
@@ -863,6 +871,18 @@ function App({
                         {light ? <Sun /> : <Moon />}
                         {light ? "Açık" : "Koyu"} tema{" "}
                         <ChevronRight className="ml-auto" />
+                      </button>
+                      <button
+                        aria-pressed={state.haptics}
+                        onClick={() => {
+                          const next = !state.haptics;
+                          if (next) triggerHaptic("correct", true);
+                          void change({ ...state, haptics: next });
+                        }}
+                      >
+                        <Vibrate />
+                        Titreşim Geri Bildirimi ·{" "}
+                        {state.haptics ? "Açık" : "Kapalı"}
                       </button>
                       <strong>Japonca okuma yardımı</strong>
                       <small>

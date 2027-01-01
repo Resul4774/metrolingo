@@ -49,6 +49,7 @@ type PhaseFourState = Omit<PhaseThreeState, "version"> & {
 export type State = Omit<PhaseFourState, "version"> & {
   version: 5;
   completed: Record<string, true>;
+  haptics: boolean;
   revision: number;
   epoch: number;
 };
@@ -57,8 +58,13 @@ export type Change = (
   finish?: boolean,
   turn?: number,
 ) => Promise<boolean>;
+type PhaseFiveBackup = Omit<State, "haptics"> & { haptics?: boolean };
 type StoredState =
-  PhaseFourState | PhaseOneState | PhaseTwoState | PhaseThreeState | State;
+  | PhaseFourState
+  | PhaseOneState
+  | PhaseTwoState
+  | PhaseThreeState
+  | PhaseFiveBackup;
 
 function phaseFour(history: DailyActivity) {
   return {
@@ -73,7 +79,11 @@ function phaseFour(history: DailyActivity) {
 }
 
 function migrate(state: StoredState): State {
-  if (state.version === 5) return state;
+  if (state.version === 5)
+    return {
+      ...state,
+      haptics: typeof state.haptics === "boolean" ? state.haptics : true,
+    };
   const current =
     state.version === 4
       ? state
@@ -105,6 +115,7 @@ function migrate(state: StoredState): State {
     reading,
     version: 5,
     completed: {},
+    haptics: true,
     revision: 0,
     epoch: 0,
   };
@@ -112,6 +123,7 @@ function migrate(state: StoredState): State {
 const initial: State = {
   version: 5,
   completed: {},
+  haptics: true,
   revision: 0,
   epoch: 0,
   lang: "en",
@@ -150,7 +162,10 @@ const db = openDB("MetroLingo", 5, {
   },
 });
 export async function read(): Promise<State> {
-  return (await (await db).get("learning", "state")) ?? initial;
+  const stored = (await (await db).get("learning", "state")) as
+    | StoredState
+    | undefined;
+  return stored ? migrate(stored) : initial;
 }
 const channel =
   typeof BroadcastChannel !== "undefined"
@@ -175,7 +190,8 @@ export async function save(
   receipt?: { run: string; turn: number; undo?: boolean },
 ) {
   const tx = (await db).transaction("learning", "readwrite");
-  const current: State = (await tx.store.get("state")) ?? initial;
+  const stored = (await tx.store.get("state")) as StoredState | undefined;
+  const current: State = stored ? migrate(stored) : initial;
   if (
     current.epoch !== base.epoch ||
     (replace && base.revision !== current.revision)
@@ -240,7 +256,7 @@ function validateDailyActivity(activity: DailyActivity) {
   }
 }
 
-function validatePractice(state: State | PhaseFourState) {
+function validatePractice(state: State | PhaseFourState | PhaseFiveBackup) {
   const { audio, activity, writing, listening } = state;
   validateDailyActivity(activity);
   if (
@@ -421,6 +437,7 @@ export async function restore(file: File) {
   if (s.version === 5) {
     if (
       !object(s.completed) ||
+      (s.haptics !== undefined && typeof s.haptics !== "boolean") ||
       Object.entries(s.completed).some(
         ([k, v]) => !/^(en|jp)\/[A-Za-z0-9/-]+$/.test(k) || v !== true,
       )

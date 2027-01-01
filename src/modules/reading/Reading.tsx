@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 import type { State } from "../../db/storage";
 import { recordActivity } from "../../engine/activity";
+import { triggerHaptic } from "../../engine/haptics";
 import { Options } from "../flashcards/Session";
 import { ListenButton } from "../practice/Audio";
 import {
@@ -180,12 +181,18 @@ function Reader({
   ).length;
 
   async function answer(choice: number) {
+    if (saving || finished) return;
+    const question = story.questions[answers.length];
+    if (question)
+      triggerHaptic(
+        choice === question.answer ? "correct" : "incorrect",
+        state.haptics,
+      );
     const next = [...answers, choice];
     if (next.length < story.questions.length) {
       setAnswers(next);
       return;
     }
-    if (saving || finished) return;
     setSaving(true);
     const score = next.filter(
       (value, i) => value === story.questions[i].answer,
@@ -331,36 +338,62 @@ function Reader({
         {story.questions.map((question, i) => {
           if (i > answers.length) return null;
           const chosen = answers[i];
+          const feedback =
+            chosen === undefined
+              ? undefined
+              : chosen === question.answer
+                ? "correct"
+                : "incorrect";
           return (
-            <fieldset className="panel story-question" key={i}>
+            <fieldset
+              className="panel story-question"
+              key={i}
+              data-feedback={feedback}
+            >
               <legend>
                 {i + 1}. {question.promptTr}
               </legend>
-              {question.optionsTr.map((option, j) => (
-                <button
-                  key={option}
-                  disabled={chosen !== undefined || saving}
-                  data-result={
-                    chosen === undefined
-                      ? undefined
-                      : j === question.answer
-                        ? "correct"
-                        : j === chosen
-                          ? "incorrect"
-                          : undefined
-                  }
-                  onClick={() => void answer(j)}
-                >
-                  {option}
-                </button>
-              ))}
+              {question.optionsTr.map((option, j) => {
+                const result =
+                  chosen === undefined
+                    ? undefined
+                    : j === question.answer
+                      ? "correct"
+                      : j === chosen
+                        ? "incorrect"
+                        : undefined;
+                return (
+                  <button
+                    key={option}
+                    disabled={chosen !== undefined || saving}
+                    data-result={result}
+                    onClick={() => void answer(j)}
+                  >
+                    <span>{option}</span>
+                    {result && (
+                      <span className="feedback-badge" aria-hidden="true">
+                        {result === "correct" ? "✓" : "✕"}
+                      </span>
+                    )}
+                  </button>
+                );
+              })}
               {chosen !== undefined && (
-                <p role="status">
-                  <strong>
-                    {chosen === question.answer
-                      ? "Doğru!"
-                      : "Bir daha bakalım."}
-                  </strong>{" "}
+                <p
+                  role="status"
+                  className="feedback-banner"
+                  data-mark={feedback}
+                >
+                  <span className="feedback-banner-head">
+                    <span className="feedback-icon" aria-hidden="true">
+                      {chosen === question.answer ? "✓" : "✕"}
+                    </span>
+                    <strong>
+                      {chosen === question.answer
+                        ? "Doğru!"
+                        : "Bir daha bakalım."}
+                    </strong>
+                  </span>{" "}
                   {question.feedbackTr}
                   {chosen !== question.answer && (
                     <button

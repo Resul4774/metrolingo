@@ -90,6 +90,12 @@ main > .silent-toggle {
 .practice-panel .grammar-choices button {
   min-height: 48px;
 }
+.drawing-check button:first-child {
+  border-color: color-mix(in srgb, var(--retry) 45%, var(--border));
+}
+.drawing-check button.practice-emphasis {
+  border-color: color-mix(in srgb, var(--ok) 60%, var(--accent));
+}
 
 .drawing-picker {
   display: grid;
