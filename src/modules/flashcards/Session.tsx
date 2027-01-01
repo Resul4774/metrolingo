@@ -24,6 +24,25 @@ export type RateOptions = { isLast?: boolean; countActivity?: boolean };
 
 export type ClozeMatch = { before: string; match: string; after: string };
 
+const PHONETIC_HINT_DECKS = new Set([
+  "daily",
+  "travel",
+  "work",
+  "shopping",
+  "time",
+  "feelings",
+]);
+
+export function formatCardHint(card: Card, jp: boolean): string | undefined {
+  const hint = card.hint?.trim();
+  if (!hint) return undefined;
+  if (jp || card.id.startsWith("[")) return hint;
+  const deck = card.id.split("/")[0];
+  const isPhonetic =
+    PHONETIC_HINT_DECKS.has(deck) && !/^[A-ZÇĞİÖŞÜ“"]/.test(hint);
+  return (isPhonetic ? "Yaklaşık okunuş · " : "İpucu · ") + hint;
+}
+
 function escapeRegExp(value: string) {
   return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 }
@@ -407,13 +426,8 @@ export function Session({
                     {reverse && (
                       <>
                         {card.meaning && <h2>{card.meaning}</h2>}
-                        {card.hint && (
-                          <small>
-                            {!jp && !card.id.startsWith("[")
-                              ? "Yaklaşık okunuş · "
-                              : ""}
-                            {card.hint}
-                          </small>
+                        {formatCardHint(card, jp) && (
+                          <small>{formatCardHint(card, jp)}</small>
                         )}
                         <hr />
                         {cloze ? (

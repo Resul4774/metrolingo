@@ -1,6 +1,7 @@
 import { expect, test, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
-import type { Card } from "../src/data";
+import type { Card, WritingCharacter } from "../src/data";
+import { formatCardHint } from "../src/modules/flashcards/Session";
 import type { RoleplayScenario } from "../src/modules/roleplay/model";
 import {
   btn,
@@ -753,4 +754,173 @@ test("Offline Airplane Mode reload, v1–v6 backup compatibility, and 0px overfl
     await expectZeroOverflow(page);
     await btn(page, "Yola dön").click();
   }
+});
+
+test("Release audit P1 regressions: usage-tip hints, Kanji 先/転 romaji, and cross-level Tekrar badge", async ({
+  page,
+  context,
+}) => {
+  // 1. Unit-level check on formatCardHint across all legacy phonetic decks vs A1/A2 expansion usage tips
+  for (const deck of ["daily", "travel", "work", "shopping", "time", "feelings"]) {
+    const cards = loadJson<Omit<Card, "id">[]>(`src/data/en/${deck}.json`);
+    for (const c of cards) {
+      expect(formatCardHint({ ...c, id: `${deck}/${c.front}` }, false)).toBe(
+        `Yaklaşık okunuş · ${c.hint}`,
+      );
+    }
+  }
+  for (const deck of ["a1_expansion", "a2_expansion"]) {
+    const cards = loadJson<Omit<Card, "id">[]>(`src/data/en/${deck}.json`);
+    for (const c of cards) {
+      const formatted = formatCardHint({ ...c, id: `${deck}/${c.front}` }, false);
+      expect(formatted).toBe(`İpucu · ${c.hint}`);
+      expect(formatted).not.toContain("Yaklaşık okunuş");
+    }
+  }
+
+  // 2. Data integrity check on fixed Kanji 先 (N5) and 転 (N4)
+  const n5Kanji = loadJson<WritingCharacter[]>("src/data/jp/kanji_writing_n5.json");
+  const n4Kanji = loadJson<WritingCharacter[]>("src/data/jp/kanji_writing_n4.json");
+  const saki = n5Kanji.find((k) => k.character === "先")!;
+  const ten = n4Kanji.find((k) => k.character === "転")!;
+  expect(saki.example.romaji).toBe("saki ni");
+  expect(saki.example.translation).toBe("önce, önceden");
+  expect(ten.example.romaji).toBe("jitensha tsuukin");
+  expect(ten.example.translation).toBe("bisikletle işe gidip gelme");
+
+  // 3. Live UI verification: A1 expansion VocabLesson & Session card back
+  await page.goto("./");
+  await page.getByText("Çevrimdışı kullanıma hazır").waitFor();
+  await pickPlacementOption(page, "A1");
+
+  const expStep = "en/A1/0/cards-expansion-1";
+  const priorSteps = await page.locator(".path-node").evaluateAll(
+    (nodes, stop) =>
+      nodes
+        .map(({ id }) => id.slice(5))
+        .slice(0, nodes.findIndex(({ id }) => id === "node-" + stop)),
+    expStep,
+  );
+  await seedCompleted(page, priorSteps);
+  await page.reload();
+  await page.locator(`[id="node-${expStep}"]`).click();
+  await expect(page.locator(".teach-tip")).toHaveText(
+    "İpucu · Telefonda da yüz yüze de kullanabilirsin.",
+  );
+  await btn(page, "Yola dön").click();
+
+  await openDeckBrowser(page);
+  await page.locator(".decks .deck").filter({ hasText: "Günlük Hayat" }).first().click();
+  await btn(page, "Cevabı Göster").click();
+  await expect(page.locator(".face")).toContainText("Yaklaşık okunuş · gud morninğ");
+  await btn(page, "Turu bitir").click();
+
+  await openDeckBrowser(page);
+  await page
+    .locator(".decks .deck")
+    .filter({ hasText: "A1 · Günlük Temel İngilizce" })
+    .first()
+    .click();
+  await btn(page, "Cevabı Göster").click();
+  await expect(page.locator(".face")).toContainText(
+    "İpucu · Telefonda da yüz yüze de kullanabilirsin.",
+  );
+  await expect(page.locator(".face")).not.toContainText("Yaklaşık okunuş");
+  await btn(page, "Turu bitir").click();
+
+  // 4. Live UI verification: Kanji 先 & 転 in DrawingBoard
+  await switchLang(page, "jp");
+  await btn(page, "Yol").click();
+  await pickPlacementOption(page, "N5");
+  await openPracticeMode(page, "Çizim");
+  await page.getByRole("button", { name: /Değiştir/ }).click();
+  await btn(page, "Kanji").click();
+  await page.getByRole("searchbox").fill("先");
+  await page.locator(".kanji-results button").filter({ hasText: "先" }).first().click();
+  await expect(page.locator(".drawing-meta")).toContainText("saki ni");
+  await expect(page.locator(".drawing-meta")).toContainText("önce, önceden");
+  await expect(page.locator(".drawing-meta")).not.toContainText("ni önce");
+
+  await page.getByRole("searchbox").fill("転");
+  await page.locator(".kanji-results button").filter({ hasText: "転" }).first().click();
+  await expect(page.locator(".drawing-meta")).toContainText("jitensha tsuukin");
+  await expect(page.locator(".drawing-meta")).toContainText(
+    "bisikletle işe gidip gelme",
+  );
+  await expect(page.locator(".drawing-meta")).not.toContainText(
+    "tsuukin bisikletle",
+  );
+
+  // 5. Live UI verification: Tekrar due badge stays accurate on Yol and Profil even when lazy packs are unloaded
+  await page.evaluate(async () => {
+    const req = indexedDB.open("MetroLingo", 6);
+    await new Promise<void>((resolve, reject) => {
+      req.onsuccess = () => {
+        const db = req.result;
+        const tx = db.transaction("learning", "readwrite");
+        const store = tx.objectStore("learning");
+        const get = store.get("state");
+        get.onsuccess = () => {
+          const state = get.result;
+          const now = Date.now();
+          state.placement = { en: "A1", jp: "N5" };
+          state.unlockedLevel = { en: "B2", jp: "N4" };
+          state.progress["n5_expansion/出る"] = {
+            reps: 0,
+            interval: 0,
+            ease: 2.3,
+            due: now - 1000,
+          };
+          state.progress["n5_daily_expansion/両親"] = {
+            reps: 0,
+            interval: 0,
+            ease: 2.3,
+            due: now + 60_000,
+          };
+          state.grammar.mistakes["jp/desu/1"] = { misses: 1, streak: 0 };
+          state.progress["a1_expansion/hello"] = {
+            reps: 1,
+            interval: 1,
+            ease: 2.5,
+            due: now - 1000,
+          };
+          state.grammar.mistakes["en/perfect-vs-past/1"] = {
+            misses: 1,
+            streak: 0,
+          };
+          state.revision += 1;
+          store.put(state, "state");
+        };
+        tx.oncomplete = () => {
+          db.close();
+          resolve();
+        };
+        tx.onerror = () => reject(tx.error);
+      };
+      req.onerror = () => reject(req.error);
+    });
+    localStorage.setItem("level/jp", "N4");
+    localStorage.setItem("level/en", "B2");
+  });
+
+  // Fresh page on Yol (JP N4 — N5 lazy pack NOT loaded!) -> badge MUST immediately show 3
+  const freshJp = await context.newPage();
+  await freshJp.goto("./");
+  await expect(freshJp.locator(".linear-path")).toBeVisible();
+  await expect(freshJp.locator("nav .nav-badge")).toHaveText("3");
+
+  // Reload directly on /profile in JP mode (zero N5–N1 packs loaded) -> badge MUST STILL show 3
+  await freshJp.goto("./profile");
+  await expect(freshJp.getByRole("heading", { name: "Profil" })).toBeVisible();
+  await expect(freshJp.locator("nav .nav-badge")).toHaveText("3");
+
+  // Switch to EN (B2 — A1/B1 lazy packs NOT loaded!) -> badge MUST immediately show 2 on Profil and Yol
+  await switchLang(freshJp, "en");
+  await expect(freshJp.locator("nav .nav-badge")).toHaveText("2");
+  await btn(freshJp, "Yol").click();
+  await expect(freshJp.locator(".linear-path")).toBeVisible();
+  await expect(freshJp.locator("nav .nav-badge")).toHaveText("2");
+  await btn(freshJp, "Tekrar").click();
+  await expect(freshJp.locator("nav .nav-badge")).toHaveText("2");
+  await freshJp.close();
 });

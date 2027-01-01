@@ -34,6 +34,11 @@ import {
   type WritingLibrary,
 } from "./data";
 import {
+  catalogCardSet,
+  catalogExerciseSet,
+  isCardForLang,
+} from "./data/catalog";
+import {
   read,
   save,
   subscribe,
@@ -858,16 +863,36 @@ function App({
     return () =>
       window.removeEventListener(REFLEX_MISTAKES_EVENT, syncMistakes);
   }, [lang, url, state.revision]);
-  const hardNotDue = hard.filter(
-    (c) => !(progress[c.id]?.due <= now),
-  ).length;
   const retryChars = jp
     ? Object.values(state.writing).filter((r) => !r.mastered).length
     : 0;
+  // Compute badge counts from persisted state + compile-time catalog so due reviews
+  // from unloaded lazy levels never disappear on Yol or Profil.
+  const savedVocab = state.reading.vocabulary[lang];
+  const langProgressEntries = Object.entries(progress).filter(
+    ([id]) =>
+      Boolean(savedVocab[id]) ||
+      (catalogCardSet.has(id) && isCardForLang(id, lang)),
+  );
+  const persistedDueCount = langProgressEntries.filter(
+    ([, schedule]) => schedule.due <= now,
+  ).length;
+  const persistedHardNotDueCount = langProgressEntries.filter(
+    ([, schedule]) => schedule.reps === 0 && !(schedule.due <= now),
+  ).length;
+  const grammarLangPrefix = `${lang}/`;
+  const persistedPendingGrammarCount = Object.entries(
+    state.grammar.mistakes,
+  ).filter(
+    ([id, entry]) =>
+      id.startsWith(grammarLangPrefix) &&
+      catalogExerciseSet.has(id) &&
+      entry.streak < masteryTarget,
+  ).length;
   const tekrarBadgeCount =
-    due +
-    hardNotDue +
-    pendingGrammar.length +
+    persistedDueCount +
+    persistedHardNotDueCount +
+    persistedPendingGrammarCount +
     reflexMistakes.length +
     retryChars;
 

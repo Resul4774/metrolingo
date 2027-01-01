@@ -29,7 +29,11 @@ import {
   LESSON_PASS_PCT,
 } from "../../engine/thresholds";
 import { stopSpeech } from "../../engine/tts";
-import { buildCloze, type ClozeMatch } from "../flashcards/Session";
+import {
+  buildCloze,
+  formatCardHint,
+  type ClozeMatch,
+} from "../flashcards/Session";
 import { ListenButton, SilentToggle } from "../practice/Audio";
 
 type VocabStep =
@@ -636,13 +640,8 @@ export function VocabLesson({
               </div>
             </div>
 
-            {step.card.hint?.trim() && (
-              <p className="teach-tip">
-                {!jp && !step.card.id.startsWith("[")
-                  ? "Yaklaşık okunuş · "
-                  : ""}
-                {step.card.hint}
-              </p>
+            {formatCardHint(step.card, jp) && (
+              <p className="teach-tip">{formatCardHint(step.card, jp)}</p>
             )}
           </div>
         )}
