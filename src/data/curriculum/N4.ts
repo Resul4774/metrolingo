@@ -2,6 +2,7 @@ export default [
   {
     title: "İş ve okul planları",
     deck: "n4_work",
+    expansionCards: { deck: "n4_expansion_work" },
     lessons: ["n4-plain-thought", "n4-must"],
     stories: ["n4-presentation"],
     drawing: "会",
@@ -9,6 +10,7 @@ export default [
   {
     title: "Hafta sonu mutfakta",
     deck: "n4_daily",
+    expansionCards: { deck: "n4_expansion_daily" },
     lessons: ["n4-tari", "n4-try"],
     stories: ["n4-cooking"],
     drawing: "作",
@@ -16,6 +18,7 @@ export default [
   {
     title: "Yolculukta aksilikler",
     deck: "n4_travel",
+    expansionCards: { deck: "n4_expansion_travel" },
     lessons: ["n4-potential", "n4-finish", "n4-reason"],
     stories: ["n4-lost-wallet"],
     drawing: "駅",
@@ -23,6 +26,7 @@ export default [
   {
     title: "Birlikte yola çıkalım",
     deck: "n4_compounds",
+    expansionCards: { deck: "n4_expansion_compounds" },
     lessons: ["n4-volitional", "n4-while"],
     stories: ["n4-rainy-trip"],
     drawing: "旅",
@@ -30,6 +34,7 @@ export default [
   {
     title: "Sınıfta ve sonrasında",
     deck: "n4_adjectives",
+    expansionCards: { deck: "n4_expansion_adjectives" },
     lessons: ["n4-unexpected", "n4-passive", "n4-causative"],
     stories: ["n4-classroom"],
     drawing: "習",
@@ -37,6 +42,7 @@ export default [
   {
     title: "Mahallede yardımlaşma",
     deck: "n4_connectors",
+    expansionCards: { deck: "n4_expansion_connectors" },
     lessons: ["n4-conditions", "n4-giving"],
     stories: ["n4-community"],
     drawing: "運",

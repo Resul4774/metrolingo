@@ -805,7 +805,7 @@ export function VocabLesson({
             <div className="teach-example">
               <p lang="ja">
                 {step.kanji.example.text}
-                {(step.kanji.example.reading ||
+                {state.furigana && (step.kanji.example.reading ||
                   step.kanji.example.furigana) && (
                   <>
                     {" "}
@@ -816,6 +816,9 @@ export function VocabLesson({
                   </>
                 )}
               </p>
+              {state.romaji && step.kanji.example.romaji && (
+                <small lang="ja-Latn">{step.kanji.example.romaji}</small>
+              )}
               <small className="teach-example-tr">
                 {step.kanji.example.translation}
               </small>

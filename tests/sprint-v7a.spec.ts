@@ -452,7 +452,8 @@ test("P1-1, P1-2, P1-3, P1-4: 360x740 Onboarding/Path fit, disabled canvas butto
   // P1-3: Profile shows true static totals for BOTH languages BEFORE lazy packs open
   await btn(page, "Profil").click();
   const jpStats = page.getByRole("region", { name: "Japonca Kana–N1" });
-  await expect(jpStats.getByText("Pekiştirilen kartlar").locator("..")).toContainText("0 / 822");
+  await expect(jpStats.getByText("Pekiştirilen kartlar").locator("..")).toContainText("0 / 1592");
+  await expect(jpStats.getByText("Çalışılan Kanji").locator("..")).toContainText("0 / 450");
   await expect(jpStats.getByText("Tamamlanan dil bilgisi dersleri").locator("..")).toContainText("0 / 58");
   await expect(jpStats.getByText("Tamamlanan hikâyeler").locator("..")).toContainText("0 / 31");
   const enStats = page.getByRole("region", { name: "İngilizce A1–C1" });

@@ -19,15 +19,20 @@ test("SM-2 ve günlük seri", () => {
   ).toBe(2);
 });
 
-test("2322 kart ve önbellek kapsamı", () => {
+test("3092 kart ve önbellek kapsamı", () => {
   const sw = readFileSync("dist/sw.js", "utf8");
   const sizes: Record<string, number> = {
     n5: 60,
     n5_expansion: 190,
+    n5_daily_expansion: 150,
     n4: 180,
+    n4_expansion: 180,
     n3: 120,
+    n3_expansion: 160,
     n2: 100,
+    n2_expansion: 150,
     n1: 80,
+    n1_expansion: 130,
     hiragana: 46,
     katakana: 46,
     daily: 50,
@@ -73,7 +78,7 @@ test("2322 kart ve önbellek kapsamı", () => {
       count += rows.length;
     }
   }
-  expect(count).toBe(2322);
+  expect(count).toBe(3092);
   for (const file of [
     "index.html",
     "manifest.webmanifest",

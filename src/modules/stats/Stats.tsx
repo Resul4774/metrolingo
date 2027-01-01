@@ -2,6 +2,8 @@ import { Flame, Target } from "lucide-react";
 import type { Library } from "../../data";
 import {
   catalogCardIds,
+  catalogJapaneseRoleplaySteps,
+  catalogKanjiIds,
   catalogLessonIds,
   catalogStoryIds,
 } from "../../data/catalog";
@@ -157,6 +159,18 @@ export function Stats({
                       <dt>Oldu işaretli karakterler</dt>
                       <dd>
                         {writing.filter((result) => result.mastered).length}
+                      </dd>
+                    </div>
+                    <div>
+                      <dt>Çalışılan Kanji</dt>
+                      <dd>
+                        {catalogKanjiIds.filter((id) => state.writing[id]).length} / {catalogKanjiIds.length}
+                      </dd>
+                    </div>
+                    <div>
+                      <dt>Tamamlanan rol yapma sahneleri</dt>
+                      <dd>
+                        {catalogJapaneseRoleplaySteps.filter((step) => state.completed[step]).length} / {catalogJapaneseRoleplaySteps.length}
                       </dd>
                     </div>
                   </>

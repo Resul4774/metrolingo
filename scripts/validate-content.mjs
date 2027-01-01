@@ -4,6 +4,7 @@ import { readFileSync, readdirSync } from "node:fs";
 const lists = {
   N5: {
     cards: ["n5", "n5_expansion"],
+    expansion: ["n5_daily_expansion", 150],
     kanji: ["kanji_writing", "kanji_writing_n5"],
     grammar: ["grammar", "grammar_n5"],
     stories: ["stories", "stories_n5"],
@@ -12,24 +13,28 @@ const lists = {
   },
   N4: {
     cards: ["n4"],
+    expansion: ["n4_expansion", 180],
     kanji: ["kanji_writing_n4"],
     grammar: ["grammar_n4"],
     stories: ["stories_n4"],
-    totals: { cards: 180, kanji: 60, grammar: 14, stories: 6 },
+    totals: { cards: 180, kanji: 130, grammar: 14, stories: 6 },
+    originalKanji: 60,
     lengths: [8, 10],
   },
-  N3: advancedLevel("n3", 120, 40, 10, 5),
-  N2: advancedLevel("n2", 100, 35, 8, 4),
-  N1: advancedLevel("n1", 80, 30, 8, 4),
+  N3: advancedLevel("n3", 120, 160, 40, 105, 10, 5),
+  N2: advancedLevel("n2", 100, 150, 35, 80, 8, 4),
+  N1: advancedLevel("n1", 80, 130, 30, 55, 8, 4),
 };
 
-function advancedLevel(suffix, cards, kanji, grammar, stories) {
+function advancedLevel(suffix, cards, expansion, originalKanji, kanji, grammar, stories) {
   return {
     cards: [suffix],
+    expansion: [`${suffix}_expansion`, expansion],
     kanji: [`kanji_writing_${suffix}`],
     grammar: [`grammar_${suffix}`],
     stories: [`stories_${suffix}`],
     totals: { cards, kanji, grammar, stories },
+    originalKanji,
     lengths: [8, 10],
     themes: stories,
   };
@@ -40,7 +45,7 @@ const words = new Set();
 const kanjiWords = new Set();
 const sourcePacks = new Map();
 const normalize = (text) =>
-  text.normalize("NFKC").trim().toLocaleLowerCase("tr");
+  text.normalize("NFKC").trim().replace(/\s+/gu, " ").toLocaleLowerCase("tr");
 const kanaPattern =
   /^[\p{Script=Hiragana}\p{Script=Katakana}ー〜、。！？「」・___\s]+$/u;
 const romajiPattern = /^[\p{Script=Latin}\s0-9'’….,?!_–-]+$/u;
@@ -104,8 +109,24 @@ function checkPair(isNew, word, meaning, label) {
   }
 }
 let tokenCount = 0;
+const originalFronts = new Set();
+const expansionFrontsJp = new Set();
+for (const card of pack(["hiragana", "katakana"])) {
+  const label = `${card.pack}/${card.front}`;
+  unique(ids, label, "Duplicate Kana ID");
+  unique(words, JSON.stringify([normalize(card.front), normalize(card.hint)]), "Duplicate Kana pair");
+  required(card.example, `${label} example`);
+  required(card.translation, `${label} translation`);
+  annotated(card.reading, card.romaji, label);
+  assert.equal(card.reading, card.furigana, label);
+}
+assert.equal(words.size, 92);
+
 for (const [level, config] of Object.entries(lists)) {
   const cards = pack(config.cards);
+  const [expansionName, expansionSize] = config.expansion;
+  const expansion = pack([expansionName]);
+  assert.equal(expansion.length, expansionSize, `${level} expansion size`);
   const kanji = pack(config.kanji);
   const grammar = pack(config.grammar);
   const stories = pack(config.stories);
@@ -122,7 +143,13 @@ for (const [level, config] of Object.entries(lists)) {
     new Set(cards.map(({ theme }) => theme)).size,
     config.themes ?? 6,
   );
-  for (const card of cards) {
+  const themes = new Set(cards.map(({ theme }) => theme));
+  if (level === "N1") {
+    themes.delete("literary");
+    themes.add("media");
+  }
+  assert.deepEqual(new Set(expansion.map(({ theme }) => theme)), themes);
+  for (const card of [...cards, ...expansion]) {
     const label = `${card.pack}/${card.front}`;
     unique(ids, label, "Duplicate ID");
     for (const field of [
@@ -139,13 +166,18 @@ for (const [level, config] of Object.entries(lists)) {
       normalize(card.meaning),
     ]);
     unique(words, pair, "Duplicate flashcard word and meaning");
-    checkPair(config.themes, card.front, card.meaning, label);
+    if (card.pack === expansionName) {
+      unique(expansionFrontsJp, normalize(card.front), "Duplicate Japanese expansion headword");
+    } else {
+      originalFronts.add(normalize(card.front));
+      checkPair(config.themes, card.front, card.meaning, label);
+    }
     annotated(card.reading, card.romaji, label);
     assert.equal(card.reading, card.furigana, label);
     annotated(card.exampleKana, card.exampleRomaji, `${label} example`);
   }
 
-  for (const entry of kanji) {
+  for (const [index, entry] of kanji.entries()) {
     const label = `${entry.pack}/${entry.character}`;
     unique(ids, entry.character, "Duplicate kanji");
     assert(/^\p{Unified_Ideograph}$/u.test(entry.character), label);
@@ -160,7 +192,13 @@ for (const [level, config] of Object.entries(lists)) {
       normalize(example.translation),
     ]);
     unique(kanjiWords, pair, "Duplicate kanji word and meaning");
-    checkPair(config.themes, example.text, example.translation, label);
+    if (index < (config.originalKanji ?? kanji.length)) {
+      checkPair(config.themes, example.text, example.translation, label);
+    } else {
+      explanation(example.note, `${label}: component memory tip`);
+      assert(/^[\p{Script=Katakana}ー・]+$/u.test(entry.on), `${label}: on reading`);
+      assert(entry.kun === "—" || /^[\p{Script=Hiragana}・]+$/u.test(entry.kun), `${label}: kun reading`);
+    }
     annotated(example.reading, example.romaji, label);
     assert.equal(example.reading, example.furigana, label);
     if (example.note !== undefined) explanation(example.note, label);
@@ -245,9 +283,18 @@ for (const [level, config] of Object.entries(lists)) {
     }
   }
   console.log(
-    `${level}: ${cards.length} cards, ${kanji.length} kanji, ${grammar.length} lessons / ${grammar.flatMap((l) => l.exercises).length} exercises, ${stories.length} stories / ${stories.flatMap((s) => s.questions).length} questions.`,
+    `${level}: ${cards.length + expansion.length} cards, ${kanji.length} kanji, ${grammar.length} lessons / ${grammar.flatMap((l) => l.exercises).length} exercises, ${stories.length} stories / ${stories.flatMap((s) => s.questions).length} questions.`,
   );
 }
+for (const front of expansionFrontsJp) {
+  assert(!originalFronts.has(front), `Japanese expansion headword already exists: ${front}`);
+}
+for (const pair of kanjiWords) {
+  assert(!words.has(pair), `Duplicate vocabulary and kanji word-and-meaning pair: ${pair}`);
+}
+assert.equal(expansionFrontsJp.size, 770);
+assert.equal(words.size, 1592);
+assert.equal(kanjiWords.size, 450);
 
 console.log(
   `Validated ${tokenCount} story tokens. Zero duplicate IDs, duplicate word-and-meaning pairs, generic or empty notes, or missing reading and romaji fields.`,
@@ -358,11 +405,13 @@ console.log(
 
 const roleplayPacks = [
   { lang: "en", expectedCount: 11, validLevels: new Set(["A1", "A2", "B1", "B2", "C1"]) },
-  { lang: "jp", expectedCount: 6, validLevels: new Set(["N5"]) },
+  { lang: "jp", expectedCount: 14, validLevels: new Set(Object.keys(lists)) },
 ];
 const roleplayContents = new Map();
 const seenRoleplayIds = new Set();
-const newRoleplayCounts = new Map([["B1", 0], ["B2", 0], ["C1", 0]]);
+const newRoleplayCounts = new Map(
+  ["B1", "B2", "C1", "N4", "N3", "N2", "N1"].map((level) => [level, 0]),
+);
 
 for (const cfg of roleplayPacks) {
   const raw = readFileSync(
@@ -390,7 +439,7 @@ for (const cfg of roleplayPacks) {
       `${sc.id}: invalid unitIndex`,
     );
     unique(occupiedUnits, `${sc.level}/${sc.unitIndex}`, "Multiple roleplays in one unit");
-    const newScenario = cfg.lang === "en" && newRoleplayCounts.has(sc.level);
+    const newScenario = newRoleplayCounts.has(sc.level);
     if (newScenario) {
       newRoleplayCounts.set(sc.level, newRoleplayCounts.get(sc.level) + 1);
       assert.equal(sc.turns.length, 5, `${sc.id}: expected 5 turns`);
@@ -411,11 +460,16 @@ for (const cfg of roleplayPacks) {
         sc.politenessNoteTr.includes("丁寧語"),
         `${sc.id}: politenessNoteTr must reference 丁寧語`,
       );
+      if (newScenario) {
+        assert(sc.unitIndex < (lists[sc.level].themes ?? 6), `${sc.id}: unknown unit`);
+        assert(sc.politenessNoteTr.includes("敬語"), `${sc.id}: missing 敬語 coaching`);
+      }
       annotated(
         sc.closingLine?.furigana,
         sc.closingLine?.romaji,
         `${sc.id} closingLine`,
       );
+      assert.equal(sc.closingLine.reading, sc.closingLine.furigana, sc.id);
     }
     required(sc.closingLine?.text, `${sc.id}: closingLine.text`);
     required(
@@ -452,6 +506,7 @@ for (const cfg of roleplayPacks) {
           turn.npcLine.romaji,
           `${tLabel} npcLine`,
         );
+        assert.equal(turn.npcLine.reading, turn.npcLine.furigana, tLabel);
       }
       required(turn.promptTr, `${tLabel}: promptTr`);
       assert(
@@ -485,6 +540,8 @@ for (const cfg of roleplayPacks) {
             ch.npcReaction.romaji,
             `${cLabel} npcReaction`,
           );
+          assert.equal(ch.reading, ch.furigana, cLabel);
+          assert.equal(ch.npcReaction.reading, ch.npcReaction.furigana, cLabel);
         }
         assert(
           ch.nextTurnId === null || turnMap.has(ch.nextTurnId),

@@ -78,7 +78,7 @@ for (const {
     });
     const advancedAssets = () =>
       [...requested].filter((name) =>
-        /^(?:N[123]-|(?:n[123]|(?:grammar|stories|kanji_writing)_n[123])-)/.test(
+        /^(?:N[123]-|(?:n[123](?:_expansion)?|(?:grammar|stories|kanji_writing)_n[123])-)/.test(
           name,
         ),
       );
@@ -94,6 +94,7 @@ for (const {
     const packs = [
       level,
       suffix,
+      `${suffix}_expansion`,
       `grammar_${suffix}`,
       `stories_${suffix}`,
       `kanji_writing_${suffix}`,
@@ -111,7 +112,7 @@ for (const {
     await expect(page.locator(".teach-furigana")).toHaveText(reading);
     await button(page, "Yola dön").click();
 
-    // Free tool access: Grammar, Reading & 245-Kanji DrawingBoard
+    // Free tool access: grammar, reading and drawing.
     await openPracticeMode(page, "Dil Bilgisi");
     const firstLevelLesson = page
       .locator(".grammar-lessons button")
@@ -142,7 +143,7 @@ for (const {
     await button(page, "Hikâyelere dön").first().click();
 
     if (level === "N3") {
-      // Verify all 245 Kanji across N5..N1 remain accessible in DrawingBoard
+      // Verify all 450 Kanji across N5..N1 are accessible in DrawingBoard.
       await openPracticeMode(page, "Çizim");
       await page.getByRole("button", { name: /Değiştir/ }).click();
       const groups = page.getByRole("group", { name: "Karakter türü" });
@@ -151,10 +152,10 @@ for (const {
       const picker = page.getByRole("combobox", { name: "Çizilecek karakter" });
       for (const [filter, count] of [
         ["N5", 80],
-        ["N4", 60],
-        ["N3", 40],
-        ["N2", 35],
-        ["N1", 30],
+        ["N4", 130],
+        ["N3", 105],
+        ["N2", 80],
+        ["N1", 55],
       ] as const) {
         await button(levels, filter).click();
         await expect(button(levels, filter)).toHaveAttribute(
@@ -211,6 +212,10 @@ test("v6 round-trips advanced Japanese progress offline without loading the cour
     backup.reading.stories[stories[index]] = { completed: true, score: 2 };
     backup.completed[`jp/${level}/0/cards`] = true;
   }
+  backup.progress["n1_expansion/見極める"] = schedule;
+  backup.writing["懸"] = { attempts: 1, mastered: true };
+  backup.completed["jp/N1/0/cards-expansion-1"] = true;
+  backup.completed["jp/N1/0/roleplay"] = true;
   page.on("dialog", (dialog) => void dialog.accept());
   const restored = page.waitForEvent("dialog", {
     predicate: (dialog) => dialog.type() === "alert",
@@ -233,7 +238,7 @@ test("v6 round-trips advanced Japanese progress offline without loading the cour
   });
   expect(
     requested.filter((url) =>
-      /\/(?:n[123]|(?:grammar|stories|kanji_writing)_n[123])-/.test(url),
+      /\/(?:n[123](?:_expansion)?|(?:grammar|stories|kanji_writing)_n[123])-/.test(url),
     ),
   ).toEqual([]);
 });

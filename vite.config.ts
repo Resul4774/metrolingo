@@ -40,6 +40,11 @@ import jpgrammar from "./src/data/jp/grammar.json";
 import jpstories from "./src/data/jp/stories.json";
 import jpkanji_writing from "./src/data/jp/kanji_writing.json";
 import n5_expansion from "./src/data/jp/n5_expansion.json";
+import n5_daily_expansion from "./src/data/jp/n5_daily_expansion.json";
+import n4_expansion from "./src/data/jp/n4_expansion.json";
+import n3_expansion from "./src/data/jp/n3_expansion.json";
+import n2_expansion from "./src/data/jp/n2_expansion.json";
+import n1_expansion from "./src/data/jp/n1_expansion.json";
 import n4 from "./src/data/jp/n4.json";
 import jpgrammar_n5 from "./src/data/jp/grammar_n5.json";
 import jpgrammar_n4 from "./src/data/jp/grammar_n4.json";
@@ -59,6 +64,8 @@ import n1 from "./src/data/jp/n1.json";
 import jpgrammar_n1 from "./src/data/jp/grammar_n1.json";
 import jpstories_n1 from "./src/data/jp/stories_n1.json";
 import jpkanji_n1 from "./src/data/jp/kanji_writing_n1.json";
+import japaneseRoleplays from "./src/data/jp/roleplays.json";
+import { roleplayStepId } from "./src/modules/roleplay/model";
 import { defineConfig, type Plugin } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwind from "@tailwindcss/vite";
@@ -144,11 +151,24 @@ const cardPacks = {
   katakana: jpkatakana,
   n5,
   n5_expansion,
+  n5_daily_expansion,
   n4,
+  n4_expansion,
   n3,
+  n3_expansion,
   n2,
+  n2_expansion,
   n1,
+  n1_expansion,
 };
+const kanjiCharacters = [
+  ...jpkanji_writing,
+  ...jpkanji_n5,
+  ...jpkanji_n4,
+  ...jpkanji_n3,
+  ...jpkanji_n2,
+  ...jpkanji_n1,
+].map(({ character }) => character);
 
 export default defineConfig(({ command, isPreview }) => ({
   base: command === "build" || isPreview ? "/metrolingo/" : "/",
@@ -160,16 +180,11 @@ export default defineConfig(({ command, isPreview }) => ({
       ),
       characters: [...jphiragana, ...jpkatakana]
         .map((c) => c.front)
-        .concat(
-          [
-            ...jpkanji_writing,
-            ...jpkanji_n5,
-            ...jpkanji_n4,
-            ...jpkanji_n3,
-            ...jpkanji_n2,
-            ...jpkanji_n1,
-          ].map((c) => c.character),
-        ),
+        .concat(kanjiCharacters),
+      kanji: kanjiCharacters,
+      japaneseRoleplaySteps: (
+        japaneseRoleplays as Parameters<typeof roleplayStepId>[0][]
+      ).map(roleplayStepId),
       lessons: lessons.map((l) => [l.id, l.exercises.length]),
       exercises: lessons.flatMap((l) => l.exercises.map((e) => e.id)),
       stories: readingStories.map((s) => [s.id, s.questions.length]),

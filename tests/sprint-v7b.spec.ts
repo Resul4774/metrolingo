@@ -206,9 +206,13 @@ async function seedCompleted(page: Page, keys: string[]) {
   }, keys);
 }
 
-for (const [i, scenario] of loadJson<RoleplayScenario[]>("src/data/en/roleplays.json")
-  .filter(({ level }) => ["B1", "B2", "C1"].includes(level))
-  .entries()) {
+const masteryScenarios = [
+  ...loadJson<RoleplayScenario[]>("src/data/en/roleplays.json")
+    .filter(({ level }) => ["B1", "B2", "C1"].includes(level)),
+  ...loadJson<RoleplayScenario[]>("src/data/jp/roleplays.json")
+    .filter(({ level }) => level !== "N5"),
+];
+for (const [i, scenario] of masteryScenarios.entries()) {
   test(`offline ${scenario.id} opens from Yol, branches, and unlocks the exam`, async ({
     page,
     context,
@@ -223,6 +227,7 @@ for (const [i, scenario] of loadJson<RoleplayScenario[]>("src/data/en/roleplays.
     ).toBe(true);
     await context.setOffline(true);
     await page.reload();
+    if (scenario.lang === "jp") await switchLang(page, "jp");
     await pickPlacementOption(page, scenario.level);
 
     const roleplay = page.locator(
@@ -233,7 +238,7 @@ for (const [i, scenario] of loadJson<RoleplayScenario[]>("src/data/en/roleplays.
     const ids = await allNodes.evaluateAll((nodes) =>
       nodes.map(({ id }) => id.replace(/^node-/, "")),
     );
-    const step = `en/${scenario.level}/${scenario.unitIndex}/roleplay`;
+    const step = `${scenario.lang}/${scenario.level}/${scenario.unitIndex}/roleplay`;
     const index = ids.indexOf(step);
     expect(index).toBeGreaterThan(0);
     expect(ids[index + 1]).toBe(step.replace(/roleplay$/, "test"));
@@ -246,12 +251,22 @@ for (const [i, scenario] of loadJson<RoleplayScenario[]>("src/data/en/roleplays.
     const scene = page.locator(".roleplay-session");
     const coach = scene.locator(".roleplay-coach");
     const npc = scene.locator('.roleplay-bubble[data-sender="npc"]');
+    if (scenario.lang === "jp") {
+      await expect(scene.locator(".roleplay-politeness")).toContainText("敬語");
+      await expect(npc.first().locator(".roleplay-furigana")).not.toBeEmpty();
+      await expect(npc.first().locator(".roleplay-romaji")).not.toBeEmpty();
+    }
     for (const [turnIndex, turn] of scenario.turns.entries()) {
       await expect(npc.last()).toContainText(turn.npcLine.text);
       await expect(scene.locator(".roleplay-choice")).toHaveCount(3);
-      const choices = turnIndex === 0 ? turn.choices.slice().reverse() : [turn.choices[0]];
+      const natural = turn.choices.find(({ tone }) => tone === "natural")!;
+      const choices = turnIndex === 0
+        ? [...turn.choices.filter(({ tone }) => tone !== "natural"), natural]
+        : [natural];
       for (const choice of choices) {
-        await scene.locator(".roleplay-choice").filter({ hasText: choice.text }).click();
+        await scene.locator(".roleplay-choice").filter({
+          has: page.getByText(choice.text, { exact: true }),
+        }).click();
         await expect(npc.last()).toContainText(choice.npcReaction.text);
         await expect(coach).toContainText(choice.coachTr);
         await expectZeroOverflow(page);
@@ -265,7 +280,7 @@ for (const [i, scenario] of loadJson<RoleplayScenario[]>("src/data/en/roleplays.
       .toHaveAttribute("data-node-status", "active");
     await openPracticeMode(page, "Rol Yapma");
     const hub = page.locator(".roleplay-hub");
-    await expect(hub.locator(".roleplay-hub-card")).toHaveCount(11);
+    await expect(hub.locator(".roleplay-hub-card")).toHaveCount(scenario.lang === "jp" ? 14 : 11);
     const replay = hub.locator(".roleplay-hub-card").filter({ hasText: scenario.titleTr });
     await replay.getByRole("button", { name: "Tekrar Oyna" }).click();
     await expect(scene).toContainText(scenario.titleTr);
@@ -466,7 +481,7 @@ test("Roleplay nodes sit right before Ünite Sınavı, enforce >=70% threshold, 
   await btn(page, "Yol").click();
   await pickPlacementOption(page, "N5");
   await page.locator("#unit-0 .path-node").first().waitFor();
-  for (let u = 0; u < jpScenarios.length; u++) {
+  for (const { unitIndex: u } of jpScenarios.filter(({ level }) => level === "N5")) {
     const labels = await page.locator(`#unit-${u} .path-node`).allInnerTexts();
     const jRpIdx = labels.findIndex((t) => /Rol · /.test(t));
     const jExamIdx = labels.findIndex((t) => /Ünite Sınavı/.test(t));
@@ -481,6 +496,9 @@ test("Roleplay nodes sit right before Ünite Sınavı, enforce >=70% threshold, 
     "jp/N5/0/cards-3",
     "jp/N5/0/cards-4",
     "jp/N5/0/cards-5",
+    "jp/N5/0/cards-expansion-1",
+    "jp/N5/0/cards-expansion-2",
+    "jp/N5/0/cards-expansion-3",
     "jp/N5/0/jp/desu",
     "jp/N5/0/jp/ka-no",
     "jp/N5/0/jp/kore-sore-are",

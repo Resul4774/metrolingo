@@ -418,5 +418,380 @@
       "romaji": "kuzumochi",
       "translation": "kudzu nişastasıyla yapılan tatlı"
     }
+  },
+  {
+    "character": "懸",
+    "strokes": 20,
+    "meaning": "asmak, bağlanmak, kaygı duymak",
+    "on": "ケン・ケ",
+    "kun": "かける・かかる",
+    "example": {
+      "text": "懸命",
+      "reading": "けんめい",
+      "furigana": "けんめい",
+      "romaji": "kenmei",
+      "translation": "var gücüyle",
+      "note": "Alttaki 心 kalbi, üstte asılı duran 縣 parçası yüzünden tedirgin diye düşün."
+    }
+  },
+  {
+    "character": "念",
+    "strokes": 8,
+    "meaning": "düşünce, akılda tutma",
+    "on": "ネン",
+    "kun": "—",
+    "example": {
+      "text": "念のため",
+      "reading": "ねんのため",
+      "furigana": "ねんのため",
+      "romaji": "nennotame",
+      "translation": "ne olur ne olmaz diye",
+      "note": "今 şu an, 心 kalp. Şu an aklında tuttuğun bir ihtimali düşün."
+    }
+  },
+  {
+    "character": "況",
+    "strokes": 8,
+    "meaning": "durum, hâl",
+    "on": "キョウ",
+    "kun": "—",
+    "example": {
+      "text": "状況",
+      "reading": "じょうきょう",
+      "furigana": "じょうきょう",
+      "romaji": "joukyou",
+      "translation": "durum",
+      "note": "氵 suyun yanındaki 兄 kişisine işlerin nasıl gittiğini sor."
+    }
+  },
+  {
+    "character": "勢",
+    "strokes": 13,
+    "meaning": "ivme, güç, durum",
+    "on": "セイ",
+    "kun": "いきおい",
+    "example": {
+      "text": "情勢",
+      "reading": "じょうせい",
+      "furigana": "じょうせい",
+      "romaji": "jousei",
+      "translation": "genel durum, gelişmeler",
+      "note": "Alttaki 力 üstteki yığını itiyor. Ortaya çıkan hareketi ve gücü hatırla."
+    }
+  },
+  {
+    "character": "態",
+    "strokes": 14,
+    "meaning": "durum, tutum",
+    "on": "タイ",
+    "kun": "—",
+    "example": {
+      "text": "実態",
+      "reading": "じったい",
+      "furigana": "じったい",
+      "romaji": "jittai",
+      "translation": "durumun gerçeği",
+      "note": "能 yapabilme gücü, 心 iç dünya. Dışarıdan görünen güç ile içteki hâli birlikte düşün."
+    }
+  },
+  {
+    "character": "焦",
+    "strokes": 12,
+    "meaning": "yanmak, telaşlanmak, odak",
+    "on": "ショウ",
+    "kun": "こげる・こがす・こがれる・あせる",
+    "example": {
+      "text": "焦点",
+      "reading": "しょうてん",
+      "furigana": "しょうてん",
+      "romaji": "shouten",
+      "translation": "odak noktası",
+      "note": "隹 kuşun altındaki 灬 ateşi fark edince telaşlanmasını hayal et."
+    }
+  },
+  {
+    "character": "徹",
+    "strokes": 15,
+    "meaning": "sonuna kadar uygulama",
+    "on": "テツ",
+    "kun": "—",
+    "example": {
+      "text": "徹底",
+      "reading": "てってい",
+      "furigana": "てってい",
+      "romaji": "tettei",
+      "translation": "eksiksiz uygulama",
+      "note": "彳 küçük adımlar ile 攵 eylem. Adım adım en sona kadar git."
+    }
+  },
+  {
+    "character": "底",
+    "strokes": 8,
+    "meaning": "dip, taban",
+    "on": "テイ",
+    "kun": "そこ",
+    "example": {
+      "text": "底",
+      "reading": "そこ",
+      "furigana": "そこ",
+      "romaji": "soko",
+      "translation": "dip",
+      "note": "广 çatısı altındaki 氐 en alttaki çizgiye değiyor. Bir kabın dibini düşün."
+    }
+  },
+  {
+    "character": "拠",
+    "strokes": 8,
+    "meaning": "dayanak, dayanmak",
+    "on": "キョ・コ",
+    "kun": "よる",
+    "example": {
+      "text": "根拠",
+      "reading": "こんきょ",
+      "furigana": "こんきょ",
+      "romaji": "konkyo",
+      "translation": "dayanak, gerekçe",
+      "note": "扌 elini 処 gibi görünen sağ parçaya dayayıp dengede kaldığını düşün."
+    }
+  },
+  {
+    "character": "論",
+    "strokes": 15,
+    "meaning": "tartışma, görüş",
+    "on": "ロン",
+    "kun": "—",
+    "example": {
+      "text": "議論",
+      "reading": "ぎろん",
+      "furigana": "ぎろん",
+      "romaji": "giron",
+      "translation": "tartışma",
+      "note": "言 sözlerini, sağdaki 侖 sıralı parçalarla düzenleyip bir görüş savun."
+    }
+  },
+  {
+    "character": "批",
+    "strokes": 7,
+    "meaning": "eleştirme, değerlendirme",
+    "on": "ヒ",
+    "kun": "—",
+    "example": {
+      "text": "批判",
+      "reading": "ひはん",
+      "furigana": "ひはん",
+      "romaji": "hihan",
+      "translation": "eleştiri",
+      "note": "扌 elle sağdaki 比 iki seçeneği yan yana koyup eleştirel biçimde karşılaştır."
+    }
+  },
+  {
+    "character": "爆",
+    "strokes": 19,
+    "meaning": "patlama, birden yükselme",
+    "on": "バク",
+    "kun": "—",
+    "example": {
+      "text": "爆発",
+      "reading": "ばくはつ",
+      "furigana": "ばくはつ",
+      "romaji": "bakuhatsu",
+      "translation": "patlama",
+      "note": "火 ateşi, sağdaki 暴 sert hareketle büyüyüp patlıyor gibi düşün."
+    }
+  },
+  {
+    "character": "騰",
+    "strokes": 20,
+    "meaning": "yükselme, fırlama",
+    "on": "トウ",
+    "kun": "—",
+    "example": {
+      "text": "沸騰",
+      "reading": "ふっとう",
+      "furigana": "ふっとう",
+      "romaji": "futtou",
+      "translation": "kaynama",
+      "note": "Alttaki 馬 atını bir anda yukarı sıçrarken hayal et."
+    }
+  },
+  {
+    "character": "沈",
+    "strokes": 7,
+    "meaning": "batmak, dibe çökmek",
+    "on": "チン",
+    "kun": "しずむ・しずめる",
+    "example": {
+      "text": "沈む",
+      "reading": "しずむ",
+      "furigana": "しずむ",
+      "romaji": "shizumu",
+      "translation": "batmak",
+      "note": "氵 suyun yanındaki 冘, suya doğru eğilip batan biri gibi dursun."
+    }
+  },
+  {
+    "character": "浮",
+    "strokes": 10,
+    "meaning": "yüzmek, su üstüne çıkmak",
+    "on": "フ",
+    "kun": "うく・うかぶ・うかべる・うかれる",
+    "example": {
+      "text": "浮かぶ",
+      "reading": "うかぶ",
+      "furigana": "うかぶ",
+      "romaji": "ukabu",
+      "translation": "yüzeye çıkmak, akla gelmek",
+      "note": "氵 suyun üzerinde 爫 elinin tuttuğu 子 çocuk yüzüyor diye düşün."
+    }
+  },
+  {
+    "character": "滞",
+    "strokes": 13,
+    "meaning": "tıkanmak, gecikmek",
+    "on": "タイ",
+    "kun": "とどこおる",
+    "example": {
+      "text": "停滞",
+      "reading": "ていたい",
+      "furigana": "ていたい",
+      "romaji": "teitai",
+      "translation": "durgunluk",
+      "note": "氵 suyu, sağdaki 帯 kuşak önünde birikmiş gibi düşün. Akış durdu."
+    }
+  },
+  {
+    "character": "推",
+    "strokes": 11,
+    "meaning": "itmek, öne sürmek",
+    "on": "スイ",
+    "kun": "おす",
+    "example": {
+      "text": "推移",
+      "reading": "すいい",
+      "furigana": "すいい",
+      "romaji": "suii",
+      "translation": "zaman içindeki değişim",
+      "note": "扌 eli sağdaki 隹 kuşunu ileri doğru uğurluyor. Hareketin yönünü izle."
+    }
+  },
+  {
+    "character": "移",
+    "strokes": 11,
+    "meaning": "yer değiştirmek, aktarmak",
+    "on": "イ",
+    "kun": "うつる・うつす",
+    "example": {
+      "text": "移動",
+      "reading": "いどう",
+      "furigana": "いどう",
+      "romaji": "idou",
+      "translation": "yer değiştirme, ulaşım",
+      "note": "禾 başakları 多 çoğalınca onları başka bir yere taşıdığını hayal et."
+    }
+  },
+  {
+    "character": "慣",
+    "strokes": 14,
+    "meaning": "alışmak, alıştırmak",
+    "on": "カン",
+    "kun": "なれる・ならす",
+    "example": {
+      "text": "習慣",
+      "reading": "しゅうかん",
+      "furigana": "しゅうかん",
+      "romaji": "shuukan",
+      "translation": "alışkanlık",
+      "note": "忄 içindeki duygu, sağdaki 貫 gibi kök salmış. Tekrarlandıkça yerleşen alışkanlık."
+    }
+  },
+  {
+    "character": "徴",
+    "strokes": 14,
+    "meaning": "belirti, işaret, toplama",
+    "on": "チョウ",
+    "kun": "—",
+    "example": {
+      "text": "特徴",
+      "reading": "とくちょう",
+      "furigana": "とくちょう",
+      "romaji": "tokuchou",
+      "translation": "ayırt edici özellik",
+      "note": "彳 adımları ve ortadaki 山 izini düşün. Yol boyunca dikkatini çeken belirgin bir işaret var."
+    }
+  },
+  {
+    "character": "既",
+    "strokes": 10,
+    "meaning": "zaten, çoktan",
+    "on": "キ",
+    "kun": "すでに",
+    "example": {
+      "text": "既読",
+      "reading": "きどく",
+      "furigana": "きどく",
+      "romaji": "kidoku",
+      "translation": "okundu bilgisi",
+      "note": "Soldaki dolu kabı, sağdaki yüzün çoktan dönüp bıraktığını düşün. İşi bitmiş."
+    }
+  },
+  {
+    "character": "据",
+    "strokes": 11,
+    "meaning": "yerleştirmek, sağlamca oturmak",
+    "on": "キョ",
+    "kun": "すえる・すわる",
+    "example": {
+      "text": "据える",
+      "reading": "すえる",
+      "furigana": "すえる",
+      "romaji": "sueru",
+      "translation": "yerleştirmek",
+      "note": "扌 elin, 居 oturulan yere bir şeyi sağlamca yerleştiriyor."
+    }
+  },
+  {
+    "character": "却",
+    "strokes": 7,
+    "meaning": "geri çevirme, geri verme",
+    "on": "キャク",
+    "kun": "—",
+    "example": {
+      "text": "返却",
+      "reading": "へんきゃく",
+      "furigana": "へんきゃく",
+      "romaji": "henkyaku",
+      "translation": "geri verme, iade",
+      "note": "去 gitmek ile 卩 kıvrımını düşün. Aldığın şeyi geri götürüyorsun."
+    }
+  },
+  {
+    "character": "闘",
+    "strokes": 18,
+    "meaning": "mücadele etmek",
+    "on": "トウ",
+    "kun": "たたかう",
+    "example": {
+      "text": "闘病",
+      "reading": "とうびょう",
+      "furigana": "とうびょう",
+      "romaji": "toubyou",
+      "translation": "hastalıkla mücadele",
+      "note": "Dıştaki 門 kapısının içinde 豆 ve 寸 parçalarını gör. Kapalı yerde süren bir mücadele düşün."
+    }
+  },
+  {
+    "character": "繰",
+    "strokes": 19,
+    "meaning": "tekrarlamak, sarmak",
+    "on": "ソウ",
+    "kun": "くる",
+    "example": {
+      "text": "繰り返す",
+      "reading": "くりかえす",
+      "furigana": "くりかえす",
+      "romaji": "kurikaesu",
+      "translation": "tekrar etmek",
+      "note": "糸 ipini sağdaki ağacın üstündeki üç 口 makarasına döndürüp sar."
+    }
   }
 ]

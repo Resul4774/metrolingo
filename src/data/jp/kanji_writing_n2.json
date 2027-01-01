@@ -62,11 +62,11 @@
     "on": "ヤク",
     "kun": "—",
     "example": {
-      "text": "契約書",
-      "reading": "けいやくしょ",
-      "furigana": "けいやくしょ",
-      "romaji": "keiyakusho",
-      "translation": "sözleşme belgesi"
+      "text": "約半分",
+      "reading": "やくはんぶん",
+      "furigana": "やくはんぶん",
+      "romaji": "yakuhanbun",
+      "translation": "yaklaşık yarısı"
     }
   },
   {
@@ -258,11 +258,11 @@
     "on": "サ",
     "kun": "さす",
     "example": {
-      "text": "時差",
-      "reading": "じさ",
-      "furigana": "じさ",
-      "romaji": "jisa",
-      "translation": "saat farkı"
+      "text": "差額",
+      "reading": "さがく",
+      "furigana": "さがく",
+      "romaji": "sagaku",
+      "translation": "iki tutar arasındaki fark"
     }
   },
   {
@@ -487,6 +487,681 @@
       "furigana": "がいよう",
       "romaji": "gaiyou",
       "translation": "genel özet"
+    }
+  },
+  {
+    "character": "営",
+    "strokes": 12,
+    "meaning": "işletmek, yürütmek",
+    "on": "エイ",
+    "kun": "いとなむ",
+    "example": {
+      "text": "営業",
+      "reading": "えいぎょう",
+      "furigana": "えいぎょう",
+      "romaji": "eigyou",
+      "translation": "satış, işletme faaliyeti",
+      "note": "Çatının altındaki iki 口, müşterilerle konuşulan iki gişe gibi."
+    }
+  },
+  {
+    "character": "商",
+    "strokes": 11,
+    "meaning": "ticaret, mal satmak",
+    "on": "ショウ",
+    "kun": "あきなう",
+    "example": {
+      "text": "商品",
+      "reading": "しょうひん",
+      "furigana": "しょうひん",
+      "romaji": "shouhin",
+      "translation": "ürün",
+      "note": "Üstü tezgâh tentesi, içerideki 口 da satış yapan kişi olsun."
+    }
+  },
+  {
+    "character": "品",
+    "strokes": 9,
+    "meaning": "eşya, ürün, nitelik",
+    "on": "ヒン",
+    "kun": "しな",
+    "example": {
+      "text": "品切れ",
+      "reading": "しなぎれ",
+      "furigana": "しなぎれ",
+      "romaji": "shinagire",
+      "translation": "stokların tükenmesi",
+      "note": "Üç 口 kutusunu rafta dizili üç ürün gibi düşün."
+    }
+  },
+  {
+    "character": "客",
+    "strokes": 9,
+    "meaning": "müşteri, misafir",
+    "on": "キャク・カク",
+    "kun": "—",
+    "example": {
+      "text": "顧客",
+      "reading": "こきゃく",
+      "furigana": "こきゃく",
+      "romaji": "kokyaku",
+      "translation": "müşteri",
+      "note": "宀 çatısı altında 各 ayrı ayrı gelen misafirleri karşılıyor."
+    }
+  },
+  {
+    "character": "顧",
+    "strokes": 21,
+    "meaning": "dönüp bakmak, gözetmek",
+    "on": "コ",
+    "kun": "かえりみる",
+    "example": {
+      "text": "顧問",
+      "reading": "こもん",
+      "furigana": "こもん",
+      "romaji": "komon",
+      "translation": "danışman",
+      "note": "Sağdaki 頁 başını soldaki 戸 kapısına çevir. Gelen müşteriyi gözden kaçırma."
+    }
+  },
+  {
+    "character": "費",
+    "strokes": 12,
+    "meaning": "masraf, harcamak",
+    "on": "ヒ",
+    "kun": "ついやす・ついえる",
+    "example": {
+      "text": "費用",
+      "reading": "ひよう",
+      "furigana": "ひよう",
+      "romaji": "hiyou",
+      "translation": "masraf, gider",
+      "note": "Alttaki 貝 parayı, üstteki 弗 dar bir ödeme yuvasını hatırlatsın."
+    }
+  },
+  {
+    "character": "税",
+    "strokes": 12,
+    "meaning": "vergi",
+    "on": "ゼイ",
+    "kun": "—",
+    "example": {
+      "text": "税金",
+      "reading": "ぜいきん",
+      "furigana": "ぜいきん",
+      "romaji": "zeikin",
+      "translation": "vergi",
+      "note": "禾 başağının yanındaki 兑 biçimine hasadın bir kısmı ayrılıyor gibi düşün."
+    }
+  },
+  {
+    "character": "賃",
+    "strokes": 13,
+    "meaning": "ücret, kira",
+    "on": "チン",
+    "kun": "—",
+    "example": {
+      "text": "賃上げ",
+      "reading": "ちんあげ",
+      "furigana": "ちんあげ",
+      "romaji": "chin'age",
+      "translation": "ücret artışı",
+      "note": "任 görevine karşılık alttaki 貝 parası ödeniyor."
+    }
+  },
+  {
+    "character": "給",
+    "strokes": 12,
+    "meaning": "vermek, sağlamak, ücret",
+    "on": "キュウ",
+    "kun": "—",
+    "example": {
+      "text": "給付",
+      "reading": "きゅうふ",
+      "furigana": "きゅうふ",
+      "romaji": "kyuufu",
+      "translation": "maddi yardım ödemesi",
+      "note": "糸 ipini 合 birleştiriyor. Emekle karşılığını birbirine bağla."
+    }
+  },
+  {
+    "character": "与",
+    "strokes": 3,
+    "meaning": "vermek, sağlamak",
+    "on": "ヨ",
+    "kun": "あたえる",
+    "example": {
+      "text": "給与",
+      "reading": "きゅうよ",
+      "furigana": "きゅうよ",
+      "romaji": "kyuuyo",
+      "translation": "maaş, ücret",
+      "note": "Kısa çizgiyi üst kancaya uzatılmış küçük bir hediye gibi düşün."
+    }
+  },
+  {
+    "character": "財",
+    "strokes": 10,
+    "meaning": "mal varlığı, kaynak",
+    "on": "ザイ・サイ",
+    "kun": "—",
+    "example": {
+      "text": "財源",
+      "reading": "ざいげん",
+      "furigana": "ざいげん",
+      "romaji": "zaigen",
+      "translation": "finansman kaynağı",
+      "note": "貝 değerli para, 才 beceri. Birikimi iki parçayla hatırla."
+    }
+  },
+  {
+    "character": "融",
+    "strokes": 16,
+    "meaning": "kaynaştırmak, finansman sağlamak",
+    "on": "ユウ",
+    "kun": "—",
+    "example": {
+      "text": "融資",
+      "reading": "ゆうし",
+      "furigana": "ゆうし",
+      "romaji": "yuushi",
+      "translation": "kredi, finansman",
+      "note": "Soldaki 鬲 kazanı, sağdaki 虫 küçük hareketi gösteriyor gibi. Akışkan hâle gelen kaynağı düşün."
+    }
+  },
+  {
+    "character": "債",
+    "strokes": 13,
+    "meaning": "borç, alacak senedi",
+    "on": "サイ",
+    "kun": "—",
+    "example": {
+      "text": "負債",
+      "reading": "ふさい",
+      "furigana": "ふさい",
+      "romaji": "fusai",
+      "translation": "borç, yükümlülük",
+      "note": "亻 kişi, 責 sorumluluk. Kişinin geri ödemesi gereken borcu var."
+    }
+  },
+  {
+    "character": "株",
+    "strokes": 10,
+    "meaning": "hisse, kök",
+    "on": "シュ",
+    "kun": "かぶ",
+    "example": {
+      "text": "株価",
+      "reading": "かぶか",
+      "furigana": "かぶか",
+      "romaji": "kabuka",
+      "translation": "hisse fiyatı",
+      "note": "木 ağacını, sağdaki 朱 kırmızıyla birleştir. Kırmızı işaretli ağaç payı düşün."
+    }
+  },
+  {
+    "character": "港",
+    "strokes": 12,
+    "meaning": "liman",
+    "on": "コウ",
+    "kun": "みなと",
+    "example": {
+      "text": "港町",
+      "reading": "みなとまち",
+      "furigana": "みなとまち",
+      "romaji": "minatomachi",
+      "translation": "liman kasabası",
+      "note": "氵 suya açılan 巷 sokağını düşün. Yolun ucu limana çıkıyor."
+    }
+  },
+  {
+    "character": "輸",
+    "strokes": 16,
+    "meaning": "taşımak, aktarmak",
+    "on": "ユ",
+    "kun": "—",
+    "example": {
+      "text": "輸入",
+      "reading": "ゆにゅう",
+      "furigana": "ゆにゅう",
+      "romaji": "yunyuu",
+      "translation": "ithalat",
+      "note": "車 aracını, sağdaki çizgiler üzerinde yük taşıyan bir kamyon gibi gör."
+    }
+  },
+  {
+    "character": "卸",
+    "strokes": 9,
+    "meaning": "toptan satmak, indirmek",
+    "on": "シャ",
+    "kun": "おろす・おろし",
+    "example": {
+      "text": "卸売",
+      "reading": "おろしうり",
+      "furigana": "おろしうり",
+      "romaji": "oroshiuri",
+      "translation": "toptan satış",
+      "note": "Sağdaki 卩 diz çöken bir kişiyi andırır. Büyük bir yükü indiriyor diye düşün."
+    }
+  },
+  {
+    "character": "販",
+    "strokes": 11,
+    "meaning": "satış, satmak",
+    "on": "ハン",
+    "kun": "—",
+    "example": {
+      "text": "販売",
+      "reading": "はんばい",
+      "furigana": "はんばい",
+      "romaji": "hanbai",
+      "translation": "satış",
+      "note": "貝 para ile 反 geri dönüş. Ürünü verince para sana dönüyor."
+    }
+  },
+  {
+    "character": "認",
+    "strokes": 14,
+    "meaning": "tanımak, kabul etmek",
+    "on": "ニン",
+    "kun": "みとめる",
+    "example": {
+      "text": "確認",
+      "reading": "かくにん",
+      "furigana": "かくにん",
+      "romaji": "kakunin",
+      "translation": "kontrol, teyit",
+      "note": "言 söz ile 忍 sabrı birleştir. Emin olmadan önce sabırla doğrula."
+    }
+  },
+  {
+    "character": "損",
+    "strokes": 13,
+    "meaning": "zarar, kayıp",
+    "on": "ソン",
+    "kun": "そこなう・そこねる",
+    "example": {
+      "text": "損する",
+      "reading": "そんする",
+      "furigana": "そんする",
+      "romaji": "sonsuru",
+      "translation": "zarar etmek",
+      "note": "扌 elinden, 員 parçasının altındaki 貝 para kayıyor."
+    }
+  },
+  {
+    "character": "縮",
+    "strokes": 17,
+    "meaning": "küçülmek, kısaltmak",
+    "on": "シュク",
+    "kun": "ちぢむ・ちぢまる・ちぢめる・ちぢれる",
+    "example": {
+      "text": "縮小",
+      "reading": "しゅくしょう",
+      "furigana": "しゅくしょう",
+      "romaji": "shukushou",
+      "translation": "küçültme",
+      "note": "糸 ipini 宿 odasına sığacak kadar kısalttığını hayal et."
+    }
+  },
+  {
+    "character": "削",
+    "strokes": 9,
+    "meaning": "yontmak, azaltmak",
+    "on": "サク",
+    "kun": "けずる",
+    "example": {
+      "text": "削減",
+      "reading": "さくげん",
+      "furigana": "さくげん",
+      "romaji": "sakugen",
+      "translation": "azaltma",
+      "note": "刂 bıçağı sağda. Soldaki 肖 parçadan ince ince kesip miktarı azaltıyor."
+    }
+  },
+  {
+    "character": "減",
+    "strokes": 12,
+    "meaning": "azalmak, azaltmak",
+    "on": "ゲン",
+    "kun": "へる・へらす",
+    "example": {
+      "text": "減少",
+      "reading": "げんしょう",
+      "furigana": "げんしょう",
+      "romaji": "genshou",
+      "translation": "azalma",
+      "note": "氵 damlaları eksildikçe sağdaki 咸 kabının suyu azalıyor gibi düşün."
+    }
+  },
+  {
+    "character": "増",
+    "strokes": 14,
+    "meaning": "artmak, çoğalmak",
+    "on": "ゾウ",
+    "kun": "ます・ふえる・ふやす",
+    "example": {
+      "text": "増える",
+      "reading": "ふえる",
+      "furigana": "ふえる",
+      "romaji": "fueru",
+      "translation": "artmak",
+      "note": "土 toprağın yanına sağdaki 曾 katları ekleniyor. Yığın büyüyor."
+    }
+  },
+  {
+    "character": "額",
+    "strokes": 18,
+    "meaning": "tutar, miktar, alın",
+    "on": "ガク",
+    "kun": "ひたい",
+    "example": {
+      "text": "金額",
+      "reading": "きんがく",
+      "furigana": "きんがく",
+      "romaji": "kingaku",
+      "translation": "para tutarı",
+      "note": "客 misafir, 頁 baş. Kasada misafirin ödeyeceği tutarı kafandan hesapla."
+    }
+  },
+  {
+    "character": "利",
+    "strokes": 7,
+    "meaning": "fayda, kâr, işe yaramak",
+    "on": "リ",
+    "kun": "きく",
+    "example": {
+      "text": "利用",
+      "reading": "りよう",
+      "furigana": "りよう",
+      "romaji": "riyou",
+      "translation": "kullanım, yararlanma",
+      "note": "刂 bıçağıyla 禾 başağını biçtiğinde ürün elde edersin."
+    }
+  },
+  {
+    "character": "評",
+    "strokes": 12,
+    "meaning": "değerlendirme, yorum",
+    "on": "ヒョウ",
+    "kun": "—",
+    "example": {
+      "text": "評価",
+      "reading": "ひょうか",
+      "furigana": "ひょうか",
+      "romaji": "hyouka",
+      "translation": "değerlendirme",
+      "note": "言 sözünü 平 düzgün bir çizgide tut. Ölçülü bir yorum yaptığını düşün."
+    }
+  },
+  {
+    "character": "測",
+    "strokes": 12,
+    "meaning": "ölçmek",
+    "on": "ソク",
+    "kun": "はかる",
+    "example": {
+      "text": "予測",
+      "reading": "よそく",
+      "furigana": "よそく",
+      "romaji": "yosoku",
+      "translation": "öngörü, tahmin",
+      "note": "氵 suyu, sağdaki 則 ölçütüne göre ölçtüğünü düşün."
+    }
+  },
+  {
+    "character": "判",
+    "strokes": 7,
+    "meaning": "hüküm, karar",
+    "on": "ハン・バン",
+    "kun": "—",
+    "example": {
+      "text": "判断",
+      "reading": "はんだん",
+      "furigana": "はんだん",
+      "romaji": "handan",
+      "translation": "karar verme",
+      "note": "半 yarım ve 刂 bıçak. İki seçenek arasına bir çizgi çekip karar ver."
+    }
+  },
+  {
+    "character": "断",
+    "strokes": 11,
+    "meaning": "kesmek, reddetmek",
+    "on": "ダン",
+    "kun": "たつ・ことわる",
+    "example": {
+      "text": "断る",
+      "reading": "ことわる",
+      "furigana": "ことわる",
+      "romaji": "kotowaru",
+      "translation": "reddetmek",
+      "note": "Sağdaki 斤 baltayla soldaki yığını ayır. Kararı keskinleştir."
+    }
+  },
+  {
+    "character": "災",
+    "strokes": 7,
+    "meaning": "afet, felaket",
+    "on": "サイ",
+    "kun": "わざわい",
+    "example": {
+      "text": "被災",
+      "reading": "ひさい",
+      "furigana": "ひさい",
+      "romaji": "hisai",
+      "translation": "afetten etkilenme",
+      "note": "Alttaki 火 ateşin üstünde 巛 duman kıvrımları yükseliyor."
+    }
+  },
+  {
+    "character": "害",
+    "strokes": 10,
+    "meaning": "zarar, hasar",
+    "on": "ガイ",
+    "kun": "—",
+    "example": {
+      "text": "被害",
+      "reading": "ひがい",
+      "furigana": "ひがい",
+      "romaji": "higai",
+      "translation": "zarar, hasar",
+      "note": "宀 çatısının altındaki 口, bir zarar görünce alarm veriyor."
+    }
+  },
+  {
+    "character": "防",
+    "strokes": 7,
+    "meaning": "önlemek, korumak",
+    "on": "ボウ",
+    "kun": "ふせぐ",
+    "example": {
+      "text": "防災",
+      "reading": "ぼうさい",
+      "furigana": "ぼうさい",
+      "romaji": "bousai",
+      "translation": "afete hazırlık",
+      "note": "Soldaki 阝 engeli, sağdaki 方 yönden gelen tehlikeyi durduruyor."
+    }
+  },
+  {
+    "character": "警",
+    "strokes": 19,
+    "meaning": "uyarı, güvenlik",
+    "on": "ケイ",
+    "kun": "—",
+    "example": {
+      "text": "警報",
+      "reading": "けいほう",
+      "furigana": "けいほう",
+      "romaji": "keihou",
+      "translation": "tehlike uyarısı",
+      "note": "敬 dikkat ve saygıyı, 言 sözü getirir. Herkesin ciddiye aldığı uyarı sözü."
+    }
+  },
+  {
+    "character": "震",
+    "strokes": 15,
+    "meaning": "sarsılmak, titremek",
+    "on": "シン",
+    "kun": "ふるう・ふるえる",
+    "example": {
+      "text": "震度",
+      "reading": "しんど",
+      "furigana": "しんど",
+      "romaji": "shindo",
+      "translation": "bir noktada hissedilen deprem şiddeti",
+      "note": "Üstteki 雨 yağışın sesini, alttaki 辰 yerde hissedilen sarsıntıyı hatırlatsın."
+    }
+  },
+  {
+    "character": "停",
+    "strokes": 11,
+    "meaning": "durma, durdurma",
+    "on": "テイ",
+    "kun": "—",
+    "example": {
+      "text": "停止",
+      "reading": "ていし",
+      "furigana": "ていし",
+      "romaji": "teishi",
+      "translation": "durdurma, askıya alma",
+      "note": "亻 kişi sağdaki 亭 yol kenarı kulübesinde durup bekliyor."
+    }
+  },
+  {
+    "character": "浸",
+    "strokes": 10,
+    "meaning": "suya batırmak, su basmak",
+    "on": "シン",
+    "kun": "ひたす・ひたる",
+    "example": {
+      "text": "浸る",
+      "reading": "ひたる",
+      "furigana": "ひたる",
+      "romaji": "hitaru",
+      "translation": "suyun içinde kalmak, bir duyguya dalmak",
+      "note": "氵 su, sağdaki elin tuttuğu örtüye doğru ilerliyor diye düşün."
+    }
+  },
+  {
+    "character": "援",
+    "strokes": 12,
+    "meaning": "yardım, destek",
+    "on": "エン",
+    "kun": "—",
+    "example": {
+      "text": "支援",
+      "reading": "しえん",
+      "furigana": "しえん",
+      "romaji": "shien",
+      "translation": "destek",
+      "note": "Soldaki 扌 ile sağdaki 爫 iki el gibi. Biri ötekine yardım ediyor."
+    }
+  },
+  {
+    "character": "募",
+    "strokes": 12,
+    "meaning": "toplamak, çağrı yapmak",
+    "on": "ボ",
+    "kun": "つのる",
+    "example": {
+      "text": "募金",
+      "reading": "ぼきん",
+      "furigana": "ぼきん",
+      "romaji": "bokin",
+      "translation": "bağış toplama",
+      "note": "莫 parçasının altındaki 力 herkesi bir araya çağıran çabayı hatırlatsın."
+    }
+  },
+  {
+    "character": "介",
+    "strokes": 4,
+    "meaning": "aracılık, araya girme",
+    "on": "カイ",
+    "kun": "—",
+    "example": {
+      "text": "介護",
+      "reading": "かいご",
+      "furigana": "かいご",
+      "romaji": "kaigo",
+      "translation": "bakım",
+      "note": "Üstteki çatının altında iki dik çizgi var. Birinin yanında durup destek olmayı düşün."
+    }
+  },
+  {
+    "character": "護",
+    "strokes": 20,
+    "meaning": "korumak, gözetmek",
+    "on": "ゴ",
+    "kun": "—",
+    "example": {
+      "text": "保護",
+      "reading": "ほご",
+      "furigana": "ほご",
+      "romaji": "hogo",
+      "translation": "koruma",
+      "note": "言 söz ve sağdaki 隹 kuşu düşün. Kuşu kollayan bir el ve nazik söz var."
+    }
+  },
+  {
+    "character": "居",
+    "strokes": 8,
+    "meaning": "oturmak, yaşamak, bulunmak",
+    "on": "キョ",
+    "kun": "いる",
+    "example": {
+      "text": "入居",
+      "reading": "にゅうきょ",
+      "furigana": "にゅうきょ",
+      "romaji": "nyuukyo",
+      "translation": "eve yerleşme",
+      "note": "尸 çatı altında 古 eski bir ev hayal et. Biri o evde oturuyor."
+    }
+  },
+  {
+    "character": "敷",
+    "strokes": 15,
+    "meaning": "sermek, döşemek",
+    "on": "フ",
+    "kun": "しく",
+    "example": {
+      "text": "敷金",
+      "reading": "しききん",
+      "furigana": "しききん",
+      "romaji": "shikikin",
+      "translation": "depozito",
+      "note": "Sağdaki 攵 eli, soldaki şekli bir örtü gibi zemine yayıyor."
+    }
+  },
+  {
+    "character": "騒",
+    "strokes": 18,
+    "meaning": "gürültü çıkarmak",
+    "on": "ソウ",
+    "kun": "さわぐ・さわがしい",
+    "example": {
+      "text": "騒音",
+      "reading": "そうおん",
+      "furigana": "そうおん",
+      "romaji": "souon",
+      "translation": "gürültü",
+      "note": "馬 atı ile 虫 böceğini birleştir. Böcekten ürken atın gürültüsünü düşün."
+    }
+  },
+  {
+    "character": "契",
+    "strokes": 9,
+    "meaning": "sözleşme, söz vermek",
+    "on": "ケイ",
+    "kun": "ちぎる",
+    "example": {
+      "text": "契約",
+      "reading": "けいやく",
+      "furigana": "けいやく",
+      "romaji": "keiyaku",
+      "translation": "sözleşme",
+      "note": "Üstteki 刀 ile bir işaret kazınıyor, alttaki 大 kişi de anlaşmaya söz veriyor."
     }
   }
 ]

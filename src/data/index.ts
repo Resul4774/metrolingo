@@ -7,6 +7,7 @@ import {
   englishExpansionDecks,
   intermediateDecks,
   japaneseDecks,
+  japaneseExpansionPacks,
   n5Themes,
   n4Themes,
   advancedJapaneseThemes,
@@ -21,6 +22,7 @@ export type Card = {
   hint?: string;
   theme?: string;
   romaji?: string;
+  reading?: string;
   furigana?: string;
   example: string;
   exampleKana?: string;
@@ -77,6 +79,12 @@ const titles: Record<string, string> = {
   ...advancedDecks,
   ...japaneseDecks,
   n5_expansion: "N5 Temalı Kelimeler",
+  ...Object.fromEntries(
+    Object.entries(japaneseExpansionPacks).map(([level, id]) => [
+      id,
+      `${level} Günlük Kelime Paketi`,
+    ]),
+  ),
   n4: "N4 Kelimeler",
   ...Object.fromEntries(
     japaneseLevels.slice(2).flatMap((level) => {
@@ -211,6 +219,7 @@ const lazyKeys = new Set([
   ...Object.values(japanesePacks)
     .flat()
     .map((id) => `./jp/${id}.json`),
+  ...Object.values(japaneseExpansionPacks).map((id) => `./jp/${id}.json`),
 ]);
 
 export type ContrastCategory =
@@ -286,9 +295,10 @@ export async function loadJapaneseWriting(level: JapaneseLevel) {
 }
 
 async function loadJapaneseLevelPacks(level: JapaneseLevel) {
+  const expansionPack = japaneseExpansionPacks[level];
   const [rows, kanji] = await Promise.all([
     loadPacks(
-      japanesePacks[level]
+      [...japanesePacks[level], expansionPack]
         .filter((id) => !id.startsWith("kanji_writing"))
         .map((id) => `./jp/${id}.json`),
     ),
@@ -323,8 +333,25 @@ async function loadJapaneseLevelPacks(level: JapaneseLevel) {
         ]
       : [];
   });
+  const expansionThemes =
+    level === "N1"
+      ? { ...advancedJapaneseThemes.N1, media: "Gündem ve Haber Dili" }
+      : themes;
+  const expansionCards = rows<Card>("jp", expansionPack);
+  const expansionDecks = Object.entries(expansionThemes).flatMap(([theme, name]) => {
+    const cards = expansionCards
+      .filter((card) => card.theme === theme)
+      .map((card) => ({ ...card, id: `${expansionPack}/${card.front}` }));
+    return cards.length
+      ? [{
+          id: `${expansionPack}_${theme}`,
+          name: `${level} Ek Kelimeler · ${name}`,
+          cards,
+        }]
+      : [];
+  });
   return {
-    decks: themedDecks,
+    decks: [...themedDecks, ...expansionDecks],
     legacyN5,
     lessons: [
       ...rows<Lesson>("jp", "grammar"),

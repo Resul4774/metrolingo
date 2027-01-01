@@ -1,6 +1,8 @@
 [
   {
     "front": "ア",
+    "reading": "ア",
+    "furigana": "ア",
     "romaji": "a",
     "hint": "Kısa bir “a” sesi.",
     "example": "アイス",
@@ -8,6 +10,8 @@
   },
   {
     "front": "イ",
+    "reading": "イ",
+    "furigana": "イ",
     "romaji": "i",
     "hint": "Kısa bir “i” sesi.",
     "example": "インク",
@@ -15,6 +19,8 @@
   },
   {
     "front": "ウ",
+    "reading": "ウ",
+    "furigana": "ウ",
     "romaji": "u",
     "hint": "Kısa bir “u” sesi. Dudaklarını yuvarlama.",
     "example": "ウール",
@@ -22,6 +28,8 @@
   },
   {
     "front": "エ",
+    "reading": "エ",
+    "furigana": "エ",
     "romaji": "e",
     "hint": "Kısa bir “e” sesi.",
     "example": "エアコン",
@@ -29,6 +37,8 @@
   },
   {
     "front": "オ",
+    "reading": "オ",
+    "furigana": "オ",
     "romaji": "o",
     "hint": "Kısa bir “o” sesi.",
     "example": "オレンジ",
@@ -36,6 +46,8 @@
   },
   {
     "front": "カ",
+    "reading": "カ",
+    "furigana": "カ",
     "romaji": "ka",
     "hint": "Kısa bir “ka” sesi.",
     "example": "カメラ",
@@ -43,6 +55,8 @@
   },
   {
     "front": "キ",
+    "reading": "キ",
+    "furigana": "キ",
     "romaji": "ki",
     "hint": "Kısa bir “ki” sesi.",
     "example": "キウイ",
@@ -50,6 +64,8 @@
   },
   {
     "front": "ク",
+    "reading": "ク",
+    "furigana": "ク",
     "romaji": "ku",
     "hint": "Kısa bir “ku” sesi. Dudaklarını yuvarlama.",
     "example": "クラス",
@@ -57,6 +73,8 @@
   },
   {
     "front": "ケ",
+    "reading": "ケ",
+    "furigana": "ケ",
     "romaji": "ke",
     "hint": "Kısa bir “ke” sesi.",
     "example": "ケーキ",
@@ -64,6 +82,8 @@
   },
   {
     "front": "コ",
+    "reading": "コ",
+    "furigana": "コ",
     "romaji": "ko",
     "hint": "Kısa bir “ko” sesi.",
     "example": "コーヒー",
@@ -71,6 +91,8 @@
   },
   {
     "front": "サ",
+    "reading": "サ",
+    "furigana": "サ",
     "romaji": "sa",
     "hint": "Kısa bir “sa” sesi.",
     "example": "サラダ",
@@ -78,6 +100,8 @@
   },
   {
     "front": "シ",
+    "reading": "シ",
+    "furigana": "シ",
     "romaji": "shi",
     "hint": "“Şi” gibi.",
     "example": "シャツ",
@@ -85,6 +109,8 @@
   },
   {
     "front": "ス",
+    "reading": "ス",
+    "furigana": "ス",
     "romaji": "su",
     "hint": "Kısa bir “su” sesi. Dudaklarını yuvarlama.",
     "example": "スープ",
@@ -92,6 +118,8 @@
   },
   {
     "front": "セ",
+    "reading": "セ",
+    "furigana": "セ",
     "romaji": "se",
     "hint": "Kısa bir “se” sesi.",
     "example": "セーター",
@@ -99,6 +127,8 @@
   },
   {
     "front": "ソ",
+    "reading": "ソ",
+    "furigana": "ソ",
     "romaji": "so",
     "hint": "Kısa bir “so” sesi.",
     "example": "ソファ",
@@ -106,6 +136,8 @@
   },
   {
     "front": "タ",
+    "reading": "タ",
+    "furigana": "タ",
     "romaji": "ta",
     "hint": "Kısa bir “ta” sesi.",
     "example": "タクシー",
@@ -113,6 +145,8 @@
   },
   {
     "front": "チ",
+    "reading": "チ",
+    "furigana": "チ",
     "romaji": "chi",
     "hint": "“Çi” gibi.",
     "example": "チーズ",
@@ -120,6 +154,8 @@
   },
   {
     "front": "ツ",
+    "reading": "ツ",
+    "furigana": "ツ",
     "romaji": "tsu",
     "hint": "“T” ve “su” seslerini birleştir.",
     "example": "ツアー",
@@ -127,6 +163,8 @@
   },
   {
     "front": "テ",
+    "reading": "テ",
+    "furigana": "テ",
     "romaji": "te",
     "hint": "Kısa bir “te” sesi.",
     "example": "テレビ",
@@ -134,6 +172,8 @@
   },
   {
     "front": "ト",
+    "reading": "ト",
+    "furigana": "ト",
     "romaji": "to",
     "hint": "Kısa bir “to” sesi.",
     "example": "トマト",
@@ -141,6 +181,8 @@
   },
   {
     "front": "ナ",
+    "reading": "ナ",
+    "furigana": "ナ",
     "romaji": "na",
     "hint": "Kısa bir “na” sesi.",
     "example": "ナイフ",
@@ -148,6 +190,8 @@
   },
   {
     "front": "ニ",
+    "reading": "ニ",
+    "furigana": "ニ",
     "romaji": "ni",
     "hint": "Kısa bir “ni” sesi.",
     "example": "ニュース",
@@ -155,6 +199,8 @@
   },
   {
     "front": "ヌ",
+    "reading": "ヌ",
+    "furigana": "ヌ",
     "romaji": "nu",
     "hint": "Kısa bir “nu” sesi. Dudaklarını yuvarlama.",
     "example": "ヌードル",
@@ -162,6 +208,8 @@
   },
   {
     "front": "ネ",
+    "reading": "ネ",
+    "furigana": "ネ",
     "romaji": "ne",
     "hint": "Kısa bir “ne” sesi.",
     "example": "ネクタイ",
@@ -169,6 +217,8 @@
   },
   {
     "front": "ノ",
+    "reading": "ノ",
+    "furigana": "ノ",
     "romaji": "no",
     "hint": "Kısa bir “no” sesi.",
     "example": "ノート",
@@ -176,6 +226,8 @@
   },
   {
     "front": "ハ",
+    "reading": "ハ",
+    "furigana": "ハ",
     "romaji": "ha",
     "hint": "Kısa bir “ha” sesi.",
     "example": "ハム",
@@ -183,6 +235,8 @@
   },
   {
     "front": "ヒ",
+    "reading": "ヒ",
+    "furigana": "ヒ",
     "romaji": "hi",
     "hint": "Kısa bir “hi” sesi.",
     "example": "ヒーター",
@@ -190,6 +244,8 @@
   },
   {
     "front": "フ",
+    "reading": "フ",
+    "furigana": "フ",
     "romaji": "fu",
     "hint": "Dudaklarını hafifçe yuvarlayıp üfle. “Fu” ile “hu” arası.",
     "example": "フォーク",
@@ -197,6 +253,8 @@
   },
   {
     "front": "ヘ",
+    "reading": "ヘ",
+    "furigana": "ヘ",
     "romaji": "he",
     "hint": "Kısa bir “he” sesi.",
     "example": "ヘルメット",
@@ -204,6 +262,8 @@
   },
   {
     "front": "ホ",
+    "reading": "ホ",
+    "furigana": "ホ",
     "romaji": "ho",
     "hint": "Kısa bir “ho” sesi.",
     "example": "ホテル",
@@ -211,6 +271,8 @@
   },
   {
     "front": "マ",
+    "reading": "マ",
+    "furigana": "マ",
     "romaji": "ma",
     "hint": "Kısa bir “ma” sesi.",
     "example": "マスク",
@@ -218,6 +280,8 @@
   },
   {
     "front": "ミ",
+    "reading": "ミ",
+    "furigana": "ミ",
     "romaji": "mi",
     "hint": "Kısa bir “mi” sesi.",
     "example": "ミルク",
@@ -225,6 +289,8 @@
   },
   {
     "front": "ム",
+    "reading": "ム",
+    "furigana": "ム",
     "romaji": "mu",
     "hint": "Kısa bir “mu” sesi. Dudaklarını yuvarlama.",
     "example": "ムース",
@@ -232,6 +298,8 @@
   },
   {
     "front": "メ",
+    "reading": "メ",
+    "furigana": "メ",
     "romaji": "me",
     "hint": "Kısa bir “me” sesi.",
     "example": "メール",
@@ -239,6 +307,8 @@
   },
   {
     "front": "モ",
+    "reading": "モ",
+    "furigana": "モ",
     "romaji": "mo",
     "hint": "Kısa bir “mo” sesi.",
     "example": "モデル",
@@ -246,6 +316,8 @@
   },
   {
     "front": "ヤ",
+    "reading": "ヤ",
+    "furigana": "ヤ",
     "romaji": "ya",
     "hint": "Kısa bir “ya” sesi.",
     "example": "ヤク",
@@ -253,6 +325,8 @@
   },
   {
     "front": "ユ",
+    "reading": "ユ",
+    "furigana": "ユ",
     "romaji": "yu",
     "hint": "Kısa bir “yu” sesi. Dudaklarını yuvarlama.",
     "example": "ユーロ",
@@ -260,6 +334,8 @@
   },
   {
     "front": "ヨ",
+    "reading": "ヨ",
+    "furigana": "ヨ",
     "romaji": "yo",
     "hint": "Kısa bir “yo” sesi.",
     "example": "ヨーグルト",
@@ -267,6 +343,8 @@
   },
   {
     "front": "ラ",
+    "reading": "ラ",
+    "furigana": "ラ",
     "romaji": "ra",
     "hint": "Kısa bir “ra” sesi. Dilini damağına bir kez hafifçe vur.",
     "example": "ラジオ",
@@ -274,6 +352,8 @@
   },
   {
     "front": "リ",
+    "reading": "リ",
+    "furigana": "リ",
     "romaji": "ri",
     "hint": "Kısa bir “ri” sesi. Dilini damağına bir kez hafifçe vur.",
     "example": "リボン",
@@ -281,6 +361,8 @@
   },
   {
     "front": "ル",
+    "reading": "ル",
+    "furigana": "ル",
     "romaji": "ru",
     "hint": "Kısa bir “ru” sesi. Dilini damağına bir kez hafifçe vur. Dudaklarını yuvarlama.",
     "example": "ルール",
@@ -288,6 +370,8 @@
   },
   {
     "front": "レ",
+    "reading": "レ",
+    "furigana": "レ",
     "romaji": "re",
     "hint": "Kısa bir “re” sesi. Dilini damağına bir kez hafifçe vur.",
     "example": "レモン",
@@ -295,6 +379,8 @@
   },
   {
     "front": "ロ",
+    "reading": "ロ",
+    "furigana": "ロ",
     "romaji": "ro",
     "hint": "Kısa bir “ro” sesi. Dilini damağına bir kez hafifçe vur.",
     "example": "ロボット",
@@ -302,6 +388,8 @@
   },
   {
     "front": "ワ",
+    "reading": "ワ",
+    "furigana": "ワ",
     "romaji": "wa",
     "hint": "Kısa bir “wa” sesi.",
     "example": "ワイン",
@@ -309,6 +397,8 @@
   },
   {
     "front": "ヲ",
+    "reading": "ヲ",
+    "furigana": "ヲ",
     "romaji": "wo",
     "hint": "Klavyede wo yazılır, parçacık olarak o okunur. Örneğin 水を飲みます, “mizu o nomimasu” diye okunur.",
     "example": "ヲタク",
@@ -316,6 +406,8 @@
   },
   {
     "front": "ン",
+    "reading": "ン",
+    "furigana": "ン",
     "romaji": "n",
     "hint": "Genizden gelen “n” sesi. Sonuna ünlü ekleme.",
     "example": "パン",

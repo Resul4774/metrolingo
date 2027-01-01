@@ -374,10 +374,7 @@ function App({
   ]);
 
   useEffect(() => {
-    if (
-      (state.lang === "jp" && page !== 2 && state.placement.jp && activeLevel !== "Kana") ||
-      runLevel === "N5"
-    )
+    if (state.lang === "jp" && run?.story && !runLevel)
       requestJapaneseLevel("N5");
     if (isJapaneseLevel(runLevel)) requestJapaneseLevel(runLevel);
     if (
@@ -394,6 +391,7 @@ function App({
     state.placement.jp,
     page,
     path,
+    run?.story,
     runLevel,
     activeLevel,
     japaneseLibraryPage,
@@ -402,7 +400,7 @@ function App({
 
   const needsRoleplayForLevel =
     (state.lang === "en" && isLazyEnglishLevel(curriculumLevel)) ||
-    (state.lang === "jp" && curriculumLevel === "N5");
+    (state.lang === "jp" && isJapaneseLevel(curriculumLevel));
 
   useEffect(() => {
     if (

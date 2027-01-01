@@ -159,11 +159,11 @@ test("finger strokes, undo, clear and character results persist after an offline
   await button(page, "Kanji").click();
   await expect(picker.locator("option")).toHaveCount(80);
   await expect(page.getByText("bir · 1 çizgi")).toBeVisible();
-  await expect(page.locator(".drawing-meta rt")).toHaveText("ひとつ");
+  await expect(page.locator(".drawing-meta rt")).toHaveText("ひとりぐらし");
   await button(page, "Furigana · Açık").click();
   await expect(page.locator(".drawing-meta rt")).toHaveCount(0);
   await button(page, "Romaji · Açık").click();
-  await expect(page.getByText("hitotsu", { exact: true })).toHaveCount(0);
+  await expect(page.getByText("hitorigurashi", { exact: true })).toHaveCount(0);
   await button(page, "Kılavuzu Gizle").click();
   await expect(page.locator(".drawing-guide")).toHaveCount(0);
   await button(page, "Kılavuzu Göster").click();

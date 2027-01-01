@@ -1,6 +1,8 @@
 [
   {
     "front": "あ",
+    "reading": "あ",
+    "furigana": "あ",
     "romaji": "a",
     "hint": "Kısa bir “a” sesi.",
     "example": "あめ",
@@ -8,6 +10,8 @@
   },
   {
     "front": "い",
+    "reading": "い",
+    "furigana": "い",
     "romaji": "i",
     "hint": "Kısa bir “i” sesi.",
     "example": "いぬ",
@@ -15,6 +19,8 @@
   },
   {
     "front": "う",
+    "reading": "う",
+    "furigana": "う",
     "romaji": "u",
     "hint": "Kısa bir “u” sesi. Dudaklarını yuvarlama.",
     "example": "うみ",
@@ -22,6 +28,8 @@
   },
   {
     "front": "え",
+    "reading": "え",
+    "furigana": "え",
     "romaji": "e",
     "hint": "Kısa bir “e” sesi.",
     "example": "えき",
@@ -29,6 +37,8 @@
   },
   {
     "front": "お",
+    "reading": "お",
+    "furigana": "お",
     "romaji": "o",
     "hint": "Kısa bir “o” sesi.",
     "example": "おちゃ",
@@ -36,6 +46,8 @@
   },
   {
     "front": "か",
+    "reading": "か",
+    "furigana": "か",
     "romaji": "ka",
     "hint": "Kısa bir “ka” sesi.",
     "example": "かさ",
@@ -43,6 +55,8 @@
   },
   {
     "front": "き",
+    "reading": "き",
+    "furigana": "き",
     "romaji": "ki",
     "hint": "Kısa bir “ki” sesi.",
     "example": "き",
@@ -50,6 +64,8 @@
   },
   {
     "front": "く",
+    "reading": "く",
+    "furigana": "く",
     "romaji": "ku",
     "hint": "Kısa bir “ku” sesi. Dudaklarını yuvarlama.",
     "example": "くつ",
@@ -57,6 +73,8 @@
   },
   {
     "front": "け",
+    "reading": "け",
+    "furigana": "け",
     "romaji": "ke",
     "hint": "Kısa bir “ke” sesi.",
     "example": "けさ",
@@ -64,6 +82,8 @@
   },
   {
     "front": "こ",
+    "reading": "こ",
+    "furigana": "こ",
     "romaji": "ko",
     "hint": "Kısa bir “ko” sesi.",
     "example": "こえ",
@@ -71,6 +91,8 @@
   },
   {
     "front": "さ",
+    "reading": "さ",
+    "furigana": "さ",
     "romaji": "sa",
     "hint": "Kısa bir “sa” sesi.",
     "example": "さかな",
@@ -78,6 +100,8 @@
   },
   {
     "front": "し",
+    "reading": "し",
+    "furigana": "し",
     "romaji": "shi",
     "hint": "“Şi” gibi.",
     "example": "しお",
@@ -85,6 +109,8 @@
   },
   {
     "front": "す",
+    "reading": "す",
+    "furigana": "す",
     "romaji": "su",
     "hint": "Kısa bir “su” sesi. Dudaklarını yuvarlama.",
     "example": "すし",
@@ -92,6 +118,8 @@
   },
   {
     "front": "せ",
+    "reading": "せ",
+    "furigana": "せ",
     "romaji": "se",
     "hint": "Kısa bir “se” sesi.",
     "example": "せみ",
@@ -99,6 +127,8 @@
   },
   {
     "front": "そ",
+    "reading": "そ",
+    "furigana": "そ",
     "romaji": "so",
     "hint": "Kısa bir “so” sesi.",
     "example": "そら",
@@ -106,6 +136,8 @@
   },
   {
     "front": "た",
+    "reading": "た",
+    "furigana": "た",
     "romaji": "ta",
     "hint": "Kısa bir “ta” sesi.",
     "example": "たまご",
@@ -113,6 +145,8 @@
   },
   {
     "front": "ち",
+    "reading": "ち",
+    "furigana": "ち",
     "romaji": "chi",
     "hint": "“Çi” gibi.",
     "example": "ちず",
@@ -120,6 +154,8 @@
   },
   {
     "front": "つ",
+    "reading": "つ",
+    "furigana": "つ",
     "romaji": "tsu",
     "hint": "“T” ve “su” seslerini birleştir.",
     "example": "つき",
@@ -127,6 +163,8 @@
   },
   {
     "front": "て",
+    "reading": "て",
+    "furigana": "て",
     "romaji": "te",
     "hint": "Kısa bir “te” sesi.",
     "example": "て",
@@ -134,6 +172,8 @@
   },
   {
     "front": "と",
+    "reading": "と",
+    "furigana": "と",
     "romaji": "to",
     "hint": "Kısa bir “to” sesi.",
     "example": "とり",
@@ -141,6 +181,8 @@
   },
   {
     "front": "な",
+    "reading": "な",
+    "furigana": "な",
     "romaji": "na",
     "hint": "Kısa bir “na” sesi.",
     "example": "なつ",
@@ -148,6 +190,8 @@
   },
   {
     "front": "に",
+    "reading": "に",
+    "furigana": "に",
     "romaji": "ni",
     "hint": "Kısa bir “ni” sesi.",
     "example": "にく",
@@ -155,6 +199,8 @@
   },
   {
     "front": "ぬ",
+    "reading": "ぬ",
+    "furigana": "ぬ",
     "romaji": "nu",
     "hint": "Kısa bir “nu” sesi. Dudaklarını yuvarlama.",
     "example": "ぬの",
@@ -162,6 +208,8 @@
   },
   {
     "front": "ね",
+    "reading": "ね",
+    "furigana": "ね",
     "romaji": "ne",
     "hint": "Kısa bir “ne” sesi.",
     "example": "ねこ",
@@ -169,6 +217,8 @@
   },
   {
     "front": "の",
+    "reading": "の",
+    "furigana": "の",
     "romaji": "no",
     "hint": "Kısa bir “no” sesi.",
     "example": "のり",
@@ -176,6 +226,8 @@
   },
   {
     "front": "は",
+    "reading": "は",
+    "furigana": "は",
     "romaji": "ha",
     "hint": "Kısa bir “ha” sesi.",
     "example": "はな",
@@ -183,6 +235,8 @@
   },
   {
     "front": "ひ",
+    "reading": "ひ",
+    "furigana": "ひ",
     "romaji": "hi",
     "hint": "Kısa bir “hi” sesi.",
     "example": "ひと",
@@ -190,6 +244,8 @@
   },
   {
     "front": "ふ",
+    "reading": "ふ",
+    "furigana": "ふ",
     "romaji": "fu",
     "hint": "Dudaklarını hafifçe yuvarlayıp üfle. “Fu” ile “hu” arası.",
     "example": "ふね",
@@ -197,6 +253,8 @@
   },
   {
     "front": "へ",
+    "reading": "へ",
+    "furigana": "へ",
     "romaji": "he",
     "hint": "Kısa bir “he” sesi.",
     "example": "へや",
@@ -204,6 +262,8 @@
   },
   {
     "front": "ほ",
+    "reading": "ほ",
+    "furigana": "ほ",
     "romaji": "ho",
     "hint": "Kısa bir “ho” sesi.",
     "example": "ほし",
@@ -211,6 +271,8 @@
   },
   {
     "front": "ま",
+    "reading": "ま",
+    "furigana": "ま",
     "romaji": "ma",
     "hint": "Kısa bir “ma” sesi.",
     "example": "まち",
@@ -218,6 +280,8 @@
   },
   {
     "front": "み",
+    "reading": "み",
+    "furigana": "み",
     "romaji": "mi",
     "hint": "Kısa bir “mi” sesi.",
     "example": "みず",
@@ -225,6 +289,8 @@
   },
   {
     "front": "む",
+    "reading": "む",
+    "furigana": "む",
     "romaji": "mu",
     "hint": "Kısa bir “mu” sesi. Dudaklarını yuvarlama.",
     "example": "むし",
@@ -232,6 +298,8 @@
   },
   {
     "front": "め",
+    "reading": "め",
+    "furigana": "め",
     "romaji": "me",
     "hint": "Kısa bir “me” sesi.",
     "example": "め",
@@ -239,6 +307,8 @@
   },
   {
     "front": "も",
+    "reading": "も",
+    "furigana": "も",
     "romaji": "mo",
     "hint": "Kısa bir “mo” sesi.",
     "example": "もり",
@@ -246,6 +316,8 @@
   },
   {
     "front": "や",
+    "reading": "や",
+    "furigana": "や",
     "romaji": "ya",
     "hint": "Kısa bir “ya” sesi.",
     "example": "やま",
@@ -253,6 +325,8 @@
   },
   {
     "front": "ゆ",
+    "reading": "ゆ",
+    "furigana": "ゆ",
     "romaji": "yu",
     "hint": "Kısa bir “yu” sesi. Dudaklarını yuvarlama.",
     "example": "ゆき",
@@ -260,6 +334,8 @@
   },
   {
     "front": "よ",
+    "reading": "よ",
+    "furigana": "よ",
     "romaji": "yo",
     "hint": "Kısa bir “yo” sesi.",
     "example": "よる",
@@ -267,6 +343,8 @@
   },
   {
     "front": "ら",
+    "reading": "ら",
+    "furigana": "ら",
     "romaji": "ra",
     "hint": "Kısa bir “ra” sesi. Dilini damağına bir kez hafifçe vur.",
     "example": "らいねん",
@@ -274,6 +352,8 @@
   },
   {
     "front": "り",
+    "reading": "り",
+    "furigana": "り",
     "romaji": "ri",
     "hint": "Kısa bir “ri” sesi. Dilini damağına bir kez hafifçe vur.",
     "example": "りんご",
@@ -281,6 +361,8 @@
   },
   {
     "front": "る",
+    "reading": "る",
+    "furigana": "る",
     "romaji": "ru",
     "hint": "Kısa bir “ru” sesi. Dilini damağına bir kez hafifçe vur. Dudaklarını yuvarlama.",
     "example": "るす",
@@ -288,6 +370,8 @@
   },
   {
     "front": "れ",
+    "reading": "れ",
+    "furigana": "れ",
     "romaji": "re",
     "hint": "Kısa bir “re” sesi. Dilini damağına bir kez hafifçe vur.",
     "example": "れいぞうこ",
@@ -295,6 +379,8 @@
   },
   {
     "front": "ろ",
+    "reading": "ろ",
+    "furigana": "ろ",
     "romaji": "ro",
     "hint": "Kısa bir “ro” sesi. Dilini damağına bir kez hafifçe vur.",
     "example": "ろく",
@@ -302,6 +388,8 @@
   },
   {
     "front": "わ",
+    "reading": "わ",
+    "furigana": "わ",
     "romaji": "wa",
     "hint": "Kısa bir “wa” sesi.",
     "example": "わたし",
@@ -309,6 +397,8 @@
   },
   {
     "front": "を",
+    "reading": "を",
+    "furigana": "を",
     "romaji": "wo",
     "hint": "Klavyede wo yazılır, parçacık olarak o okunur. Örneğin 水を飲みます, “mizu o nomimasu” diye okunur.",
     "example": "みずをのむ",
@@ -316,6 +406,8 @@
   },
   {
     "front": "ん",
+    "reading": "ん",
+    "furigana": "ん",
     "romaji": "n",
     "hint": "Genizden gelen “n” sesi. Sonuna ünlü ekleme.",
     "example": "ほん",

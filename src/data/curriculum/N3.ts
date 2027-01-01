@@ -2,6 +2,7 @@ export default [
   {
     title: "Cuma günü görev teslimi",
     deck: "n3_work",
+    expansionCards: { deck: "n3_expansion_work" },
     lessons: ["n3-decisions", "n3-habits"],
     stories: ["n3-handover"],
     drawing: "担",
@@ -9,6 +10,7 @@ export default [
   {
     title: "Parkta değişen planlar",
     deck: "n3_daily",
+    expansionCards: { deck: "n3_expansion_daily" },
     lessons: ["n3-causes", "n3-while"],
     stories: ["n3-picnic"],
     drawing: "配",
@@ -16,6 +18,7 @@ export default [
   {
     title: "Eve dönerken kaçan durak",
     deck: "n3_compounds",
+    expansionCards: { deck: "n3_expansion_compounds" },
     lessons: ["n3-inference", "n3-seems"],
     stories: ["n3-missed-stop"],
     drawing: "追",
@@ -23,6 +26,7 @@ export default [
   {
     title: "Mahallenin onarım buluşması",
     deck: "n3_nuance",
+    expansionCards: { deck: "n3_expansion_nuance" },
     lessons: ["n3-topics", "n3-errand"],
     stories: ["n3-repair"],
     drawing: "迷",
@@ -30,6 +34,7 @@ export default [
   {
     title: "Sabah pazarına hazırlık",
     deck: "n3_connectors",
+    expansionCards: { deck: "n3_expansion_connectors" },
     lessons: ["n3-bakari", "n3-prepare"],
     stories: ["n3-morning-market"],
     drawing: "偶",

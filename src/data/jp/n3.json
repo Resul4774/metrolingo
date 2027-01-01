@@ -593,11 +593,11 @@
     "reading": "のりおくれる",
     "furigana": "のりおくれる",
     "romaji": "noriokureru",
-    "meaning": "binişe yetişemeyip aracı kaçırmak",
-    "example": "改札で財布を探していて、終電に乗り遅れた。",
-    "exampleKana": "かいさつでさいふをさがしていて、しゅうでんにのりおくれた。",
-    "exampleRomaji": "kaisatsu de saifu o sagashite ite, shuuden ni noriokureta.",
-    "translation": "Turnikede cüzdanımı ararken son treni kaçırdım."
+    "meaning": "bir akıma veya gelişmeye ayak uyduramamak, geride kalmak",
+    "example": "新しい技術の波に乗り遅れないよう、今のうちに勉強しておこう。",
+    "exampleKana": "あたらしいぎじゅつのなみにのりおくれないよう、いまのうちにべんきょうしておこう。",
+    "exampleRomaji": "Atarashii gijutsu no nami ni noriokurenai you, ima no uchi ni benkyou shite okou.",
+    "translation": "Yeni teknolojilerin gerisinde kalmamak için şimdiden öğrenmeye başlayalım."
   },
   {
     "theme": "compounds",

@@ -1,9 +1,10 @@
-import type { Lang } from "../../data";
+import type { JapaneseLevel, Lang } from "../../data";
 
 export type RoleplayTone = "natural" | "awkward" | "wrong";
 
 export type RoleplayLine = {
   text: string;
+  reading?: string;
   furigana?: string;
   romaji?: string;
   translationTr: string;
@@ -12,6 +13,7 @@ export type RoleplayLine = {
 export type RoleplayChoice = {
   id: string;
   text: string;
+  reading?: string;
   furigana?: string;
   romaji?: string;
   translationTr: string;
@@ -32,7 +34,7 @@ export type RoleplayTurn = {
 export type RoleplayScenario = {
   id: string;
   lang: Lang;
-  level: "A1" | "A2" | "B1" | "B2" | "C1" | "N5";
+  level: "A1" | "A2" | "B1" | "B2" | "C1" | JapaneseLevel;
   unitIndex: number;
   titleTr: string;
   subtitleTr: string;

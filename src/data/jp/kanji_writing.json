@@ -6,12 +6,12 @@
     "on": "イチ・イツ",
     "kun": "ひと・ひとつ",
     "example": {
-      "text": "一つ",
-      "furigana": "ひとつ",
-      "romaji": "hitotsu",
-      "translation": "bir tane",
-      "reading": "ひとつ",
-      "note": "一つ, いち ile kurulmaz. Bir nesneyi sayarken ひとつ de."
+      "text": "一人暮らし",
+      "furigana": "ひとりぐらし",
+      "romaji": "hitorigurashi",
+      "translation": "yalnız yaşama",
+      "reading": "ひとりぐらし",
+      "note": "一人暮らし sözünün başındaki 一人, ひとり diye okunur. “Tek başına” anlamını buradan hatırla."
     }
   },
   {
@@ -168,11 +168,11 @@
     "on": "ゲツ・ガツ",
     "kun": "つき",
     "example": {
-      "text": "月曜日",
-      "furigana": "げつようび",
-      "romaji": "getsuyoubi",
-      "translation": "pazartesi",
-      "reading": "げつようび"
+      "text": "満月",
+      "furigana": "まんげつ",
+      "romaji": "mangetsu",
+      "translation": "dolunay",
+      "reading": "まんげつ"
     }
   },
   {
@@ -182,11 +182,11 @@
     "on": "カ",
     "kun": "ひ",
     "example": {
-      "text": "火曜日",
-      "furigana": "かようび",
-      "romaji": "kayoubi",
-      "translation": "salı",
-      "reading": "かようび"
+      "text": "火事",
+      "furigana": "かじ",
+      "romaji": "kaji",
+      "translation": "yangın",
+      "reading": "かじ"
     }
   },
   {
@@ -196,11 +196,11 @@
     "on": "スイ",
     "kun": "みず",
     "example": {
-      "text": "水曜日",
-      "furigana": "すいようび",
-      "romaji": "suiyoubi",
-      "translation": "çarşamba",
-      "reading": "すいようび"
+      "text": "水道",
+      "furigana": "すいどう",
+      "romaji": "suidou",
+      "translation": "şebeke suyu, su tesisatı",
+      "reading": "すいどう"
     }
   },
   {
@@ -210,11 +210,11 @@
     "on": "モク・ボク",
     "kun": "き・こ",
     "example": {
-      "text": "木曜日",
-      "furigana": "もくようび",
-      "romaji": "mokuyoubi",
-      "translation": "perşembe",
-      "reading": "もくようび"
+      "text": "木材",
+      "furigana": "もくざい",
+      "romaji": "mokuzai",
+      "translation": "kereste, ahşap malzeme",
+      "reading": "もくざい"
     }
   },
   {
@@ -224,11 +224,11 @@
     "on": "キン・コン",
     "kun": "かね・かな",
     "example": {
-      "text": "金曜日",
-      "furigana": "きんようび",
-      "romaji": "kinyoubi",
-      "translation": "cuma",
-      "reading": "きんようび"
+      "text": "料金",
+      "furigana": "りょうきん",
+      "romaji": "ryoukin",
+      "translation": "ücret",
+      "reading": "りょうきん"
     }
   },
   {
@@ -238,11 +238,11 @@
     "on": "ド・ト",
     "kun": "つち",
     "example": {
-      "text": "土曜日",
-      "furigana": "どようび",
-      "romaji": "doyoubi",
-      "translation": "cumartesi",
-      "reading": "どようび"
+      "text": "土地",
+      "furigana": "とち",
+      "romaji": "tochi",
+      "translation": "arazi",
+      "reading": "とち"
     }
   },
   {
@@ -353,11 +353,11 @@
     "on": "ホン",
     "kun": "もと",
     "example": {
-      "text": "本屋",
-      "furigana": "ほんや",
-      "romaji": "honya",
-      "translation": "kitapçı",
-      "reading": "ほんや"
+      "text": "古本",
+      "furigana": "ふるほん",
+      "romaji": "furuhon",
+      "translation": "ikinci el kitap",
+      "reading": "ふるほん"
     }
   }
 ]

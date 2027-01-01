@@ -48,11 +48,11 @@
     "on": "エン",
     "kun": "まるい",
     "example": {
-      "text": "円",
-      "reading": "えん",
-      "furigana": "えん",
-      "romaji": "en",
-      "translation": "yen"
+      "text": "円高",
+      "reading": "えんだか",
+      "furigana": "えんだか",
+      "romaji": "endaka",
+      "translation": "yenin değer kazanması"
     }
   },
   {
@@ -62,11 +62,11 @@
     "on": "ジ",
     "kun": "とき",
     "example": {
-      "text": "時計",
-      "reading": "とけい",
-      "furigana": "とけい",
-      "romaji": "tokei",
-      "translation": "saat"
+      "text": "時々",
+      "reading": "ときどき",
+      "furigana": "ときどき",
+      "romaji": "tokidoki",
+      "translation": "zaman zaman"
     }
   },
   {
@@ -105,12 +105,12 @@
     "on": "ネン",
     "kun": "とし",
     "example": {
-      "text": "今年",
-      "reading": "ことし",
-      "furigana": "ことし",
-      "romaji": "kotoshi",
-      "translation": "bu yıl",
-      "note": "今年 sözcüğünü ことし diye bir bütün olarak öğren."
+      "text": "年末",
+      "reading": "ねんまつ",
+      "furigana": "ねんまつ",
+      "romaji": "nenmatsu",
+      "translation": "yıl sonu",
+      "note": "年 sonundaki 末, son demek. 年末 sözünü yılın son günleriyle eşleştir."
     }
   },
   {
@@ -120,11 +120,11 @@
     "on": "シュウ",
     "kun": "—",
     "example": {
-      "text": "来週",
-      "reading": "らいしゅう",
-      "furigana": "らいしゅう",
-      "romaji": "raishuu",
-      "translation": "gelecek hafta"
+      "text": "週間",
+      "reading": "しゅうかん",
+      "furigana": "しゅうかん",
+      "romaji": "shuukan",
+      "translation": "hafta boyunca, hafta süresi"
     }
   },
   {
@@ -134,12 +134,12 @@
     "on": "コン・キン",
     "kun": "いま",
     "example": {
-      "text": "今朝",
-      "reading": "けさ",
-      "furigana": "けさ",
-      "romaji": "kesa",
-      "translation": "bu sabah",
-      "note": "今朝 sözcüğünü けさ diye bir bütün olarak öğren."
+      "text": "今度",
+      "reading": "こんど",
+      "furigana": "こんど",
+      "romaji": "kondo",
+      "translation": "bu sefer, bir dahaki sefer",
+      "note": "今度, bağlama göre “bu sefer” ya da “bir dahaki sefere” demek. Cümlenin zamanına dikkat et."
     }
   },
   {
@@ -149,11 +149,11 @@
     "on": "セン",
     "kun": "さき",
     "example": {
-      "text": "先生",
-      "reading": "せんせい",
-      "furigana": "せんせい",
-      "romaji": "sensei",
-      "translation": "öğretmen"
+      "text": "先に",
+      "reading": "さきに",
+      "furigana": "さきに",
+      "romaji": "saki",
+      "translation": "ni önce, önceden"
     }
   },
   {
@@ -163,11 +163,11 @@
     "on": "ライ",
     "kun": "くる",
     "example": {
-      "text": "来年",
-      "reading": "らいねん",
-      "furigana": "らいねん",
-      "romaji": "rainen",
-      "translation": "gelecek yıl"
+      "text": "来店",
+      "reading": "らいてん",
+      "furigana": "らいてん",
+      "romaji": "raiten",
+      "translation": "mağazaya veya işletmeye geliş"
     }
   },
   {
@@ -177,11 +177,11 @@
     "on": "マイ",
     "kun": "ごと",
     "example": {
-      "text": "毎日",
-      "reading": "まいにち",
-      "furigana": "まいにち",
-      "romaji": "mainichi",
-      "translation": "her gün"
+      "text": "毎朝",
+      "reading": "まいあさ",
+      "furigana": "まいあさ",
+      "romaji": "maiasa",
+      "translation": "her sabah"
     }
   },
   {
@@ -191,11 +191,11 @@
     "on": "ゴ",
     "kun": "うま",
     "example": {
-      "text": "午後",
-      "reading": "ごご",
-      "furigana": "ごご",
-      "romaji": "gogo",
-      "translation": "öğleden sonra"
+      "text": "正午",
+      "reading": "しょうご",
+      "furigana": "しょうご",
+      "romaji": "shougo",
+      "translation": "tam öğle, saat on iki"
     }
   },
   {
@@ -205,11 +205,11 @@
     "on": "ゼン",
     "kun": "まえ",
     "example": {
-      "text": "前",
-      "furigana": "まえ",
-      "reading": "まえ",
-      "romaji": "mae",
-      "translation": "ön, önce"
+      "text": "名前順",
+      "furigana": "なまえじゅん",
+      "reading": "なまえじゅん",
+      "romaji": "namaejun",
+      "translation": "ada göre sıralama"
     }
   },
   {
@@ -233,11 +233,11 @@
     "on": "カン・ケン",
     "kun": "あいだ・ま",
     "example": {
-      "text": "時間",
-      "reading": "じかん",
-      "furigana": "じかん",
-      "romaji": "jikan",
-      "translation": "zaman"
+      "text": "間違い",
+      "reading": "まちがい",
+      "furigana": "まちがい",
+      "romaji": "machigai",
+      "translation": "hata, yanlış"
     }
   },
   {
@@ -318,11 +318,11 @@
     "on": "セイ・サイ",
     "kun": "にし",
     "example": {
-      "text": "西",
-      "reading": "にし",
-      "furigana": "にし",
-      "romaji": "nishi",
-      "translation": "batı"
+      "text": "西口",
+      "reading": "にしぐち",
+      "furigana": "にしぐち",
+      "romaji": "nishiguchi",
+      "translation": "batı çıkışı"
     }
   },
   {
@@ -332,11 +332,11 @@
     "on": "ナン・ナ",
     "kun": "みなみ",
     "example": {
-      "text": "南",
-      "reading": "みなみ",
-      "furigana": "みなみ",
-      "romaji": "minami",
-      "translation": "güney"
+      "text": "南口",
+      "reading": "みなみぐち",
+      "furigana": "みなみぐち",
+      "romaji": "minamiguchi",
+      "translation": "güney çıkışı"
     }
   },
   {
@@ -346,11 +346,11 @@
     "on": "ホク",
     "kun": "きた",
     "example": {
-      "text": "北",
-      "reading": "きた",
-      "furigana": "きた",
-      "romaji": "kita",
-      "translation": "kuzey"
+      "text": "北口",
+      "reading": "きたぐち",
+      "furigana": "きたぐち",
+      "romaji": "kitaguchi",
+      "translation": "kuzey çıkışı"
     }
   },
   {
@@ -360,11 +360,11 @@
     "on": "コウ・ク",
     "kun": "くち",
     "example": {
-      "text": "口",
-      "furigana": "くち",
-      "reading": "くち",
-      "romaji": "kuchi",
-      "translation": "ağız"
+      "text": "口紅",
+      "furigana": "くちべに",
+      "reading": "くちべに",
+      "romaji": "kuchibeni",
+      "translation": "ruj"
     }
   },
   {
@@ -374,11 +374,11 @@
     "on": "モク・ボク",
     "kun": "め",
     "example": {
-      "text": "目",
-      "reading": "め",
-      "furigana": "め",
-      "romaji": "me",
-      "translation": "göz"
+      "text": "目薬",
+      "reading": "めぐすり",
+      "furigana": "めぐすり",
+      "romaji": "megusuri",
+      "translation": "göz damlası"
     }
   },
   {
@@ -388,11 +388,11 @@
     "on": "ジ",
     "kun": "みみ",
     "example": {
-      "text": "耳",
-      "reading": "みみ",
-      "furigana": "みみ",
-      "romaji": "mimi",
-      "translation": "kulak"
+      "text": "耳鼻科",
+      "reading": "じびか",
+      "furigana": "じびか",
+      "romaji": "jibika",
+      "translation": "kulak burun boğaz bölümü"
     }
   },
   {
@@ -402,12 +402,12 @@
     "on": "シュ",
     "kun": "て・た",
     "example": {
-      "text": "手紙",
-      "reading": "てがみ",
-      "furigana": "てがみ",
-      "romaji": "tegami",
-      "translation": "mektup",
-      "note": "手 kendi て okunuşunu korur. 紙 ise かみ yerine がみ okunur."
+      "text": "手元",
+      "reading": "てもと",
+      "furigana": "てもと",
+      "romaji": "temoto",
+      "translation": "elinin altı, kişinin yanı",
+      "note": "手元 derken 手 yine て okunur. Bir şeyi hemen elinin altında hayal et."
     }
   },
   {
@@ -459,12 +459,12 @@
     "on": "シ・ス",
     "kun": "こ",
     "example": {
-      "text": "子供",
-      "reading": "こども",
-      "furigana": "こども",
-      "romaji": "kodomo",
-      "translation": "çocuk",
-      "note": "子, こ olarak kalır. 子供 sözcüğünün ikinci kısmı ども diye okunur."
+      "text": "子育て",
+      "reading": "こそだて",
+      "furigana": "こそだて",
+      "romaji": "kosodate",
+      "translation": "çocuk yetiştirme",
+      "note": "子育て sözünde 子 yine こ okunur. 育てる, çocuk veya bitki yetiştirmek için kullanılır."
     }
   },
   {
@@ -474,11 +474,11 @@
     "on": "フ",
     "kun": "ちち",
     "example": {
-      "text": "父",
-      "reading": "ちち",
-      "furigana": "ちち",
-      "romaji": "chichi",
-      "translation": "babam"
+      "text": "祖父",
+      "reading": "そふ",
+      "furigana": "そふ",
+      "romaji": "sofu",
+      "translation": "büyükbabam"
     }
   },
   {
@@ -488,11 +488,11 @@
     "on": "ボ",
     "kun": "はは",
     "example": {
-      "text": "母",
-      "reading": "はは",
-      "furigana": "はは",
-      "romaji": "haha",
-      "translation": "annem"
+      "text": "祖母",
+      "reading": "そぼ",
+      "furigana": "そぼ",
+      "romaji": "sobo",
+      "translation": "büyükannem"
     }
   },
   {
@@ -502,12 +502,12 @@
     "on": "ユウ",
     "kun": "とも",
     "example": {
-      "text": "友達",
-      "reading": "ともだち",
-      "furigana": "ともだち",
-      "romaji": "tomodachi",
-      "translation": "arkadaş",
-      "note": "友, とも olarak kalır. 達 ise bu sözcükte だち okunur."
+      "text": "友人",
+      "reading": "ゆうじん",
+      "furigana": "ゆうじん",
+      "romaji": "yuujin",
+      "translation": "arkadaş (daha resmî ifade)",
+      "note": "友 tek başına とも olabilir. 友人 sözcüğünde ise sesler ゆう ve じん diye birleşir."
     }
   },
   {
@@ -545,12 +545,12 @@
     "on": "コウ",
     "kun": "—",
     "example": {
-      "text": "学校",
-      "reading": "がっこう",
-      "furigana": "がっこう",
-      "romaji": "gakkou",
-      "translation": "okul",
-      "note": "学, bu birleşikte がく yerine ses kısalarak がっ olur."
+      "text": "校内",
+      "reading": "こうない",
+      "furigana": "こうない",
+      "romaji": "kounai",
+      "translation": "okul içinde",
+      "note": "校内 sözünde 校, こう okunur. 内 içerisi demek, yani okulun içinde."
     }
   },
   {
@@ -560,11 +560,11 @@
     "on": "セイ・ショウ",
     "kun": "いきる・うまれる・なま",
     "example": {
-      "text": "学生",
-      "reading": "がくせい",
-      "furigana": "がくせい",
-      "romaji": "gakusei",
-      "translation": "öğrenci"
+      "text": "生徒",
+      "reading": "せいと",
+      "furigana": "せいと",
+      "romaji": "seito",
+      "translation": "okul öğrencisi"
     }
   },
   {
@@ -574,11 +574,11 @@
     "on": "コク",
     "kun": "くに",
     "example": {
-      "text": "国",
-      "reading": "くに",
-      "furigana": "くに",
-      "romaji": "kuni",
-      "translation": "ülke"
+      "text": "国内",
+      "reading": "こくない",
+      "furigana": "こくない",
+      "romaji": "kokunai",
+      "translation": "ülke içi"
     }
   },
   {
@@ -630,11 +630,11 @@
     "on": "カ",
     "kun": "なに・なん",
     "example": {
-      "text": "何時",
-      "reading": "なんじ",
-      "furigana": "なんじ",
-      "romaji": "nanji",
-      "translation": "saat kaç"
+      "text": "何人",
+      "reading": "なんにん",
+      "furigana": "なんにん",
+      "romaji": "nannin",
+      "translation": "kaç kişi"
     }
   },
   {
@@ -644,11 +644,11 @@
     "on": "コウ・ギョウ・アン",
     "kun": "いく・おこなう",
     "example": {
-      "text": "銀行",
-      "reading": "ぎんこう",
-      "furigana": "ぎんこう",
-      "romaji": "ginkou",
-      "translation": "banka"
+      "text": "行き先",
+      "reading": "いきさき",
+      "furigana": "いきさき",
+      "romaji": "ikisaki",
+      "translation": "gidilecek yer"
     }
   },
   {
@@ -658,12 +658,12 @@
     "on": "シュツ・スイ",
     "kun": "でる・だす",
     "example": {
-      "text": "出口",
-      "reading": "でぐち",
-      "furigana": "でぐち",
-      "romaji": "deguchi",
-      "translation": "çıkış",
-      "note": "出, で olarak kalır. 口 burada ぐち okunur."
+      "text": "外出",
+      "reading": "がいしゅつ",
+      "furigana": "がいしゅつ",
+      "romaji": "gaishutsu",
+      "translation": "dışarı çıkma",
+      "note": "外出 birleşiğinde 出, で değil しゅつ diye okunur. Evden dışarı çıkmayı anlatır."
     }
   },
   {
@@ -673,12 +673,12 @@
     "on": "ニュウ",
     "kun": "はいる・いれる",
     "example": {
-      "text": "入口",
-      "reading": "いりぐち",
-      "furigana": "いりぐち",
-      "romaji": "iriguchi",
-      "translation": "giriş",
-      "note": "入る fiilinin いる okunuşu burada いり olur. 口 ise ぐち okunur."
+      "text": "入学",
+      "reading": "にゅうがく",
+      "furigana": "にゅうがく",
+      "romaji": "nyuugaku",
+      "translation": "okula başlama",
+      "note": "入学 sözünde 入, にゅう diye okunur. 学 ile birleşince okula başlama anlamına gelir."
     }
   },
   {
@@ -716,11 +716,11 @@
     "on": "ドク・トク・トウ",
     "kun": "よむ",
     "example": {
-      "text": "読む",
-      "reading": "よむ",
-      "furigana": "よむ",
-      "romaji": "yomu",
-      "translation": "okumak"
+      "text": "読書",
+      "reading": "どくしょ",
+      "furigana": "どくしょ",
+      "romaji": "dokusho",
+      "translation": "kitap okuma"
     }
   },
   {
@@ -730,11 +730,11 @@
     "on": "ショ",
     "kun": "かく",
     "example": {
-      "text": "書く",
-      "reading": "かく",
-      "furigana": "かく",
-      "romaji": "kaku",
-      "translation": "yazmak"
+      "text": "書店員",
+      "reading": "しょてんいん",
+      "furigana": "しょてんいん",
+      "romaji": "shoten'in",
+      "translation": "kitapçı çalışanı"
     }
   },
   {
@@ -744,11 +744,11 @@
     "on": "ワ",
     "kun": "はなす・はなし",
     "example": {
-      "text": "電話",
-      "reading": "でんわ",
-      "furigana": "でんわ",
-      "romaji": "denwa",
-      "translation": "telefon"
+      "text": "会話",
+      "reading": "かいわ",
+      "furigana": "かいわ",
+      "romaji": "kaiwa",
+      "translation": "sohbet"
     }
   },
   {
@@ -772,11 +772,11 @@
     "on": "イン",
     "kun": "のむ",
     "example": {
-      "text": "飲む",
-      "reading": "のむ",
-      "furigana": "のむ",
-      "romaji": "nomu",
-      "translation": "içmek"
+      "text": "飲み物",
+      "reading": "のみもの",
+      "furigana": "のみもの",
+      "romaji": "nomimono",
+      "translation": "içecek"
     }
   }
 ]

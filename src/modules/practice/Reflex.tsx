@@ -14,6 +14,7 @@ import {
   type ContrastDrillItem,
 } from "../../data";
 import { catalogCardSet } from "../../data/catalog";
+import { japaneseExpansionPacks } from "../../data/decks";
 import type { Change, State } from "../../db/storage";
 import { recordActivity } from "../../engine/activity";
 import { triggerHaptic } from "../../engine/haptics";
@@ -54,9 +55,14 @@ const JP_CATEGORY_LABELS: Record<string, string> = {
 
 export { buildEnglishReflexQuestions };
 
+const japaneseVerbDecks = [
+  "n5", "n5_expansion", "n4", "n3", "n2", "n1",
+  ...Object.values(japaneseExpansionPacks),
+];
+
 function findVerbCardId(verbDict?: string): string | undefined {
   if (!verbDict) return undefined;
-  for (const deck of ["n5", "n5_expansion", "n4", "n3", "n2", "n1"]) {
+  for (const deck of japaneseVerbDecks) {
     const id = `${deck}/${verbDict}`;
     if (catalogCardSet.has(id)) return id;
   }

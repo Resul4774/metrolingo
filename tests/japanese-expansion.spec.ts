@@ -49,13 +49,21 @@ test("N5 and N4 load on demand offline, and N4 exposes all Japanese pedagogical 
   await context.setOffline(true);
   await page.reload();
   await switchLang(page, "jp");
+  await button(page, "Profil").click();
+  const stats = page.getByRole("region", { name: "Japonca Kana–N1" });
+  await expect(stats.getByText("0 / 1592", { exact: true })).toBeVisible();
+  await expect(stats.getByText("0 / 450", { exact: true })).toBeVisible();
+  await expect(stats.getByText("0 / 14", { exact: true })).toBeVisible();
+  expect([...requests].some((name) => name.startsWith("n5_daily_expansion-"))).toBe(false);
+  await button(page, "Yol").click();
   await selectLevel(page, "N5");
   const units = page.locator(".winding-unit");
   await expect(units).toHaveCount(6);
   await expect(units.last()).toContainText("Parkta bir gün");
+  expect([...requests].some((name) => name.startsWith("n5_daily_expansion-"))).toBe(true);
   expect(
     [...requests].filter((name) =>
-      /^(?:N4-|n4-|(?:grammar|stories|kanji_writing)_n4-)/.test(name),
+      /^(?:N4-|n4(?:_expansion)?-|(?:grammar|stories|kanji_writing)_n4-)/.test(name),
     ),
   ).toEqual([]);
 
@@ -75,9 +83,10 @@ test("N5 and N4 load on demand offline, and N4 exposes all Japanese pedagogical 
 
   expect(
     [...requests].filter((name) =>
-      /^(?:N4-|n4-|(?:grammar|stories|kanji_writing)_n4-)/.test(name),
+      /^(?:N4-|n4(?:_expansion)?-|(?:grammar|stories|kanji_writing)_n4-)/.test(name),
     ),
-  ).toHaveLength(5);
+  ).toHaveLength(6);
+  expect([...requests].some((name) => name.startsWith("n4_expansion-"))).toBe(true);
 
   // Active Step 1 opens Teach-First Vocab & Kanji Lesson on 受付 with full reading shown during Teach!
   await firstUnit.locator('[data-node-status="active"]').click();

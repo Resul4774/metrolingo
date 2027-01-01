@@ -34,11 +34,11 @@
     "on": "シャ",
     "kun": "やしろ",
     "example": {
-      "text": "会社",
-      "reading": "かいしゃ",
-      "furigana": "かいしゃ",
-      "romaji": "kaisha",
-      "translation": "şirket"
+      "text": "社内",
+      "reading": "しゃない",
+      "furigana": "しゃない",
+      "romaji": "shanai",
+      "translation": "şirket içi"
     }
   },
   {
@@ -62,11 +62,11 @@
     "on": "テン",
     "kun": "みせ",
     "example": {
-      "text": "店長",
-      "reading": "てんちょう",
-      "furigana": "てんちょう",
-      "romaji": "tenchou",
-      "translation": "mağaza müdürü"
+      "text": "書店",
+      "reading": "しょてん",
+      "furigana": "しょてん",
+      "romaji": "shoten",
+      "translation": "kitapçı"
     }
   },
   {
@@ -76,11 +76,11 @@
     "on": "チョウ",
     "kun": "ながい",
     "example": {
-      "text": "校長",
-      "reading": "こうちょう",
-      "furigana": "こうちょう",
-      "romaji": "kouchou",
-      "translation": "okul müdürü"
+      "text": "長さ",
+      "reading": "ながさ",
+      "furigana": "ながさ",
+      "romaji": "nagasa",
+      "translation": "uzunluk"
     }
   },
   {
@@ -90,11 +90,11 @@
     "on": "ギョウ・ゴウ",
     "kun": "わざ",
     "example": {
-      "text": "授業",
-      "reading": "じゅぎょう",
-      "furigana": "じゅぎょう",
-      "romaji": "jugyou",
-      "translation": "ders"
+      "text": "卒業",
+      "reading": "そつぎょう",
+      "furigana": "そつぎょう",
+      "romaji": "sotsugyou",
+      "translation": "mezuniyet"
     }
   },
   {
@@ -104,11 +104,11 @@
     "on": "キョウ",
     "kun": "おしえる・おそわる",
     "example": {
-      "text": "教科書",
-      "reading": "きょうかしょ",
-      "furigana": "きょうかしょ",
-      "romaji": "kyoukasho",
-      "translation": "ders kitabı"
+      "text": "教育",
+      "reading": "きょういく",
+      "furigana": "きょういく",
+      "romaji": "kyouiku",
+      "translation": "eğitim"
     }
   },
   {
@@ -132,11 +132,11 @@
     "on": "シ",
     "kun": "ためす・こころみる",
     "example": {
-      "text": "試験",
-      "reading": "しけん",
-      "furigana": "しけん",
-      "romaji": "shiken",
-      "translation": "sınav"
+      "text": "試す",
+      "reading": "ためす",
+      "furigana": "ためす",
+      "romaji": "tamesu",
+      "translation": "denemek"
     }
   },
   {
@@ -160,11 +160,11 @@
     "on": "モン",
     "kun": "とう・とい",
     "example": {
-      "text": "質問",
-      "reading": "しつもん",
-      "furigana": "しつもん",
-      "romaji": "shitsumon",
-      "translation": "soru"
+      "text": "問う",
+      "reading": "とう",
+      "furigana": "とう",
+      "romaji": "tou",
+      "translation": "sormak, sorgulamak"
     }
   },
   {
@@ -174,11 +174,11 @@
     "on": "ダイ",
     "kun": "—",
     "example": {
-      "text": "宿題",
-      "reading": "しゅくだい",
-      "furigana": "しゅくだい",
-      "romaji": "shukudai",
-      "translation": "ev ödevi"
+      "text": "話題",
+      "reading": "わだい",
+      "furigana": "わだい",
+      "romaji": "wadai",
+      "translation": "konuşulan konu"
     }
   },
   {
@@ -202,11 +202,11 @@
     "on": "シュウ",
     "kun": "ならう",
     "example": {
-      "text": "習う",
-      "furigana": "ならう",
-      "reading": "ならう",
-      "romaji": "narau",
-      "translation": "birinden öğrenmek"
+      "text": "習い事",
+      "furigana": "ならいごと",
+      "reading": "ならいごと",
+      "romaji": "naraigoto",
+      "translation": "düzenli gidilen kurs veya hobi dersi"
     }
   },
   {
@@ -258,11 +258,11 @@
     "on": "イ",
     "kun": "—",
     "example": {
-      "text": "意味",
-      "reading": "いみ",
-      "furigana": "いみ",
-      "romaji": "imi",
-      "translation": "anlam"
+      "text": "注意",
+      "reading": "ちゅうい",
+      "furigana": "ちゅうい",
+      "romaji": "chuui",
+      "translation": "dikkat, uyarı"
     }
   },
   {
@@ -329,11 +329,11 @@
     "on": "シ",
     "kun": "はじまる・はじめる",
     "example": {
-      "text": "始まる",
-      "reading": "はじまる",
-      "furigana": "はじまる",
-      "romaji": "hajimaru",
-      "translation": "başlamak"
+      "text": "始まり",
+      "reading": "はじまり",
+      "furigana": "はじまり",
+      "romaji": "hajimari",
+      "translation": "başlangıç"
     }
   },
   {
@@ -357,11 +357,11 @@
     "on": "タイ",
     "kun": "まつ",
     "example": {
-      "text": "待つ",
-      "reading": "まつ",
-      "furigana": "まつ",
-      "romaji": "matsu",
-      "translation": "beklemek"
+      "text": "待合室",
+      "reading": "まちあいしつ",
+      "furigana": "まちあいしつ",
+      "romaji": "machiaishitsu",
+      "translation": "bekleme odası"
     }
   },
   {
@@ -371,11 +371,11 @@
     "on": "キュウ",
     "kun": "いそぐ",
     "example": {
-      "text": "急ぐ",
-      "reading": "いそぐ",
-      "furigana": "いそぐ",
-      "romaji": "isogu",
-      "translation": "acele etmek"
+      "text": "急行",
+      "reading": "きゅうこう",
+      "furigana": "きゅうこう",
+      "romaji": "kyuukou",
+      "translation": "ekspres tren"
     }
   },
   {
@@ -385,11 +385,11 @@
     "on": "ソウ",
     "kun": "はしる",
     "example": {
-      "text": "走る",
-      "reading": "はしる",
-      "furigana": "はしる",
-      "romaji": "hashiru",
-      "translation": "koşmak"
+      "text": "走り書き",
+      "reading": "はしりがき",
+      "furigana": "はしりがき",
+      "romaji": "hashirigaki",
+      "translation": "aceleyle alınan not"
     }
   },
   {
@@ -414,11 +414,11 @@
     "on": "シ",
     "kun": "とまる・とめる",
     "example": {
-      "text": "止まる",
-      "reading": "とまる",
-      "furigana": "とまる",
-      "romaji": "tomaru",
-      "translation": "durmak"
+      "text": "通行止め",
+      "reading": "つうこうどめ",
+      "furigana": "つうこうどめ",
+      "romaji": "tsuukoudome",
+      "translation": "yolun trafiğe kapatılması"
     }
   },
   {
@@ -442,11 +442,11 @@
     "on": "ジョウ",
     "kun": "のる・のせる",
     "example": {
-      "text": "乗り換え",
-      "reading": "のりかえ",
-      "furigana": "のりかえ",
-      "romaji": "norikae",
-      "translation": "aktarma"
+      "text": "乗客",
+      "reading": "じょうきゃく",
+      "furigana": "じょうきゃく",
+      "romaji": "joukyaku",
+      "translation": "yolcu"
     }
   },
   {
@@ -456,11 +456,11 @@
     "on": "テン",
     "kun": "ころがる・ころぶ",
     "example": {
-      "text": "運転",
-      "reading": "うんてん",
-      "furigana": "うんてん",
-      "romaji": "unten",
-      "translation": "araç kullanma"
+      "text": "自転車通勤",
+      "reading": "じてんしゃつうきん",
+      "furigana": "じてんしゃつうきん",
+      "romaji": "jitensha",
+      "translation": "tsuukin bisikletle işe gidip gelme"
     }
   },
   {
@@ -470,11 +470,11 @@
     "on": "ウン",
     "kun": "はこぶ",
     "example": {
-      "text": "運ぶ",
-      "reading": "はこぶ",
-      "furigana": "はこぶ",
-      "romaji": "hakobu",
-      "translation": "taşımak"
+      "text": "運動",
+      "reading": "うんどう",
+      "furigana": "うんどう",
+      "romaji": "undou",
+      "translation": "hareket, egzersiz"
     }
   },
   {
@@ -484,11 +484,11 @@
     "on": "リョ",
     "kun": "たび",
     "example": {
-      "text": "旅館",
-      "reading": "りょかん",
-      "furigana": "りょかん",
-      "romaji": "ryokan",
-      "translation": "geleneksel Japon hanı"
+      "text": "旅行",
+      "reading": "りょこう",
+      "furigana": "りょこう",
+      "romaji": "ryokou",
+      "translation": "seyahat"
     }
   },
   {
@@ -498,11 +498,11 @@
     "on": "カン",
     "kun": "やかた",
     "example": {
-      "text": "図書館",
-      "reading": "としょかん",
-      "furigana": "としょかん",
-      "romaji": "toshokan",
-      "translation": "kütüphane"
+      "text": "美術館",
+      "reading": "びじゅつかん",
+      "furigana": "びじゅつかん",
+      "romaji": "bijutsukan",
+      "translation": "sanat müzesi"
     }
   },
   {
@@ -526,11 +526,11 @@
     "on": "ドウ・トウ",
     "kun": "みち",
     "example": {
-      "text": "道",
-      "reading": "みち",
-      "furigana": "みち",
-      "romaji": "michi",
-      "translation": "yol"
+      "text": "歩道",
+      "reading": "ほどう",
+      "furigana": "ほどう",
+      "romaji": "hodou",
+      "translation": "kaldırım, yaya yolu"
     }
   },
   {
@@ -582,11 +582,11 @@
     "on": "ズ・ト",
     "kun": "はかる",
     "example": {
-      "text": "地図",
-      "reading": "ちず",
-      "furigana": "ちず",
-      "romaji": "chizu",
-      "translation": "harita"
+      "text": "図形",
+      "reading": "ずけい",
+      "furigana": "ずけい",
+      "romaji": "zukei",
+      "translation": "geometrik şekil"
     }
   },
   {
@@ -610,11 +610,11 @@
     "on": "ジョウ",
     "kun": "ば",
     "example": {
-      "text": "場所",
-      "reading": "ばしょ",
-      "furigana": "ばしょ",
-      "romaji": "basho",
-      "translation": "yer, konum"
+      "text": "会場",
+      "reading": "かいじょう",
+      "furigana": "かいじょう",
+      "romaji": "kaijou",
+      "translation": "etkinlik mekânı"
     }
   },
   {
@@ -624,11 +624,11 @@
     "on": "ショ",
     "kun": "ところ",
     "example": {
-      "text": "住所",
-      "reading": "じゅうしょ",
-      "furigana": "じゅうしょ",
-      "romaji": "juusho",
-      "translation": "adres"
+      "text": "近所",
+      "reading": "きんじょ",
+      "furigana": "きんじょ",
+      "romaji": "kinjo",
+      "translation": "yakın çevre, mahalle"
     }
   },
   {
@@ -652,11 +652,11 @@
     "on": "シ",
     "kun": "つかう",
     "example": {
-      "text": "使う",
-      "reading": "つかう",
-      "furigana": "つかう",
-      "romaji": "tsukau",
-      "translation": "kullanmak"
+      "text": "使い方",
+      "reading": "つかいかた",
+      "furigana": "つかいかた",
+      "romaji": "tsukaikata",
+      "translation": "kullanım biçimi"
     }
   },
   {
@@ -680,11 +680,11 @@
     "on": "バイ",
     "kun": "うる・うれる",
     "example": {
-      "text": "売る",
-      "reading": "うる",
-      "furigana": "うる",
-      "romaji": "uru",
-      "translation": "satmak"
+      "text": "発売",
+      "reading": "はつばい",
+      "furigana": "はつばい",
+      "romaji": "hatsubai",
+      "translation": "satışa çıkma"
     }
   },
   {
@@ -694,11 +694,11 @@
     "on": "バイ",
     "kun": "かう",
     "example": {
-      "text": "買う",
-      "reading": "かう",
-      "furigana": "かう",
-      "romaji": "kau",
-      "translation": "satın almak"
+      "text": "買い物",
+      "reading": "かいもの",
+      "furigana": "かいもの",
+      "romaji": "kaimono",
+      "translation": "alışveriş"
     }
   },
   {
@@ -736,11 +736,11 @@
     "on": "カイ",
     "kun": "ひらく・あく・あける",
     "example": {
-      "text": "開ける",
-      "reading": "あける",
-      "furigana": "あける",
-      "romaji": "akeru",
-      "translation": "açmak"
+      "text": "開く",
+      "reading": "ひらく",
+      "furigana": "ひらく",
+      "romaji": "hiraku",
+      "translation": "açmak, düzenlemek (etkinlik)"
     }
   },
   {
@@ -750,11 +750,11 @@
     "on": "ヘイ",
     "kun": "とじる・しまる・しめる",
     "example": {
-      "text": "閉める",
-      "reading": "しめる",
-      "furigana": "しめる",
-      "romaji": "shimeru",
-      "translation": "kapatmak"
+      "text": "閉じる",
+      "reading": "とじる",
+      "furigana": "とじる",
+      "romaji": "tojiru",
+      "translation": "kapamak (kitap, göz, ekran)"
     }
   },
   {
@@ -764,11 +764,11 @@
     "on": "チャク・ジャク",
     "kun": "きる・つく",
     "example": {
-      "text": "到着",
-      "reading": "とうちゃく",
-      "furigana": "とうちゃく",
-      "romaji": "touchaku",
-      "translation": "varış"
+      "text": "到着口",
+      "reading": "とうちゃくぐち",
+      "furigana": "とうちゃくぐち",
+      "romaji": "touchakuguchi",
+      "translation": "gelen yolcu çıkışı"
     }
   },
   {
@@ -778,11 +778,11 @@
     "on": "リツ・リュウ",
     "kun": "たつ・たてる",
     "example": {
-      "text": "立つ",
-      "reading": "たつ",
-      "furigana": "たつ",
-      "romaji": "tatsu",
-      "translation": "ayağa kalkmak"
+      "text": "立場",
+      "reading": "たちば",
+      "furigana": "たちば",
+      "romaji": "tachiba",
+      "translation": "konum, bakış açısı"
     }
   },
   {
@@ -806,11 +806,11 @@
     "on": "ゾク",
     "kun": "—",
     "example": {
-      "text": "家族",
-      "reading": "かぞく",
-      "furigana": "かぞく",
-      "romaji": "kazoku",
-      "translation": "aile"
+      "text": "親族",
+      "reading": "しんぞく",
+      "furigana": "しんぞく",
+      "romaji": "shinzoku",
+      "translation": "akrabalar"
     }
   },
   {
@@ -834,11 +834,1061 @@
     "on": "コ",
     "kun": "ふるい・ふるす",
     "example": {
-      "text": "古い",
-      "reading": "ふるい",
-      "furigana": "ふるい",
-      "romaji": "furui",
-      "translation": "eski"
+      "text": "古着",
+      "reading": "ふるぎ",
+      "furigana": "ふるぎ",
+      "romaji": "furugi",
+      "translation": "ikinci el giysi"
+    }
+  },
+  {
+    "character": "安",
+    "strokes": 6,
+    "meaning": "ucuz, huzurlu",
+    "on": "アン",
+    "kun": "やすい",
+    "example": {
+      "text": "安心",
+      "reading": "あんしん",
+      "furigana": "あんしん",
+      "romaji": "anshin",
+      "translation": "içinin rahat etmesi",
+      "note": "宀 çatısının altındaki 女 ile huzurlu bir ev düşün."
+    }
+  },
+  {
+    "character": "高",
+    "strokes": 10,
+    "meaning": "yüksek, pahalı",
+    "on": "コウ",
+    "kun": "たかい・たかまる・たかめる",
+    "example": {
+      "text": "高校",
+      "reading": "こうこう",
+      "furigana": "こうこう",
+      "romaji": "koukou",
+      "translation": "lise",
+      "note": "Üst üste duran iki 口, çatılı yüksek bir kule gibi."
+    }
+  },
+  {
+    "character": "低",
+    "strokes": 7,
+    "meaning": "alçak, düşük",
+    "on": "テイ",
+    "kun": "ひくい・ひくめる・ひくまる",
+    "example": {
+      "text": "低い",
+      "reading": "ひくい",
+      "furigana": "ひくい",
+      "romaji": "hikui",
+      "translation": "alçak",
+      "note": "Soldaki 亻 kişisini yere yakın çizgiye eğilmiş düşün."
+    }
+  },
+  {
+    "character": "多",
+    "strokes": 6,
+    "meaning": "çok",
+    "on": "タ",
+    "kun": "おおい",
+    "example": {
+      "text": "多い",
+      "reading": "おおい",
+      "furigana": "おおい",
+      "romaji": "ooi",
+      "translation": "çok, fazla",
+      "note": "Bir 夕 daha eklenince iki tane olur. Çoğalmayı böyle hatırla."
+    }
+  },
+  {
+    "character": "少",
+    "strokes": 4,
+    "meaning": "az",
+    "on": "ショウ",
+    "kun": "すくない・すこし",
+    "example": {
+      "text": "少々",
+      "reading": "しょうしょう",
+      "furigana": "しょうしょう",
+      "romaji": "shoushou",
+      "translation": "azıcık (kibar ifade)",
+      "note": "小 biçiminin altından bir çizgi geçiyor. Küçükten de azını düşün."
+    }
+  },
+  {
+    "character": "毛",
+    "strokes": 4,
+    "meaning": "kıl, tüy",
+    "on": "モウ",
+    "kun": "け",
+    "example": {
+      "text": "毛布",
+      "reading": "もうふ",
+      "furigana": "もうふ",
+      "romaji": "moufu",
+      "translation": "battaniye",
+      "note": "Üstteki kısa çizgileri tüy katları, alttaki kıvrımı da yumuşak bir tüy ucu gibi düşün."
+    }
+  },
+  {
+    "character": "短",
+    "strokes": 12,
+    "meaning": "kısa",
+    "on": "タン",
+    "kun": "みじかい",
+    "example": {
+      "text": "短文",
+      "reading": "たんぶん",
+      "furigana": "たんぶん",
+      "romaji": "tanbun",
+      "translation": "kısa cümle",
+      "note": "矢 oku, 豆 gibi küçük bir hedefe gidiyor. Mesafe kısa."
+    }
+  },
+  {
+    "character": "広",
+    "strokes": 5,
+    "meaning": "geniş, yayılmak",
+    "on": "コウ",
+    "kun": "ひろい・ひろがる・ひろげる",
+    "example": {
+      "text": "広場",
+      "reading": "ひろば",
+      "furigana": "ひろば",
+      "romaji": "hiroba",
+      "translation": "meydan",
+      "note": "广 çatısının altındaki küçük 厶, çevresine geniş bir boşluk bırakıyor."
+    }
+  },
+  {
+    "character": "狭",
+    "strokes": 9,
+    "meaning": "dar",
+    "on": "キョウ",
+    "kun": "せまい・せばめる・せばまる",
+    "example": {
+      "text": "狭さ",
+      "reading": "せまさ",
+      "furigana": "せまさ",
+      "romaji": "semasa",
+      "translation": "darlık",
+      "note": "犭 hayvanı sağdaki sıkışık biçimin arasında kalmış gibi düşün."
+    }
+  },
+  {
+    "character": "重",
+    "strokes": 9,
+    "meaning": "ağır, üst üste",
+    "on": "ジュウ・チョウ",
+    "kun": "おもい・かさねる・かさなる",
+    "example": {
+      "text": "体重",
+      "reading": "たいじゅう",
+      "furigana": "たいじゅう",
+      "romaji": "taijuu",
+      "translation": "vücut ağırlığı",
+      "note": "Ortadaki dik çizgiye kat kat yatay yük yığılmış gibi."
+    }
+  },
+  {
+    "character": "軽",
+    "strokes": 12,
+    "meaning": "hafif",
+    "on": "ケイ",
+    "kun": "かるい・かろやか",
+    "example": {
+      "text": "軽食",
+      "reading": "けいしょく",
+      "furigana": "けいしょく",
+      "romaji": "keishoku",
+      "translation": "hafif yemek",
+      "note": "車 arabasını düşün. Sağdaki küçük 土 yüküyle araba hafif kalıyor."
+    }
+  },
+  {
+    "character": "強",
+    "strokes": 11,
+    "meaning": "güçlü, zorlamak",
+    "on": "キョウ・ゴウ",
+    "kun": "つよい・つよめる・つよまる・しいる",
+    "example": {
+      "text": "強い",
+      "reading": "つよい",
+      "furigana": "つよい",
+      "romaji": "tsuyoi",
+      "translation": "güçlü",
+      "note": "弓 yayını, sağdaki 虫 kadar küçük birinin bile çekebildiğini hayal et."
+    }
+  },
+  {
+    "character": "弱",
+    "strokes": 10,
+    "meaning": "zayıf",
+    "on": "ジャク",
+    "kun": "よわい・よわる・よわめる・よわまる",
+    "example": {
+      "text": "弱い",
+      "reading": "よわい",
+      "furigana": "よわい",
+      "romaji": "yowai",
+      "translation": "zayıf",
+      "note": "Yan yana iki 弓 yayı var. Aradaki küçük çizgiler gevşek yay telleri gibi."
+    }
+  },
+  {
+    "character": "暗",
+    "strokes": 13,
+    "meaning": "karanlık",
+    "on": "アン",
+    "kun": "くらい",
+    "example": {
+      "text": "暗証番号",
+      "reading": "あんしょうばんごう",
+      "furigana": "あんしょうばんごう",
+      "romaji": "anshoubangou",
+      "translation": "PIN kodu",
+      "note": "日 güneşini 音 sesiyle eşleştir. Karanlıkta gözden çok kulağa güvenirsin."
+    }
+  },
+  {
+    "character": "明",
+    "strokes": 8,
+    "meaning": "aydınlık, açık",
+    "on": "メイ・ミョウ",
+    "kun": "あかるい・あける・あく・あきらか",
+    "example": {
+      "text": "明るい",
+      "reading": "あかるい",
+      "furigana": "あかるい",
+      "romaji": "akarui",
+      "translation": "aydınlık",
+      "note": "日 güneş ve 月 ay yan yana. İki ışık birden ortalığı aydınlatıyor."
+    }
+  },
+  {
+    "character": "晴",
+    "strokes": 12,
+    "meaning": "havanın açması",
+    "on": "セイ",
+    "kun": "はれる・はらす",
+    "example": {
+      "text": "晴れる",
+      "reading": "はれる",
+      "furigana": "はれる",
+      "romaji": "hareru",
+      "translation": "hava açmak",
+      "note": "日 güneş ile 青 maviyi bir araya getir. Açık gökyüzü ortaya çıkar."
+    }
+  },
+  {
+    "character": "雨",
+    "strokes": 8,
+    "meaning": "yağmur",
+    "on": "ウ",
+    "kun": "あめ・あま",
+    "example": {
+      "text": "雨",
+      "reading": "あめ",
+      "furigana": "あめ",
+      "romaji": "ame",
+      "translation": "yağmur",
+      "note": "Üst çizgi bulut, çerçevenin içindeki dört nokta da yağmur damlası olsun."
+    }
+  },
+  {
+    "character": "雪",
+    "strokes": 11,
+    "meaning": "kar",
+    "on": "セツ",
+    "kun": "ゆき",
+    "example": {
+      "text": "雪",
+      "reading": "ゆき",
+      "furigana": "ゆき",
+      "romaji": "yuki",
+      "translation": "kar",
+      "note": "Üstteki 雨 gökten yağışı getiriyor. Alttaki 彐 yerde birikmiş katmanlar gibi."
+    }
+  },
+  {
+    "character": "雲",
+    "strokes": 12,
+    "meaning": "bulut",
+    "on": "ウン",
+    "kun": "くも",
+    "example": {
+      "text": "雲",
+      "reading": "くも",
+      "furigana": "くも",
+      "romaji": "kumo",
+      "translation": "bulut",
+      "note": "雨 yağmurunun altındaki 云 kıvrımını rüzgârda dönen bir bulut gibi düşün."
+    }
+  },
+  {
+    "character": "風",
+    "strokes": 9,
+    "meaning": "rüzgâr, tarz",
+    "on": "フウ・フ",
+    "kun": "かぜ・かざ",
+    "example": {
+      "text": "風",
+      "reading": "かぜ",
+      "furigana": "かぜ",
+      "romaji": "kaze",
+      "translation": "rüzgâr",
+      "note": "Dış çerçeve, içerideki küçük 虫 böceğinin çevresinde dönüp duran rüzgâr gibi."
+    }
+  },
+  {
+    "character": "空",
+    "strokes": 8,
+    "meaning": "gökyüzü, boş",
+    "on": "クウ",
+    "kun": "そら・あく・あける・から",
+    "example": {
+      "text": "空",
+      "reading": "そら",
+      "furigana": "そら",
+      "romaji": "sora",
+      "translation": "gökyüzü",
+      "note": "穴 bir açıklığı gösterir. Altındaki 工 ile açılmış boş bir pencere hayal et."
+    }
+  },
+  {
+    "character": "海",
+    "strokes": 9,
+    "meaning": "deniz",
+    "on": "カイ",
+    "kun": "うみ",
+    "example": {
+      "text": "海外",
+      "reading": "かいがい",
+      "furigana": "かいがい",
+      "romaji": "kaigai",
+      "translation": "yurt dışı",
+      "note": "Soldaki 氵 su, sağdaki 毎 her gün demek. Her gün ufka yayılan suyu düşün."
+    }
+  },
+  {
+    "character": "池",
+    "strokes": 6,
+    "meaning": "gölet",
+    "on": "チ",
+    "kun": "いけ",
+    "example": {
+      "text": "池",
+      "reading": "いけ",
+      "furigana": "いけ",
+      "romaji": "ike",
+      "translation": "gölet",
+      "note": "氵 su damlalarını 也 kıvrımıyla birleştir. Kıyısı kıvrılan bir gölet düşün."
+    }
+  },
+  {
+    "character": "林",
+    "strokes": 8,
+    "meaning": "koru, ağaçlık",
+    "on": "リン",
+    "kun": "はやし",
+    "example": {
+      "text": "林",
+      "reading": "はやし",
+      "furigana": "はやし",
+      "romaji": "hayashi",
+      "translation": "koru",
+      "note": "İki 木 ağacı yan yana gelince küçük bir koru olur."
+    }
+  },
+  {
+    "character": "森",
+    "strokes": 12,
+    "meaning": "orman",
+    "on": "シン",
+    "kun": "もり",
+    "example": {
+      "text": "森",
+      "reading": "もり",
+      "furigana": "もり",
+      "romaji": "mori",
+      "translation": "orman",
+      "note": "Üç 木 ağacı üst üste ve yan yana. Artık küçük bir korudan büyük."
+    }
+  },
+  {
+    "character": "花",
+    "strokes": 7,
+    "meaning": "çiçek",
+    "on": "カ",
+    "kun": "はな",
+    "example": {
+      "text": "花火",
+      "reading": "はなび",
+      "furigana": "はなび",
+      "romaji": "hanabi",
+      "translation": "havai fişek",
+      "note": "艹 bitkisinin 化 değişimini düşün. Tomurcuk açıp çiçeğe dönüşüyor."
+    }
+  },
+  {
+    "character": "草",
+    "strokes": 9,
+    "meaning": "ot, çimen",
+    "on": "ソウ",
+    "kun": "くさ",
+    "example": {
+      "text": "草",
+      "reading": "くさ",
+      "furigana": "くさ",
+      "romaji": "kusa",
+      "translation": "ot, çimen",
+      "note": "艹 bitkisi ve 早 erken demek. Sabah erkenden beliren taze otları hayal et."
+    }
+  },
+  {
+    "character": "犬",
+    "strokes": 4,
+    "meaning": "köpek",
+    "on": "ケン",
+    "kun": "いぬ",
+    "example": {
+      "text": "子犬",
+      "reading": "こいぬ",
+      "furigana": "こいぬ",
+      "romaji": "koinu",
+      "translation": "yavru köpek",
+      "note": "大 biçiminin köşesindeki ek noktayı köpeğin havaya kalkmış kulağı gibi düşün."
+    }
+  },
+  {
+    "character": "猫",
+    "strokes": 11,
+    "meaning": "kedi",
+    "on": "ビョウ",
+    "kun": "ねこ",
+    "example": {
+      "text": "子猫",
+      "reading": "こねこ",
+      "furigana": "こねこ",
+      "romaji": "koneko",
+      "translation": "yavru kedi",
+      "note": "犭 hayvanı, 苗 fidelerinin arasında sessizce yürüyen kedi olsun."
+    }
+  },
+  {
+    "character": "鳥",
+    "strokes": 11,
+    "meaning": "kuş",
+    "on": "チョウ",
+    "kun": "とり",
+    "example": {
+      "text": "鳥",
+      "reading": "とり",
+      "furigana": "とり",
+      "romaji": "tori",
+      "translation": "kuş",
+      "note": "Üstteki küçük çizgi gagayı, alttaki dört noktayı kuşun ayak izlerini andırır."
+    }
+  },
+  {
+    "character": "魚",
+    "strokes": 11,
+    "meaning": "balık",
+    "on": "ギョ",
+    "kun": "さかな・うお",
+    "example": {
+      "text": "金魚",
+      "reading": "きんぎょ",
+      "furigana": "きんぎょ",
+      "romaji": "kingyo",
+      "translation": "japon balığı",
+      "note": "Üst kısmı baş, ortadaki 田 gövde, alttaki noktaları da yüzgeç gibi düşün."
+    }
+  },
+  {
+    "character": "肉",
+    "strokes": 6,
+    "meaning": "et",
+    "on": "ニク",
+    "kun": "—",
+    "example": {
+      "text": "肉料理",
+      "reading": "にくりょうり",
+      "furigana": "にくりょうり",
+      "romaji": "nikuryouri",
+      "translation": "et yemeği",
+      "note": "Dış çerçevenin içindeki iki 人 biçimini üst üste duran iki et parçası gibi düşün."
+    }
+  },
+  {
+    "character": "牛",
+    "strokes": 4,
+    "meaning": "sığır, inek",
+    "on": "ギュウ",
+    "kun": "うし",
+    "example": {
+      "text": "牛丼",
+      "reading": "ぎゅうどん",
+      "furigana": "ぎゅうどん",
+      "romaji": "gyuudon",
+      "translation": "dana etli pilav kâsesi",
+      "note": "Üstteki kısa çizgileri boynuz, uzun dik çizgiyi hayvanın başı gibi düşün."
+    }
+  },
+  {
+    "character": "馬",
+    "strokes": 10,
+    "meaning": "at",
+    "on": "バ",
+    "kun": "うま・ま",
+    "example": {
+      "text": "馬",
+      "reading": "うま",
+      "furigana": "うま",
+      "romaji": "uma",
+      "translation": "at",
+      "note": "Üstteki çizgiler yele, alttaki dört nokta koşan atın ayakları olsun."
+    }
+  },
+  {
+    "character": "米",
+    "strokes": 6,
+    "meaning": "pirinç, ABD (birleşik sözcüklerde)",
+    "on": "ベイ・マイ",
+    "kun": "こめ",
+    "example": {
+      "text": "米",
+      "reading": "こめ",
+      "furigana": "こめ",
+      "romaji": "kome",
+      "translation": "pişmemiş pirinç",
+      "note": "Ortadaki 十 etrafına dört pirinç tanesi saçılmış gibi."
+    }
+  },
+  {
+    "character": "茶",
+    "strokes": 9,
+    "meaning": "çay",
+    "on": "チャ・サ",
+    "kun": "—",
+    "example": {
+      "text": "緑茶",
+      "reading": "りょくちゃ",
+      "furigana": "りょくちゃ",
+      "romaji": "ryokucha",
+      "translation": "yeşil çay",
+      "note": "Üstteki 艹 çay yaprakları, alt bölüm de yaprakların durduğu tezgâh olsun."
+    }
+  },
+  {
+    "character": "野",
+    "strokes": 11,
+    "meaning": "kır, açık alan",
+    "on": "ヤ",
+    "kun": "の",
+    "example": {
+      "text": "野外",
+      "reading": "やがい",
+      "furigana": "やがい",
+      "romaji": "yagai",
+      "translation": "açık hava",
+      "note": "Soldaki 里 yerleşimin yanındaki geniş alanda sebze yetiştiğini düşün."
+    }
+  },
+  {
+    "character": "菜",
+    "strokes": 11,
+    "meaning": "sebze, yeşillik",
+    "on": "サイ",
+    "kun": "な",
+    "example": {
+      "text": "青菜",
+      "reading": "あおな",
+      "furigana": "あおな",
+      "romaji": "aona",
+      "translation": "yapraklı yeşillik",
+      "note": "艹 bitkisinin altında 采 var. Bir elin yeşillik topladığını hayal et."
+    }
+  },
+  {
+    "character": "辛",
+    "strokes": 7,
+    "meaning": "acı, baharatlı",
+    "on": "シン",
+    "kun": "からい",
+    "example": {
+      "text": "辛口",
+      "reading": "からくち",
+      "furigana": "からくち",
+      "romaji": "karakuchi",
+      "translation": "acı tat; içkide sek tat",
+      "note": "Üstteki 立 çizgilerini, alttaki 十 üzerine değen acı bir baharat zerresi gibi düşün."
+    }
+  },
+  {
+    "character": "飯",
+    "strokes": 12,
+    "meaning": "yemek, pişmiş pilav",
+    "on": "ハン",
+    "kun": "めし",
+    "example": {
+      "text": "炊飯器",
+      "reading": "すいはんき",
+      "furigana": "すいはんき",
+      "romaji": "suihanki",
+      "translation": "pilav pişirici",
+      "note": "Soldaki 食 yemek ipucu. 反 tarafını tabağa geri dönen el gibi hatırla."
+    }
+  },
+  {
+    "character": "料",
+    "strokes": 10,
+    "meaning": "malzeme, ücret",
+    "on": "リョウ",
+    "kun": "—",
+    "example": {
+      "text": "料理",
+      "reading": "りょうり",
+      "furigana": "りょうり",
+      "romaji": "ryouri",
+      "translation": "yemek, yemek pişirme",
+      "note": "米 pirinci, 斗 ölçü kabıyla ölçtüğünü düşün."
+    }
+  },
+  {
+    "character": "理",
+    "strokes": 11,
+    "meaning": "akıl, düzen, mantık",
+    "on": "リ",
+    "kun": "—",
+    "example": {
+      "text": "理解力",
+      "reading": "りかいりょく",
+      "furigana": "りかいりょく",
+      "romaji": "rikairyoku",
+      "translation": "anlama becerisi",
+      "note": "王 görünümlü taş parçasını 里 biçimindeki düzenli karelere ayırdığını düşün."
+    }
+  },
+  {
+    "character": "色",
+    "strokes": 6,
+    "meaning": "renk",
+    "on": "ショク・シキ",
+    "kun": "いろ",
+    "example": {
+      "text": "色",
+      "reading": "いろ",
+      "furigana": "いろ",
+      "romaji": "iro",
+      "translation": "renk",
+      "note": "Üstteki eğik çizgiyi, alttaki 巴 kıvrımına renk süren fırça gibi hayal et."
+    }
+  },
+  {
+    "character": "白",
+    "strokes": 5,
+    "meaning": "beyaz",
+    "on": "ハク・ビャク",
+    "kun": "しろ・しろい・しら",
+    "example": {
+      "text": "白い",
+      "reading": "しろい",
+      "furigana": "しろい",
+      "romaji": "shiroi",
+      "translation": "beyaz",
+      "note": "日 biçiminin üstündeki küçük çizgi, beyaz bir parlama olsun."
+    }
+  },
+  {
+    "character": "黒",
+    "strokes": 11,
+    "meaning": "siyah",
+    "on": "コク",
+    "kun": "くろ・くろい",
+    "example": {
+      "text": "黒い",
+      "reading": "くろい",
+      "furigana": "くろい",
+      "romaji": "kuroi",
+      "translation": "siyah",
+      "note": "Alttaki 灬 ateş noktalarından yukarı doğru kara is çıktığını düşün."
+    }
+  },
+  {
+    "character": "赤",
+    "strokes": 7,
+    "meaning": "kırmızı",
+    "on": "セキ・シャク",
+    "kun": "あか・あかい・あからむ",
+    "example": {
+      "text": "赤い",
+      "reading": "あかい",
+      "furigana": "あかい",
+      "romaji": "akai",
+      "translation": "kırmızı",
+      "note": "Üstteki 土 toprağını, alttaki küçük kıvılcımların kızarttığını düşün."
+    }
+  },
+  {
+    "character": "青",
+    "strokes": 8,
+    "meaning": "mavi, yeşil (bazı kullanımlarda)",
+    "on": "セイ・ショウ",
+    "kun": "あお・あおい",
+    "example": {
+      "text": "青い",
+      "reading": "あおい",
+      "furigana": "あおい",
+      "romaji": "aoi",
+      "translation": "mavi",
+      "note": "Üstteki üç çizgiyi gökyüzü katları, alttaki yuvarlağı mavi bir pencere gibi gör."
+    }
+  },
+  {
+    "character": "黄",
+    "strokes": 11,
+    "meaning": "sarı",
+    "on": "コウ・オウ",
+    "kun": "き・こ",
+    "example": {
+      "text": "黄色",
+      "reading": "きいろ",
+      "furigana": "きいろ",
+      "romaji": "kiiro",
+      "translation": "sarı",
+      "note": "Üstteki çizgiler arasında 田 görüntüsünü bul. Sararmış bir ekin tarlası hayal et."
+    }
+  },
+  {
+    "character": "体",
+    "strokes": 7,
+    "meaning": "vücut",
+    "on": "タイ・テイ",
+    "kun": "からだ",
+    "example": {
+      "text": "体調",
+      "reading": "たいちょう",
+      "furigana": "たいちょう",
+      "romaji": "taichou",
+      "translation": "sağlık durumu",
+      "note": "亻 kişi ile 本 temel parçasını birleştir. Kişinin temeli bedeni."
+    }
+  },
+  {
+    "character": "首",
+    "strokes": 9,
+    "meaning": "boyun",
+    "on": "シュ",
+    "kun": "くび",
+    "example": {
+      "text": "首",
+      "reading": "くび",
+      "furigana": "くび",
+      "romaji": "kubi",
+      "translation": "boyun",
+      "note": "Alttaki 自 gözü başın altında tutan dik bir boyun düşün."
+    }
+  },
+  {
+    "character": "頭",
+    "strokes": 16,
+    "meaning": "baş, kafa",
+    "on": "トウ・ズ・ト",
+    "kun": "あたま・かしら",
+    "example": {
+      "text": "頭痛",
+      "reading": "ずつう",
+      "furigana": "ずつう",
+      "romaji": "zutsuu",
+      "translation": "baş ağrısı",
+      "note": "Sağdaki 頁 sıkça başla ilgilidir. Soldaki 豆'yi küçük yuvarlak bir kafa gibi düşün."
+    }
+  },
+  {
+    "character": "顔",
+    "strokes": 18,
+    "meaning": "yüz",
+    "on": "ガン",
+    "kun": "かお",
+    "example": {
+      "text": "笑顔",
+      "reading": "えがお",
+      "furigana": "えがお",
+      "romaji": "egao",
+      "translation": "gülümseyen yüz",
+      "note": "Sağdaki 頁 başı hatırlatır. Soldaki 彡 çizgileri yüzdeki ifadeyi çizsin."
+    }
+  },
+  {
+    "character": "温",
+    "strokes": 12,
+    "meaning": "sıcaklık, ısıtmak",
+    "on": "オン",
+    "kun": "あたたかい・あたためる・あたたまる",
+    "example": {
+      "text": "温かい",
+      "reading": "あたたかい",
+      "furigana": "あたたかい",
+      "romaji": "atatakai",
+      "translation": "ılık, sıcak",
+      "note": "氵 suyu, sağ alttaki 皿 kabında ısıttığını düşün."
+    }
+  },
+  {
+    "character": "冷",
+    "strokes": 7,
+    "meaning": "soğuk, soğumak",
+    "on": "レイ",
+    "kun": "つめたい・ひえる・ひやす・さめる・さます",
+    "example": {
+      "text": "冷たい",
+      "reading": "つめたい",
+      "furigana": "つめたい",
+      "romaji": "tsumetai",
+      "translation": "soğuk",
+      "note": "冫 buz noktaları sağdaki 令 parçasını soğutuyor."
+    }
+  },
+  {
+    "character": "病",
+    "strokes": 10,
+    "meaning": "hastalık",
+    "on": "ビョウ・ヘイ",
+    "kun": "やむ・やまい",
+    "example": {
+      "text": "病気",
+      "reading": "びょうき",
+      "furigana": "びょうき",
+      "romaji": "byouki",
+      "translation": "hastalık",
+      "note": "疒 çatısı hastalığı işaret eder. İçindeki kişiyi yatakta hayal et."
+    }
+  },
+  {
+    "character": "院",
+    "strokes": 10,
+    "meaning": "kurum, hastane veya okul eki",
+    "on": "イン",
+    "kun": "—",
+    "example": {
+      "text": "入院",
+      "reading": "にゅういん",
+      "furigana": "にゅういん",
+      "romaji": "nyuuin",
+      "translation": "hastaneye yatış",
+      "note": "Sol 阜 duvarı, sağdaki 完 çatısı ile bir kurum binası düşün."
+    }
+  },
+  {
+    "character": "薬",
+    "strokes": 16,
+    "meaning": "ilaç",
+    "on": "ヤク",
+    "kun": "くすり",
+    "example": {
+      "text": "薬局",
+      "reading": "やっきょく",
+      "furigana": "やっきょく",
+      "romaji": "yakkyoku",
+      "translation": "eczane",
+      "note": "艹 bitkilerini 楽 rahatlıkla birleştir. Rahatlatan bitkisel ilaç imgesi akılda kalır."
+    }
+  },
+  {
+    "character": "痛",
+    "strokes": 12,
+    "meaning": "ağrı, acı",
+    "on": "ツウ",
+    "kun": "いたい・いたむ・いためる",
+    "example": {
+      "text": "痛い",
+      "reading": "いたい",
+      "furigana": "いたい",
+      "romaji": "itai",
+      "translation": "ağrımak",
+      "note": "疒 hastalık çatısının içindeki 甬 dik çizgisini ağrı vuran yer gibi düşün."
+    }
+  },
+  {
+    "character": "医",
+    "strokes": 7,
+    "meaning": "tıp, doktorluk",
+    "on": "イ",
+    "kun": "—",
+    "example": {
+      "text": "医者",
+      "reading": "いしゃ",
+      "furigana": "いしゃ",
+      "romaji": "isha",
+      "translation": "doktor",
+      "note": "Dıştaki 匚 kutusunda 矢 gibi sivri bir tıp aleti hayal et."
+    }
+  },
+  {
+    "character": "歯",
+    "strokes": 12,
+    "meaning": "diş",
+    "on": "シ",
+    "kun": "は",
+    "example": {
+      "text": "歯ブラシ",
+      "reading": "はブラシ",
+      "furigana": "はブラシ",
+      "romaji": "haburashi",
+      "translation": "diş fırçası",
+      "note": "Alttaki çerçeveli 米 çizgilerini ağız içindeki diş sırası gibi gör."
+    }
+  },
+  {
+    "character": "夜",
+    "strokes": 8,
+    "meaning": "gece",
+    "on": "ヤ",
+    "kun": "よ・よる",
+    "example": {
+      "text": "今夜",
+      "reading": "こんや",
+      "furigana": "こんや",
+      "romaji": "kon'ya",
+      "translation": "bu gece",
+      "note": "亠 çatısının altındaki kişi ve kıvrımı, gece yürüyen biriyle ay olarak düşün."
+    }
+  },
+  {
+    "character": "夕",
+    "strokes": 3,
+    "meaning": "akşamüstü",
+    "on": "セキ",
+    "kun": "ゆう",
+    "example": {
+      "text": "夕食",
+      "reading": "ゆうしょく",
+      "furigana": "ゆうしょく",
+      "romaji": "yuushoku",
+      "translation": "akşam yemeği",
+      "note": "Tek kıvrım, akşam göğünde yeni beliren hilali hatırlatır."
+    }
+  },
+  {
+    "character": "春",
+    "strokes": 9,
+    "meaning": "ilkbahar",
+    "on": "シュン",
+    "kun": "はる",
+    "example": {
+      "text": "春休み",
+      "reading": "はるやすみ",
+      "furigana": "はるやすみ",
+      "romaji": "haruyasumi",
+      "translation": "bahar tatili",
+      "note": "Altta 日 güneşi, üstte güneşe doğru uzayan çizgileri bahar dalları gibi düşün."
+    }
+  },
+  {
+    "character": "夏",
+    "strokes": 10,
+    "meaning": "yaz",
+    "on": "カ・ゲ",
+    "kun": "なつ",
+    "example": {
+      "text": "夏休み",
+      "reading": "なつやすみ",
+      "furigana": "なつやすみ",
+      "romaji": "natsuyasumi",
+      "translation": "yaz tatili",
+      "note": "Üstteki baş biçimini ve alttaki adımı, yaz sıcağında yürüyen biri gibi hatırla."
+    }
+  },
+  {
+    "character": "秋",
+    "strokes": 9,
+    "meaning": "sonbahar",
+    "on": "シュウ",
+    "kun": "あき",
+    "example": {
+      "text": "秋晴れ",
+      "reading": "あきばれ",
+      "furigana": "あきばれ",
+      "romaji": "akibare",
+      "translation": "açık sonbahar havası",
+      "note": "禾 başak ve 火 ateş. Sonbaharın kızıl, hasat edilmiş tarlalarını düşün."
+    }
+  },
+  {
+    "character": "冬",
+    "strokes": 5,
+    "meaning": "kış",
+    "on": "トウ",
+    "kun": "ふゆ",
+    "example": {
+      "text": "真冬",
+      "reading": "まふゆ",
+      "furigana": "まふゆ",
+      "romaji": "mafuyu",
+      "translation": "kışın ortası",
+      "note": "Üstteki hareketli çizgilerin altında iki buz damlası var. Kışı hatırlatır."
+    }
+  },
+  {
+    "character": "曜",
+    "strokes": 18,
+    "meaning": "haftanın günü",
+    "on": "ヨウ",
+    "kun": "—",
+    "example": {
+      "text": "曜日",
+      "reading": "ようび",
+      "furigana": "ようび",
+      "romaji": "youbi",
+      "translation": "haftanın günü",
+      "note": "日 güneş, 羽 kanatlar ve 隹 kuş. Kuş güneşle birlikte uçuyor, bir gün daha geçiyor."
+    }
+  },
+  {
+    "character": "楽",
+    "strokes": 13,
+    "meaning": "eğlence, rahatlık, müzik",
+    "on": "ガク・ラク",
+    "kun": "たのしい・たのしむ",
+    "example": {
+      "text": "音楽",
+      "reading": "おんがく",
+      "furigana": "おんがく",
+      "romaji": "ongaku",
+      "translation": "müzik",
+      "note": "木 gövdesini bir çalgı, üstteki küçük çizgileri de etrafa saçılan notalar gibi düşün."
+    }
+  },
+  {
+    "character": "光",
+    "strokes": 6,
+    "meaning": "ışık, parlamak",
+    "on": "コウ",
+    "kun": "ひかる・ひかり",
+    "example": {
+      "text": "光る",
+      "reading": "ひかる",
+      "furigana": "ひかる",
+      "romaji": "hikaru",
+      "translation": "parlamak",
+      "note": "Üstte üç ışın, altta bunları taşıyan iki ayak hayal et."
+    }
+  },
+  {
+    "character": "音",
+    "strokes": 9,
+    "meaning": "ses",
+    "on": "オン・イン",
+    "kun": "おと・ね",
+    "example": {
+      "text": "発音",
+      "reading": "はつおん",
+      "furigana": "はつおん",
+      "romaji": "hatsuon",
+      "translation": "telaffuz",
+      "note": "立 biçiminin altındaki kutuyu bir hoparlör, üstünü yükselen ses gibi düşün."
     }
   }
 ]

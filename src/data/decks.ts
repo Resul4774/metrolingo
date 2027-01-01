@@ -29,6 +29,14 @@ export const japaneseDecks = {
   n5: "N5 Kelimeler",
 };
 
+export const japaneseExpansionPacks = {
+  N5: "n5_daily_expansion",
+  N4: "n4_expansion",
+  N3: "n3_expansion",
+  N2: "n2_expansion",
+  N1: "n1_expansion",
+} as const;
+
 export const n5Themes = {
   verbs: "Temel Fiiller",
   home: "Günlük Hayat & Ev",

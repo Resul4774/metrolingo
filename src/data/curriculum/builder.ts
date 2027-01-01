@@ -67,7 +67,7 @@ export const levelDescriptions: Record<string, string> = {
   N4: "Temel · Günlük konuşma, çekimler ve Kanjiler",
   N3: "Orta · Bileşik fiiller ve ince anlamlar",
   N2: "Üst-Orta · İş, haber ve resmî dil",
-  N1: "İleri · Yönetim ve edebî anlatım",
+  N1: "İleri · Yönetim, haber ve ince anlatım",
 };
 
 const EN_CONTRAST_ROTATION: { category: ReflexCategory; label: string }[] = [
@@ -165,10 +165,9 @@ function selectUnitKanji(
   for (const k of levelKanji) {
     if (cardText.includes(k.character)) add(k);
   }
-  // Also assign a fair slice of the level's 245 Kanji across units so every Kanji belongs to a unit
-  const perUnit = Math.ceil(levelKanji.length / Math.max(1, unitCount));
-  const sliceStart = unitIndex * perUnit;
-  for (const k of levelKanji.slice(sliceStart, sliceStart + perUnit)) {
+  const sliceStart = Math.floor((unitIndex * levelKanji.length) / unitCount);
+  const sliceEnd = Math.floor(((unitIndex + 1) * levelKanji.length) / unitCount);
+  for (const k of levelKanji.slice(sliceStart, sliceEnd)) {
     add(k);
   }
   return result;
@@ -266,7 +265,12 @@ export function buildLevelPath({
       : [];
 
     // Separate chunks keep saved vocabulary step IDs tied to the same cards.
-    function buildVocabSteps(cards: Card[], name: string, isExpansion = false) {
+    function buildVocabSteps(
+      cards: Card[],
+      name: string,
+      isExpansion = false,
+      kanjiStart = 0,
+    ) {
       const chunks = chunkCards(cards);
       const label = jp
         ? "Yeni Kelime & Kanji"
@@ -277,9 +281,8 @@ export function buildLevelPath({
         const stepId = isExpansion ? `cards-expansion-${part}` : originalId;
         const partSuffix =
           chunks.length > 1 ? ` (${part}/${chunks.length})` : "";
-        const chunkKanji = jp
-          ? unitKanji.slice(chunkIdx * 2, chunkIdx * 2 + 2)
-          : [];
+        const kanjiOffset = kanjiStart + chunkIdx * 2;
+        const chunkKanji = unitKanji.slice(kanjiOffset, kanjiOffset + 2);
         const shortLabel = jp
           ? part === 1 ? "Kelime & Kanji" : `Kelime ${part}`
           : part === 1 ? "Kalıp & Kelime" : `Kalıplar ${part}`;
@@ -288,7 +291,9 @@ export function buildLevelPath({
           nodeKind: "vocab",
           step: prefix + stepId,
           title: `${label} · ${name}${partSuffix}`,
-          shortLabel: isExpansion ? `${label} ${part}` : shortLabel,
+          shortLabel: isExpansion
+            ? `${jp ? "Ek Kelime" : label} ${part}`
+            : shortLabel,
           vocabLesson: {
             title: label + partSuffix,
             unitTitle: unit.title,
@@ -298,10 +303,12 @@ export function buildLevelPath({
         };
       });
     }
-    const vocabSteps = [
-      ...buildVocabSteps(originalCards, cardGroups[0].name),
-      ...(expansion ? buildVocabSteps(expansion.cards, expansion.name, true) : []),
-    ];
+    const vocabSteps = buildVocabSteps(originalCards, cardGroups[0].name);
+    if (expansion) {
+      vocabSteps.push(
+        ...buildVocabSteps(expansion.cards, expansion.name, true, vocabSteps.length * 2),
+      );
+    }
 
     // 2. Grammar (EN: Mikro Gramer & SVO | JP: Edat & Dil Bilgisi)
     const lessons = (unit.lessons ?? []).flatMap((id) =>
