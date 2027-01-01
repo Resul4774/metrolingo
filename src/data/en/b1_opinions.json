@@ -1,0 +1,182 @@
+[
+  {
+    "front": "in my opinion",
+    "meaning": "bence",
+    "example": "In my opinion, the second plan is easier to explain.",
+    "translation": "Bence ikinci planı anlatmak daha kolay."
+  },
+  {
+    "front": "from my point of view",
+    "meaning": "benim açımdan",
+    "example": "From my point of view, we'd save more by taking the train.",
+    "translation": "Bana kalırsa trenle gidersek daha çok tasarruf ederiz."
+  },
+  {
+    "front": "as far as I know",
+    "meaning": "bildiğim kadarıyla",
+    "example": "As far as I know, the library still closes at eight.",
+    "translation": "Bildiğim kadarıyla kütüphane hâlâ sekizde kapanıyor."
+  },
+  {
+    "front": "it seems to me",
+    "meaning": "bana öyle geliyor ki",
+    "example": "It seems to me that we need more time to decide.",
+    "translation": "Bana öyle geliyor ki karar vermek için biraz daha zamanımız olmalı."
+  },
+  {
+    "front": "I see your point",
+    "meaning": "ne demek istediğini anlıyorum",
+    "example": "I see your point, but some customers still prefer cash.",
+    "translation": "Ne demek istediğini anlıyorum ama bazı müşteriler hâlâ nakit ödemeyi tercih ediyor."
+  },
+  {
+    "front": "I partly agree",
+    "meaning": "kısmen katılıyorum",
+    "example": "I partly agree with you about the cost.",
+    "translation": "Maliyet konusunda sana kısmen katılıyorum."
+  },
+  {
+    "front": "I'm not convinced",
+    "meaning": "ikna olmadım",
+    "example": "I'm not convinced that a bigger office would help.",
+    "translation": "Daha büyük bir ofisin işe yarayacağına pek ikna olmadım."
+  },
+  {
+    "front": "I doubt it",
+    "meaning": "pek sanmıyorum",
+    "example": "Will they finish by lunchtime? I doubt it.",
+    "translation": "Öğleye kadar bitirirler mi? Pek sanmıyorum."
+  },
+  {
+    "front": "fair enough",
+    "meaning": "peki, makul",
+    "example": "You can't stay late tonight? Fair enough.",
+    "translation": "Bu akşam geç saate kadar kalamıyor musun? Peki, anlıyorum."
+  },
+  {
+    "front": "that depends",
+    "meaning": "duruma bağlı",
+    "example": "Will you drive there? That depends on the traffic.",
+    "translation": "Arabayla mı gideceksin? Trafiğe bağlı."
+  },
+  {
+    "front": "to be honest",
+    "meaning": "doğrusu",
+    "example": "To be honest, I expected the course to be harder.",
+    "translation": "Doğrusu kursun daha zor olacağını düşünmüştüm."
+  },
+  {
+    "front": "personally",
+    "meaning": "şahsen, bana sorarsan",
+    "example": "Personally, I'd choose the smaller room.",
+    "translation": "Bana sorarsan küçük odayı seçerdim."
+  },
+  {
+    "front": "I'd rather",
+    "meaning": "tercihen … yaparım",
+    "example": "I'd rather meet in person than talk on the phone.",
+    "translation": "Telefonda konuşmaktansa yüz yüze görüşmeyi tercih ederim."
+  },
+  {
+    "front": "I'd say",
+    "meaning": "bana kalırsa",
+    "example": "I'd say we should try it for one week first.",
+    "translation": "Bana kalırsa önce bir hafta denemeliyiz."
+  },
+  {
+    "front": "what if",
+    "meaning": "ya … olursa, … yapsak nasıl olur",
+    "example": "What if we move the class to Thursday?",
+    "translation": "Dersi perşembeye alsak nasıl olur?"
+  },
+  {
+    "front": "on the other hand",
+    "meaning": "öte yandan",
+    "example": "The bus is cheaper. On the other hand, the train is much faster.",
+    "translation": "Otobüs daha ucuz. Öte yandan tren çok daha hızlı."
+  },
+  {
+    "front": "for instance",
+    "meaning": "örneğin",
+    "example": "We could spend less, for instance by sharing a taxi.",
+    "translation": "Daha az para harcayabiliriz, örneğin taksiyi paylaşarak."
+  },
+  {
+    "front": "in particular",
+    "meaning": "özellikle",
+    "example": "I like the new café, in particular its quiet garden.",
+    "translation": "Yeni kafeyi, özellikle de sakin bahçesini seviyorum."
+  },
+  {
+    "front": "after all",
+    "meaning": "sonuçta",
+    "example": "Let's take a break. After all, we've been here since eight.",
+    "translation": "Bir ara verelim. Sonuçta sekizden beri buradayız."
+  },
+  {
+    "front": "even so",
+    "meaning": "yine de",
+    "example": "The film was long. Even so, I didn't want it to end.",
+    "translation": "Film uzundu. Yine de bitmesini istemedim."
+  },
+  {
+    "front": "make sense",
+    "meaning": "mantıklı gelmek",
+    "example": "Your plan makes sense to me.",
+    "translation": "Planın bana mantıklı geliyor."
+  },
+  {
+    "front": "the main reason",
+    "meaning": "asıl sebep",
+    "example": "The main reason I cycle is that it saves time.",
+    "translation": "Bisiklete binmemin asıl sebebi zaman kazandırması."
+  },
+  {
+    "front": "advantage",
+    "meaning": "avantaj, artı",
+    "example": "One advantage of working early is that it's quieter.",
+    "translation": "Erken çalışmanın bir artısı, ortalığın daha sakin olması."
+  },
+  {
+    "front": "drawback",
+    "meaning": "dezavantaj, eksi",
+    "example": "The only drawback is that there's no lift.",
+    "translation": "Tek eksi yanı asansör olmaması."
+  },
+  {
+    "front": "reasonable",
+    "meaning": "makul",
+    "example": "Friday sounds like a reasonable deadline.",
+    "translation": "Cuma makul bir teslim tarihi gibi geliyor."
+  },
+  {
+    "front": "likely",
+    "meaning": "muhtemel",
+    "example": "It's likely that the price will go up next month.",
+    "translation": "Fiyatın gelecek ay artması muhtemel."
+  },
+  {
+    "front": "unlikely",
+    "meaning": "pek olası olmayan",
+    "example": "It's unlikely that we'll get a table without booking.",
+    "translation": "Yer ayırtmadan masa bulmamız pek olası değil."
+  },
+  {
+    "front": "convince",
+    "meaning": "ikna etmek",
+    "example": "She convinced me to give the course a try.",
+    "translation": "Beni kursu denemeye ikna etti."
+  },
+  {
+    "front": "support an idea",
+    "meaning": "bir fikri desteklemek",
+    "example": "Several people supported the idea of shorter meetings.",
+    "translation": "Birkaç kişi toplantıların kısaltılması fikrini destekledi."
+  },
+  {
+    "front": "change your mind",
+    "meaning": "fikrini değiştirmek",
+    "example": "I changed my mind after seeing the room.",
+    "translation": "Odayı gördükten sonra fikrimi değiştirdim."
+  }
+]

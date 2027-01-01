@@ -1,0 +1,282 @@
+[
+  {
+    "front": "station",
+    "hint": "steyşın",
+    "meaning": "istasyon",
+    "example": "Where is the nearest station?",
+    "translation": "En yakın istasyon nerede?"
+  },
+  {
+    "front": "ticket",
+    "hint": "tikıt",
+    "meaning": "bilet",
+    "example": "I need a ticket to London.",
+    "translation": "Londra'ya bir bilet istiyorum."
+  },
+  {
+    "front": "platform",
+    "hint": "pletform",
+    "meaning": "peron",
+    "example": "Our train leaves from platform two.",
+    "translation": "Trenimiz ikinci perondan kalkıyor."
+  },
+  {
+    "front": "next stop",
+    "hint": "nekst stap",
+    "meaning": "sonraki durak",
+    "example": "What's the next stop?",
+    "translation": "Sonraki durak neresi?"
+  },
+  {
+    "front": "get on",
+    "hint": "get on",
+    "meaning": "binmek",
+    "example": "I get on the bus here.",
+    "translation": "Otobüse burada biniyorum."
+  },
+  {
+    "front": "get off",
+    "hint": "get of",
+    "meaning": "inmek",
+    "example": "Let's get off at the next stop.",
+    "translation": "Bir sonraki durakta inelim."
+  },
+  {
+    "front": "change trains",
+    "hint": "çeync treynz",
+    "meaning": "aktarma yapmak",
+    "example": "We have to change trains here.",
+    "translation": "Burada aktarma yapmamız gerekiyor."
+  },
+  {
+    "front": "crowded",
+    "hint": "kraudıd",
+    "meaning": "kalabalık",
+    "example": "The metro is crowded today.",
+    "translation": "Metro bugün kalabalık."
+  },
+  {
+    "front": "on time",
+    "hint": "on taym",
+    "meaning": "zamanında",
+    "example": "The bus is on time.",
+    "translation": "Otobüs zamanında geldi."
+  },
+  {
+    "front": "late",
+    "hint": "leyt",
+    "meaning": "geç",
+    "example": "I'm late for work.",
+    "translation": "İşe geç kaldım."
+  },
+  {
+    "front": "wait",
+    "hint": "veyt",
+    "meaning": "beklemek",
+    "example": "Please wait for me.",
+    "translation": "Lütfen beni bekle."
+  },
+  {
+    "front": "exit",
+    "hint": "egzit",
+    "meaning": "çıkış",
+    "example": "Follow the signs to the exit.",
+    "translation": "Çıkış tabelalarını takip et."
+  },
+  {
+    "front": "entrance",
+    "hint": "entrıns",
+    "meaning": "giriş",
+    "example": "Meet me at the entrance.",
+    "translation": "Girişte buluşalım."
+  },
+  {
+    "front": "turn left",
+    "hint": "törn left",
+    "meaning": "sola dönmek",
+    "example": "Turn left at the lights.",
+    "translation": "Işıklardan sola dön."
+  },
+  {
+    "front": "go straight",
+    "hint": "gou streyt",
+    "meaning": "düz gitmek",
+    "example": "Go straight for two minutes.",
+    "translation": "İki dakika boyunca düz git."
+  },
+  {
+    "front": "How long does it take?",
+    "hint": "hau long daz it teyk",
+    "meaning": "Ne kadar sürer?",
+    "example": "How long does it take by bus?",
+    "translation": "Otobüsle ne kadar sürer?"
+  },
+  {
+    "front": "seat",
+    "hint": "siit",
+    "meaning": "koltuk",
+    "example": "You can have my seat.",
+    "translation": "Benim yerime oturabilirsiniz."
+  },
+  {
+    "front": "miss the train",
+    "hint": "mis dı treyn",
+    "meaning": "treni kaçırmak",
+    "example": "Hurry up or we'll miss the train.",
+    "translation": "Acele et, yoksa treni kaçıracağız."
+  },
+  {
+    "front": "traffic",
+    "hint": "trefik",
+    "meaning": "trafik",
+    "example": "There's a lot of traffic this morning.",
+    "translation": "Bu sabah trafik çok yoğun."
+  },
+  {
+    "front": "on my way",
+    "hint": "on may vey",
+    "meaning": "yoldayım",
+    "example": "I'm on my way home.",
+    "translation": "Eve gidiyorum."
+  },
+  {
+    "front": "subway",
+    "hint": "sabvey",
+    "meaning": "metro",
+    "example": "I take the subway to school.",
+    "translation": "Okula metroyla giderim."
+  },
+  {
+    "front": "bus stop",
+    "hint": "bas stap",
+    "meaning": "otobüs durağı",
+    "example": "The bus stop is across the street.",
+    "translation": "Otobüs durağı caddenin karşısında."
+  },
+  {
+    "front": "line",
+    "hint": "layn",
+    "meaning": "hat",
+    "example": "Take the green line to the museum.",
+    "translation": "Müzeye gitmek için yeşil hattı kullan."
+  },
+  {
+    "front": "direction",
+    "hint": "dırekşın",
+    "meaning": "yön",
+    "example": "Are we going in the right direction?",
+    "translation": "Doğru yönde mi gidiyoruz?"
+  },
+  {
+    "front": "last train",
+    "hint": "last treyn",
+    "meaning": "son tren",
+    "example": "The last train leaves at midnight.",
+    "translation": "Son tren gece yarısı kalkıyor."
+  },
+  {
+    "front": "one-way ticket",
+    "hint": "van vey tikıt",
+    "meaning": "tek yön bilet",
+    "example": "I'd like a one-way ticket to York.",
+    "translation": "York'a tek yön bilet istiyorum."
+  },
+  {
+    "front": "return ticket",
+    "hint": "ritörn tikıt",
+    "meaning": "gidiş dönüş bileti",
+    "example": "A return ticket costs twelve pounds.",
+    "translation": "Gidiş dönüş bileti on iki sterlin."
+  },
+  {
+    "front": "ticket machine",
+    "hint": "tikıt maşiin",
+    "meaning": "bilet makinesi",
+    "example": "The ticket machine takes cards.",
+    "translation": "Bilet makinesi kart kabul ediyor."
+  },
+  {
+    "front": "escalator",
+    "hint": "eskıleytır",
+    "meaning": "yürüyen merdiven",
+    "example": "The escalator is next to the stairs.",
+    "translation": "Yürüyen merdiven basamakların hemen yanında."
+  },
+  {
+    "front": "lift",
+    "hint": "lift",
+    "meaning": "asansör",
+    "example": "Is there a lift to the platform?",
+    "translation": "Perona inen bir asansör var mı?"
+  },
+  {
+    "front": "cross the street",
+    "hint": "kros dı striit",
+    "meaning": "karşıya geçmek",
+    "example": "Cross the street at the lights.",
+    "translation": "Işıklardan karşıya geç."
+  },
+  {
+    "front": "corner",
+    "hint": "kornır",
+    "meaning": "köşe",
+    "example": "There's a bank on the corner.",
+    "translation": "Köşede bir banka var."
+  },
+  {
+    "front": "map",
+    "hint": "mep",
+    "meaning": "harita",
+    "example": "Can you show me the park on the map?",
+    "translation": "Parkı haritada gösterebilir misin?"
+  },
+  {
+    "front": "get lost",
+    "hint": "get lost",
+    "meaning": "yolunu kaybetmek",
+    "example": "I always get lost near the station.",
+    "translation": "İstasyonun yakınında hep yolumu kaybederim."
+  },
+  {
+    "front": "day pass",
+    "hint": "dey pas",
+    "meaning": "günlük ulaşım kartı",
+    "example": "We bought a day pass for the bus.",
+    "translation": "Otobüs için günlük ulaşım kartı aldık."
+  },
+  {
+    "front": "delay",
+    "hint": "diley",
+    "meaning": "gecikme",
+    "example": "There's a ten-minute delay on this line.",
+    "translation": "Bu hatta on dakikalık gecikme var."
+  },
+  {
+    "front": "cancelled",
+    "hint": "kensıld",
+    "meaning": "iptal edilmiş",
+    "example": "Our train was cancelled this morning.",
+    "translation": "Bu sabah trenimiz iptal edildi."
+  },
+  {
+    "front": "luggage",
+    "hint": "lagıc",
+    "meaning": "bagaj, valizler",
+    "example": "You can leave your luggage here.",
+    "translation": "Valizlerinizi burada bırakabilirsiniz."
+  },
+  {
+    "front": "book a room",
+    "hint": "buk ı ruum",
+    "meaning": "oda ayırtmak",
+    "example": "I'd like to book a room for Friday.",
+    "translation": "Cuma günü için oda ayırtmak istiyorum."
+  },
+  {
+    "front": "arrive",
+    "hint": "ırayv",
+    "meaning": "varmak",
+    "example": "What time do we arrive in Bath?",
+    "translation": "Bath'e saat kaçta varıyoruz?"
+  }
+]

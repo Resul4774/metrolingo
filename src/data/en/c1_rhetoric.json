@@ -1,0 +1,182 @@
+[
+  {
+    "front": "admittedly",
+    "meaning": "kabul etmek gerekir ki",
+    "example": "Admittedly, the new form is shorter, but the questions that remain are harder to answer.",
+    "translation": "Kabul etmek gerekir ki yeni form daha kısa, ama kalan soruları yanıtlamak daha zor."
+  },
+  {
+    "front": "be that as it may",
+    "meaning": "öyle olsa bile",
+    "example": "The supplier says the mistake was unavoidable. Be that as it may, customers still deserve an explanation.",
+    "translation": "Tedarikçi hatanın kaçınılmaz olduğunu söylüyor. Öyle olsa bile müşteriler bir açıklamayı hak ediyor."
+  },
+  {
+    "front": "insofar as",
+    "meaning": "geçerli olduğu ölçüde",
+    "example": "The rule is fair insofar as everyone has an equal chance to apply.",
+    "translation": "Herkesin başvuru şansı eşit olduğu ölçüde kural adil."
+  },
+  {
+    "front": "in light of",
+    "meaning": "bir gelişme ya da bilgi ışığında",
+    "example": "In light of the latest inspection, we'll keep the smaller hall closed until May.",
+    "translation": "Son denetimin bulgularını dikkate alarak küçük salonu mayısa kadar kapalı tutacağız."
+  },
+  {
+    "front": "by the same token",
+    "meaning": "aynı gerekçeyle",
+    "example": "We shouldn't punish people for using paper forms. By the same token, an online application shouldn't put anyone first.",
+    "translation": "Kâğıt form kullananlar dezavantajlı duruma düşmemeli. Aynı mantıkla internetten başvurana da öncelik verilmemeli."
+  },
+  {
+    "front": "for all its merits",
+    "meaning": "bütün iyi yanlarına rağmen",
+    "example": "For all its merits, the site still assumes users can tell a tram from a train.",
+    "translation": "Site bütün iyi yanlarına rağmen kullanıcıların tramvayla treni ayırt ettiğini varsayıyor."
+  },
+  {
+    "front": "that said",
+    "meaning": "bununla birlikte",
+    "example": "The older system works well most of the time. That said, replacing it may be cheaper than maintaining it.",
+    "translation": "Eski sistem çoğu zaman iyi çalışıyor. Yine de yenilemek, bakımını sürdürmekten ucuza gelebilir."
+  },
+  {
+    "front": "all things considered",
+    "meaning": "bütün koşullar hesaba katıldığında",
+    "example": "All things considered, keeping a smaller desk open seems the fairest compromise.",
+    "translation": "Bütün koşulları düşününce daha küçük bir gişeyi açık tutmak en adil uzlaşma gibi duruyor."
+  },
+  {
+    "front": "to put it another way",
+    "meaning": "başka türlü söylersek",
+    "example": "To put it another way, the trial measured convenience for staff more directly than convenience for customers.",
+    "translation": "Başka bir deyişle deneme, müşterilerden çok çalışanlar için neyin kolaylaştığını ölçtü."
+  },
+  {
+    "front": "as a corollary",
+    "meaning": "bunun doğal bir sonucu olarak",
+    "example": "Fewer late trains may raise taxi costs and, as a corollary, force some workers to turn down shifts.",
+    "translation": "Geç saat trenleri azalırsa taksi masrafları artabilir ve bunun sonucunda bazı çalışanlar vardiyaları geri çevirmek zorunda kalabilir."
+  },
+  {
+    "front": "by virtue of",
+    "meaning": "bir özellik veya konum sayesinde",
+    "example": "The volunteers knew about local road closures by virtue of working in the neighbourhood every day.",
+    "translation": "Gönüllüler her gün mahallede çalıştıkları için hangi yolların kapalı olduğunu biliyordu."
+  },
+  {
+    "front": "with that caveat",
+    "meaning": "bu çekinceyi akılda tutarak",
+    "example": "The sample was small. With that caveat, the interviews still point to a problem worth following up.",
+    "translation": "Örneklem küçüktü. Bunu akılda tutmakla beraber görüşmeler, üstünde durmaya değer bir soruna işaret ediyor."
+  },
+  {
+    "front": "notwithstanding",
+    "meaning": "bir engel veya çekinceye rağmen",
+    "example": "Notwithstanding the delays, the refurbishment came in under budget.",
+    "translation": "Gecikmelere rağmen yenileme bütçenin altında tamamlandı."
+  },
+  {
+    "front": "subject to",
+    "meaning": "bir onaya veya koşula bağlı olarak",
+    "example": "The new evening route will start in May, subject to approval from the council.",
+    "translation": "Belediye meclisi onay verirse yeni akşam hattı mayısta hizmete başlayacak."
+  },
+  {
+    "front": "pending",
+    "meaning": "bir karar veya inceleme sonuçlanana kadar",
+    "example": "Applications will remain closed pending a review of the first intake.",
+    "translation": "İlk başvuru grubu incelenip sonuçlanana kadar yeni başvuru alınmayacak."
+  },
+  {
+    "front": "in lieu of",
+    "meaning": "bir seçenek veya karşılığın yerine",
+    "example": "Workers can take Friday afternoon off in lieu of overtime pay.",
+    "translation": "Çalışanlar fazla mesai ücreti yerine cuma öğleden sonra izin kullanabilir."
+  },
+  {
+    "front": "as distinct from",
+    "meaning": "bir şeyi benzerinden ayırarak belirtmek için",
+    "example": "The survey measures actual journeys, as distinct from trips people plan but never make.",
+    "translation": "Anket, insanların planlayıp çıkmadığı yolculukları değil, gerçekten yaptığı yolculukları ölçüyor."
+  },
+  {
+    "front": "in and of itself",
+    "meaning": "tek başına ele alındığında",
+    "example": "A decline in complaints isn't, in and of itself, evidence that service has improved.",
+    "translation": "Şikâyetlerin azalması tek başına hizmetin iyileştiğini kanıtlamaz."
+  },
+  {
+    "front": "on the grounds that",
+    "meaning": "belirtilen gerekçeye dayanarak",
+    "example": "The group rejected the proposal on the grounds that costs would fall unevenly on tenants.",
+    "translation": "Grup, masrafların kiracılara eşit dağılmayacağı gerekçesiyle öneriyi reddetti."
+  },
+  {
+    "front": "in the absence of",
+    "meaning": "bir şeyin bulunmadığı durumda",
+    "example": "In the absence of written instructions, staff used the old checklist to close the building.",
+    "translation": "Yazılı talimat olmayınca çalışanlar binayı kapatmak için eski kontrol listesini kullandı."
+  },
+  {
+    "front": "without prejudice to",
+    "meaning": "bir hak veya kararı etkilemeksizin",
+    "example": "We can offer a temporary refund without prejudice to the outcome of the appeal.",
+    "translation": "İtirazın sonucunu etkilemeden geçici iade yapabiliriz."
+  },
+  {
+    "front": "as a case in point",
+    "meaning": "buna somut bir örnek olarak",
+    "example": "The rule can hurt smaller operators. As a case in point, one family shop stopped opening on Sundays.",
+    "translation": "Kural küçük işletmelerin işini zorlaştırabiliyor. Örneğin bir aile dükkânı pazar günleri açmayı bıraktı."
+  },
+  {
+    "front": "even so",
+    "meaning": "buna rağmen",
+    "example": "We explained the detour in three languages. Even so, a few passengers missed the stop.",
+    "translation": "Güzergâh değişikliğini üç dilde anlattık. Buna rağmen birkaç yolcu durağı kaçırdı."
+  },
+  {
+    "front": "conversely",
+    "meaning": "ters yönden bakıldığında",
+    "example": "A busy hall can make volunteers harder to find. Conversely, visible volunteers can help prevent queues from building up.",
+    "translation": "Kalabalık salonda gönüllüleri bulmak zorlaşabilir. Tersinden bakarsak gönüllüler görünür yerlerde durunca kuyrukların oluşmasını önleyebilir."
+  },
+  {
+    "front": "to all intents and purposes",
+    "meaning": "uygulamada bakıldığında",
+    "example": "Without a working lift, the upper gallery was closed to some visitors to all intents and purposes.",
+    "translation": "Asansör çalışmayınca üst galeri bazı ziyaretçiler için fiilen kapalıydı."
+  },
+  {
+    "front": "if anything",
+    "meaning": "hatta tam tersine denebilecek bir vurgu için",
+    "example": "We expected fewer queries after simplifying the form. If anything, there were more.",
+    "translation": "Formu sadeleştirince daha az soru bekliyorduk. Hatta tam tersine soru sayısı arttı."
+  },
+  {
+    "front": "in much the same vein",
+    "meaning": "benzer bir çizgide",
+    "example": "The second essay, in much the same vein, asks whose time counts when we measure efficiency.",
+    "translation": "İkinci yazı da benzer biçimde, verimliliği ölçerken kimin zamanını hesaba kattığımızı soruyor."
+  },
+  {
+    "front": "in the final analysis",
+    "meaning": "son kertede, bütün değerlendirme yapıldığında",
+    "example": "In the final analysis, the scheme depended on keeping one experienced person on each shift.",
+    "translation": "Sonuçta planın işlemesi, her vardiyada deneyimli bir kişinin kalmasına bağlıydı."
+  },
+  {
+    "front": "nevertheless",
+    "meaning": "söylenenlere rağmen yine de",
+    "example": "None of the applicants met every criterion; nevertheless, two had experience we could build on.",
+    "translation": "Hiçbir aday bütün ölçütleri karşılamıyordu. Yine de iki adayın üstüne koyabileceğimiz bir deneyimi vardı."
+  },
+  {
+    "front": "for present purposes",
+    "meaning": "şimdiki değerlendirmemiz açısından",
+    "example": "For present purposes, we can group the two routes together since they use the same stops after eight.",
+    "translation": "Şu anki değerlendirme için iki hattı bir arada ele alabiliriz, çünkü sekizden sonra aynı durakları kullanıyorlar."
+  }
+]

@@ -1,0 +1,844 @@
+[
+  {
+    "character": "会",
+    "strokes": 6,
+    "meaning": "buluşmak, toplantı",
+    "on": "カイ・エ",
+    "kun": "あう",
+    "example": {
+      "text": "会う",
+      "furigana": "あう",
+      "reading": "あう",
+      "romaji": "au",
+      "translation": "buluşmak"
+    }
+  },
+  {
+    "character": "朝",
+    "strokes": 12,
+    "meaning": "sabah",
+    "on": "チョウ",
+    "kun": "あさ",
+    "example": {
+      "text": "朝食",
+      "reading": "ちょうしょく",
+      "furigana": "ちょうしょく",
+      "romaji": "choushoku",
+      "translation": "kahvaltı"
+    }
+  },
+  {
+    "character": "社",
+    "strokes": 7,
+    "meaning": "şirket",
+    "on": "シャ",
+    "kun": "やしろ",
+    "example": {
+      "text": "会社",
+      "reading": "かいしゃ",
+      "furigana": "かいしゃ",
+      "romaji": "kaisha",
+      "translation": "şirket"
+    }
+  },
+  {
+    "character": "員",
+    "strokes": 10,
+    "meaning": "üye, çalışan",
+    "on": "イン",
+    "kun": "—",
+    "example": {
+      "text": "店員",
+      "reading": "てんいん",
+      "furigana": "てんいん",
+      "romaji": "ten'in",
+      "translation": "mağaza çalışanı"
+    }
+  },
+  {
+    "character": "店",
+    "strokes": 8,
+    "meaning": "dükkân",
+    "on": "テン",
+    "kun": "みせ",
+    "example": {
+      "text": "店長",
+      "reading": "てんちょう",
+      "furigana": "てんちょう",
+      "romaji": "tenchou",
+      "translation": "mağaza müdürü"
+    }
+  },
+  {
+    "character": "長",
+    "strokes": 8,
+    "meaning": "uzun, yönetici",
+    "on": "チョウ",
+    "kun": "ながい",
+    "example": {
+      "text": "校長",
+      "reading": "こうちょう",
+      "furigana": "こうちょう",
+      "romaji": "kouchou",
+      "translation": "okul müdürü"
+    }
+  },
+  {
+    "character": "業",
+    "strokes": 13,
+    "meaning": "iş, uğraş",
+    "on": "ギョウ・ゴウ",
+    "kun": "わざ",
+    "example": {
+      "text": "授業",
+      "reading": "じゅぎょう",
+      "furigana": "じゅぎょう",
+      "romaji": "jugyou",
+      "translation": "ders"
+    }
+  },
+  {
+    "character": "教",
+    "strokes": 11,
+    "meaning": "öğretmek",
+    "on": "キョウ",
+    "kun": "おしえる・おそわる",
+    "example": {
+      "text": "教科書",
+      "reading": "きょうかしょ",
+      "furigana": "きょうかしょ",
+      "romaji": "kyoukasho",
+      "translation": "ders kitabı"
+    }
+  },
+  {
+    "character": "室",
+    "strokes": 9,
+    "meaning": "oda",
+    "on": "シツ",
+    "kun": "むろ",
+    "example": {
+      "text": "教室",
+      "reading": "きょうしつ",
+      "furigana": "きょうしつ",
+      "romaji": "kyoushitsu",
+      "translation": "sınıf"
+    }
+  },
+  {
+    "character": "試",
+    "strokes": 13,
+    "meaning": "denemek, sınamak",
+    "on": "シ",
+    "kun": "ためす・こころみる",
+    "example": {
+      "text": "試験",
+      "reading": "しけん",
+      "furigana": "しけん",
+      "romaji": "shiken",
+      "translation": "sınav"
+    }
+  },
+  {
+    "character": "験",
+    "strokes": 18,
+    "meaning": "deneme, deneyim",
+    "on": "ケン・ゲン",
+    "kun": "—",
+    "example": {
+      "text": "経験",
+      "reading": "けいけん",
+      "furigana": "けいけん",
+      "romaji": "keiken",
+      "translation": "deneyim"
+    }
+  },
+  {
+    "character": "問",
+    "strokes": 11,
+    "meaning": "sormak, soru",
+    "on": "モン",
+    "kun": "とう・とい",
+    "example": {
+      "text": "質問",
+      "reading": "しつもん",
+      "furigana": "しつもん",
+      "romaji": "shitsumon",
+      "translation": "soru"
+    }
+  },
+  {
+    "character": "題",
+    "strokes": 18,
+    "meaning": "konu, başlık",
+    "on": "ダイ",
+    "kun": "—",
+    "example": {
+      "text": "宿題",
+      "reading": "しゅくだい",
+      "furigana": "しゅくだい",
+      "romaji": "shukudai",
+      "translation": "ev ödevi"
+    }
+  },
+  {
+    "character": "答",
+    "strokes": 12,
+    "meaning": "yanıtlamak",
+    "on": "トウ",
+    "kun": "こたえる・こたえ",
+    "example": {
+      "text": "答え",
+      "reading": "こたえ",
+      "furigana": "こたえ",
+      "romaji": "kotae",
+      "translation": "yanıt"
+    }
+  },
+  {
+    "character": "習",
+    "strokes": 11,
+    "meaning": "alıştırma yapmak, öğrenmek",
+    "on": "シュウ",
+    "kun": "ならう",
+    "example": {
+      "text": "習う",
+      "furigana": "ならう",
+      "reading": "ならう",
+      "romaji": "narau",
+      "translation": "birinden öğrenmek"
+    }
+  },
+  {
+    "character": "練",
+    "strokes": 14,
+    "meaning": "alıştırmak, işlemek",
+    "on": "レン",
+    "kun": "ねる",
+    "example": {
+      "text": "練習",
+      "reading": "れんしゅう",
+      "furigana": "れんしゅう",
+      "romaji": "renshuu",
+      "translation": "alıştırma"
+    }
+  },
+  {
+    "character": "考",
+    "strokes": 6,
+    "meaning": "düşünmek",
+    "on": "コウ",
+    "kun": "かんがえる",
+    "example": {
+      "text": "考え",
+      "reading": "かんがえ",
+      "furigana": "かんがえ",
+      "romaji": "kangae",
+      "translation": "düşünce, fikir"
+    }
+  },
+  {
+    "character": "思",
+    "strokes": 9,
+    "meaning": "düşünmek, hissetmek",
+    "on": "シ",
+    "kun": "おもう",
+    "example": {
+      "text": "思い出",
+      "reading": "おもいで",
+      "furigana": "おもいで",
+      "romaji": "omoide",
+      "translation": "anı"
+    }
+  },
+  {
+    "character": "意",
+    "strokes": 13,
+    "meaning": "niyet, anlam",
+    "on": "イ",
+    "kun": "—",
+    "example": {
+      "text": "意味",
+      "reading": "いみ",
+      "furigana": "いみ",
+      "romaji": "imi",
+      "translation": "anlam"
+    }
+  },
+  {
+    "character": "味",
+    "strokes": 8,
+    "meaning": "tat, anlam",
+    "on": "ミ",
+    "kun": "あじ・あじわう",
+    "example": {
+      "text": "味",
+      "reading": "あじ",
+      "furigana": "あじ",
+      "romaji": "aji",
+      "translation": "tat"
+    }
+  },
+  {
+    "character": "言",
+    "strokes": 7,
+    "meaning": "söylemek, söz",
+    "on": "ゲン・ゴン",
+    "kun": "いう・こと",
+    "example": {
+      "text": "言葉",
+      "reading": "ことば",
+      "furigana": "ことば",
+      "romaji": "kotoba",
+      "translation": "sözcük",
+      "note": "言, こと olarak kalır. 葉 bu birleşikte は yerine ば okunur."
+    }
+  },
+  {
+    "character": "計",
+    "strokes": 9,
+    "meaning": "saymak, ölçmek",
+    "on": "ケイ",
+    "kun": "はかる",
+    "example": {
+      "text": "計画",
+      "reading": "けいかく",
+      "furigana": "けいかく",
+      "romaji": "keikaku",
+      "translation": "plan"
+    }
+  },
+  {
+    "character": "画",
+    "strokes": 8,
+    "meaning": "çizim, plan",
+    "on": "ガ・カク",
+    "kun": "—",
+    "example": {
+      "text": "映画",
+      "reading": "えいが",
+      "furigana": "えいが",
+      "romaji": "eiga",
+      "translation": "film"
+    }
+  },
+  {
+    "character": "始",
+    "strokes": 8,
+    "meaning": "başlamak",
+    "on": "シ",
+    "kun": "はじまる・はじめる",
+    "example": {
+      "text": "始まる",
+      "reading": "はじまる",
+      "furigana": "はじまる",
+      "romaji": "hajimaru",
+      "translation": "başlamak"
+    }
+  },
+  {
+    "character": "終",
+    "strokes": 11,
+    "meaning": "bitmek",
+    "on": "シュウ",
+    "kun": "おわる・おえる",
+    "example": {
+      "text": "終わる",
+      "reading": "おわる",
+      "furigana": "おわる",
+      "romaji": "owaru",
+      "translation": "sona ermek"
+    }
+  },
+  {
+    "character": "待",
+    "strokes": 9,
+    "meaning": "beklemek",
+    "on": "タイ",
+    "kun": "まつ",
+    "example": {
+      "text": "待つ",
+      "reading": "まつ",
+      "furigana": "まつ",
+      "romaji": "matsu",
+      "translation": "beklemek"
+    }
+  },
+  {
+    "character": "急",
+    "strokes": 9,
+    "meaning": "acele, ani",
+    "on": "キュウ",
+    "kun": "いそぐ",
+    "example": {
+      "text": "急ぐ",
+      "reading": "いそぐ",
+      "furigana": "いそぐ",
+      "romaji": "isogu",
+      "translation": "acele etmek"
+    }
+  },
+  {
+    "character": "走",
+    "strokes": 7,
+    "meaning": "koşmak",
+    "on": "ソウ",
+    "kun": "はしる",
+    "example": {
+      "text": "走る",
+      "reading": "はしる",
+      "furigana": "はしる",
+      "romaji": "hashiru",
+      "translation": "koşmak"
+    }
+  },
+  {
+    "character": "歩",
+    "strokes": 8,
+    "meaning": "yürümek, adım",
+    "on": "ホ・ブ・フ",
+    "kun": "あるく・あゆむ",
+    "example": {
+      "text": "散歩",
+      "reading": "さんぽ",
+      "furigana": "さんぽ",
+      "romaji": "sanpo",
+      "translation": "yürüyüş",
+      "note": "歩, 散歩 içinde ほ yerine ぽ okunur."
+    }
+  },
+  {
+    "character": "止",
+    "strokes": 4,
+    "meaning": "durmak, durdurmak",
+    "on": "シ",
+    "kun": "とまる・とめる",
+    "example": {
+      "text": "止まる",
+      "reading": "とまる",
+      "furigana": "とまる",
+      "romaji": "tomaru",
+      "translation": "durmak"
+    }
+  },
+  {
+    "character": "動",
+    "strokes": 11,
+    "meaning": "hareket etmek",
+    "on": "ドウ",
+    "kun": "うごく・うごかす",
+    "example": {
+      "text": "動く",
+      "reading": "うごく",
+      "furigana": "うごく",
+      "romaji": "ugoku",
+      "translation": "hareket etmek, çalışmak"
+    }
+  },
+  {
+    "character": "乗",
+    "strokes": 9,
+    "meaning": "binmek",
+    "on": "ジョウ",
+    "kun": "のる・のせる",
+    "example": {
+      "text": "乗り換え",
+      "reading": "のりかえ",
+      "furigana": "のりかえ",
+      "romaji": "norikae",
+      "translation": "aktarma"
+    }
+  },
+  {
+    "character": "転",
+    "strokes": 11,
+    "meaning": "dönmek, devrilmek",
+    "on": "テン",
+    "kun": "ころがる・ころぶ",
+    "example": {
+      "text": "運転",
+      "reading": "うんてん",
+      "furigana": "うんてん",
+      "romaji": "unten",
+      "translation": "araç kullanma"
+    }
+  },
+  {
+    "character": "運",
+    "strokes": 12,
+    "meaning": "taşımak, talih",
+    "on": "ウン",
+    "kun": "はこぶ",
+    "example": {
+      "text": "運ぶ",
+      "reading": "はこぶ",
+      "furigana": "はこぶ",
+      "romaji": "hakobu",
+      "translation": "taşımak"
+    }
+  },
+  {
+    "character": "旅",
+    "strokes": 10,
+    "meaning": "yolculuk",
+    "on": "リョ",
+    "kun": "たび",
+    "example": {
+      "text": "旅館",
+      "reading": "りょかん",
+      "furigana": "りょかん",
+      "romaji": "ryokan",
+      "translation": "geleneksel Japon hanı"
+    }
+  },
+  {
+    "character": "館",
+    "strokes": 16,
+    "meaning": "büyük bina, tesis",
+    "on": "カン",
+    "kun": "やかた",
+    "example": {
+      "text": "図書館",
+      "reading": "としょかん",
+      "furigana": "としょかん",
+      "romaji": "toshokan",
+      "translation": "kütüphane"
+    }
+  },
+  {
+    "character": "駅",
+    "strokes": 14,
+    "meaning": "istasyon",
+    "on": "エキ",
+    "kun": "—",
+    "example": {
+      "text": "駅員",
+      "reading": "えきいん",
+      "furigana": "えきいん",
+      "romaji": "ekiin",
+      "translation": "istasyon görevlisi"
+    }
+  },
+  {
+    "character": "道",
+    "strokes": 12,
+    "meaning": "yol",
+    "on": "ドウ・トウ",
+    "kun": "みち",
+    "example": {
+      "text": "道",
+      "reading": "みち",
+      "furigana": "みち",
+      "romaji": "michi",
+      "translation": "yol"
+    }
+  },
+  {
+    "character": "通",
+    "strokes": 10,
+    "meaning": "geçmek, gidip gelmek",
+    "on": "ツウ・ツ",
+    "kun": "とおる・かよう",
+    "example": {
+      "text": "通う",
+      "reading": "かよう",
+      "furigana": "かよう",
+      "romaji": "kayou",
+      "translation": "düzenli olarak gidip gelmek"
+    }
+  },
+  {
+    "character": "近",
+    "strokes": 7,
+    "meaning": "yakın",
+    "on": "キン",
+    "kun": "ちかい",
+    "example": {
+      "text": "近所",
+      "reading": "きんじょ",
+      "furigana": "きんじょ",
+      "romaji": "kinjo",
+      "translation": "mahalle, yakın çevre"
+    }
+  },
+  {
+    "character": "遠",
+    "strokes": 13,
+    "meaning": "uzak",
+    "on": "エン・オン",
+    "kun": "とおい",
+    "example": {
+      "text": "遠足",
+      "reading": "えんそく",
+      "furigana": "えんそく",
+      "romaji": "ensoku",
+      "translation": "okul gezisi"
+    }
+  },
+  {
+    "character": "図",
+    "strokes": 7,
+    "meaning": "çizim, şema",
+    "on": "ズ・ト",
+    "kun": "はかる",
+    "example": {
+      "text": "地図",
+      "reading": "ちず",
+      "furigana": "ちず",
+      "romaji": "chizu",
+      "translation": "harita"
+    }
+  },
+  {
+    "character": "地",
+    "strokes": 6,
+    "meaning": "yer, toprak",
+    "on": "チ・ジ",
+    "kun": "—",
+    "example": {
+      "text": "地面",
+      "furigana": "じめん",
+      "reading": "じめん",
+      "romaji": "jimen",
+      "translation": "yer, zemin"
+    }
+  },
+  {
+    "character": "場",
+    "strokes": 12,
+    "meaning": "yer, alan",
+    "on": "ジョウ",
+    "kun": "ば",
+    "example": {
+      "text": "場所",
+      "reading": "ばしょ",
+      "furigana": "ばしょ",
+      "romaji": "basho",
+      "translation": "yer, konum"
+    }
+  },
+  {
+    "character": "所",
+    "strokes": 8,
+    "meaning": "yer, mekân",
+    "on": "ショ",
+    "kun": "ところ",
+    "example": {
+      "text": "住所",
+      "reading": "じゅうしょ",
+      "furigana": "じゅうしょ",
+      "romaji": "juusho",
+      "translation": "adres"
+    }
+  },
+  {
+    "character": "持",
+    "strokes": 9,
+    "meaning": "tutmak, sahip olmak",
+    "on": "ジ",
+    "kun": "もつ",
+    "example": {
+      "text": "持つ",
+      "reading": "もつ",
+      "furigana": "もつ",
+      "romaji": "motsu",
+      "translation": "elinde tutmak"
+    }
+  },
+  {
+    "character": "使",
+    "strokes": 8,
+    "meaning": "kullanmak",
+    "on": "シ",
+    "kun": "つかう",
+    "example": {
+      "text": "使う",
+      "reading": "つかう",
+      "furigana": "つかう",
+      "romaji": "tsukau",
+      "translation": "kullanmak"
+    }
+  },
+  {
+    "character": "作",
+    "strokes": 7,
+    "meaning": "yapmak, üretmek",
+    "on": "サク・サ",
+    "kun": "つくる",
+    "example": {
+      "text": "作文",
+      "reading": "さくぶん",
+      "furigana": "さくぶん",
+      "romaji": "sakubun",
+      "translation": "kompozisyon"
+    }
+  },
+  {
+    "character": "売",
+    "strokes": 7,
+    "meaning": "satmak",
+    "on": "バイ",
+    "kun": "うる・うれる",
+    "example": {
+      "text": "売る",
+      "reading": "うる",
+      "furigana": "うる",
+      "romaji": "uru",
+      "translation": "satmak"
+    }
+  },
+  {
+    "character": "買",
+    "strokes": 12,
+    "meaning": "satın almak",
+    "on": "バイ",
+    "kun": "かう",
+    "example": {
+      "text": "買う",
+      "reading": "かう",
+      "furigana": "かう",
+      "romaji": "kau",
+      "translation": "satın almak"
+    }
+  },
+  {
+    "character": "送",
+    "strokes": 9,
+    "meaning": "göndermek, uğurlamak",
+    "on": "ソウ",
+    "kun": "おくる",
+    "example": {
+      "text": "送る",
+      "reading": "おくる",
+      "furigana": "おくる",
+      "romaji": "okuru",
+      "translation": "göndermek"
+    }
+  },
+  {
+    "character": "受",
+    "strokes": 8,
+    "meaning": "almak, kabul etmek",
+    "on": "ジュ",
+    "kun": "うける・うかる",
+    "example": {
+      "text": "受付",
+      "reading": "うけつけ",
+      "furigana": "うけつけ",
+      "romaji": "uketsuke",
+      "translation": "danışma"
+    }
+  },
+  {
+    "character": "開",
+    "strokes": 12,
+    "meaning": "açmak, açılmak",
+    "on": "カイ",
+    "kun": "ひらく・あく・あける",
+    "example": {
+      "text": "開ける",
+      "reading": "あける",
+      "furigana": "あける",
+      "romaji": "akeru",
+      "translation": "açmak"
+    }
+  },
+  {
+    "character": "閉",
+    "strokes": 11,
+    "meaning": "kapatmak, kapanmak",
+    "on": "ヘイ",
+    "kun": "とじる・しまる・しめる",
+    "example": {
+      "text": "閉める",
+      "reading": "しめる",
+      "furigana": "しめる",
+      "romaji": "shimeru",
+      "translation": "kapatmak"
+    }
+  },
+  {
+    "character": "着",
+    "strokes": 12,
+    "meaning": "giymek, varmak",
+    "on": "チャク・ジャク",
+    "kun": "きる・つく",
+    "example": {
+      "text": "到着",
+      "reading": "とうちゃく",
+      "furigana": "とうちゃく",
+      "romaji": "touchaku",
+      "translation": "varış"
+    }
+  },
+  {
+    "character": "立",
+    "strokes": 5,
+    "meaning": "ayağa kalkmak, ayakta durmak",
+    "on": "リツ・リュウ",
+    "kun": "たつ・たてる",
+    "example": {
+      "text": "立つ",
+      "reading": "たつ",
+      "furigana": "たつ",
+      "romaji": "tatsu",
+      "translation": "ayağa kalkmak"
+    }
+  },
+  {
+    "character": "親",
+    "strokes": 16,
+    "meaning": "ebeveyn, yakın",
+    "on": "シン",
+    "kun": "おや・したしい",
+    "example": {
+      "text": "親切",
+      "reading": "しんせつ",
+      "furigana": "しんせつ",
+      "romaji": "shinsetsu",
+      "translation": "yardımseverlik"
+    }
+  },
+  {
+    "character": "族",
+    "strokes": 11,
+    "meaning": "aile, topluluk",
+    "on": "ゾク",
+    "kun": "—",
+    "example": {
+      "text": "家族",
+      "reading": "かぞく",
+      "furigana": "かぞく",
+      "romaji": "kazoku",
+      "translation": "aile"
+    }
+  },
+  {
+    "character": "新",
+    "strokes": 13,
+    "meaning": "yeni",
+    "on": "シン",
+    "kun": "あたらしい・あらた・にい",
+    "example": {
+      "text": "新聞",
+      "reading": "しんぶん",
+      "furigana": "しんぶん",
+      "romaji": "shinbun",
+      "translation": "gazete"
+    }
+  },
+  {
+    "character": "古",
+    "strokes": 5,
+    "meaning": "eski",
+    "on": "コ",
+    "kun": "ふるい・ふるす",
+    "example": {
+      "text": "古い",
+      "reading": "ふるい",
+      "furigana": "ふるい",
+      "romaji": "furui",
+      "translation": "eski"
+    }
+  }
+]

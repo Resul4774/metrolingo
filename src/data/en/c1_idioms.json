@@ -1,0 +1,182 @@
+[
+  {
+    "front": "move the goalposts",
+    "meaning": "iş başladıktan sonra başarı ölçütlerini değiştirmek",
+    "example": "The panel moved the goalposts by asking for regional data after saying city figures were enough.",
+    "translation": "Kurul önce şehir verilerini yeterli buldu, sonra bölge verilerini isteyip ölçütü değiştirdi."
+  },
+  {
+    "front": "sweep something under the rug",
+    "meaning": "bir sorunu örtbas etmek",
+    "example": "Replacing the notice overnight swept the complaint under the rug without fixing the booking error.",
+    "translation": "İlanı gece değiştirmek rezervasyon hatasını çözmedi, yalnızca şikâyeti örtbas etti."
+  },
+  {
+    "front": "have skin in the game",
+    "meaning": "sonuçtan şahsen etkilenecek olmak",
+    "example": "When tenants have skin in the game, they tend to ask different questions from outside advisers.",
+    "translation": "Sonuç kiracıların kendi çıkarlarını da etkileyince dışarıdaki danışmanlardan farklı sorular soruyorlar."
+  },
+  {
+    "front": "be hoist with your own petard",
+    "meaning": "başkası için kurduğu düzenin kendisine zarar vermesi",
+    "example": "The rival was hoist with his own petard when his rule also disqualified his own entry.",
+    "translation": "Rakibimiz kendi çıkardığı kural yüzünden kendi başvurusu da elenince kendi tuzağına düştü."
+  },
+  {
+    "front": "read the room",
+    "meaning": "ortamın havasını sezmek",
+    "example": "He failed to read the room and joked about fares just as passengers heard about a price increase.",
+    "translation": "Yolcular zam haberini daha yeni duymuşken bilet fiyatlarıyla ilgili şaka yaptı, ortamın havasını hiç okuyamadı."
+  },
+  {
+    "front": "a backhanded compliment",
+    "meaning": "övgü içine gizlenmiş iğneleme",
+    "example": "Calling the prototype surprisingly elegant for a beginner's work sounded like a backhanded compliment.",
+    "translation": "İlk deneme için şaşırtıcı derecede zarif demesi, övgüyle karışık bir iğneleme gibiydi."
+  },
+  {
+    "front": "a fig leaf",
+    "meaning": "asıl sorunu gizleyen göstermelik örtü",
+    "example": "The suggestion box became a fig leaf for a management team that never replied to staff.",
+    "translation": "Öneri kutusu, çalışanlara hiç yanıt vermeyen yönetimin ilgileniyormuş gibi görünmesine yaradı."
+  },
+  {
+    "front": "a poisoned chalice",
+    "meaning": "cazip görünüp büyük sorun getiren görev",
+    "example": "The chairmanship proved a poisoned chalice once the missing accounts came to light.",
+    "translation": "Eksik hesaplar ortaya çıkınca başkanlığın cazip görünen ama başa dert açan bir görev olduğu anlaşıldı."
+  },
+  {
+    "front": "a paper tiger",
+    "meaning": "güçlü göründüğü hâlde yaptırım gücü olmayan kişi veya kurum",
+    "example": "The watchdog became a paper tiger once it lost the power to issue fines.",
+    "translation": "Ceza kesme yetkisini kaybedince denetleme kurumu kâğıt üzerinde güçlü kaldı."
+  },
+  {
+    "front": "a double-edged sword",
+    "meaning": "yararı kadar zararı da olabilen şey",
+    "example": "Detailed tracking is a double-edged sword if it helps deliveries but makes staff feel watched.",
+    "translation": "Ayrıntılı takip teslimatı kolaylaştırırken çalışanlara izleniyormuş hissi veriyorsa iki ucu keskin bir bıçak."
+  },
+  {
+    "front": "an own goal",
+    "meaning": "kişinin kendi aleyhine sonuçlanan hamlesi",
+    "example": "Cancelling the open day to avoid questions turned into an own goal when residents began asking why.",
+    "translation": "Sorulardan kaçmak için tanıtım gününü iptal etmek, mahalleli nedenini sormaya başlayınca ters tepti."
+  },
+  {
+    "front": "a red herring",
+    "meaning": "dikkati asıl konudan saptıran ayrıntı",
+    "example": "The colour of the signs was a red herring; the arrows were pointing the wrong way.",
+    "translation": "Tabelaların rengi dikkatimizi dağıtan bir ayrıntıydı, asıl sorun okların yanlış yönü göstermesiydi."
+  },
+  {
+    "front": "a canary in the coal mine",
+    "meaning": "daha büyük sorunun erken uyarısı",
+    "example": "Shorter visits were the canary in the coal mine for the library's later drop in membership.",
+    "translation": "Kütüphanedeki ziyaret sürelerinin kısalması, daha sonra yaşanacak üye kaybının ilk habercisiydi."
+  },
+  {
+    "front": "a slippery slope",
+    "meaning": "küçük bir adımın sakıncalı sonuçlara sürüklemesi",
+    "example": "Treating unofficial replies as consent could be a slippery slope for a group handling personal data.",
+    "translation": "Kişisel verilerle çalışan bir ekip için gayriresmî cevapları onay saymak giderek daha ciddi sorunlara yol açabilir."
+  },
+  {
+    "front": "a moot point",
+    "meaning": "artık tartışılması sonucu değiştirmeyecek konu",
+    "example": "Whether we could have moved sooner is a moot point now that the landlord has sold the building.",
+    "translation": "Ev sahibi binayı sattığına göre daha erken taşınabilir miydik diye tartışmanın artık bir faydası yok."
+  },
+  {
+    "front": "a curate's egg",
+    "meaning": "iyi ve kötü yanları iç içe olan şey",
+    "example": "The reform was a curate's egg: it simplified applications but doubled the wait for a reply.",
+    "translation": "Düzenlemenin iyi yanı da kötü yanı da vardı: Başvuru kolaylaştı ama yanıt bekleme süresi ikiye katlandı."
+  },
+  {
+    "front": "a Pyrrhic victory",
+    "meaning": "bedeli kazancı gölgeleyen zafer",
+    "example": "Winning the vote by driving away half the volunteers was a Pyrrhic victory.",
+    "translation": "Gönüllülerin yarısını küstürerek oylamayı kazanmak, bedeli ağır bir zafer oldu."
+  },
+  {
+    "front": "thread the needle",
+    "meaning": "dar bir hareket alanında hassas denge kurmak",
+    "example": "The editor had to thread the needle between protecting the source and giving readers enough detail.",
+    "translation": "Editör hem kaynağı korumak hem de okura yeterince ayrıntı vermek için ince bir denge kurmak zorundaydı."
+  },
+  {
+    "front": "carry the can",
+    "meaning": "başkalarının payı olsa da suçu üstlenmek",
+    "example": "The newest member ended up carrying the can for a decision the whole committee had made.",
+    "translation": "Bütün kurulun aldığı kararın sorumluluğu en yeni üyenin üstüne kaldı."
+  },
+  {
+    "front": "punch above your weight",
+    "meaning": "ölçeğinin çok üstünde etki göstermek",
+    "example": "The tiny theatre punches above its weight by touring schools that larger venues rarely reach.",
+    "translation": "Küçücük tiyatro, büyük sahnelerin uğramadığı okullara giderek boyundan büyük işler yapıyor."
+  },
+  {
+    "front": "throw good money after bad",
+    "meaning": "boşa giden paranın üstüne daha fazla para harcamak",
+    "example": "Another software licence would be throwing good money after bad unless we fix the original process.",
+    "translation": "Temel süreci düzeltmezsek yeni bir yazılım lisansı almak, boşa giden paranın üstüne para harcamak olur."
+  },
+  {
+    "front": "a house of cards",
+    "meaning": "küçük bir sarsıntıyla çökebilecek düzen",
+    "example": "The expansion turned out to be a house of cards built on one unreliable source of income.",
+    "translation": "Büyümenin, güvenilmez tek bir gelir kaynağına dayanan kırılgan bir düzen olduğu ortaya çıktı."
+  },
+  {
+    "front": "a shot across the bow",
+    "meaning": "daha sert adımlar gelebileceğini bildiren uyarı",
+    "example": "The first letter was a shot across the bow, warning that late deliveries would trigger penalties.",
+    "translation": "İlk mektup bir gözdağıydı, geciken teslimatlarda ceza uygulanacağı bildiriliyordu."
+  },
+  {
+    "front": "throw down the gauntlet",
+    "meaning": "açıkça meydan okumak",
+    "example": "The challenger threw down the gauntlet by inviting the mayor to defend the plan in public.",
+    "translation": "Rakip aday, belediye başkanını planı halkın önünde savunmaya çağırarak açıkça meydan okudu."
+  },
+  {
+    "front": "a fighting chance",
+    "meaning": "zor da olsa gerçek bir başarı şansı",
+    "example": "The repair grant gave the cinema a fighting chance of staying open through the winter.",
+    "translation": "Onarım desteği, sinemaya kış boyunca açık kalmak için gerçek bir şans verdi."
+  },
+  {
+    "front": "a stick to beat someone with",
+    "meaning": "birine yüklenmek için kullanılabilecek koz",
+    "example": "The leaked memo gave critics a stick to beat the director with, although it said little about her actual decision.",
+    "translation": "Sızan not, müdürün asıl kararı hakkında pek bir şey söylemese de eleştirenlerin eline bir koz verdi."
+  },
+  {
+    "front": "a moveable feast",
+    "meaning": "yeri veya zamanı değişebilen etkinlik",
+    "example": "The team's Monday meeting has become a moveable feast as more people work across time zones.",
+    "translation": "Farklı saat dilimlerinden çalışanlar arttıkça ekibin pazartesi toplantısının saati sürekli değişir oldu."
+  },
+  {
+    "front": "go through the motions",
+    "meaning": "bir işi yalnızca yapmış olmak için yapmak",
+    "example": "The interviewers were going through the motions after the job had already been promised to someone.",
+    "translation": "İş çoktan başkasına söz verilmişken görüşmeciler işi usulen yapıyordu."
+  },
+  {
+    "front": "miss the wood for the trees",
+    "meaning": "ayrıntılara dalıp bütünü kaçırmak",
+    "example": "We missed the wood for the trees by redesigning the buttons without asking whether users needed the form.",
+    "translation": "Kullanıcıların forma ihtiyacı var mı diye sormadan düğmeleri değiştirince asıl meseleyi gözden kaçırdık."
+  },
+  {
+    "front": "draw a veil over",
+    "meaning": "rahatsız edici bir konuyu daha fazla açmamak",
+    "example": "The memoir draws a veil over her final year on the board.",
+    "translation": "Anı kitabı, yönetim kurulundaki son yılının ayrıntılarına girmiyor."
+  }
+]

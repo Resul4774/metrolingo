@@ -1,0 +1,324 @@
+[
+  {
+    "front": "あ",
+    "romaji": "a",
+    "hint": "Kısa bir “a” sesi.",
+    "example": "あめ",
+    "translation": "yağmur"
+  },
+  {
+    "front": "い",
+    "romaji": "i",
+    "hint": "Kısa bir “i” sesi.",
+    "example": "いぬ",
+    "translation": "köpek"
+  },
+  {
+    "front": "う",
+    "romaji": "u",
+    "hint": "Kısa bir “u” sesi. Dudaklarını yuvarlama.",
+    "example": "うみ",
+    "translation": "deniz"
+  },
+  {
+    "front": "え",
+    "romaji": "e",
+    "hint": "Kısa bir “e” sesi.",
+    "example": "えき",
+    "translation": "istasyon"
+  },
+  {
+    "front": "お",
+    "romaji": "o",
+    "hint": "Kısa bir “o” sesi.",
+    "example": "おちゃ",
+    "translation": "çay"
+  },
+  {
+    "front": "か",
+    "romaji": "ka",
+    "hint": "Kısa bir “ka” sesi.",
+    "example": "かさ",
+    "translation": "şemsiye"
+  },
+  {
+    "front": "き",
+    "romaji": "ki",
+    "hint": "Kısa bir “ki” sesi.",
+    "example": "き",
+    "translation": "ağaç"
+  },
+  {
+    "front": "く",
+    "romaji": "ku",
+    "hint": "Kısa bir “ku” sesi. Dudaklarını yuvarlama.",
+    "example": "くつ",
+    "translation": "ayakkabı"
+  },
+  {
+    "front": "け",
+    "romaji": "ke",
+    "hint": "Kısa bir “ke” sesi.",
+    "example": "けさ",
+    "translation": "bu sabah"
+  },
+  {
+    "front": "こ",
+    "romaji": "ko",
+    "hint": "Kısa bir “ko” sesi.",
+    "example": "こえ",
+    "translation": "ses"
+  },
+  {
+    "front": "さ",
+    "romaji": "sa",
+    "hint": "Kısa bir “sa” sesi.",
+    "example": "さかな",
+    "translation": "balık"
+  },
+  {
+    "front": "し",
+    "romaji": "shi",
+    "hint": "“Şi” gibi.",
+    "example": "しお",
+    "translation": "tuz"
+  },
+  {
+    "front": "す",
+    "romaji": "su",
+    "hint": "Kısa bir “su” sesi. Dudaklarını yuvarlama.",
+    "example": "すし",
+    "translation": "suşi"
+  },
+  {
+    "front": "せ",
+    "romaji": "se",
+    "hint": "Kısa bir “se” sesi.",
+    "example": "せみ",
+    "translation": "ağustos böceği"
+  },
+  {
+    "front": "そ",
+    "romaji": "so",
+    "hint": "Kısa bir “so” sesi.",
+    "example": "そら",
+    "translation": "gökyüzü"
+  },
+  {
+    "front": "た",
+    "romaji": "ta",
+    "hint": "Kısa bir “ta” sesi.",
+    "example": "たまご",
+    "translation": "yumurta"
+  },
+  {
+    "front": "ち",
+    "romaji": "chi",
+    "hint": "“Çi” gibi.",
+    "example": "ちず",
+    "translation": "harita"
+  },
+  {
+    "front": "つ",
+    "romaji": "tsu",
+    "hint": "“T” ve “su” seslerini birleştir.",
+    "example": "つき",
+    "translation": "ay"
+  },
+  {
+    "front": "て",
+    "romaji": "te",
+    "hint": "Kısa bir “te” sesi.",
+    "example": "て",
+    "translation": "el"
+  },
+  {
+    "front": "と",
+    "romaji": "to",
+    "hint": "Kısa bir “to” sesi.",
+    "example": "とり",
+    "translation": "kuş"
+  },
+  {
+    "front": "な",
+    "romaji": "na",
+    "hint": "Kısa bir “na” sesi.",
+    "example": "なつ",
+    "translation": "yaz"
+  },
+  {
+    "front": "に",
+    "romaji": "ni",
+    "hint": "Kısa bir “ni” sesi.",
+    "example": "にく",
+    "translation": "et"
+  },
+  {
+    "front": "ぬ",
+    "romaji": "nu",
+    "hint": "Kısa bir “nu” sesi. Dudaklarını yuvarlama.",
+    "example": "ぬの",
+    "translation": "kumaş"
+  },
+  {
+    "front": "ね",
+    "romaji": "ne",
+    "hint": "Kısa bir “ne” sesi.",
+    "example": "ねこ",
+    "translation": "kedi"
+  },
+  {
+    "front": "の",
+    "romaji": "no",
+    "hint": "Kısa bir “no” sesi.",
+    "example": "のり",
+    "translation": "yosun"
+  },
+  {
+    "front": "は",
+    "romaji": "ha",
+    "hint": "Kısa bir “ha” sesi.",
+    "example": "はな",
+    "translation": "çiçek"
+  },
+  {
+    "front": "ひ",
+    "romaji": "hi",
+    "hint": "Kısa bir “hi” sesi.",
+    "example": "ひと",
+    "translation": "insan"
+  },
+  {
+    "front": "ふ",
+    "romaji": "fu",
+    "hint": "Dudaklarını hafifçe yuvarlayıp üfle. “Fu” ile “hu” arası.",
+    "example": "ふね",
+    "translation": "gemi"
+  },
+  {
+    "front": "へ",
+    "romaji": "he",
+    "hint": "Kısa bir “he” sesi.",
+    "example": "へや",
+    "translation": "oda"
+  },
+  {
+    "front": "ほ",
+    "romaji": "ho",
+    "hint": "Kısa bir “ho” sesi.",
+    "example": "ほし",
+    "translation": "yıldız"
+  },
+  {
+    "front": "ま",
+    "romaji": "ma",
+    "hint": "Kısa bir “ma” sesi.",
+    "example": "まち",
+    "translation": "kasaba"
+  },
+  {
+    "front": "み",
+    "romaji": "mi",
+    "hint": "Kısa bir “mi” sesi.",
+    "example": "みず",
+    "translation": "su"
+  },
+  {
+    "front": "む",
+    "romaji": "mu",
+    "hint": "Kısa bir “mu” sesi. Dudaklarını yuvarlama.",
+    "example": "むし",
+    "translation": "böcek"
+  },
+  {
+    "front": "め",
+    "romaji": "me",
+    "hint": "Kısa bir “me” sesi.",
+    "example": "め",
+    "translation": "göz"
+  },
+  {
+    "front": "も",
+    "romaji": "mo",
+    "hint": "Kısa bir “mo” sesi.",
+    "example": "もり",
+    "translation": "orman"
+  },
+  {
+    "front": "や",
+    "romaji": "ya",
+    "hint": "Kısa bir “ya” sesi.",
+    "example": "やま",
+    "translation": "dağ"
+  },
+  {
+    "front": "ゆ",
+    "romaji": "yu",
+    "hint": "Kısa bir “yu” sesi. Dudaklarını yuvarlama.",
+    "example": "ゆき",
+    "translation": "kar"
+  },
+  {
+    "front": "よ",
+    "romaji": "yo",
+    "hint": "Kısa bir “yo” sesi.",
+    "example": "よる",
+    "translation": "gece"
+  },
+  {
+    "front": "ら",
+    "romaji": "ra",
+    "hint": "Kısa bir “ra” sesi. Dilini damağına bir kez hafifçe vur.",
+    "example": "らいねん",
+    "translation": "gelecek yıl"
+  },
+  {
+    "front": "り",
+    "romaji": "ri",
+    "hint": "Kısa bir “ri” sesi. Dilini damağına bir kez hafifçe vur.",
+    "example": "りんご",
+    "translation": "elma"
+  },
+  {
+    "front": "る",
+    "romaji": "ru",
+    "hint": "Kısa bir “ru” sesi. Dilini damağına bir kez hafifçe vur. Dudaklarını yuvarlama.",
+    "example": "るす",
+    "translation": "evde olmama"
+  },
+  {
+    "front": "れ",
+    "romaji": "re",
+    "hint": "Kısa bir “re” sesi. Dilini damağına bir kez hafifçe vur.",
+    "example": "れいぞうこ",
+    "translation": "buzdolabı"
+  },
+  {
+    "front": "ろ",
+    "romaji": "ro",
+    "hint": "Kısa bir “ro” sesi. Dilini damağına bir kez hafifçe vur.",
+    "example": "ろく",
+    "translation": "altı"
+  },
+  {
+    "front": "わ",
+    "romaji": "wa",
+    "hint": "Kısa bir “wa” sesi.",
+    "example": "わたし",
+    "translation": "ben"
+  },
+  {
+    "front": "を",
+    "romaji": "wo",
+    "hint": "Klavyede wo yazılır, parçacık olarak o okunur. Örneğin 水を飲みます, “mizu o nomimasu” diye okunur.",
+    "example": "みずをのむ",
+    "translation": "su içmek"
+  },
+  {
+    "front": "ん",
+    "romaji": "n",
+    "hint": "Genizden gelen “n” sesi. Sonuna ünlü ekleme.",
+    "example": "ほん",
+    "translation": "kitap"
+  }
+]

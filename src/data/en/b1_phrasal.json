@@ -1,0 +1,182 @@
+[
+  {
+    "front": "bring up",
+    "meaning": "konuyu açmak",
+    "example": "I didn't want to bring up the delay during lunch.",
+    "translation": "Öğle yemeğinde gecikme konusunu açmak istemedim."
+  },
+  {
+    "front": "put off",
+    "meaning": "ertelemek",
+    "example": "We put off the visit until the weather improved.",
+    "translation": "Hava düzelene kadar ziyareti erteledik."
+  },
+  {
+    "front": "run out of",
+    "meaning": "-i bitirmek, elinde kalmamak",
+    "example": "We ran out of milk just before the guests arrived.",
+    "translation": "Konuklar gelmeden hemen önce sütümüz bitti."
+  },
+  {
+    "front": "look after",
+    "meaning": "ilgilenmek, göz kulak olmak",
+    "example": "My sister looked after the children while I was at work.",
+    "translation": "Ben işteyken çocuklara kız kardeşim baktı."
+  },
+  {
+    "front": "find out",
+    "meaning": "öğrenmek, ortaya çıkarmak",
+    "example": "I'll ask reception to find out when the tour starts.",
+    "translation": "Turun ne zaman başladığını öğrenmek için danışmaya soracağım."
+  },
+  {
+    "front": "figure out",
+    "meaning": "çözmek, akıl yürütüp anlamak",
+    "example": "I finally figured out why the door wouldn't lock.",
+    "translation": "Kapının neden kilitlenmediğini sonunda çözdüm."
+  },
+  {
+    "front": "carry on",
+    "meaning": "devam etmek",
+    "example": "She carried on talking after the lights went out.",
+    "translation": "Işıklar sönünce de konuşmaya devam etti."
+  },
+  {
+    "front": "pick up",
+    "meaning": "gidip almak",
+    "example": "Could you pick me up outside the station at six?",
+    "translation": "Beni altıda istasyonun önünden alabilir misin?"
+  },
+  {
+    "front": "drop off",
+    "meaning": "bir yere bırakmak",
+    "example": "I'll drop the parcel off on my way to work.",
+    "translation": "İşe giderken paketi bırakırım."
+  },
+  {
+    "front": "give up",
+    "meaning": "vazgeçmek, bırakmak",
+    "example": "He gave up coffee for a month to see if he'd sleep better.",
+    "translation": "Daha iyi uyuyup uyumayacağını görmek için bir ay kahveyi bıraktı."
+  },
+  {
+    "front": "turn down",
+    "meaning": "reddetmek",
+    "example": "I turned down the job because the commute was too long.",
+    "translation": "İşe gidip gelmek çok uzun süreceği için teklifi reddettim."
+  },
+  {
+    "front": "set up",
+    "meaning": "kurmak, hazırlamak",
+    "example": "We set up a shared folder for the photos.",
+    "translation": "Fotoğraflar için ortak bir klasör açtık."
+  },
+  {
+    "front": "look into",
+    "meaning": "araştırmak, incelemek",
+    "example": "The landlord promised to look into the noise upstairs.",
+    "translation": "Ev sahibi üst kattan gelen gürültünün nedenini araştıracağına söz verdi."
+  },
+  {
+    "front": "come across",
+    "meaning": "rastlamak",
+    "example": "I came across an old school photo while cleaning.",
+    "translation": "Temizlik yaparken eski bir okul fotoğrafına rastladım."
+  },
+  {
+    "front": "go over",
+    "meaning": "birlikte gözden geçirmek",
+    "example": "Could we go over the numbers before we speak to the client?",
+    "translation": "Müşteriyle konuşmadan önce rakamların üzerinden geçebilir miyiz?"
+  },
+  {
+    "front": "work out",
+    "meaning": "yoluna girmek",
+    "example": "I was nervous at first, but everything worked out.",
+    "translation": "Başta gergindim ama her şey yoluna girdi."
+  },
+  {
+    "front": "fill in",
+    "meaning": "boşlukları doldurmak",
+    "example": "Please fill in the form before your appointment.",
+    "translation": "Randevunuzdan önce formu doldurur musunuz?"
+  },
+  {
+    "front": "hand in",
+    "meaning": "teslim etmek",
+    "example": "Leo handed in his project a day early.",
+    "translation": "Leo projesini bir gün erken teslim etti."
+  },
+  {
+    "front": "point out",
+    "meaning": "dikkat çekmek, göstermek",
+    "example": "Ada pointed out a mistake in the address.",
+    "translation": "Ada adresteki bir hataya dikkat çekti."
+  },
+  {
+    "front": "keep up with",
+    "meaning": "ayak uydurmak",
+    "example": "I read the team chat to keep up with changes.",
+    "translation": "Değişikliklerden haberdar olmak için ekibin mesajlarını okuyorum."
+  },
+  {
+    "front": "get along with",
+    "meaning": "iyi geçinmek",
+    "example": "I get along with most of the people on my team.",
+    "translation": "Ekibimdeki insanların çoğuyla iyi geçiniyorum."
+  },
+  {
+    "front": "look forward to",
+    "meaning": "sabırsızlıkla beklemek",
+    "example": "I'm looking forward to seeing you on Friday.",
+    "translation": "Cuma günü görüşeceğimiz için çok heyecanlıyım."
+  },
+  {
+    "front": "deal with",
+    "meaning": "ele almak, uğraşmak",
+    "example": "Anita deals with booking problems at the front desk.",
+    "translation": "Rezervasyon sorunlarıyla resepsiyonda Anita ilgileniyor."
+  },
+  {
+    "front": "cut down on",
+    "meaning": "azaltmak",
+    "example": "We're trying to cut down on food waste at home.",
+    "translation": "Evde gıda israfını azaltmaya çalışıyoruz."
+  },
+  {
+    "front": "take over",
+    "meaning": "devralmak",
+    "example": "Can you take over the desk while I have lunch?",
+    "translation": "Ben öğle yemeğindeyken resepsiyona bakabilir misin?"
+  },
+  {
+    "front": "turn up",
+    "meaning": "çıkagelmek, gelmek",
+    "example": "Only six people turned up for the workshop.",
+    "translation": "Atölyeye sadece altı kişi geldi."
+  },
+  {
+    "front": "check in",
+    "meaning": "giriş işlemi yapmak",
+    "example": "You can check in at the hotel after two.",
+    "translation": "Otele ikiden sonra giriş yapabilirsiniz."
+  },
+  {
+    "front": "back up",
+    "meaning": "yedeklemek",
+    "example": "I back up my photos before I update my phone.",
+    "translation": "Telefonumu güncellemeden önce fotoğraflarımı yedeklerim."
+  },
+  {
+    "front": "take apart",
+    "meaning": "parçalarına ayırmak",
+    "example": "We took the chair apart so it would fit in the car.",
+    "translation": "Arabaya sığsın diye sandalyeyi söktük."
+  },
+  {
+    "front": "come up with",
+    "meaning": "düşünüp bulmak",
+    "example": "Mina came up with a cheaper way to get there.",
+    "translation": "Mina oraya gitmenin daha ucuz bir yolunu buldu."
+  }
+]

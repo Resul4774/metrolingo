@@ -1,0 +1,152 @@
+[
+  {
+    "front": "make a case for",
+    "meaning": "bir görüşü gerekçelerle savunmak",
+    "example": "She made a case for keeping the ticket office open at weekends.",
+    "translation": "Gişenin hafta sonları açık kalmasını gerekçeleriyle savundu."
+  },
+  {
+    "front": "challenge an assumption",
+    "meaning": "doğru kabul edilen bir düşünceyi sorgulamak",
+    "example": "The survey challenges the assumption that everyone prefers to book online.",
+    "translation": "Anket, herkesin internetten rezervasyon yapmayı tercih ettiği düşüncesini sorgulatıyor."
+  },
+  {
+    "front": "back up a claim",
+    "meaning": "bir iddiayı kanıtla desteklemek",
+    "example": "Can you back up that claim with figures from the last quarter?",
+    "translation": "Bu iddiayı son üç ayın verileriyle destekleyebilir misin?"
+  },
+  {
+    "front": "concede a point",
+    "meaning": "karşı tarafın bir noktada haklı olduğunu kabul etmek",
+    "example": "I'll concede that point about cost, but the waiting time still matters.",
+    "translation": "Maliyet konusunda haklısın, ama bekleme süresi de hâlâ önemli."
+  },
+  {
+    "front": "put forward a proposal",
+    "meaning": "bir öneri ortaya koymak",
+    "example": "The students put forward a proposal to share the rehearsal room.",
+    "translation": "Öğrenciler prova odasını ortak kullanmayı önerdi."
+  },
+  {
+    "front": "address an objection",
+    "meaning": "bir itiraza yanıt vermek",
+    "example": "The revised plan addresses the objection about noise after ten.",
+    "translation": "Güncellenen plan, ondan sonraki gürültüyle ilgili itiraza yanıt veriyor."
+  },
+  {
+    "front": "play devil's advocate",
+    "meaning": "tartışmayı sınamak için karşı görüşü savunmak",
+    "example": "Let me play devil's advocate for a moment: what if the room is too small?",
+    "translation": "Bir an karşı taraftan bakayım: Ya oda küçük gelirse?"
+  },
+  {
+    "front": "a valid concern",
+    "meaning": "yerinde bir kaygı",
+    "example": "Access on Sundays is a valid concern for people on late shifts.",
+    "translation": "Geç vardiyada çalışanların pazar günü erişim konusunda kaygılanması çok doğal."
+  },
+  {
+    "front": "weigh the pros and cons",
+    "meaning": "artılarıyla eksilerini tartmak",
+    "example": "We weighed the pros and cons before replacing the printed menus.",
+    "translation": "Basılı menüleri değiştirmeden önce işin artılarını ve eksilerini tarttık."
+  },
+  {
+    "front": "rule out an option",
+    "meaning": "bir seçeneği elemek",
+    "example": "Don't rule out a smaller venue until you've seen the layout.",
+    "translation": "Yerleşimi görmeden daha küçük bir mekânı eleme."
+  },
+  {
+    "front": "put something into perspective",
+    "meaning": "bir şeyi daha geniş çerçevede değerlendirmeyi sağlamak",
+    "example": "Seeing the yearly total put those small weekly charges into perspective.",
+    "translation": "Yıllık toplamı görünce o küçük haftalık ücretlerin aslında ne tuttuğunu anladım."
+  },
+  {
+    "front": "misleading comparison",
+    "meaning": "yanıltıcı kıyaslama",
+    "example": "Comparing one busy Saturday with an average weekday is a misleading comparison.",
+    "translation": "Yoğun bir cumartesiyi sıradan bir hafta içi günüyle kıyaslamak yanıltıcı olur."
+  },
+  {
+    "front": "a shared objective",
+    "meaning": "ortak bir hedef",
+    "example": "Fewer missed appointments is a shared objective, even if we disagree on the method.",
+    "translation": "Yöntemde anlaşamasak da kaçırılan randevuları azaltmak ortak hedefimiz."
+  },
+  {
+    "front": "appeal to",
+    "meaning": "bir duyguya veya düşünceye seslenmek",
+    "example": "The campaign appeals to people's sense of fairness.",
+    "translation": "Kampanya insanların adalet duygusuna sesleniyor."
+  },
+  {
+    "front": "on balance",
+    "meaning": "her şeyi tartınca",
+    "example": "On balance, I'd choose the later train with fewer changes.",
+    "translation": "Her şeyi tartınca daha geç kalkan ama daha az aktarmalı treni seçerdim."
+  },
+  {
+    "front": "to a certain extent",
+    "meaning": "bir ölçüye kadar",
+    "example": "I agree to a certain extent, but the rule would be hard to apply at busy stations.",
+    "translation": "Bir ölçüye kadar katılıyorum, ama kuralı yoğun istasyonlarda uygulamak zor olur."
+  },
+  {
+    "front": "within reason",
+    "meaning": "makul sınırlar içinde",
+    "example": "You can invite extra guests, within reason, if you let us know in advance.",
+    "translation": "Önceden haber verirsen makul sayıda ek misafir çağırabilirsin."
+  },
+  {
+    "front": "the main sticking point",
+    "meaning": "anlaşmanın önündeki asıl pürüz",
+    "example": "The main sticking point was who would cover repairs after the lease ended.",
+    "translation": "Asıl pürüz, kira bitince onarımları kimin karşılayacağıydı."
+  },
+  {
+    "front": "a fair trade-off",
+    "meaning": "dengeli bir ödünleşme",
+    "example": "A smaller room for a lower fee seemed like a fair trade-off.",
+    "translation": "Daha düşük ücret karşılığında daha küçük bir odayı kabul etmek makul geldi."
+  },
+  {
+    "front": "win someone over",
+    "meaning": "birini ikna edip desteğini kazanmak",
+    "example": "The trial won over staff who were worried about serving customers faster.",
+    "translation": "Deneme, müşterilere daha hızlı hizmet verme konusunda kaygılı çalışanları ikna etti."
+  },
+  {
+    "front": "build consensus",
+    "meaning": "ortak görüş oluşturmaya çalışmak",
+    "example": "We built consensus by asking each team what it could live with.",
+    "translation": "Her ekibe hangi şartları kabul edebileceğini sorarak ortak bir karara vardık."
+  },
+  {
+    "front": "stand your ground",
+    "meaning": "baskıya rağmen tutumunu korumak",
+    "example": "Leyla stood her ground when the supplier refused to replace the faulty parts.",
+    "translation": "Tedarikçi arızalı parçaları değiştirmeyi reddedince Leyla geri adım atmadı."
+  },
+  {
+    "front": "draw the line at",
+    "meaning": "bir konuda kesin sınır koymak",
+    "example": "I can swap shifts occasionally, but I draw the line at working every Sunday.",
+    "translation": "Ara sıra vardiya değiştirebilirim, ama her pazar çalışmayı kabul etmem."
+  },
+  {
+    "front": "for the sake of argument",
+    "meaning": "tartışma uğruna varsayalım ki",
+    "example": "Let's say, for the sake of argument, that we can hire another person.",
+    "translation": "Tartışmayı ilerletmek için bir kişiyi daha işe alabileceğimizi varsayalım."
+  },
+  {
+    "front": "point out a flaw",
+    "meaning": "bir aksaklığa veya kusura dikkat çekmek",
+    "example": "Okan pointed out a flaw in the plan: it left nobody at reception during lunch.",
+    "translation": "Okan plandaki bir açığı gösterdi: Öğle arasında danışmada kimse kalmıyordu."
+  }
+]

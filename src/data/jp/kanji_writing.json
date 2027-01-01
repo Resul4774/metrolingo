@@ -1,0 +1,363 @@
+[
+  {
+    "character": "一",
+    "strokes": 1,
+    "meaning": "bir",
+    "on": "イチ・イツ",
+    "kun": "ひと・ひとつ",
+    "example": {
+      "text": "一つ",
+      "furigana": "ひとつ",
+      "romaji": "hitotsu",
+      "translation": "bir tane",
+      "reading": "ひとつ",
+      "note": "一つ, いち ile kurulmaz. Bir nesneyi sayarken ひとつ de."
+    }
+  },
+  {
+    "character": "二",
+    "strokes": 2,
+    "meaning": "iki",
+    "on": "ニ",
+    "kun": "ふた・ふたつ",
+    "example": {
+      "text": "二つ",
+      "furigana": "ふたつ",
+      "romaji": "futatsu",
+      "translation": "iki tane",
+      "reading": "ふたつ",
+      "note": "二つ, に ile kurulmaz. İki nesneyi sayarken ふたつ de."
+    }
+  },
+  {
+    "character": "三",
+    "strokes": 3,
+    "meaning": "üç",
+    "on": "サン",
+    "kun": "み・みっつ",
+    "example": {
+      "text": "三つ",
+      "furigana": "みっつ",
+      "romaji": "mittsu",
+      "translation": "üç tane",
+      "reading": "みっつ",
+      "note": "三つ, さん ile kurulmaz. Üç nesneyi sayarken みっつ de."
+    }
+  },
+  {
+    "character": "四",
+    "strokes": 5,
+    "meaning": "dört",
+    "on": "シ",
+    "kun": "よ・よん・よっつ",
+    "example": {
+      "text": "四月",
+      "furigana": "しがつ",
+      "romaji": "shigatsu",
+      "translation": "nisan",
+      "reading": "しがつ",
+      "note": "Nisan derken 四, よん yerine し okunur. Birlikte しがつ de."
+    }
+  },
+  {
+    "character": "五",
+    "strokes": 4,
+    "meaning": "beş",
+    "on": "ゴ",
+    "kun": "いつ・いつつ",
+    "example": {
+      "text": "五月",
+      "furigana": "ごがつ",
+      "romaji": "gogatsu",
+      "translation": "mayıs",
+      "reading": "ごがつ"
+    }
+  },
+  {
+    "character": "六",
+    "strokes": 4,
+    "meaning": "altı",
+    "on": "ロク",
+    "kun": "む・むっつ",
+    "example": {
+      "text": "六月",
+      "furigana": "ろくがつ",
+      "romaji": "rokugatsu",
+      "translation": "haziran",
+      "reading": "ろくがつ",
+      "note": "Ay adı olarak 六月, ろくがつ okunur."
+    }
+  },
+  {
+    "character": "七",
+    "strokes": 2,
+    "meaning": "yedi",
+    "on": "シチ",
+    "kun": "なな・なの",
+    "example": {
+      "text": "七月",
+      "furigana": "しちがつ",
+      "romaji": "shichigatsu",
+      "translation": "temmuz",
+      "reading": "しちがつ",
+      "note": "Temmuz derken 七, なな yerine しち okunur."
+    }
+  },
+  {
+    "character": "八",
+    "strokes": 2,
+    "meaning": "sekiz",
+    "on": "ハチ",
+    "kun": "や・やっつ",
+    "example": {
+      "text": "八月",
+      "furigana": "はちがつ",
+      "romaji": "hachigatsu",
+      "translation": "ağustos",
+      "reading": "はちがつ"
+    }
+  },
+  {
+    "character": "九",
+    "strokes": 2,
+    "meaning": "dokuz",
+    "on": "キュウ・ク",
+    "kun": "ここの・ここのつ",
+    "example": {
+      "text": "九月",
+      "furigana": "くがつ",
+      "romaji": "kugatsu",
+      "translation": "eylül",
+      "reading": "くがつ",
+      "note": "Eylül derken 九, きゅう yerine く okunur."
+    }
+  },
+  {
+    "character": "十",
+    "strokes": 2,
+    "meaning": "on",
+    "on": "ジュウ",
+    "kun": "とお",
+    "example": {
+      "text": "十月",
+      "furigana": "じゅうがつ",
+      "romaji": "juugatsu",
+      "translation": "ekim",
+      "reading": "じゅうがつ"
+    }
+  },
+  {
+    "character": "日",
+    "strokes": 4,
+    "meaning": "gün, güneş",
+    "on": "ニチ・ジツ",
+    "kun": "ひ・か",
+    "example": {
+      "text": "日本",
+      "furigana": "にほん",
+      "romaji": "nihon",
+      "translation": "Japonya",
+      "reading": "にほん",
+      "note": "日本 sözcüğünde 日, にち yerine に olarak duyulur. にほん diye birlikte söyle."
+    }
+  },
+  {
+    "character": "月",
+    "strokes": 4,
+    "meaning": "ay",
+    "on": "ゲツ・ガツ",
+    "kun": "つき",
+    "example": {
+      "text": "月曜日",
+      "furigana": "げつようび",
+      "romaji": "getsuyoubi",
+      "translation": "pazartesi",
+      "reading": "げつようび"
+    }
+  },
+  {
+    "character": "火",
+    "strokes": 4,
+    "meaning": "ateş",
+    "on": "カ",
+    "kun": "ひ",
+    "example": {
+      "text": "火曜日",
+      "furigana": "かようび",
+      "romaji": "kayoubi",
+      "translation": "salı",
+      "reading": "かようび"
+    }
+  },
+  {
+    "character": "水",
+    "strokes": 4,
+    "meaning": "su",
+    "on": "スイ",
+    "kun": "みず",
+    "example": {
+      "text": "水曜日",
+      "furigana": "すいようび",
+      "romaji": "suiyoubi",
+      "translation": "çarşamba",
+      "reading": "すいようび"
+    }
+  },
+  {
+    "character": "木",
+    "strokes": 4,
+    "meaning": "ağaç, odun",
+    "on": "モク・ボク",
+    "kun": "き・こ",
+    "example": {
+      "text": "木曜日",
+      "furigana": "もくようび",
+      "romaji": "mokuyoubi",
+      "translation": "perşembe",
+      "reading": "もくようび"
+    }
+  },
+  {
+    "character": "金",
+    "strokes": 8,
+    "meaning": "altın, para",
+    "on": "キン・コン",
+    "kun": "かね・かな",
+    "example": {
+      "text": "金曜日",
+      "furigana": "きんようび",
+      "romaji": "kinyoubi",
+      "translation": "cuma",
+      "reading": "きんようび"
+    }
+  },
+  {
+    "character": "土",
+    "strokes": 3,
+    "meaning": "toprak",
+    "on": "ド・ト",
+    "kun": "つち",
+    "example": {
+      "text": "土曜日",
+      "furigana": "どようび",
+      "romaji": "doyoubi",
+      "translation": "cumartesi",
+      "reading": "どようび"
+    }
+  },
+  {
+    "character": "人",
+    "strokes": 2,
+    "meaning": "insan, kişi",
+    "on": "ジン・ニン",
+    "kun": "ひと",
+    "example": {
+      "text": "日本人",
+      "furigana": "にほんじん",
+      "romaji": "nihonjin",
+      "translation": "Japon (kişi)",
+      "reading": "にほんじん"
+    }
+  },
+  {
+    "character": "大",
+    "strokes": 3,
+    "meaning": "büyük",
+    "on": "ダイ・タイ",
+    "kun": "おお・おおきい",
+    "example": {
+      "text": "大学",
+      "furigana": "だいがく",
+      "romaji": "daigaku",
+      "translation": "üniversite",
+      "reading": "だいがく"
+    }
+  },
+  {
+    "character": "小",
+    "strokes": 3,
+    "meaning": "küçük",
+    "on": "ショウ",
+    "kun": "ちいさい・こ・お",
+    "example": {
+      "text": "小学校",
+      "furigana": "しょうがっこう",
+      "romaji": "shougakkou",
+      "translation": "ilkokul",
+      "reading": "しょうがっこう"
+    }
+  },
+  {
+    "character": "上",
+    "strokes": 3,
+    "meaning": "üst, yukarı",
+    "on": "ジョウ",
+    "kun": "うえ・あがる・あげる",
+    "example": {
+      "text": "上着",
+      "furigana": "うわぎ",
+      "romaji": "uwagi",
+      "translation": "ceket · 上 bu kelimede うわ okunur.",
+      "reading": "うわぎ",
+      "note": "上着 için うわぎ okunuşunu bir bütün olarak öğren. Üstüne giydiğin ceket gibi bir giysiyi söyler."
+    }
+  },
+  {
+    "character": "下",
+    "strokes": 3,
+    "meaning": "alt, aşağı",
+    "on": "カ・ゲ",
+    "kun": "した・さがる・さげる",
+    "example": {
+      "text": "地下",
+      "furigana": "ちか",
+      "romaji": "chika",
+      "translation": "yer altı",
+      "reading": "ちか"
+    }
+  },
+  {
+    "character": "山",
+    "strokes": 3,
+    "meaning": "dağ",
+    "on": "サン",
+    "kun": "やま",
+    "example": {
+      "text": "富士山",
+      "furigana": "ふじさん",
+      "romaji": "fujisan",
+      "translation": "Fuji Dağı",
+      "reading": "ふじさん",
+      "note": "Burada 山, やま yerine on okunuşuyla さん diye okunur. Tam adı ふじさん."
+    }
+  },
+  {
+    "character": "川",
+    "strokes": 3,
+    "meaning": "nehir",
+    "on": "セン",
+    "kun": "かわ",
+    "example": {
+      "text": "小川",
+      "furigana": "おがわ",
+      "romaji": "ogawa",
+      "translation": "dere",
+      "reading": "おがわ",
+      "note": "小川 “dere” demek. 川 bu birleşikte かわ yerine がわ okunur."
+    }
+  },
+  {
+    "character": "本",
+    "strokes": 5,
+    "meaning": "kitap, köken",
+    "on": "ホン",
+    "kun": "もと",
+    "example": {
+      "text": "本屋",
+      "furigana": "ほんや",
+      "romaji": "honya",
+      "translation": "kitapçı",
+      "reading": "ほんや"
+    }
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "front": "menu",
+    "hint": "menyuu",
+    "meaning": "menü",
+    "example": "Could we see the menu, please?",
+    "translation": "Menüye bakabilir miyiz?"
+  },
+  {
+    "front": "order",
+    "hint": "ordır",
+    "meaning": "sipariş vermek",
+    "example": "Are you ready to order?",
+    "translation": "Sipariş vermeye hazır mısınız?"
+  },
+  {
+    "front": "bill",
+    "hint": "bil",
+    "meaning": "hesap",
+    "example": "Could we have the bill, please?",
+    "translation": "Hesabı alabilir miyiz?"
+  },
+  {
+    "front": "tip",
+    "hint": "tip",
+    "meaning": "bahşiş",
+    "example": "We left a tip on the table.",
+    "translation": "Masada bahşiş bıraktık."
+  },
+  {
+    "front": "coffee",
+    "hint": "kofi",
+    "meaning": "kahve",
+    "example": "I have coffee with milk.",
+    "translation": "Kahveyi sütlü içerim."
+  },
+  {
+    "front": "tea",
+    "hint": "tii",
+    "meaning": "çay",
+    "example": "Would you like some tea?",
+    "translation": "Biraz çay ister misin?"
+  },
+  {
+    "front": "water",
+    "hint": "votır",
+    "meaning": "su",
+    "example": "Can I have a glass of water?",
+    "translation": "Bir bardak su alabilir miyim?"
+  },
+  {
+    "front": "bread",
+    "hint": "bred",
+    "meaning": "ekmek",
+    "example": "We need some bread for dinner.",
+    "translation": "Akşam yemeği için ekmek lazım."
+  },
+  {
+    "front": "cheese",
+    "hint": "çiiz",
+    "meaning": "peynir",
+    "example": "This sandwich has cheese in it.",
+    "translation": "Bu sandviçin içinde peynir var."
+  },
+  {
+    "front": "soup",
+    "hint": "suup",
+    "meaning": "çorba",
+    "example": "The soup is really hot.",
+    "translation": "Çorba çok sıcak."
+  },
+  {
+    "front": "sandwich",
+    "hint": "sendviç",
+    "meaning": "sandviç",
+    "example": "I'll have a chicken sandwich.",
+    "translation": "Tavuklu sandviç alayım."
+  },
+  {
+    "front": "salad",
+    "hint": "selıd",
+    "meaning": "salata",
+    "example": "Let's share a salad.",
+    "translation": "Bir salatayı paylaşalım."
+  },
+  {
+    "front": "dessert",
+    "hint": "dizört",
+    "meaning": "tatlı",
+    "example": "Do you have ice cream for dessert?",
+    "translation": "Tatlı olarak dondurmanız var mı?"
+  },
+  {
+    "front": "slice",
+    "hint": "slays",
+    "meaning": "dilim",
+    "example": "I'd like a slice of lemon cake.",
+    "translation": "Bir dilim limonlu kek istiyorum."
+  },
+  {
+    "front": "cup",
+    "hint": "kap",
+    "meaning": "fincan",
+    "example": "She brought me a cup of coffee.",
+    "translation": "Bana bir fincan kahve getirdi."
+  },
+  {
+    "front": "bottle",
+    "hint": "batıl",
+    "meaning": "şişe",
+    "example": "I bought a bottle of orange juice.",
+    "translation": "Bir şişe portakal suyu aldım."
+  },
+  {
+    "front": "for here",
+    "hint": "for hiır",
+    "meaning": "burada yemek veya içmek için",
+    "example": "Is that for here or to go?",
+    "translation": "Burada mı, paket mi?"
+  },
+  {
+    "front": "to go",
+    "hint": "tu gou",
+    "meaning": "paket olarak",
+    "example": "A small coffee to go, please.",
+    "translation": "Paket küçük bir kahve alabilir miyim?"
+  },
+  {
+    "front": "without",
+    "hint": "vidaut",
+    "meaning": "olmadan, -siz",
+    "example": "I'd like it without sugar.",
+    "translation": "Şekersiz olsun, lütfen."
+  },
+  {
+    "front": "table for two",
+    "hint": "teybıl for tuu",
+    "meaning": "iki kişilik masa",
+    "example": "Do you have a table for two by the window?",
+    "translation": "Pencere kenarında iki kişilik masanız var mı?"
+  },
+  {
+    "front": "price",
+    "hint": "prays",
+    "meaning": "fiyat",
+    "example": "The price is on the label.",
+    "translation": "Fiyat etikette yazıyor."
+  },
+  {
+    "front": "cheap",
+    "hint": "çiip",
+    "meaning": "ucuz",
+    "example": "These socks are quite cheap.",
+    "translation": "Bu çoraplar epey ucuz."
+  },
+  {
+    "front": "expensive",
+    "hint": "ikspensiv",
+    "meaning": "pahalı",
+    "example": "That coat is too expensive for me.",
+    "translation": "O mont bana göre çok pahalı."
+  },
+  {
+    "front": "sale",
+    "hint": "seyl",
+    "meaning": "indirim",
+    "example": "These shoes are on sale today.",
+    "translation": "Bu ayakkabılar bugün indirimde."
+  },
+  {
+    "front": "receipt",
+    "hint": "risiit",
+    "meaning": "fiş",
+    "example": "Keep the receipt in case you want to return it.",
+    "translation": "İade etmek istersen diye fişi sakla."
+  },
+  {
+    "front": "cash",
+    "hint": "keş",
+    "meaning": "nakit",
+    "example": "Do you have any cash for the market?",
+    "translation": "Pazarda kullanmak için nakdin var mı?"
+  },
+  {
+    "front": "pay by card",
+    "hint": "pey bay kard",
+    "meaning": "kartla ödemek",
+    "example": "Can I pay by card here?",
+    "translation": "Burada kartla ödeyebilir miyim?"
+  },
+  {
+    "front": "change",
+    "hint": "çeync",
+    "meaning": "para üstü",
+    "example": "Here's your change.",
+    "translation": "Buyurun, para üstünüz."
+  },
+  {
+    "front": "size",
+    "hint": "sayz",
+    "meaning": "beden, numara",
+    "example": "What size do you wear?",
+    "translation": "Kaç beden giyiyorsun?"
+  },
+  {
+    "front": "try on",
+    "hint": "tray on",
+    "meaning": "üzerinde denemek",
+    "example": "Can I try on this jacket?",
+    "translation": "Bu ceketi deneyebilir miyim?"
+  },
+  {
+    "front": "fitting room",
+    "hint": "fitinğ ruum",
+    "meaning": "deneme kabini",
+    "example": "The fitting room is at the back.",
+    "translation": "Deneme kabini arka tarafta."
+  },
+  {
+    "front": "fit",
+    "hint": "fit",
+    "meaning": "bedeni uymak",
+    "example": "These jeans fit me well.",
+    "translation": "Bu kot pantolon üzerime tam oldu."
+  },
+  {
+    "front": "too small",
+    "hint": "tuu smol",
+    "meaning": "fazla küçük",
+    "example": "These gloves are too small for me.",
+    "translation": "Bu eldivenler bana küçük geliyor."
+  },
+  {
+    "front": "return",
+    "hint": "ritörn",
+    "meaning": "iade etmek",
+    "example": "I'd like to return this shirt.",
+    "translation": "Bu gömleği iade etmek istiyorum."
+  },
+  {
+    "front": "swap",
+    "hint": "svap",
+    "meaning": "değiş tokuş etmek",
+    "example": "Can we swap seats?",
+    "translation": "Yer değiştirebilir miyiz?"
+  },
+  {
+    "front": "trolley",
+    "hint": "troli",
+    "meaning": "alışveriş arabası",
+    "example": "Let's get a trolley for the heavy bags.",
+    "translation": "Ağır poşetler için alışveriş arabası alalım."
+  },
+  {
+    "front": "shelf",
+    "hint": "şelf",
+    "meaning": "raf",
+    "example": "The jam is on the top shelf.",
+    "translation": "Reçel en üst rafta."
+  },
+  {
+    "front": "out of stock",
+    "hint": "aut ıv stok",
+    "meaning": "stokta yok",
+    "example": "The blue bags are out of stock.",
+    "translation": "Mavi çantalar stokta yok."
+  },
+  {
+    "front": "cashier",
+    "hint": "keşiır",
+    "meaning": "kasiyer",
+    "example": "Give the coupon to the cashier.",
+    "translation": "Kuponu kasiyere ver."
+  },
+  {
+    "front": "fresh",
+    "hint": "freş",
+    "meaning": "taze",
+    "example": "We buy fresh fruit at the market.",
+    "translation": "Pazardan taze meyve alıyoruz."
+  }
+]

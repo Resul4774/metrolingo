@@ -1,0 +1,822 @@
+[
+  {
+    "id": "jp/n1-bridge",
+    "title": "橋を閉じるという決断",
+    "titleTr": "Köprüyü kapatma kararı",
+    "level": "N1",
+    "readTime": "3 dk",
+    "contextTr": "Küçük bir kıyı kentinin belediye kurulu, ulaşımı aksatan bir kararı görüşüyor. Hangi kararın hangi aşamada kesinleştiğine dikkat et.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "点検員が橋脚の亀裂を",
+            "reading": "てんけんいんがきょうきゃくのきれつを",
+            "romaji": "tenken'in ga kyoukyaku no kiretsu o",
+            "meaningTr": "denetçinin köprü ayağında bulduğu çatlağı",
+            "note": "橋脚, köprüyü alttan taşıyan ayak. Çatlağın yeri, toplantının neden acil olduğunu açıklıyor."
+          },
+          {
+            "surface": "委員会に報告した",
+            "reading": "いいんかいにほうこくした",
+            "romaji": "iinkai ni houkoku shita",
+            "meaningTr": "kurula bildirdi",
+            "note": "に, teknik raporu kimin aldığını gösteriyor. Köprüyü kapatma kararını denetçi tek başına almıyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Denetçi, köprünün ayaklarında çatlak bulduğunu kurula bildirdi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "補修計画がまとまるまで",
+            "reading": "ほしゅうけいかくがまとまるまで",
+            "romaji": "hoshuu keikaku ga matomaru made",
+            "meaningTr": "onarım planı kesinleşene kadar",
+            "note": "まとまる, taslağın karara bağlanabilecek bir bütüne kavuşması. まで kısıtın ilk zaman sınırını kuruyor."
+          },
+          {
+            "surface": "市は通行の制限を余儀なくされた",
+            "reading": "しはつうこうのせいげんをよぎなくされた",
+            "romaji": "shi wa tsuukou no seigen o yoginaku sareta",
+            "meaningTr": "belediye geçişi sınırlamak zorunda kaldı",
+            "note": "制限を余儀なくされた ile yöneticilerin bunu isteyerek değil, güvenlik nedeniyle yaptığını öğreniyoruz."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Kent yönetimi, onarım planı hazırlanana kadar erişimi kısıtlamak zorunda kaldı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "ただし委員会は詳しい調査が済むまで",
+            "reading": "ただしいいんかいはくわしいちょうさがすむまで",
+            "romaji": "tadashi iinkai wa kuwashii chousa ga sumu made",
+            "meaningTr": "ancak kurul, ayrıntılı inceleme bitene dek",
+            "note": "ただし, geçici kısıt kararına ek bir çekince getiriyor. İnceleme daha bitmemiş."
+          },
+          {
+            "surface": "再開時期の公表を留保した",
+            "reading": "さいかいじきのこうひょうをりゅうほした",
+            "romaji": "saikai jiki no kouhyou o ryuuho shita",
+            "meaningTr": "yeniden açılış tarihini açıklamayı erteledi",
+            "note": "留保した bir tarihi şimdilik açıklamayacaklarını bildiriyor. Köprünün asla açılmayacağı sonucuna varmıyoruz."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Ancak kurul, daha ayrıntılı inceleme yapılana dek yeniden açılma tarihi açıklamayı erteledi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "代替経路を確保すべく",
+            "reading": "だいたいけいろをかくほすべく",
+            "romaji": "daitai keiro o kakuho subeku",
+            "meaningTr": "alternatif ulaşım güzergâhı sağlamak amacıyla",
+            "note": "すべく, 確保する işini resmî bir hedef olarak öne alıyor. Önce amaç, sonra atılan adım geliyor."
+          },
+          {
+            "surface": "市はバス会社と折衝を始めた",
+            "reading": "しはバスがいしゃとせっしょうをはじめた",
+            "romaji": "shi wa basu gaisha to sesshou o hajimeta",
+            "meaningTr": "belediye otobüs şirketiyle müzakereye başladı",
+            "note": "折衝, iki tarafın şartları uzlaştırmak için yürüttüğü görüşmeler. Şirket henüz kabul etmiş sayılmıyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Belediye başka bir güzergâhı güvenceye almak amacıyla otobüs şirketiyle müzakere başlattı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "代替の便が確保されない場合",
+            "reading": "だいたいのびんがかくほされないばあい",
+            "romaji": "daitai no bin ga kakuho sarenai baai",
+            "meaningTr": "alternatif sefer sağlanmazsa",
+            "note": "便 burada tek bir kalkıştan ziyade ulaşım hizmetini anlatıyor. 場合 ile korkulan durum tanımlanıyor."
+          },
+          {
+            "surface": "商店主は客足を懸念すると伝えた",
+            "reading": "しょうてんしゅはきゃくあしをけねんするとつたえた",
+            "romaji": "shoutenshu wa kyakuashi o kenen suru to tsutaeta",
+            "meaningTr": "dükkân sahipleri müşteri akışının azalmasından endişelendiklerini bildirdi",
+            "note": "客足, dükkânlara gelen giden insanların akışı. 懸念 resmî görüşmede dile getirilen kaygıyı taşıyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Çevredeki dükkân sahipleri, servis gelmezse müşteri sayısından kaygı duyduklarını iletti."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "折衝の末、市が費用の一部を負担する条件で",
+            "reading": "せっしょうのすえ、しがひようのいちぶをふたんするじょうけんで",
+            "romaji": "sesshou no sue, shi ga hiyou no ichibu o futan suru jouken de",
+            "meaningTr": "müzakere sonunda, masrafın bir kısmını kent üstlenirse",
+            "note": "末, süreç biraz sürdükten sonra ulaşılan sonucu hazırlıyor. Koşul, masrafın nasıl bölüneceğine dair."
+          },
+          {
+            "surface": "増便の合意が成立した",
+            "reading": "ぞうびんのごういがせいりつした",
+            "romaji": "zoubin no goui ga seiritsu shita",
+            "meaningTr": "ek seferlerde anlaşmaya varıldı",
+            "note": "増便, araç sayısından çok kalkışların artırılması. 成立した artık uzlaşmanın kurulduğunu bildiriyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Görüşmeler sonucunda masrafın bir kısmını kentin karşılaması koşuluyla ek servis konusunda anlaşmaya varıldı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "補修期間のいかんにかかわらず",
+            "reading": "ほしゅうきかんのいかんにかかわらず",
+            "romaji": "hoshuu kikan no ikan ni kakawarazu",
+            "meaningTr": "onarımın süresi ne olursa olsun",
+            "note": "いかんにかかわらず, duyuru kararını onarımın uzunluğuna bağlamıyor. Süre kısa da olsa bilgi verilecek."
+          },
+          {
+            "surface": "増便はすぐ公表すると委員長は述べた",
+            "reading": "ぞうびんはすぐこうひょうするといいんちょうはのべた",
+            "romaji": "zoubin wa sugu kouhyou suru to iinchou wa nobeta",
+            "meaningTr": "kurul başkanı ek seferleri hemen duyuracaklarını söyledi",
+            "note": "と述べた daha resmî biçimde bir beyanı aktarıyor. Burada açıklanan şey köprünün açılış tarihi değil."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Kurulun başkanı, onarımın ne kadar süreceğinden bağımsız olarak ek seferlerin hemen duyurulacağını söyledi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "帰り際、ある商店主は",
+            "reading": "かえりぎわ、あるしょうてんしゅは",
+            "romaji": "kaerigiwa, aru shoutenshu wa",
+            "meaningTr": "tam ayrılırken bir dükkân sahibi",
+            "note": "帰り際 son konuşmanın kısa anını işaret ediyor. ある ile adını bilmediğimiz bir kişiyi tanıtıyor."
+          },
+          {
+            "surface": "交通の早い復旧を願ってやまないと語った",
+            "reading": "こうつうのはやいふっきゅうをねがってやまないとかたった",
+            "romaji": "koutsuu no hayai fukkyuu o negatte yamanai to katatta",
+            "meaningTr": "ulaşımın bir an önce düzelmesini yürekten dilediğini söyledi",
+            "note": "願ってやまない, dükkân sahibinin umudunun güçlü ve süreğen olduğunu duyuruyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Ayrılırlarken bir dükkân sahibi, kentin ulaşımının bir an önce düzelmesini yürekten dilediğini söyledi."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Kurul hangi bilgiyi açıklamayı sonraya bıraktı?",
+        "optionsTr": [
+          "Denetçinin bulduğu çatlağı",
+          "Köprünün yeniden açılacağı tarihi",
+          "Ek seferlerin hangi şirketle görüşüldüğünü"
+        ],
+        "answer": 1,
+        "feedbackTr": "再開時期の公表を留保した, yeniden açılış zamanının henüz açıklanmayacağını gösteriyor.",
+        "evidence": 3
+      },
+      {
+        "promptTr": "Otobüs şirketiyle anlaşmanın koşulu neydi?",
+        "optionsTr": [
+          "Köprünün aynı gün açılması",
+          "Dükkân sahiplerinin yeni araç almaları",
+          "Belediyenin masrafın bir bölümünü üstlenmesi"
+        ],
+        "answer": 2,
+        "feedbackTr": "費用の一部を負担する条件で, belediyenin ek sefer ücretlerine katkısını koşul olarak veriyor.",
+        "evidence": 6
+      },
+      {
+        "promptTr": "Ek seferlerin açıklanması onarımın süresine nasıl bağlandı?",
+        "optionsTr": [
+          "Süresi ne olursa olsun hemen açıklanacak.",
+          "Yalnız onarım bir ayı geçerse açıklanacak.",
+          "Ancak köprü açılınca açıklanacak."
+        ],
+        "answer": 0,
+        "feedbackTr": "いかんにかかわらず ile onarım süresinden bağımsız, hemen duyurulacak bir karar anlatılıyor.",
+        "evidence": 7
+      }
+    ]
+  },
+  {
+    "id": "jp/n1-archive",
+    "title": "声を残すということ",
+    "titleTr": "Sesleri gelecek kuşaklara bırakmak",
+    "level": "N1",
+    "readTime": "3 dk",
+    "contextTr": "Bir arşiv topladığı mahalle kayıtlarını herkese açmayı değerlendiriyor. Koruma, izin ve erişim arasındaki bağı izle.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "資料館は昔録音した住民の証言を",
+            "reading": "しりょうかんはむかしろくおんしたじゅうみんのしょうげんを",
+            "romaji": "shiryoukan wa mukashi rokuon shita juumin no shougen o",
+            "meaningTr": "arşiv, eskiden kaydedilmiş mahalle sakinlerinin tanıklıklarını",
+            "note": "証言 bu metinde mahkeme ifadesi kadar resmî olmak zorunda değil. Yaşananları kendi sesleriyle anlatıyorlar."
+          },
+          {
+            "surface": "少しずつ分類していた",
+            "reading": "すこしずつぶんるいしていた",
+            "romaji": "sukoshizutsu bunrui shite ita",
+            "meaningTr": "yavaş yavaş sınıflandırıyordu",
+            "note": "少しずつ, kayıtları bir seferde değil, etap etap düzenlediklerini hissettiriyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Arşiv, mahalle sakinlerinin yıllar önce kaydedilmiş anlatılarını tasnif ediyordu."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "作業は録音の保存にとどまらず",
+            "reading": "さぎょうはろくおんのほぞんにとどまらず",
+            "romaji": "sagyou wa rokuon no hozon ni todomarazu",
+            "meaningTr": "çalışma kayıtları saklamakla sınırlı kalmayıp",
+            "note": "にとどまらず ilk hedefi sınır olarak gösteriyor. Ekip artık salt korumadan daha fazlasını düşünüyor."
+          },
+          {
+            "surface": "一般への公開も視野に入れた",
+            "reading": "いっぱんへのこうかいもしやにいれた",
+            "romaji": "ippan e no koukai mo shiya ni ireta",
+            "meaningTr": "halka açmayı da gündemine aldı",
+            "note": "視野に入れる, bir olasılığı planların içine almak. Kayıtların hemen yayımlandığını söylemiyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Çalışma kayıtları korumakla sınırlı kalmayıp halka açma ihtimalini de kapsadı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "ところが当時の同意書の中には",
+            "reading": "ところがとうじのどういしょのなかには",
+            "romaji": "tokoroga touji no douisho no naka ni wa",
+            "meaningTr": "fakat o dönemin izin formlarının bazılarında",
+            "note": "中には ile tüm formları aynı kefeye koymadan belirli bir gruptan söz ediyor."
+          },
+          {
+            "surface": "ネット公開への言及がないものもあった",
+            "reading": "ネットこうかいへのげんきゅうがないものもあった",
+            "romaji": "netto koukai e no genkyuu ga nai mono mo atta",
+            "meaningTr": "internette yayıma değinmeyenler de vardı",
+            "note": "言及がない, bu olasılığın metinde ele alınmadığını söylüyor. Bu sessizlik otomatik izin sayılmadı."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Ancak eski izin formlarının bazılarında çevrimiçi yayımdan söz edilmiyordu."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "研究員の一人は、改めて許可を取らずに公開するのは",
+            "reading": "けんきゅういんのひとりは、あらためてきょかをとらずにこうかいするのは",
+            "romaji": "kenkyuuin no hitori wa, aratamete kyoka o torazu ni koukai suru no wa",
+            "meaningTr": "araştırmacılardan birine göre, yeniden izin almadan yayımlamak",
+            "note": "改めて, eski onayın üzerine yeni bir izin istenmesini anlatıyor. 取らずに bu adımın atlanması."
+          },
+          {
+            "surface": "無責任極まりないと指摘した",
+            "reading": "むせきにんきわまりないとしてきした",
+            "romaji": "musekinin kiwamarinai to shiteki shita",
+            "meaningTr": "son derece sorumsuzca diye belirtti",
+            "note": "無責任極まりない güçlü bir kınama. Araştırmacı yalnızca küçük bir usul hatasından söz etmiyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Araştırmacılardan biri, yeni izin olmadan yayımlamanın sorumsuzluğun daniskası olacağını söyledi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "公開の基準を定めるべく",
+            "reading": "こうかいのきじゅんをさだめるべく",
+            "romaji": "koukai no kijun o sadameru beku",
+            "meaningTr": "yayımlama ölçütlerini belirlemek amacıyla",
+            "note": "定めるべく, görüş istemenin uzun vadeli amacını belirtiyor. İzin durumlarına göre ölçüt çıkaracaklar."
+          },
+          {
+            "surface": "資料館は専門の委員会に諮問した",
+            "reading": "しりょうかんはせんもんのいいんかいにしもんした",
+            "romaji": "shiryoukan wa senmon no iinkai ni shimon shita",
+            "meaningTr": "arşiv uzman komisyonun resmî görüşünü istedi",
+            "note": "諮問する, uzman bir kurula kurumsal olarak danışmak. Kurulun görüşü bir sonraki adımı şekillendiriyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Arşiv, yayımlanacak kayıtları seçme ölçütlerini belirlemek üzere uzman bir kurula danıştı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "資料としての価値のいかんにかかわらず",
+            "reading": "しりょうとしてのかちのいかんにかかわらず",
+            "romaji": "shiryou to shite no kachi no ikan ni kakawarazu",
+            "meaningTr": "belge değeri ne olursa olsun",
+            "note": "いかんにかかわらず ile kaydın tarihi değerinin izin kuralını değiştirmeyeceği açıklanıyor."
+          },
+          {
+            "surface": "同意のない録音はネットでは公開しないよう勧めた",
+            "reading": "どういのないろくおんはネットではこうかいしないようすすめた",
+            "romaji": "doui no nai rokuon wa netto de wa koukai shinai you susumeta",
+            "meaningTr": "rızası alınmayan kayıtları internette yayımlamamayı tavsiye etti",
+            "note": "ネットでは ifadesi internet üzerinden erişimi kapsıyor. Kayıtların arşivden silinmesi önerilmiyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Kurul, kaydın değerine bakılmaksızın izin yoksa çevrimiçi yayımlanmamasını önerdi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "資料館は同意の確認できた録音を使い",
+            "reading": "しりょうかんはどういのかくにんできたろくおんをつかい",
+            "romaji": "shiryoukan wa doui no kakunin dekita rokuon o tsukai",
+            "meaningTr": "arşiv, rızası doğrulanmış kayıtları kullanarak",
+            "note": "確認できた, iznin belgelerden gerçekten saptandığını söylüyor. Bütün koleksiyonu değil, o grubu seçiyorlar."
+          },
+          {
+            "surface": "小さな試聴会を開くことにした",
+            "reading": "ちいさなしちょうかいをひらくことにした",
+            "romaji": "chiisana shichoukai o hiraku koto ni shita",
+            "meaningTr": "küçük bir dinleme etkinliği düzenlemeye karar verdi",
+            "note": "試聴会, kayıtların topluca dinlendiği etkinlik. Karar, geniş çaplı internet yayınına göre daha dar kapsamlı."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Arşiv izinleri doğrulanmış kayıtlarla küçük bir dinleti düzenlemeye karar verdi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "担当者は、住民自身の声で語られる記憶に",
+            "reading": "たんとうしゃは、じゅうみんじしんのこえでかたられるきおくに",
+            "romaji": "tantousha wa, juumin jishin no koe de katarareru kioku ni",
+            "meaningTr": "görevli, mahallelilerin kendi sesiyle anlatılan anılarda",
+            "note": "自身, başkası tarafından özetlenmeyen, doğrudan mahalle sakininin kendi sesine vurgu yapıyor."
+          },
+          {
+            "surface": "この資料館ならではの価値を感じた",
+            "reading": "このしりょうかんならではのかちをかんじた",
+            "romaji": "kono shiryoukan naradewa no kachi o kanjita",
+            "meaningTr": "bu arşive özgü bir değer hissetti",
+            "note": "ならではの, benzeri bir metinde kolay bulunmayacak özgün bir değeri öne çıkarıyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Görevli, sakinlerin kendi seslerinden çıkan anlatımın bu arşive özgü bir değer taşıdığını düşündü."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Eski izin formlarının bazılarında ne eksikti?",
+        "optionsTr": [
+          "Kayıtların teknik biçimi",
+          "Arşiv binasının adresi",
+          "Çevrimiçi yayıma ilişkin ifade"
+        ],
+        "answer": 2,
+        "feedbackTr": "ネット公開への言及がない denerek çevrimiçi yayının izin metinlerinde ele alınmadığı açıklanıyor.",
+        "evidence": 3
+      },
+      {
+        "promptTr": "Kurul izin alınmamış ses kayıtları hakkında ne önerdi?",
+        "optionsTr": [
+          "Değeri ne olursa olsun internette yayımlamamak",
+          "Yalnızca popüler olanları yayımlamak",
+          "Hepsini arşivden silmek"
+        ],
+        "answer": 0,
+        "feedbackTr": "同意のない録音はネットでは公開しない sözü, önerinin internette yayıma sınır koyduğunu gösteriyor.",
+        "evidence": 6
+      },
+      {
+        "promptTr": "Arşiv sonunda hangi adımı seçti?",
+        "optionsTr": [
+          "İzinsiz kayıtlarla internet yayını",
+          "İzinli kayıtlarla küçük bir dinleti",
+          "Tüm kayıtların dağıtılması"
+        ],
+        "answer": 1,
+        "feedbackTr": "同意の確認できた録音 ve 小さな試聴会 ifadeleri, etkinliğin izinli kayıtlarla sınırlı olduğunu gösteriyor.",
+        "evidence": 7
+      }
+    ]
+  },
+  {
+    "id": "jp/n1-lanterns",
+    "title": "灯籠の夜の名残",
+    "titleTr": "Fener gecesinden kalan iz",
+    "level": "N1",
+    "readTime": "3 dk",
+    "contextTr": "Bir anlatıcı çocukluğunun bayramına dönüyor. Aynı sokaklarda geçmişten neyin silindiğini ve neyin hâlâ yaşadığını takip et.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "夕暮れになると町並みに",
+            "reading": "ゆうぐれになるとまちなみに",
+            "romaji": "yuugure ni naru to machinami ni",
+            "meaningTr": "gün batımında kasabanın sokaklarına",
+            "note": "町並み yalnızca yol değil, yan yana evleriyle birlikte sokağın görünümü."
+          },
+          {
+            "surface": "子供のころの面影が戻った",
+            "reading": "こどものころのおもかげがもどった",
+            "romaji": "kodomo no koro no omokage ga modotta",
+            "meaningTr": "çocukluk günlerimin tanıdık izi geri döndü",
+            "note": "面影 sözle anlatmak zor olsa da geçmişten hemen tanıyabildiğin bir iz. Burada ışıkla geri geliyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Kasabanın sokakları gün batımında bana çocukluğumu hatırlatan bir havaya büründü."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "古い石橋のたもとに佇み",
+            "reading": "ふるいいしばしのたもとにたたずみ",
+            "romaji": "furui ishibashi no tamoto ni tatazumi",
+            "meaningTr": "eski taş köprünün başında durup",
+            "note": "たもと köprünün karaya bağlandığı uç. 佇み orada bir süre sessizce kalmayı hissettiriyor."
+          },
+          {
+            "surface": "水面に落ちる光を見ていた",
+            "reading": "みなもにおちるひかりをみていた",
+            "romaji": "minamo ni ochiru hikari o mite ita",
+            "meaningTr": "suyun yüzeyine düşen ışığa bakıyordum",
+            "note": "水面 burada みなも okunuyor. Anlatıcı suyun kendisinden çok yansımanın yüzeyini izliyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Eski taş köprünün başında durup suyun üstüne düşen ışığa baktım."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "かつては無数の灯籠が流され",
+            "reading": "かつてはむすうのとうろうがながされ",
+            "romaji": "katsute wa musuu no tourou ga nagasare",
+            "meaningTr": "bir zamanlar sayısız fener suya bırakılır",
+            "note": "流され edilgenliği, fenerleri kimin bıraktığına değil, yavaşça akıp gittikleri manzaraya odaklanıyor."
+          },
+          {
+            "surface": "川の両岸を光で結んだ",
+            "reading": "かわのりょうがんをひかりでむすんだ",
+            "romaji": "kawa no ryougan o hikari de musunda",
+            "meaningTr": "nehrin iki yakasını ışıkla bağlardı",
+            "note": "結んだ burada fiziksel köprü kurmak demek değil. Işık iki kıyıyı tek bir görüntüye katıyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Bir zamanlar suya çok sayıda fener bırakılır, ışık kıyıdan karşı kıyıya uzanırdı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "今年は洪水の影響で",
+            "reading": "ことしはこうずいのえいきょうで",
+            "romaji": "kotoshi wa kouzui no eikyou de",
+            "meaningTr": "bu yıl selin etkisiyle",
+            "note": "影響で değişikliğe yol açan koşulu öne sürüyor. Sebep insanların bayrama ilgisini kaybetmesi değil."
+          },
+          {
+            "surface": "祭りは規模の縮小を余儀なくされた",
+            "reading": "まつりはきぼのしゅくしょうをよぎなくされた",
+            "romaji": "matsuri wa kibo no shukushou o yoginaku sareta",
+            "meaningTr": "kutlama küçültülmek zorunda kaldı",
+            "note": "規模の縮小, etkinliğin boyutunu daraltmak. を余儀なくされた bu kararın mecburiyetten alındığını söylüyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Bu yıl selin ardından güvenlik için törenin ölçeği küçültülmek zorunda kalmıştı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "それでもこの土地ならではの紙細工は",
+            "reading": "それでもこのとちならではのかみざいくは",
+            "romaji": "sore demo kono tochi naradewa no kamizaiku wa",
+            "meaningTr": "yine de buraya özgü kâğıt işçiliği",
+            "note": "ならではの, burada ustaların geliştirdiği ve başka yerde kolay görünmeyen biçimi öne çıkarıyor."
+          },
+          {
+            "surface": "灯籠の折り目に息づいていた",
+            "reading": "とうろうのおりめにいきづいていた",
+            "romaji": "tourou no orime ni ikizuite ita",
+            "meaningTr": "fenerlerin kat yerlerinde yaşamaya devam ediyordu",
+            "note": "息づく, bir ustalığın izinin hâlâ canlı olduğunu düşündürüyor. Kat izi, o ustalığı görünür kılıyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Yine de yöreye özgü ince kâğıt işçiliği fenerlerin kıvrımlarında yaşamaya devam ediyordu."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "職人は昔の姿をそのまま繰り返すより",
+            "reading": "しょくにんはむかしのすがたをそのままくりかえすより",
+            "romaji": "shokunin wa mukashi no sugata o sonomama kurikaesu yori",
+            "meaningTr": "zanaatkâr geçmişteki biçimi aynen tekrarlamaktansa",
+            "note": "より burada tercih karşılaştırması. Usta sadece eski manzaranın kopyasını istemiyor."
+          },
+          {
+            "surface": "次の子供たちに技を覚えてほしいと話した",
+            "reading": "つぎのこどもたちにわざをおぼえてほしいとはなした",
+            "romaji": "tsugi no kodomotachi ni waza o oboete hoshii to hanashita",
+            "meaningTr": "sıradaki kuşağın bu işi öğrenmesini istediğini söyledi",
+            "note": "技を覚える, hareketleri ve ustalığı öğrenip yapabilir hâle gelmek. İstek yeni çocuklara yönelik."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Usta, inatla maziyi tekrarlamaktan çok yeni çocukların işi öğrenmesini istiyordu."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "最後の灯籠が消えたあと",
+            "reading": "さいごのとうろうがきえたあと",
+            "romaji": "saigo no tourou ga kieta ato",
+            "meaningTr": "son fener söndükten sonra",
+            "note": "あと, ışığın gittiği anın ötesine geçiyor. Gecenin bıraktığı his fenerle birlikte bitmiyor."
+          },
+          {
+            "surface": "岸辺の静けさに夜の余韻が残った",
+            "reading": "きしべのしずけさによるのよいんがのこった",
+            "romaji": "kishibe no shizukesa ni yoru no yoin ga nokotta",
+            "meaningTr": "kıyının sessizliğinde gecenin izi kaldı",
+            "note": "余韻 bir ses bittikten sonra kalmış yankı gibi, bütün akşamın içte süren etkisi."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Son fener söndükten sonra kıyıya çöken sessizlikte gecenin etkisi kaldı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "小さな伝統が形を変えながら",
+            "reading": "ちいさなでんとうがかたちをかえながら",
+            "romaji": "chiisana dentou ga katachi o kaenagara",
+            "meaningTr": "bu küçük gelenek biçim değiştirerek",
+            "note": "ながら burada iki sürecin birlikte gidişini söylüyor. Biçim değişebilir ve gelenek yine de sürebilir."
+          },
+          {
+            "surface": "受け継がれることを願ってやまない",
+            "reading": "うけつがれることをねがってやまない",
+            "romaji": "uketsugareru koto o negatte yamanai",
+            "meaningTr": "aktarılmaya devam etmesini yürekten diliyorum",
+            "note": "願ってやまない kapanıştaki içten umudu güçlendiriyor. Anlatıcı gelecekte de bu emeğin yaşamasını istiyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Ben de bu küçük geleneğin yeni biçimler alarak sürmesini yürekten diliyorum."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Bu yıl kutlama niçin küçültüldü?",
+        "optionsTr": [
+          "Selin etkisi nedeniyle",
+          "Fener ustaları işi bırakınca",
+          "Köprü kalabalık olsun diye"
+        ],
+        "answer": 0,
+        "feedbackTr": "洪水の影響で ve 縮小を余儀なくされた, küçülmenin sel yüzünden mecburen yapıldığını söylüyor.",
+        "evidence": 4
+      },
+      {
+        "promptTr": "Ustanın öncelikli isteği neydi?",
+        "optionsTr": [
+          "Kutlamanın bütünüyle eskisi gibi olması",
+          "Çocukların fener yapma işini öğrenmesi",
+          "Bütün fenerlerin aynı renge boyanması"
+        ],
+        "answer": 1,
+        "feedbackTr": "技を覚えてほしい, ustanın geçmişi tekrarlamaktan çok ustalığı çocuklara aktarmak istediğini gösteriyor.",
+        "evidence": 6
+      },
+      {
+        "promptTr": "Anlatıcı geleneğin geleceği için ne diliyor?",
+        "optionsTr": [
+          "Bu yıl son kez yapılmasını",
+          "Yalnız eski biçimiyle devam etmesini",
+          "Biçimi değişse de sürmesini"
+        ],
+        "answer": 2,
+        "feedbackTr": "形を変えながら受け継がれる, geleneğin yeni biçimler alırken de aktarılabilmesi demek.",
+        "evidence": 8
+      }
+    ]
+  },
+  {
+    "id": "jp/n1-roof-garden",
+    "title": "屋上の畑をめぐる対話",
+    "titleTr": "Çatı bahçesi üzerine bir görüşme",
+    "level": "N1",
+    "readTime": "3 dk",
+    "contextTr": "Bir binanın çatı bahçesi büyüdükçe bakım kurallarını yeniden düşünmek gerekiyor. Toplantıdaki görüşleri ve ortak yolu izle.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "屋上の畑への関心は町内にとどまらず",
+            "reading": "おくじょうのはたけへのかんしんはちょうないにとどまらず",
+            "romaji": "okujou no hatake e no kanshin wa chounai ni todomarazu",
+            "meaningTr": "çatı bahçesine ilgi mahalleyle sınırlı kalmayıp",
+            "note": "にとどまらず, ilk coğrafi sınır olarak mahalleyi koyuyor. İlginin nereye yayıldığı birazdan geliyor."
+          },
+          {
+            "surface": "近隣の地区にも広がったと管理人は切り出した",
+            "reading": "きんりんのちくにもひろがったとかんりにんはきりだした",
+            "romaji": "kinrin no chiku ni mo hirogatta to kanrinin wa kiridashita",
+            "meaningTr": "çevre bölgelere de yayıldı diye yönetici söze başladı",
+            "note": "切り出した, konuyu ilk ortaya atma anı. Yönetici büyüyen ilginin toplantı gerekçesi olduğunu söylüyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Yönetici, çatı bahçesinin mahalle dışından da ilgi gördüğünü anlatarak toplantıyı açtı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "常時見学者を受け入れるともなると",
+            "reading": "じょうじけんがくしゃをうけいれるともなると",
+            "romaji": "jouji kengakusha o ukeireru tomo naru to",
+            "meaningTr": "sürekli ziyaretçi alacak düzeye gelince",
+            "note": "ともなると, ara sıra geziden her gün ziyaretçi ağırlamaya geçince işin büyüdüğünü hissettiriyor."
+          },
+          {
+            "surface": "今の管理体制では足りないと用務員は述べた",
+            "reading": "いまのかんりたいせいではたりないとようむいんはのべた",
+            "romaji": "ima no kanri taisei de wa tarinai to youmuin wa nobeta",
+            "meaningTr": "kapıcı var olan bakım düzeninin yetmeyeceğini söyledi",
+            "note": "では, şu anki düzenin o ölçekte yetersiz kalacağını öne çıkarıyor. Bahçenin bugünkü hâlini eleştirmekle sınırlı değil."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Kapıcı, sürekli ziyaretçi alacak ölçeğe gelince bakım düzeninin yetersiz kalacağını belirtti."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "地元の子供と育てる畑ならではの価値を",
+            "reading": "じもとのこどもとそだてるはたけならではのかちを",
+            "romaji": "jimoto no kodomo to sodateru hatake naradewa no kachi o",
+            "meaningTr": "yerel çocuklarla yetiştirilen bahçeye özgü değeri",
+            "note": "ならではの, çevrenin çocuklarının birlikte yetiştirme deneyiminde özel bir şey bulunduğunu söylüyor."
+          },
+          {
+            "surface": "失ってはいけないと参加者の一人が言った",
+            "reading": "うしなってはいけないとさんかしゃのひとりがいった",
+            "romaji": "ushinatte wa ikenai to sankasha no hitori ga itta",
+            "meaningTr": "kaybetmemeliyiz dedi katılımcılardan biri",
+            "note": "失ってはいけない, bu değeri korumayı vazgeçilmez bir koşul olarak koyuyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Bir gönüllü, yerel çocukların deneyimine özgü değeri kaybetmemek gerektiğini söyledi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "申し込み数のいかんにかかわらず",
+            "reading": "もうしこみすうのいかんにかかわらず",
+            "romaji": "moushikomisuu no ikan ni kakawarazu",
+            "meaningTr": "başvuru sayısı ne olursa olsun",
+            "note": "いかんにかかわらず, ilk ayın kuralını talep miktarına bağlamıyor. Çok az kişi de istese program sınırlı."
+          },
+          {
+            "surface": "初月は入場を絞ろうと管理人は提案した",
+            "reading": "しょげつはにゅうじょうをしぼろうとかんりにんはていあんした",
+            "romaji": "shogetsu wa nyuujou o shiborou to kanrinin wa teian shita",
+            "meaningTr": "yönetici, ilk ay girişleri sınırlandıralım diye önerdi",
+            "note": "絞る burada fiziksel olarak sıkmak değil, girişleri belli sayıda tutmak."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Yönetici, başvuru sayısı ne olursa olsun ilk ay girişleri sınırlamayı önerdi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "安全を確保すべく",
+            "reading": "あんぜんをかくほすべく",
+            "romaji": "anzen o kakuho subeku",
+            "meaningTr": "güvenliği sağlamak amacıyla",
+            "note": "すべく, önerinin resmî hedefini daha baştan açıklıyor. İki görevlinin bulunması bu amaçla gündemde."
+          },
+          {
+            "surface": "職員二人が同行する案が浮上した",
+            "reading": "しょくいんふたりがどうこうするあんがふじょうした",
+            "romaji": "shokuin futari ga doukou suru an ga fujou shita",
+            "meaningTr": "iki personelin eşlik edeceği önerisi ortaya çıktı",
+            "note": "案が浮上した, bir önerinin görüşmede belirmesi. Henüz kesin karar alınmış değil."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Güvenliği sağlamak amacıyla iki personel eşliğinde ziyaret önerisi gündeme geldi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "参加の形を詰めるために",
+            "reading": "さんかのかたちをつめるために",
+            "romaji": "sanka no katachi o tsumeru tame ni",
+            "meaningTr": "katılım biçiminin ayrıntılarını netleştirmek için",
+            "note": "詰める burada bir kabı doldurmak değil, açık kalan ayrıntıları karara yaklaştırmak."
+          },
+          {
+            "surface": "その参加者は忌憚のない意見を求めた",
+            "reading": "そのさんかしゃはきたんのないいけんをもとめた",
+            "romaji": "sono sankasha wa kitan no nai iken o motometa",
+            "meaningTr": "o katılımcı açık sözlü görüşler istedi",
+            "note": "忌憚のない意見, çekinip yumuşatmadan söylenen görüş. Tartışmanın ilerlemesi için tercih ediliyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Gönüllü, katılımın ayrıntılarını netleştirmek için herkesin görüşünü açıkça söylemesini istedi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "協議の末、見学は週末の午前に限り",
+            "reading": "きょうぎのすえ、けんがくはしゅうまつのごぜんにかぎり",
+            "romaji": "kyougi no sue, kengaku wa shuumatsu no gozen ni kagiri",
+            "meaningTr": "görüşme sonunda ziyaretleri hafta sonu sabahlarıyla sınırlayıp",
+            "note": "限り, ziyaret için belirlenen zaman sınırını kuruyor. Hafta içi ve öğleden sonrası dışarıda kalıyor."
+          },
+          {
+            "surface": "最初の一か月を試行期間とすることで合意した",
+            "reading": "さいしょのいっかげつをしこうきかんとすることでごういした",
+            "romaji": "saisho no ikkagetsu o shikou kikan to suru koto de goui shita",
+            "meaningTr": "ilk ayı deneme süresi olarak kabul etmekte uzlaştılar",
+            "note": "試行期間, kuralların denenip sonradan değerlendirileceği süre. Kalıcı karar daha sonra verilecek."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Sonunda ziyaretleri hafta sonu sabahlarıyla sınırlayıp ilk ayı deneme saymakta uzlaştılar."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "帰り際、用務員は",
+            "reading": "かえりぎわ、ようむいんは",
+            "romaji": "kaerigiwa, youmuin wa",
+            "meaningTr": "ayrılırken kapıcı",
+            "note": "帰り際 toplantının bittiği, insanların kalktığı kısa an. Burada kapıcının son sözüne geçiyoruz."
+          },
+          {
+            "surface": "誰もが畑に親しめるよう願ってやまないと付け加えた",
+            "reading": "だれもがはたけにしたしめるようねがってやまないとつけくわえた",
+            "romaji": "dare mo ga hatake ni shitashimeru you negatte yamanai to tsukekuwaeta",
+            "meaningTr": "herkesin bahçeyle yakınlık kurabilmesini yürekten dilediğini ekledi",
+            "note": "親しめる, erişmenin ötesinde tanışıp yakınlık kurabilmek. Son dileği yalnızca ziyaret sayısını artırmak değil."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Ayrılırken kapıcı, denemenin bahçeyi herkes için erişilebilir kılmasını yürekten dilediğini söyledi."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Kapıcı hangi durumda mevcut bakım düzenini yetersiz buldu?",
+        "optionsTr": [
+          "Yalnız mahalle çocukları gelirse",
+          "Sürekli ziyaretçi ağırlanırsa",
+          "Bahçede hiçbir etkinlik olmazsa"
+        ],
+        "answer": 1,
+        "feedbackTr": "常時見学者を受け入れるともなると ifadesi düzenli ziyaretin oluşturacağı ek yükü anlatıyor.",
+        "evidence": 2
+      },
+      {
+        "promptTr": "İki personelin eşlik etmesi neden önerildi?",
+        "optionsTr": [
+          "Görüş toplamamak için",
+          "Daha çok sebze yetiştirmek için",
+          "Güvenliği sağlamak için"
+        ],
+        "answer": 2,
+        "feedbackTr": "安全を確保すべく, iki görevlinin eşlik etmesi önerisinin amacını güvenlik olarak belirtiyor.",
+        "evidence": 5
+      },
+      {
+        "promptTr": "İlk ay için nasıl bir ziyaret düzeninde uzlaşıldı?",
+        "optionsTr": [
+          "Hafta sonu sabahlarıyla sınırlı bir deneme",
+          "Hafta içi her akşam kalıcı giriş",
+          "İsteyen herkes için sınırsız giriş"
+        ],
+        "answer": 0,
+        "feedbackTr": "週末の午前に限り ve 試行期間, hem ziyaret saatini hem de uygulamanın deneme olduğunu gösteriyor.",
+        "evidence": 7
+      }
+    ]
+  }
+]

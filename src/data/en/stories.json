@@ -1,0 +1,2693 @@
+[
+  {
+    "id": "en/subway",
+    "title": "Morning Subway",
+    "titleTr": "Sabah Metrosu",
+    "level": "A1",
+    "readTime": "2 dk",
+    "contextTr": "Mia işe giderken metroya biniyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "Mia",
+            "meaningTr": "Mia",
+            "note": "Mia, bu hikâyede metroya binip işe giden kişi."
+          },
+          {
+            "surface": "takes",
+            "meaningTr": "biner",
+            "note": "Take the subway, her sabah metroya bindiğini anlatıyor. Otobüsle gitse takes the bus derdik."
+          },
+          {
+            "surface": "the",
+            "meaningTr": "belirli bir şeyi belirtir",
+            "note": "Take the subway, metro kullanmak demenin günlük bir yolu. Burada tek tek trenlerden değil, ulaşım biçiminden söz ediyoruz."
+          },
+          {
+            "surface": "subway",
+            "meaningTr": "metro",
+            "note": "Take the subway “metroya binmek” demek. Otobüsle gidersen take the bus de."
+          },
+          {
+            "surface": "every morning",
+            "meaningTr": "her sabah",
+            "note": "Bir kez değil, her sabah aynı şeyi yapıyor. Every evening de her akşam demek."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Mia her sabah metroya biner."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "She",
+            "meaningTr": "o",
+            "note": "She burada Mia yerine kullanılıyor. Böylece aynı adı her cümlede tekrar etmiyoruz."
+          },
+          {
+            "surface": "leaves",
+            "meaningTr": "çıkar, ayrılır",
+            "note": "Leaves home ile sabah evden çıktığını söylüyorsun. Burada evde bir şey bırakmıyor."
+          },
+          {
+            "surface": "home",
+            "meaningTr": "ev",
+            "note": "Leave home “evden çıkmak” demek. Eve dönerken go home diyebilirsin."
+          },
+          {
+            "surface": "at",
+            "meaningTr": "saat …-de",
+            "note": "At seven “saat yedide” demek. Saati değiştirip at eight de diyebilirsin."
+          },
+          {
+            "surface": "seven",
+            "meaningTr": "yedi",
+            "note": "At seven saat yedide demek. At eight desen çıkış saati sekiz olurdu."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Evden saat yedide çıkar."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The",
+            "meaningTr": "belirli bir şeyi belirtir",
+            "note": "The train burada Mia’nın bindiği tren. “Tren bugün dolu” derken hangi tren olduğunu hikâyeden biliyoruz."
+          },
+          {
+            "surface": "train",
+            "meaningTr": "tren",
+            "note": "The train is full derken trenin dolu olduğunu söylüyoruz."
+          },
+          {
+            "surface": "is",
+            "meaningTr": "olmak",
+            "note": "“train is full” ifadesinde is, önceki sözcükle sonraki bilgiyi birbirine bağlıyor. Bu cümledeki bilgi şu: Tren bugün dolu."
+          },
+          {
+            "surface": "full",
+            "meaningTr": "dolu",
+            "note": "Tren dolu, oturacak yer bulmak zor. Full of people dersen insanla dolu olduğunu açıkça söylersin."
+          },
+          {
+            "surface": "today",
+            "meaningTr": "bugün",
+            "note": "Bugüne özgü bir durumu söylüyor. Her gün aynı olduğunu anlatsaydık every day derdik."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Tren bugün dolu."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "She",
+            "meaningTr": "o",
+            "note": "She burada Mia yerine kullanılıyor. Böylece aynı adı her cümlede tekrar etmiyoruz."
+          },
+          {
+            "surface": "stands",
+            "meaningTr": "ayakta durur",
+            "note": "Mia oturmuyor, ayakta duruyor. Stands by the door dersen yerini de anlatmış olursun."
+          },
+          {
+            "surface": "by",
+            "meaningTr": "yanında",
+            "note": "By burada hemen yanında demek. By the door kapının yanında, by the window pencere kenarında."
+          },
+          {
+            "surface": "the",
+            "meaningTr": "belirli bir şeyi belirtir",
+            "note": "By the door, “kapının yanında” demek. Buradaki kapı Mia’nın bindiği trenin kapısı."
+          },
+          {
+            "surface": "door",
+            "meaningTr": "kapı",
+            "note": "By the door kapının yanında demek. Kapıda bekleyen birini böyle tarif edebilirsin."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Kapının yanında ayakta durur."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Mia",
+            "meaningTr": "Mia",
+            "note": "Mia, bu hikâyede metroya binip işe giden kişi."
+          },
+          {
+            "surface": "reads",
+            "meaningTr": "okur",
+            "note": "Mia yol boyunca kitap okuyor. Mia tek kişi olduğu için read'e -s ekleniyor."
+          },
+          {
+            "surface": "a",
+            "meaningTr": "bir",
+            "note": "A book derken tek bir şey söylüyoruz. Karşımızdakinin daha önce hangisi olduğunu bilmesi gerekmiyor."
+          },
+          {
+            "surface": "book",
+            "meaningTr": "kitap",
+            "note": "Read a book “kitap okumak” demek. Bir kitap olduğu için a kullanıyoruz."
+          },
+          {
+            "surface": "on",
+            "meaningTr": "içinde, -de/-da",
+            "note": "On toplu taşıma aracının içinde olmayı anlatır. On the bus otobüste, on the train trende demek."
+          },
+          {
+            "surface": "the",
+            "meaningTr": "belirli bir şeyi belirtir",
+            "note": "On the train derken Mia’nın hâlâ aynı yolculukta olduğunu anlıyoruz. On a train ise bağlam olmadan bir trende demenin yolu."
+          },
+          {
+            "surface": "train",
+            "meaningTr": "tren",
+            "note": "On the train trende demek. Otobüste de on the bus dersin."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Mia trende kitap okur."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "She",
+            "meaningTr": "o",
+            "note": "She burada Mia yerine kullanılıyor. Böylece aynı adı her cümlede tekrar etmiyoruz."
+          },
+          {
+            "surface": "gets off",
+            "meaningTr": "iner",
+            "note": "Mia trenden iniyor. Binerken get on, inerken get off dersin."
+          },
+          {
+            "surface": "at",
+            "meaningTr": "saatte, -de/-da",
+            "note": "At Central Station inişin tam istasyonunu söylüyor. Başka bir durak için at the next stop diyebilirsin."
+          },
+          {
+            "surface": "Central Station",
+            "meaningTr": "Merkez İstasyonu",
+            "note": "Mia'nın indiği istasyonun adı Central Station. Adres verirken istasyon adını olduğu gibi söyleyebilirsin."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Merkez İstasyonu’nda iner."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Mia evden saat kaçta çıkar?",
+        "optionsTr": [
+          "Altıda",
+          "Yedide",
+          "Sekizde"
+        ],
+        "answer": 1,
+        "feedbackTr": "Saati ikinci cümlede bulabilirsin. “At seven” saat yedide demek.",
+        "evidence": 2
+      },
+      {
+        "promptTr": "Mia trende ne yapar?",
+        "optionsTr": [
+          "Kitap okur.",
+          "Uyur.",
+          "Müzik dinler."
+        ],
+        "answer": 0,
+        "feedbackTr": "“Reads a book” sözündeki book ipucunu yakaladın mı? Mia trende kitap okuyor.",
+        "evidence": 5
+      },
+      {
+        "promptTr": "Mia nerede iner?",
+        "optionsTr": [
+          "Evine yakın bir durakta",
+          "Havaalanında",
+          "Merkez İstasyonu’nda"
+        ],
+        "answer": 2,
+        "feedbackTr": "“Gets off” bir araçtan inmek demek. Hemen ardından gelen Central Station, Mia’nın indiği durak.",
+        "evidence": 6
+      }
+    ]
+  },
+  {
+    "id": "en/coffee",
+    "title": "Ordering Coffee",
+    "titleTr": "Kahve Siparişi",
+    "level": "A1",
+    "readTime": "2 dk",
+    "contextTr": "Leo istasyonun yakınındaki kafede bir içecek alıyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "Leo",
+            "meaningTr": "Leo",
+            "note": "Leo, bu hikâyede istasyonun yakınında kahve alan kişi."
+          },
+          {
+            "surface": "goes",
+            "meaningTr": "gider",
+            "note": "Goes to ile bir yere gitmeyi söylüyorsun. Leo'nun gittiği yer kafe."
+          },
+          {
+            "surface": "to",
+            "meaningTr": "-e/-a",
+            "note": "To a ile hareketin ya da iletilen şeyin nereye veya kime yöneldiğini söylüyoruz. Go to the station da istasyona gitmek demek."
+          },
+          {
+            "surface": "a",
+            "meaningTr": "bir",
+            "note": "A café derken tek bir şey söylüyoruz. Karşımızdakinin daha önce hangisi olduğunu bilmesi gerekmiyor."
+          },
+          {
+            "surface": "café",
+            "meaningTr": "kafe",
+            "note": "A café near the station istasyonun yakınında bir kafe demek."
+          },
+          {
+            "surface": "near",
+            "meaningTr": "yakınında",
+            "note": "Near the station istasyona yakın demek. Tam yanı başında demek için right next to kullanabilirsin."
+          },
+          {
+            "surface": "the",
+            "meaningTr": "belirli bir şeyi belirtir",
+            "note": "Near the station, “istasyonun yakınında” demek. Leo kafeyi anlatırken istasyonu bir işaret noktası olarak kullanıyor."
+          },
+          {
+            "surface": "station",
+            "meaningTr": "istasyon",
+            "note": "Near the station derken istasyonu yol tarifi için kullanıyoruz."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Leo istasyonun yakınındaki bir kafeye gider."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "He",
+            "meaningTr": "o",
+            "note": "He burada Leo yerine kullanılıyor. Böylece aynı adı her cümlede tekrar etmiyoruz."
+          },
+          {
+            "surface": "asks for",
+            "meaningTr": "ister",
+            "note": "Ask for ile bir şey istersin. Ask for a coffee kahve istemek, ask for the bill hesabı istemek demek."
+          },
+          {
+            "surface": "a",
+            "meaningTr": "bir",
+            "note": "A small derken tek bir şey söylüyoruz. Karşımızdakinin daha önce hangisi olduğunu bilmesi gerekmiyor."
+          },
+          {
+            "surface": "small",
+            "meaningTr": "küçük",
+            "note": "Small burada kahvenin boyutunu anlatıyor. Büyük boy için a large coffee diyebilirsin."
+          },
+          {
+            "surface": "coffee",
+            "meaningTr": "kahve",
+            "note": "A small coffee bir küçük kahve demek. Siparişte sonuna please ekleyebilirsin."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Küçük bir kahve ister."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The",
+            "meaningTr": "belirli bir şeyi belirtir",
+            "note": "The barista, Leo’nun girdiği kafedeki görevli. Türkçede ayrıca “o” demeden “barista” demek yeterli."
+          },
+          {
+            "surface": "barista",
+            "meaningTr": "barista",
+            "note": "Kahveni hazırlayan kişiye barista denir. The bu kafedeki kişiyi gösteriyor."
+          },
+          {
+            "surface": "asks",
+            "meaningTr": "sorar, ister",
+            "note": "Ask if ile bir şeyi isteyip istemediğini sorarsın. Barista Leo'ya süt isteyip istemediğini soruyor."
+          },
+          {
+            "surface": "if",
+            "meaningTr": "… olup olmadığını",
+            "note": "Asks if bir evet ya da hayır sorusunu aktarıyor."
+          },
+          {
+            "surface": "Leo",
+            "meaningTr": "Leo",
+            "note": "Süt isteyip istemediği sorulan kişi Leo."
+          },
+          {
+            "surface": "wants",
+            "meaningTr": "ister",
+            "note": "Leo tek kişi olduğu için want sonuna -s geliyor."
+          },
+          {
+            "surface": "milk",
+            "meaningTr": "süt",
+            "note": "Want milk derken sütü miktar belirtmeden istiyorsun. A eklemene gerek yok."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Barista süt isteyip istemediğini sorar."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Leo",
+            "meaningTr": "Leo",
+            "note": "Leo, bu hikâyede istasyonun yakınında kahve alan kişi."
+          },
+          {
+            "surface": "wants",
+            "meaningTr": "ister",
+            "note": "Leo kahvesine süt istiyor. Want'tan sonra istediğin şeyi söyleyebilirsin. I want milk gibi."
+          },
+          {
+            "surface": "milk",
+            "meaningTr": "süt",
+            "note": "Milk but no sugar “süt olsun ama şeker olmasın” demek."
+          },
+          {
+            "surface": "but",
+            "meaningTr": "ama",
+            "note": "But az önceki bilginin aksine bir ayrıntı ekliyor. Süt istiyor ama şeker istemiyor."
+          },
+          {
+            "surface": "no",
+            "meaningTr": "hiç, yok",
+            "note": "No sugar siparişte şeker istemediğini söylüyor. No milk dersen süt de olmaz."
+          },
+          {
+            "surface": "sugar",
+            "meaningTr": "şeker",
+            "note": "No sugar diyerek kahveni şekersiz istediğini söyleyebilirsin."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Leo süt ister ama şeker istemez."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The",
+            "meaningTr": "belirli bir şeyi belirtir",
+            "note": "The coffee, Leo’nun az önce sütlü ve şekersiz istediği kahve. Şimdi onun fiyatını öğreniyoruz."
+          },
+          {
+            "surface": "coffee",
+            "meaningTr": "kahve",
+            "note": "The coffee artık Leo’nun sipariş ettiği kahveyi anlatıyor."
+          },
+          {
+            "surface": "costs",
+            "meaningTr": "fiyatı … tutar",
+            "note": "Bir şeyin fiyatını söylerken costs kullanabilirsin. Kahvenin fiyatı üç avro."
+          },
+          {
+            "surface": "three",
+            "meaningTr": "üç",
+            "note": "Three euros fiyatı söylüyor. Yalnız bir avro olsaydı one euro denirdi."
+          },
+          {
+            "surface": "euros",
+            "meaningTr": "avro",
+            "note": "Üç tane olduğu için euro sözcüğünün sonuna -s geliyor. One euro tek avro."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Kahve üç avro tutar."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Leo",
+            "meaningTr": "Leo",
+            "note": "Leo, bu hikâyede istasyonun yakınında kahve alan kişi."
+          },
+          {
+            "surface": "pays",
+            "meaningTr": "öder",
+            "note": "Pays by card ile Leo'nun parayı kartla ödediğini öğreniyoruz. Pays in cash de nakit ödedi demek."
+          },
+          {
+            "surface": "by",
+            "meaningTr": "-la/-le",
+            "note": "By card kartla demek. Burada by nasıl ödediğini gösteriyor."
+          },
+          {
+            "surface": "card",
+            "meaningTr": "kart",
+            "note": "Pay by card “kartla ödemek” demek. Burada by ödeme yöntemini gösteriyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Leo kartla öder."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Leo ne sipariş eder?",
+        "optionsTr": [
+          "Büyük bir çay",
+          "Küçük bir kahve",
+          "Küçük bir meyve suyu"
+        ],
+        "answer": 1,
+        "feedbackTr": "“A small coffee” derken small kahvenin boyunu söylüyor. Large olsaydı büyük boy olurdu.",
+        "evidence": 2
+      },
+      {
+        "promptTr": "Leo kahvesinde ne ister?",
+        "optionsTr": [
+          "Süt",
+          "Şeker",
+          "Buz"
+        ],
+        "answer": 0,
+        "feedbackTr": "“Milk but no sugar” kısmında no sadece şeker için geçerli. Leo süt istiyor.",
+        "evidence": 4
+      },
+      {
+        "promptTr": "Leo nasıl öder?",
+        "optionsTr": [
+          "Nakit parayla",
+          "Telefonla",
+          "Kartla"
+        ],
+        "answer": 2,
+        "feedbackTr": "“By card” kartla demek. Ödeme şeklini by sözcüğünden sonra bulabilirsin.",
+        "evidence": 6
+      }
+    ]
+  },
+  {
+    "id": "en/first-day",
+    "title": "First Day at Work",
+    "titleTr": "İşte İlk Gün",
+    "level": "A2",
+    "readTime": "2 dk",
+    "contextTr": "Nora yeni ofisinde bir iş arkadaşıyla tanışıyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "Today",
+            "meaningTr": "bugün",
+            "note": "Bugüne özgü bir durumu söylüyor. Her gün aynı olduğunu anlatsaydık every day derdik."
+          },
+          {
+            "surface": "is",
+            "meaningTr": "olmak",
+            "note": "“Today is Nora's” ifadesinde is, önceki sözcükle sonraki bilgiyi birbirine bağlıyor. Bu cümledeki bilgi şu: Bugün Nora’nın işteki ilk günü."
+          },
+          {
+            "surface": "Nora's",
+            "meaningTr": "Nora’nın",
+            "note": "Nora's first day, Nora'nın ilk günü demek. Kesme işaretinden sonraki -s bu bilginin Nora'ya ait olduğunu gösteriyor."
+          },
+          {
+            "surface": "first",
+            "meaningTr": "ilk, birinci",
+            "note": "First day, ilk gün demek. Second day ile ertesi günü anlatırsın."
+          },
+          {
+            "surface": "day",
+            "meaningTr": "gün",
+            "note": "First day ilk gün demek. My first day diyerek kendi ilk gününü anlatabilirsin."
+          },
+          {
+            "surface": "at",
+            "meaningTr": "işteki -te",
+            "note": "At work işte veya iş yerinde demek. Evde olsaydı at home derdik."
+          },
+          {
+            "surface": "work",
+            "meaningTr": "iş",
+            "note": "At work “işte” demek. At home da “evde” anlamına gelir."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Bugün Nora’nın işteki ilk günü."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Sam",
+            "meaningTr": "Sam",
+            "note": "Sam, bu hikâyede Nora’ya ofisi gösteren iş arkadaşı."
+          },
+          {
+            "surface": "shows",
+            "meaningTr": "gösterir",
+            "note": "Shows her the office ile Sam'in Nora'ya ofisi gezdirip gösterdiğini anlıyoruz."
+          },
+          {
+            "surface": "her",
+            "meaningTr": "ona",
+            "note": "Shows her derken Sam, ofisi Nora’ya gösteriyor. Her burada gösterilen kişinin kim olduğunu söylüyor."
+          },
+          {
+            "surface": "the",
+            "meaningTr": "belirli bir şeyi belirtir",
+            "note": "The office, Nora’nın yeni iş yeri. Sam ona orada çalışacağı yerleri gösteriyor."
+          },
+          {
+            "surface": "office",
+            "meaningTr": "ofis",
+            "note": "Show someone the office birine ofisi gezdirmek demek."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Sam ona ofisi gösterir."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Her",
+            "meaningTr": "onun",
+            "note": "Her desk derken bu şeyin Nora’ya ait olduğunu söylüyoruz. Örneğin her bag, onun çantası demek."
+          },
+          {
+            "surface": "desk",
+            "meaningTr": "çalışma masası",
+            "note": "Her desk Nora’nın çalışma masası. Yemek masası için table kullanırsın."
+          },
+          {
+            "surface": "is",
+            "meaningTr": "olmak",
+            "note": "“desk is next to” ifadesinde is, önceki sözcükle sonraki bilgiyi birbirine bağlıyor. Bu cümledeki bilgi şu: Masası pencerenin yanındadır."
+          },
+          {
+            "surface": "next to",
+            "meaningTr": "yanında",
+            "note": "Next to the window ile masanın pencerenin hemen yanında olduğunu söylüyorsun."
+          },
+          {
+            "surface": "the",
+            "meaningTr": "belirli bir şeyi belirtir",
+            "note": "Next to the window, “pencerenin hemen yanında” demek. Nora’nın masasını ararken nereye bakacağını biliyorsun."
+          },
+          {
+            "surface": "window",
+            "meaningTr": "pencere",
+            "note": "Next to the window pencerenin hemen yanında demek."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Masası pencerenin yanındadır."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Nora",
+            "meaningTr": "Nora",
+            "note": "Nora, bu hikâyede ofiste ilk gününü geçiren kişi."
+          },
+          {
+            "surface": "writes",
+            "meaningTr": "yazar",
+            "note": "Nora adını yazıyor. Write your name kendi adını yazmanı isteyen bir yönerge olabilir."
+          },
+          {
+            "surface": "her",
+            "meaningTr": "onun",
+            "note": "Her name derken bu şeyin Nora’ya ait olduğunu söylüyoruz. Örneğin her bag, onun çantası demek."
+          },
+          {
+            "surface": "name",
+            "meaningTr": "ad",
+            "note": "Write your name “adını yaz” demek. Formlarda sık görürsün."
+          },
+          {
+            "surface": "on",
+            "meaningTr": "üzerine",
+            "note": "On a notebook bir defterin üzerine demek. Nora adını kapağa yazıyor."
+          },
+          {
+            "surface": "a",
+            "meaningTr": "bir",
+            "note": "A notebook derken tek bir şey söylüyoruz. Karşımızdakinin daha önce hangisi olduğunu bilmesi gerekmiyor."
+          },
+          {
+            "surface": "notebook",
+            "meaningTr": "defter",
+            "note": "Notebook bir defter. Burada Nora adını defterin üzerine yazıyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Nora adını bir defterin üzerine yazar."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "At",
+            "meaningTr": "saatte, -de/-da",
+            "note": "At noon öğlen demek. At midnight da gece yarısı olur."
+          },
+          {
+            "surface": "noon",
+            "meaningTr": "öğle",
+            "note": "At noon tam öğle vakti demek. At midnight ise gece yarısı."
+          },
+          {
+            "surface": "they",
+            "meaningTr": "onlar",
+            "note": "they burada Sam ve Nora yerine kullanılıyor. Böylece aynı adı her cümlede tekrar etmiyoruz."
+          },
+          {
+            "surface": "eat",
+            "meaningTr": "yerler",
+            "note": "Eat lunch öğle yemeği yemek demek. Sabah yemeği için eat breakfast diyebilirsin."
+          },
+          {
+            "surface": "lunch",
+            "meaningTr": "öğle yemeği",
+            "note": "Eat lunch öğle yemeği yemek demek. Araya a koymana gerek yok."
+          },
+          {
+            "surface": "together",
+            "meaningTr": "birlikte",
+            "note": "İki kişi ayrı ayrı değil, aynı anda aynı yerde yemek yiyor. Eat together birlikte yemek yemek."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Öğlen birlikte yemek yerler."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "After",
+            "meaningTr": "sonra",
+            "note": "After lunch, öğle yemeği sonrasında demek. Sonraki iş ancak ondan sonra oluyor."
+          },
+          {
+            "surface": "lunch",
+            "meaningTr": "öğle yemeği",
+            "note": "After lunch öğle yemeğinden sonra demek. Öncesi için before lunch de."
+          },
+          {
+            "surface": "Sam",
+            "meaningTr": "Sam",
+            "note": "Sam, bu hikâyede Nora’ya ofisi gösteren iş arkadaşı."
+          },
+          {
+            "surface": "helps",
+            "meaningTr": "yardım eder",
+            "note": "Sam, Nora'nın işini kolaylaştırıyor. Help with the computer dersen bilgisayar konusunda yardım ediyorsun."
+          },
+          {
+            "surface": "Nora",
+            "meaningTr": "Nora",
+            "note": "Nora, bu hikâyede ofiste ilk gününü geçiren kişi."
+          },
+          {
+            "surface": "with",
+            "meaningTr": "konusunda, ile",
+            "note": "Help someone with something, birine belli bir konuda yardımcı olmak demek. Burada konu bilgisayar."
+          },
+          {
+            "surface": "her",
+            "meaningTr": "onun",
+            "note": "Her computer derken bu şeyin Nora’ya ait olduğunu söylüyoruz. Örneğin her bag, onun çantası demek."
+          },
+          {
+            "surface": "computer",
+            "meaningTr": "bilgisayar",
+            "note": "Her computer sözündeki her bilgisayarın Nora’ya ait olduğunu gösteriyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Öğle yemeğinden sonra Sam, Nora’ya bilgisayarı konusunda yardım eder."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Nora’ya ofisi kim gösterir?",
+        "optionsTr": [
+          "Sam",
+          "Leo",
+          "Mia"
+        ],
+        "answer": 0,
+        "feedbackTr": "“Sam shows her the office” cümlesini düşün. Gösteren kişi Sam, her ise Nora’yı anlatıyor.",
+        "evidence": 2
+      },
+      {
+        "promptTr": "Nora’nın masası nerededir?",
+        "optionsTr": [
+          "Kapının arkasında",
+          "Mutfağın içinde",
+          "Pencerenin yanında"
+        ],
+        "answer": 2,
+        "feedbackTr": "“Next to the window” pencerenin hemen yanında demek. Masanın yerini next to anlatıyor.",
+        "evidence": 3
+      },
+      {
+        "promptTr": "Sam yemekten sonra Nora’ya hangi konuda yardım eder?",
+        "optionsTr": [
+          "Defterini bulma",
+          "Bilgisayarını kullanma",
+          "Trene binme"
+        ],
+        "answer": 1,
+        "feedbackTr": "“Helps Nora with her computer” derken with sonrasında Sam’in hangi konuda yardım ettiğini görüyoruz.",
+        "evidence": 6
+      }
+    ]
+  },
+  {
+    "id": "en/directions",
+    "title": "Asking for Directions",
+    "titleTr": "Yol Tarifi Sormak",
+    "level": "A1",
+    "readTime": "2 dk",
+    "contextTr": "Aya kütüphaneyi arıyor ve bir yayadan yardım istiyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "Aya",
+            "meaningTr": "Aya",
+            "note": "Aya, bu hikâyede kütüphaneyi arayan kişi."
+          },
+          {
+            "surface": "is",
+            "meaningTr": "olmak",
+            "note": "“Aya is near” ifadesinde is, önceki sözcükle sonraki bilgiyi birbirine bağlıyor. Bu cümledeki bilgi şu: Aya istasyonun yakınındadır."
+          },
+          {
+            "surface": "near",
+            "meaningTr": "yakınında",
+            "note": "Near the station istasyona yakın demek. Tam yanı başında demek için right next to kullanabilirsin."
+          },
+          {
+            "surface": "the",
+            "meaningTr": "belirli bir şeyi belirtir",
+            "note": "Aya’nın nerede olduğunu istasyona göre tarif ediyoruz. Near the station, “istasyonun yakınında” diye söylenir."
+          },
+          {
+            "surface": "station",
+            "meaningTr": "istasyon",
+            "note": "Near the station istasyona yakın demek. At the station dersen istasyondasın."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Aya istasyonun yakınındadır."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "She",
+            "meaningTr": "o",
+            "note": "She burada Aya yerine kullanılıyor. Böylece aynı adı her cümlede tekrar etmiyoruz."
+          },
+          {
+            "surface": "wants",
+            "meaningTr": "ister",
+            "note": "Leo kahvesine süt istiyor. Want'tan sonra istediğin şeyi söyleyebilirsin. I want milk gibi."
+          },
+          {
+            "surface": "to",
+            "meaningTr": "-mek/-mak",
+            "note": "To go biraz önce geçen wants ile bağlantılı. Örneğin want to go, gitmek istemek demek."
+          },
+          {
+            "surface": "go",
+            "meaningTr": "gitmek",
+            "note": "Aya'nın istediği iş kütüphaneye gitmek. Go to the library bütün olarak bu yolu anlatıyor."
+          },
+          {
+            "surface": "to",
+            "meaningTr": "-e/-a",
+            "note": "To the ile hareketin ya da iletilen şeyin nereye veya kime yöneldiğini söylüyoruz. Go to the station da istasyona gitmek demek."
+          },
+          {
+            "surface": "the",
+            "meaningTr": "belirli bir şeyi belirtir",
+            "note": "Go to the library, “kütüphaneye gitmek” demek. Aya’nın varmaya çalıştığı yer bu."
+          },
+          {
+            "surface": "library",
+            "meaningTr": "kütüphane",
+            "note": "Go to the library kütüphaneye gitmek demek. Library kitapçı anlamına gelmez."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Kütüphaneye gitmek ister."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "She",
+            "meaningTr": "o",
+            "note": "She burada Aya yerine kullanılıyor. Böylece aynı adı her cümlede tekrar etmiyoruz."
+          },
+          {
+            "surface": "asks",
+            "meaningTr": "sorar, ister",
+            "note": "Aya birine yol sormak için ona yaklaşıyor. Ask for help, yardım istemek demek."
+          },
+          {
+            "surface": "a",
+            "meaningTr": "bir",
+            "note": "A man derken tek bir şey söylüyoruz. Karşımızdakinin daha önce hangisi olduğunu bilmesi gerekmiyor."
+          },
+          {
+            "surface": "man",
+            "meaningTr": "adam",
+            "note": "A man derken henüz tanımadığımız bir adamdan söz ediyoruz."
+          },
+          {
+            "surface": "for help",
+            "meaningTr": "yardım için",
+            "note": "Ask for help, yardım istemek demektir."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Bir adamdan yardım ister."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "He",
+            "meaningTr": "o",
+            "note": "He burada yol tarifini yapan adam yerine kullanılıyor. Böylece aynı adı her cümlede tekrar etmiyoruz."
+          },
+          {
+            "surface": "says",
+            "meaningTr": "söyler",
+            "note": "He says to go straight ile adamın verdiği yol tarifini aktarıyoruz."
+          },
+          {
+            "surface": "to",
+            "meaningTr": "-mek/-mak",
+            "note": "To go biraz önce geçen says ile bağlantılı. Örneğin want to go, gitmek istemek demek."
+          },
+          {
+            "surface": "go",
+            "meaningTr": "gitmek",
+            "note": "Aya'nın istediği iş kütüphaneye gitmek. Go to the library bütün olarak bu yolu anlatıyor."
+          },
+          {
+            "surface": "straight",
+            "meaningTr": "dümdüz",
+            "note": "Go straight yol tarifinde dümdüz devam etmek demek. Henüz sağa veya sola dönmüyorsun."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Adam dümdüz gitmesini söyler."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Aya",
+            "meaningTr": "Aya",
+            "note": "Aya, bu hikâyede kütüphaneyi arayan kişi."
+          },
+          {
+            "surface": "turns",
+            "meaningTr": "döner",
+            "note": "Turns left, sola döner demek. Sağ tarafa yönelse turns right derdik."
+          },
+          {
+            "surface": "left",
+            "meaningTr": "sola",
+            "note": "Turn left sola dön demek. Sağ için turn right kullan."
+          },
+          {
+            "surface": "at",
+            "meaningTr": "saatte, -de/-da",
+            "note": "At the bank, sola döneceğin noktayı banka üzerinden tarif ediyor."
+          },
+          {
+            "surface": "the",
+            "meaningTr": "belirli bir şeyi belirtir",
+            "note": "At the bank derken bankayı dönüş noktası yapıyoruz. Aya tabelayı görünce sola dönecek."
+          },
+          {
+            "surface": "bank",
+            "meaningTr": "banka",
+            "note": "At the bank burada bankanın hizasını tarif ediyor. Dönüşü orada yap."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Aya bankanın oradan sola döner."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The",
+            "meaningTr": "belirli bir şeyi belirtir",
+            "note": "The library, Aya’nın yol boyunca aradığı kütüphane. Sonunda parkın karşısında olduğunu öğreniyoruz."
+          },
+          {
+            "surface": "library",
+            "meaningTr": "kütüphane",
+            "note": "The library artık Aya’nın aradığı belirli kütüphaneyi anlatıyor."
+          },
+          {
+            "surface": "is",
+            "meaningTr": "olmak",
+            "note": "“library is across from” ifadesinde is, önceki sözcükle sonraki bilgiyi birbirine bağlıyor. Bu cümledeki bilgi şu: Kütüphane parkın karşısındadır."
+          },
+          {
+            "surface": "across from",
+            "meaningTr": "karşısında",
+            "note": "Across from the park, parkın karşı tarafında demek. Karşıya bakınca kütüphaneyi göreceksin."
+          },
+          {
+            "surface": "the",
+            "meaningTr": "belirli bir şeyi belirtir",
+            "note": "Across from the park, “parkın karşısında” demek. Burada park, kütüphaneyi bulmana yardım eden yer."
+          },
+          {
+            "surface": "park",
+            "meaningTr": "park",
+            "note": "Across from the park parkın karşısında demek. Parkı bulunca karşıya bak."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Kütüphane parkın karşısındadır."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Aya nereye gitmek istiyor?",
+        "optionsTr": [
+          "Bankaya",
+          "Kütüphaneye",
+          "Markete"
+        ],
+        "answer": 1,
+        "feedbackTr": "“Go to the library” gitmek istediği yeri söylüyor. Library kütüphane demek.",
+        "evidence": 2
+      },
+      {
+        "promptTr": "Aya nereden sola döner?",
+        "optionsTr": [
+          "Parkın oradan",
+          "İstasyonun oradan",
+          "Bankanın oradan"
+        ],
+        "answer": 2,
+        "feedbackTr": "“Turns left” sola dönüyor demek. Nerede döneceğini de “at the bank” kısmında bulabilirsin.",
+        "evidence": 5
+      },
+      {
+        "promptTr": "Kütüphane neyin karşısında?",
+        "optionsTr": [
+          "Parkın",
+          "Bankanın",
+          "Okulun"
+        ],
+        "answer": 0,
+        "feedbackTr": "“Across from the park” parkın karşısı demek. Parkı bulduğunda karşıya bak.",
+        "evidence": 6
+      }
+    ]
+  },
+  {
+    "id": "en/groceries",
+    "title": "Grocery Shopping",
+    "titleTr": "Market Alışverişi",
+    "level": "A1",
+    "readTime": "2 dk",
+    "contextTr": "Eva akşam yemeği için markete uğruyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "Eva",
+            "meaningTr": "Eva",
+            "note": "Eva, bu hikâyede işten sonra markete giden kişi."
+          },
+          {
+            "surface": "goes",
+            "meaningTr": "gider",
+            "note": "Goes to the market derken Eva’nın alışveriş için markete gittiğini anlıyoruz. Goes, go’nun tek kişiyle kullanılan biçimi."
+          },
+          {
+            "surface": "to",
+            "meaningTr": "-e/-a",
+            "note": "To the ile hareketin ya da iletilen şeyin nereye veya kime yöneldiğini söylüyoruz. Go to the station da istasyona gitmek demek."
+          },
+          {
+            "surface": "the",
+            "meaningTr": "belirli bir şeyi belirtir",
+            "note": "Go to the market, markete gitmeyi anlatan sık kullanılan bir kalıp. Eva’nın iş çıkışı durağı market."
+          },
+          {
+            "surface": "market",
+            "meaningTr": "market",
+            "note": "Go to the market alışveriş için markete gitmek demek."
+          },
+          {
+            "surface": "after",
+            "meaningTr": "sonra",
+            "note": "After work, iş sonrasında demek. Sonraki iş ancak ondan sonra oluyor."
+          },
+          {
+            "surface": "work",
+            "meaningTr": "iş",
+            "note": "After work iş çıkışında demek. Before work dersen işe başlamadan önce."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Eva işten sonra markete gider."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "She",
+            "meaningTr": "o",
+            "note": "She burada Eva yerine kullanılıyor. Böylece aynı adı her cümlede tekrar etmiyoruz."
+          },
+          {
+            "surface": "needs",
+            "meaningTr": "ihtiyacı vardır",
+            "note": "Need ile gerekli olanı söylüyorsun. Eva'nın akşam yemeği için yumurta ve domatese ihtiyacı var."
+          },
+          {
+            "surface": "eggs",
+            "meaningTr": "yumurta",
+            "note": "Eggs, birden fazla yumurta demek. Bir yumurta istersen an egg diyebilirsin."
+          },
+          {
+            "surface": "and",
+            "meaningTr": "ve",
+            "note": "And iki kişiyi, yiyeceği ya da işi aynı cümlede birbirine bağlıyor. Tom and Lina gibi."
+          },
+          {
+            "surface": "tomatoes",
+            "meaningTr": "domates",
+            "note": "Tomato tek bir domates. Birden fazlası için -es ekleyip tomatoes diyoruz."
+          },
+          {
+            "surface": "for",
+            "meaningTr": "için",
+            "note": "For dinner akşam yemeği için demek. Alışverişin amacını bu kısım açıklıyor."
+          },
+          {
+            "surface": "dinner",
+            "meaningTr": "akşam yemeği",
+            "note": "For dinner “akşam yemeği için” demek. Malzemelerin ne için alındığını anlatıyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Akşam yemeği için yumurta ve domates gerekir."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The",
+            "meaningTr": "belirli bir şeyi belirtir",
+            "note": "The tomatoes, Eva’nın markette gördüğü domatesler. The, birden fazla şey için de kullanılabiliyor."
+          },
+          {
+            "surface": "tomatoes",
+            "meaningTr": "domates",
+            "note": "Tomato tek bir domates. Birden fazlası için -es ekleyip tomatoes diyoruz."
+          },
+          {
+            "surface": "are",
+            "meaningTr": "olmak",
+            "note": "“tomatoes are cheap” ifadesinde are, önceki sözcükle sonraki bilgiyi birbirine bağlıyor. Bu cümledeki bilgi şu: Domatesler bugün ucuzdur."
+          },
+          {
+            "surface": "cheap",
+            "meaningTr": "ucuz",
+            "note": "Tomatoes are cheap ile domatesin fiyatının düşük olduğunu söylüyorsun. Expensive bunun tersi."
+          },
+          {
+            "surface": "today",
+            "meaningTr": "bugün",
+            "note": "Bugüne özgü bir durumu söylüyor. Her gün aynı olduğunu anlatsaydık every day derdik."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Domatesler bugün ucuzdur."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "She",
+            "meaningTr": "o",
+            "note": "She burada Eva yerine kullanılıyor. Böylece aynı adı her cümlede tekrar etmiyoruz."
+          },
+          {
+            "surface": "buys",
+            "meaningTr": "satın alır",
+            "note": "Buy satın almak demek. Eva ihtiyacı olanları alıyor, hediye olarak getirmiyor."
+          },
+          {
+            "surface": "six",
+            "meaningTr": "altı",
+            "note": "Six eggs, altı yumurta demek. İngilizcede birden çok yumurtayı eggs diye söylüyoruz."
+          },
+          {
+            "surface": "eggs",
+            "meaningTr": "yumurta",
+            "note": "Eggs, birden fazla yumurta demek. Bir yumurta istersen an egg diyebilirsin."
+          },
+          {
+            "surface": "and",
+            "meaningTr": "ve",
+            "note": "And iki kişiyi, yiyeceği ya da işi aynı cümlede birbirine bağlıyor. Tom and Lina gibi."
+          },
+          {
+            "surface": "two",
+            "meaningTr": "iki",
+            "note": "Two, burada yalnızca bir tane değil iki tane alındığını ya da getirildiğini söylüyor."
+          },
+          {
+            "surface": "tomatoes",
+            "meaningTr": "domates",
+            "note": "Tomato tek bir domates. Birden fazlası için -es ekleyip tomatoes diyoruz."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Altı yumurta ve iki domates alır."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Eva",
+            "meaningTr": "Eva",
+            "note": "Eva, bu hikâyede işten sonra markete giden kişi."
+          },
+          {
+            "surface": "also",
+            "meaningTr": "de, ayrıca",
+            "note": "Eva, yumurtayla domatese ek olarak ekmek de alıyor. Also bu ek alışverişi bağlıyor."
+          },
+          {
+            "surface": "buys",
+            "meaningTr": "satın alır",
+            "note": "Buy satın almak demek. Eva ihtiyacı olanları alıyor, hediye olarak getirmiyor."
+          },
+          {
+            "surface": "some",
+            "meaningTr": "biraz",
+            "note": "Some ekmek ya da suyun tam miktarını söylemeden “biraz” demeni sağlar."
+          },
+          {
+            "surface": "bread",
+            "meaningTr": "ekmek",
+            "note": "Some bread “biraz ekmek” demek. Bir dilim için a slice of bread de."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Eva biraz ekmek de alır."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "She",
+            "meaningTr": "o",
+            "note": "She burada Eva yerine kullanılıyor. Böylece aynı adı her cümlede tekrar etmiyoruz."
+          },
+          {
+            "surface": "puts",
+            "meaningTr": "koyar",
+            "note": "Put something in a bag, bir şeyi çantaya koymak demek. Eva aldıklarının hepsini koyuyor."
+          },
+          {
+            "surface": "everything",
+            "meaningTr": "her şey",
+            "note": "Everything ile tek tek saymadan bütün alışverişi kastediyor. Hepsi aynı çantaya giriyor."
+          },
+          {
+            "surface": "in",
+            "meaningTr": "içine",
+            "note": "In her bag, çantanın içinde demek. On her bag deseydik bir şey çantanın üstünde olurdu."
+          },
+          {
+            "surface": "her",
+            "meaningTr": "onun",
+            "note": "Her bag derken bu şeyin Eva’ya ait olduğunu söylüyoruz. Örneğin her bag, onun çantası demek."
+          },
+          {
+            "surface": "bag",
+            "meaningTr": "çanta",
+            "note": "In her bag çantasının içinde demek. Her burada çantanın sahibini gösteriyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Her şeyi çantasına koyar."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Eva markete ne zaman gider?",
+        "optionsTr": [
+          "İşten sonra",
+          "İşe gitmeden önce",
+          "Öğle arasında"
+        ],
+        "answer": 0,
+        "feedbackTr": "“After work” işten sonra demek. Önce iş bitiyor, sonra Eva markete gidiyor.",
+        "evidence": 1
+      },
+      {
+        "promptTr": "Eva kaç yumurta alır?",
+        "optionsTr": [
+          "İki",
+          "Altı",
+          "Üç"
+        ],
+        "answer": 1,
+        "feedbackTr": "“Six eggs and two tomatoes” kısmını ikiye ayır. Six yumurtaların, two domateslerin sayısı.",
+        "evidence": 4
+      },
+      {
+        "promptTr": "Eva aldıklarını nereye koyar?",
+        "optionsTr": [
+          "Masaya",
+          "Buzdolabına",
+          "Çantasına"
+        ],
+        "answer": 2,
+        "feedbackTr": "“In her bag” çantasının içinde demek. In sana eşyaların nereye girdiğini gösteriyor.",
+        "evidence": 6
+      }
+    ]
+  },
+  {
+    "id": "en/weekend",
+    "title": "Weekend Plans",
+    "titleTr": "Hafta Sonu Planları",
+    "level": "A2",
+    "readTime": "2 dk",
+    "contextTr": "Ben ve Lily hafta sonunu birlikte planlıyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "Ben",
+            "meaningTr": "Ben",
+            "note": "Ben, bu hikâyede hafta sonunu planlamak için telefon eden kişi."
+          },
+          {
+            "surface": "calls",
+            "meaningTr": "telefonla arar",
+            "note": "Calls Lily deyince Ben'in Lily'yi telefonla aradığını anlıyoruz."
+          },
+          {
+            "surface": "Lily",
+            "meaningTr": "Lily",
+            "note": "Lily, bu hikâyede sandviç getirebileceğini söyleyen kişi."
+          },
+          {
+            "surface": "on",
+            "meaningTr": "gününde",
+            "note": "On Friday ile haftanın gününü söylüyorsun. On Monday de pazartesi günü demek."
+          },
+          {
+            "surface": "Friday",
+            "meaningTr": "cuma",
+            "note": "On Friday cuma günü demek. Ben telefon görüşmesini o gün yapıyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Ben cuma günü Lily’yi arar."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "They",
+            "meaningTr": "onlar",
+            "note": "They burada Ben ve Lily yerine kullanılıyor. Böylece aynı adı her cümlede tekrar etmiyoruz."
+          },
+          {
+            "surface": "want",
+            "meaningTr": "istemek",
+            "note": "Want to visit ile gitmek istediklerini söylüyorlar. Bir plan var, ziyaret henüz yapılmadı."
+          },
+          {
+            "surface": "to",
+            "meaningTr": "-mek/-mak",
+            "note": "To visit biraz önce geçen want ile bağlantılı. Örneğin want to go, gitmek istemek demek."
+          },
+          {
+            "surface": "visit",
+            "meaningTr": "ziyaret etmek, gitmek",
+            "note": "Visit the park, parka gidip orada vakit geçirmek demek. Ev ziyareti için visit a friend de diyebilirsin."
+          },
+          {
+            "surface": "the",
+            "meaningTr": "belirli bir şeyi belirtir",
+            "note": "Visit the park, parka gidip orada vakit geçirmek demek. Lily ve Ben cumartesi için bunu planlıyor."
+          },
+          {
+            "surface": "park",
+            "meaningTr": "park",
+            "note": "Visit the park parka gitmek demek. Visit sonrasında to kullanmana gerek yok."
+          },
+          {
+            "surface": "on",
+            "meaningTr": "gününde",
+            "note": "On Saturday ile haftanın gününü söylüyorsun. On Monday de pazartesi günü demek."
+          },
+          {
+            "surface": "Saturday",
+            "meaningTr": "cumartesi",
+            "note": "On Saturday cumartesi günü demek. Parka gitmeyi planladıkları gün bu."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Cumartesi günü parka gitmek isterler."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Lily",
+            "meaningTr": "Lily",
+            "note": "Lily, bu hikâyede sandviç getirebileceğini söyleyen kişi."
+          },
+          {
+            "surface": "can",
+            "meaningTr": "-ebilir/-abilir",
+            "note": "Can bring derken buluşmaya ne getirebileceğini söylüyor. Can'den sonra bring olduğu gibi kalır."
+          },
+          {
+            "surface": "bring",
+            "meaningTr": "getirmek",
+            "note": "Bring, bir şeyi buluşma yerine yanında getirmek demek. Lily sandviç, Ben su getirebilir."
+          },
+          {
+            "surface": "sandwiches",
+            "meaningTr": "sandviçler",
+            "note": "Sandwiches, birden fazla sandviç demek. Sonundaki -es burada ayrı bir hece gibi duyulur."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Lily sandviç getirebilir."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Ben",
+            "meaningTr": "Ben",
+            "note": "Ben, bu hikâyede hafta sonunu planlamak için telefon eden kişi."
+          },
+          {
+            "surface": "can",
+            "meaningTr": "-ebilir/-abilir",
+            "note": "Can bring derken buluşmaya ne getirebileceğini söylüyor. Can'den sonra bring olduğu gibi kalır."
+          },
+          {
+            "surface": "bring",
+            "meaningTr": "getirmek",
+            "note": "Bring, bir şeyi buluşma yerine yanında getirmek demek. Lily sandviç, Ben su getirebilir."
+          },
+          {
+            "surface": "some",
+            "meaningTr": "biraz",
+            "note": "Some ekmek ya da suyun tam miktarını söylemeden “biraz” demeni sağlar."
+          },
+          {
+            "surface": "water",
+            "meaningTr": "su",
+            "note": "Some water biraz su demek. Şişeyle istersen a bottle of water de."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Ben biraz su getirebilir."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "They",
+            "meaningTr": "onlar",
+            "note": "They burada Ben ve Lily yerine kullanılıyor. Böylece aynı adı her cümlede tekrar etmiyoruz."
+          },
+          {
+            "surface": "will",
+            "meaningTr": "-ecek/-acak",
+            "note": "Will, buluşma veya evde kalma planının henüz gerçekleşmediğini gösteriyor."
+          },
+          {
+            "surface": "meet",
+            "meaningTr": "buluşmak",
+            "note": "Meet burada ilk kez tanışmak değil, sözleşip buluşmak demek."
+          },
+          {
+            "surface": "at",
+            "meaningTr": "saatte, -de/-da",
+            "note": "At ten saat onda demek. Saati değiştirmek için at nine diyebilirsin."
+          },
+          {
+            "surface": "ten",
+            "meaningTr": "on",
+            "note": "Ten, saat söylerken on demek. Gecikme anlatan ten minutes ise on dakikalık süre."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Saat onda buluşacaklar."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "If",
+            "meaningTr": "eğer",
+            "note": "If ile “şu olursa” diye bir koşul koyuyorsun. Burada yağmur planı değiştirebilir."
+          },
+          {
+            "surface": "it",
+            "meaningTr": "hava olaylarında kullanılan özne",
+            "note": "It rains İngilizcede hava durumundan söz ederken kullanılır. Buradaki it belli bir nesneyi göstermiyor."
+          },
+          {
+            "surface": "rains",
+            "meaningTr": "yağmur yağar",
+            "note": "It rains, yağmur yağar demek. If it rains de planı değiştirecek koşulu anlatıyor."
+          },
+          {
+            "surface": "they",
+            "meaningTr": "onlar",
+            "note": "they burada Ben ve Lily yerine kullanılıyor. Böylece aynı adı her cümlede tekrar etmiyoruz."
+          },
+          {
+            "surface": "will",
+            "meaningTr": "-ecek/-acak",
+            "note": "Will, buluşma veya evde kalma planının henüz gerçekleşmediğini gösteriyor."
+          },
+          {
+            "surface": "stay",
+            "meaningTr": "kalmak",
+            "note": "Stay home, evde kalmak demek. Yağmur yağarsa parka gitmeyecekler."
+          },
+          {
+            "surface": "home",
+            "meaningTr": "ev",
+            "note": "Stay home “evde kalmak” demek. Stay at home da diyebilirsin."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Yağmur yağarsa evde kalacaklar."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Parka hangi gün gitmek istiyorlar?",
+        "optionsTr": [
+          "Cuma",
+          "Pazar",
+          "Cumartesi"
+        ],
+        "answer": 2,
+        "feedbackTr": "Friday telefon görüşmesinin günü. Parka gidecekleri günü “on Saturday” kısmında bulabilirsin.",
+        "evidence": 2
+      },
+      {
+        "promptTr": "Sandviçleri kim getirebilir?",
+        "optionsTr": [
+          "Lily",
+          "Ben",
+          "Eva"
+        ],
+        "answer": 0,
+        "feedbackTr": "“Lily can bring sandwiches” cümlesinde sandviçler Lily’ye düşüyor. Ben ise su getirebilir.",
+        "evidence": 3
+      },
+      {
+        "promptTr": "Yağmur yağarsa ne yapacaklar?",
+        "optionsTr": [
+          "Yine de parka gidecekler.",
+          "Evde kalacaklar.",
+          "Kafeye gidecekler."
+        ],
+        "answer": 1,
+        "feedbackTr": "“If it rains” yağmur yağarsa demek. Bu koşul gerçekleşirse “stay home”, yani evde kalacaklar.",
+        "evidence": 6
+      }
+    ]
+  },
+  {
+    "id": "en/restaurant",
+    "title": "At a Restaurant",
+    "titleTr": "Restoranda",
+    "level": "A1",
+    "readTime": "2 dk",
+    "contextTr": "Tom ve Lina birlikte akşam yemeği yiyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "Tom",
+            "meaningTr": "Tom",
+            "note": "Tom, bu hikâyede tavuk ve pilav sipariş eden kişi."
+          },
+          {
+            "surface": "and",
+            "meaningTr": "ve",
+            "note": "And iki kişiyi, yiyeceği ya da işi aynı cümlede birbirine bağlıyor. Tom and Lina gibi."
+          },
+          {
+            "surface": "Lina",
+            "meaningTr": "Lina",
+            "note": "Lina, bu hikâyede çorba seçen ve hesabı isteyen kişi."
+          },
+          {
+            "surface": "sit",
+            "meaningTr": "otururlar",
+            "note": "Sit at a table, masaya oturmak demek. Burada sandalyeye oturuyorlar, masanın üstüne değil."
+          },
+          {
+            "surface": "at",
+            "meaningTr": "saatte, -de/-da",
+            "note": "At a table, bir masada oturmak demek. Oturulan yer sandalyedir, masa yanında olduğumuz yeri gösterir."
+          },
+          {
+            "surface": "a",
+            "meaningTr": "bir",
+            "note": "A table derken tek bir şey söylüyoruz. Karşımızdakinin daha önce hangisi olduğunu bilmesi gerekmiyor."
+          },
+          {
+            "surface": "table",
+            "meaningTr": "masa",
+            "note": "Sit at a table masaya oturmak demek. On the table masanın üstü olurdu."
+          },
+          {
+            "surface": "by",
+            "meaningTr": "yanında",
+            "note": "By burada hemen yanında demek. By the door kapının yanında, by the window pencere kenarında."
+          },
+          {
+            "surface": "the",
+            "meaningTr": "belirli bir şeyi belirtir",
+            "note": "By the window dersen masanın yerini gösterirsin. Pencere kenarında oturmak istersen bu ifade işine yarar."
+          },
+          {
+            "surface": "window",
+            "meaningTr": "pencere",
+            "note": "By the window pencere kenarında demek. Masanı böyle tarif edebilirsin."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Tom ve Lina pencerenin yanındaki bir masaya oturur."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The",
+            "meaningTr": "belirli bir şeyi belirtir",
+            "note": "The waiter, Tom ve Lina’nın masasına bakan garson. Menüyü onlara o getiriyor."
+          },
+          {
+            "surface": "waiter",
+            "meaningTr": "garson",
+            "note": "The waiter siparişi alan garson. Menüyü isterken Can I see the menu? diyebilirsin."
+          },
+          {
+            "surface": "brings",
+            "meaningTr": "getirir",
+            "note": "Brings two menus ile garsonun masaya iki menü getirdiğini görüyoruz."
+          },
+          {
+            "surface": "two",
+            "meaningTr": "iki",
+            "note": "Two, burada yalnızca bir tane değil iki tane alındığını ya da getirildiğini söylüyor."
+          },
+          {
+            "surface": "menus",
+            "meaningTr": "menüler",
+            "note": "İki kişi için iki menü geliyor. Bir tek menü isterken a menu yeterli."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Garson iki menü getirir."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Tom",
+            "meaningTr": "Tom",
+            "note": "Tom, bu hikâyede tavuk ve pilav sipariş eden kişi."
+          },
+          {
+            "surface": "orders",
+            "meaningTr": "sipariş eder",
+            "note": "Restoranda order sipariş vermek demek. Tom ne yemek istediğini garsona söylüyor."
+          },
+          {
+            "surface": "chicken",
+            "meaningTr": "tavuk",
+            "note": "Siparişte chicken tavuk eti demek. A chicken dersen tek bir tavuktan söz edersin."
+          },
+          {
+            "surface": "and",
+            "meaningTr": "ve",
+            "note": "And iki kişiyi, yiyeceği ya da işi aynı cümlede birbirine bağlıyor. Tom and Lina gibi."
+          },
+          {
+            "surface": "rice",
+            "meaningTr": "pilav",
+            "note": "Chicken and rice tavuk ve pilav demek. Burada rice pişmiş olarak servis ediliyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Tom tavuk ve pilav sipariş eder."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Lina",
+            "meaningTr": "Lina",
+            "note": "Lina, bu hikâyede çorba seçen ve hesabı isteyen kişi."
+          },
+          {
+            "surface": "chooses",
+            "meaningTr": "seçer",
+            "note": "Lina menüden çorbayı seçiyor. Choose iki ya da daha çok seçenekten birini seçmek."
+          },
+          {
+            "surface": "soup",
+            "meaningTr": "çorba",
+            "note": "Soup çorba demek. Bir kâse için a bowl of soup diyebilirsin."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Lina çorbayı seçer."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "They",
+            "meaningTr": "onlar",
+            "note": "They burada Tom ve Lina yerine kullanılıyor. Böylece aynı adı her cümlede tekrar etmiyoruz."
+          },
+          {
+            "surface": "both",
+            "meaningTr": "ikisi de",
+            "note": "Both, sözünü ettiğimiz iki kişinin de aynı şeyi yaptığını söylüyor."
+          },
+          {
+            "surface": "drink",
+            "meaningTr": "içerler",
+            "note": "Drink water, su içmek demek. İkisi de aynı içeceği seçtiği için both var."
+          },
+          {
+            "surface": "water",
+            "meaningTr": "su",
+            "note": "Drink water su içmek demek. Soğuk su istersen cold water de."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "İkisi de su içer."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "After",
+            "meaningTr": "sonra",
+            "note": "After dinner, akşam yemeği sonrasında demek. Sonraki iş ancak ondan sonra oluyor."
+          },
+          {
+            "surface": "dinner",
+            "meaningTr": "akşam yemeği",
+            "note": "After dinner akşam yemeğinden sonra demek. Öğle yemeği için after lunch de."
+          },
+          {
+            "surface": "Lina",
+            "meaningTr": "Lina",
+            "note": "Lina, bu hikâyede çorba seçen ve hesabı isteyen kişi."
+          },
+          {
+            "surface": "asks for",
+            "meaningTr": "ister",
+            "note": "Ask for ile bir şey istersin. Ask for a coffee kahve istemek, ask for the bill hesabı istemek demek."
+          },
+          {
+            "surface": "the",
+            "meaningTr": "belirli bir şeyi belirtir",
+            "note": "Ask for the bill, “hesabı istemek” demek. The bill, burada yedikleri yemeğin hesabı."
+          },
+          {
+            "surface": "bill",
+            "meaningTr": "hesap",
+            "note": "Ask for the bill hesabı istemek demek. The bill, please de yeterli."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Akşam yemeğinden sonra Lina hesabı ister."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Garson ne getirir?",
+        "optionsTr": [
+          "İki menü",
+          "İki çorba",
+          "İki hesap"
+        ],
+        "answer": 0,
+        "feedbackTr": "“Two menus” kısmında sayı önce geliyor. Two iki demek, menus da çoğul.",
+        "evidence": 2
+      },
+      {
+        "promptTr": "Lina yemek için ne seçer?",
+        "optionsTr": [
+          "Tavuk",
+          "Pilav",
+          "Çorba"
+        ],
+        "answer": 2,
+        "feedbackTr": "“Lina chooses soup” derken chooses seçiyor demek. Hemen sonrasında Lina’nın seçtiği çorba geliyor.",
+        "evidence": 4
+      },
+      {
+        "promptTr": "Hesabı kim ister?",
+        "optionsTr": [
+          "Tom",
+          "Lina",
+          "Garson"
+        ],
+        "answer": 1,
+        "feedbackTr": "“Lina asks for the bill” derken hesabı isteyen kişi fiilden önce geliyor. O da Lina.",
+        "evidence": 6
+      }
+    ]
+  },
+  {
+    "id": "en/work-message",
+    "title": "Quick Work Message",
+    "titleTr": "Kısa Bir İş Mesajı",
+    "level": "A2",
+    "readTime": "2 dk",
+    "contextTr": "Otobüsü geciken Max, iş arkadaşına haber veriyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "Max",
+            "meaningTr": "Max",
+            "note": "Max, bu hikâyede otobüsü geciken iş arkadaşı."
+          },
+          {
+            "surface": "is",
+            "meaningTr": "olmak",
+            "note": "“Max is on” ifadesinde is, önceki sözcükle sonraki bilgiyi birbirine bağlıyor. Bu cümledeki bilgi şu: Max işe giden otobüstedir."
+          },
+          {
+            "surface": "on",
+            "meaningTr": "içinde, -de/-da",
+            "note": "On toplu taşıma aracının içinde olmayı anlatır. On the bus otobüste, on the train trende demek."
+          },
+          {
+            "surface": "the",
+            "meaningTr": "belirli bir şeyi belirtir",
+            "note": "On the bus, “otobüste” demek. Max işe giden otobüsün içinde, henüz ofiste değil."
+          },
+          {
+            "surface": "bus",
+            "meaningTr": "otobüs",
+            "note": "On the bus otobüste demek. Otobüse binmek için get on the bus kullan."
+          },
+          {
+            "surface": "to",
+            "meaningTr": "-e/-a",
+            "note": "To work ile hareketin ya da iletilen şeyin nereye veya kime yöneldiğini söylüyoruz. Go to the station da istasyona gitmek demek."
+          },
+          {
+            "surface": "work",
+            "meaningTr": "iş",
+            "note": "To work işe doğru demek. On the way to work işe giderken anlamına gelir."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Max işe giden otobüstedir."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The",
+            "meaningTr": "belirli bir şeyi belirtir",
+            "note": "The bus, Max’in az önce bindiğini öğrendiğimiz otobüs. Şimdi de ne kadar geciktiğini öğreniyoruz."
+          },
+          {
+            "surface": "bus",
+            "meaningTr": "otobüs",
+            "note": "The bus artık Max’in bindiği otobüs. Ten minutes late on dakika gecikmiş demek."
+          },
+          {
+            "surface": "is",
+            "meaningTr": "olmak",
+            "note": "“bus is ten” ifadesinde is, önceki sözcükle sonraki bilgiyi birbirine bağlıyor. Bu cümledeki bilgi şu: Otobüs on dakika gecikmiştir."
+          },
+          {
+            "surface": "ten",
+            "meaningTr": "on",
+            "note": "Ten, saat söylerken on demek. Gecikme anlatan ten minutes ise on dakikalık süre."
+          },
+          {
+            "surface": "minutes",
+            "meaningTr": "dakika",
+            "note": "Minutes, gecikmenin dakika cinsinden ölçüldüğünü anlatıyor. Ten minutes on dakika demek."
+          },
+          {
+            "surface": "late",
+            "meaningTr": "gecikmiş",
+            "note": "Otobüs planlanan saatten sonra geliyor. Ten minutes late dersen gecikmenin süresini de verirsin."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Otobüs on dakika gecikmiştir."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Max",
+            "meaningTr": "Max",
+            "note": "Max, bu hikâyede otobüsü geciken iş arkadaşı."
+          },
+          {
+            "surface": "sends",
+            "meaningTr": "gönderir",
+            "note": "Send a message günlük dilde mesaj göndermek demek. Max gecikince bunu telefondan yapıyor."
+          },
+          {
+            "surface": "a",
+            "meaningTr": "bir",
+            "note": "A message derken tek bir şey söylüyoruz. Karşımızdakinin daha önce hangisi olduğunu bilmesi gerekmiyor."
+          },
+          {
+            "surface": "message",
+            "meaningTr": "mesaj",
+            "note": "Send a message to Ada, Ada’ya mesaj göndermek demek. To alıcıyı gösteriyor."
+          },
+          {
+            "surface": "to",
+            "meaningTr": "-e/-a",
+            "note": "To Ada ile hareketin ya da iletilen şeyin nereye veya kime yöneldiğini söylüyoruz. Go to the station da istasyona gitmek demek."
+          },
+          {
+            "surface": "Ada",
+            "meaningTr": "Ada",
+            "note": "Ada, bu hikâyede toplantı odasının anahtarı olan kişi."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Max, Ada’ya mesaj gönderir."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "He",
+            "meaningTr": "o",
+            "note": "He burada Max yerine kullanılıyor. Böylece aynı adı her cümlede tekrar etmiyoruz."
+          },
+          {
+            "surface": "asks",
+            "meaningTr": "sorar, ister",
+            "note": "Ask someone to do something, birinden bir şey yapmasını istemek demek. Max burada Ada’dan kapıyı açmasını istiyor."
+          },
+          {
+            "surface": "Ada",
+            "meaningTr": "Ada",
+            "note": "Ada, bu hikâyede toplantı odasının anahtarı olan kişi."
+          },
+          {
+            "surface": "to",
+            "meaningTr": "-mek/-mak",
+            "note": "To open biraz önce geçen Ada ile bağlantılı. Örneğin want to go, gitmek istemek demek."
+          },
+          {
+            "surface": "open",
+            "meaningTr": "açmak",
+            "note": "Max odanın kapısının açılmasını istiyor. Open the door da aynı iş için sık kullanılan bir ifade."
+          },
+          {
+            "surface": "the",
+            "meaningTr": "belirli bir şeyi belirtir",
+            "note": "The meeting room, bu toplantı için ayrılan oda. Max Ada’dan işte o odayı açmasını istiyor."
+          },
+          {
+            "surface": "meeting",
+            "meaningTr": "toplantı",
+            "note": "Meeting burada odanın ne için kullanıldığını söylüyor. Meeting room toplantı odası demek."
+          },
+          {
+            "surface": "room",
+            "meaningTr": "oda",
+            "note": "Room oda demek. Önüne meeting gelince toplantı odası oluyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Ada’dan toplantı odasını açmasını ister."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Ada",
+            "meaningTr": "Ada",
+            "note": "Ada, bu hikâyede toplantı odasının anahtarı olan kişi."
+          },
+          {
+            "surface": "has",
+            "meaningTr": "sahiptir, onda var",
+            "note": "Anahtar o sırada Ada'da. Has ile bir şeyin onda olduğunu söylüyorsun."
+          },
+          {
+            "surface": "the",
+            "meaningTr": "belirli bir şeyi belirtir",
+            "note": "The key, toplantı odasının anahtarı. Anahtar Ada’da olduğu için odayı açabilir."
+          },
+          {
+            "surface": "key",
+            "meaningTr": "anahtar",
+            "note": "The key odanın anahtarı. I have the key diyerek anahtarın sende olduğunu söyleyebilirsin."
+          },
+          {
+            "surface": "and",
+            "meaningTr": "ve",
+            "note": "And iki kişiyi, yiyeceği ya da işi aynı cümlede birbirine bağlıyor. Tom and Lina gibi."
+          },
+          {
+            "surface": "says",
+            "meaningTr": "söyler",
+            "note": "Says yes, Ada’nın bu ricayı kabul ettiğini anlatıyor. Benzer şekilde says no ile reddettiğini söylersin."
+          },
+          {
+            "surface": "yes",
+            "meaningTr": "evet",
+            "note": "Says yes, Ada'nın ricayı kabul ettiğini anlatıyor. Sadece bir kelimeyi seslendirmiyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Anahtar Ada’dadır ve Ada kabul eder."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Max",
+            "meaningTr": "Max",
+            "note": "Max, bu hikâyede otobüsü geciken iş arkadaşı."
+          },
+          {
+            "surface": "arrives",
+            "meaningTr": "varır",
+            "note": "Arrive, varmak demek. Max geç kalacağını düşündü ama toplantıdan hemen önce vardı."
+          },
+          {
+            "surface": "just",
+            "meaningTr": "hemen",
+            "note": "Just before the meeting ile toplantıya çok az zaman kala demek istiyoruz."
+          },
+          {
+            "surface": "before",
+            "meaningTr": "önce",
+            "note": "Before the meeting, toplantı başlamadan önce demek. After the meeting deseydik toplantı bitmiş olurdu."
+          },
+          {
+            "surface": "the",
+            "meaningTr": "belirli bir şeyi belirtir",
+            "note": "Before the meeting, “toplantıdan önce” demek. Max gecikmeye rağmen biraz önce sözü geçen toplantıya yetişiyor."
+          },
+          {
+            "surface": "meeting",
+            "meaningTr": "toplantı",
+            "note": "Before the meeting toplantıdan önce demek. Just before ise hemen önce."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Max toplantıdan hemen önce gelir."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Otobüs kaç dakika gecikir?",
+        "optionsTr": [
+          "Beş",
+          "On",
+          "Yirmi"
+        ],
+        "answer": 1,
+        "feedbackTr": "“Ten minutes late” on dakika geç demek. Late otobüsün geciktiğini anlatıyor.",
+        "evidence": 2
+      },
+      {
+        "promptTr": "Max, Ada’dan ne ister?",
+        "optionsTr": [
+          "Otobüse binmesini",
+          "Mesajı silmesini",
+          "Toplantı odasını açmasını"
+        ],
+        "answer": 2,
+        "feedbackTr": "“Open the meeting room” toplantı odasını aç demek. Max bunu Ada’dan istiyor çünkü anahtar onda.",
+        "evidence": 4
+      },
+      {
+        "promptTr": "Max ne zaman gelir?",
+        "optionsTr": [
+          "Toplantıdan hemen önce",
+          "Toplantıdan hemen sonra",
+          "Öğleden sonra"
+        ],
+        "answer": 0,
+        "feedbackTr": "“Just before the meeting” içindeki just, arada çok az zaman kaldığını söylüyor. Max toplantıdan hemen önce varıyor.",
+        "evidence": 6
+      }
+    ]
+  },
+  {
+    "id": "en/bakery-bag",
+    "title": "A Bag from the Bakery",
+    "titleTr": "Fırından Bir Poşet",
+    "level": "A1",
+    "readTime": "3 dk",
+    "contextTr": "Deniz, piknik alışverişi için mahalle fırınına uğruyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "Deniz goes to the bakery",
+            "meaningTr": "Deniz fırına gider",
+            "note": "Go to'dan sonra varacağın yeri koy. Go to the market dersen bu kez markete gittiğini söylersin."
+          },
+          {
+            "surface": "on Saturday morning",
+            "meaningTr": "cumartesi sabahı",
+            "note": "Sabahı bir güne bağladığında on kullan. On Sunday morning de pazar sabahı."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Deniz cumartesi sabahı fırına gider."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "She needs some bread",
+            "meaningTr": "Biraz ekmeğe ihtiyacı var",
+            "note": "Somun saymıyorsan some bread de. İki somun istediğinde two loaves of bread diyebilirsin."
+          },
+          {
+            "surface": "for a picnic",
+            "meaningTr": "piknik için",
+            "note": "For burada ekmeği ne amaçla aldığını söylüyor. For dinner dersen akşam yemeği için alıyorsun."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Piknik için biraz ekmeğe ihtiyacı vardır."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "She also sees",
+            "meaningTr": "Bir de görür",
+            "note": "Also ek bilgi veriyor. “She also buys tea” dersen çay da aldığını eklemiş olursun."
+          },
+          {
+            "surface": "four small cakes",
+            "meaningTr": "dört küçük kek",
+            "note": "Sayı ve boyut İngilizcede ismin önüne geliyor. Two small cakes de iki küçük kek olur."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Ayrıca dört küçük kek görür."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Two of the cakes",
+            "meaningTr": "Keklerin ikisi",
+            "note": "Two of the ile belirli bir grubun içinden iki tane seçiyoruz. Buradaki grup vitrindeki dört kek."
+          },
+          {
+            "surface": "have lemon on top",
+            "meaningTr": "üzerinde limon var",
+            "note": "On top en üstü anlatıyor. Kekte limonun nerede olduğunu bu ifadeden anlıyoruz."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Keklerden ikisinin üzerinde limon vardır."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Deniz buys one lemon cake",
+            "meaningTr": "Deniz bir limonlu kek alır",
+            "note": "One diyerek kaç kek istediğini belirtiyor. Sayıyı belirtmek istemezsen a lemon cake yeter."
+          },
+          {
+            "surface": "and a bag of bread",
+            "meaningTr": "ve bir poşet ekmek",
+            "note": "A bag of, paket miktarını anlatıyor. A bag of apples da bir poşet elma."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Deniz bir limonlu kekle bir poşet ekmek alır."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The cashier puts the cake and bread",
+            "meaningTr": "Kasiyer kekle ekmeği koyar",
+            "note": "The cashier, alışverişimizi tamamlayan kasiyeri gösteriyor. Puts'tan sonra neyi koyduğunu söyle."
+          },
+          {
+            "surface": "in separate bags",
+            "meaningTr": "ayrı poşetlere",
+            "note": "Separate ayrı demek. İki ürün aynı poşette olsaydı in the same bag derdik."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Kasiyer kekle ekmeği ayrı poşetlere koyar."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Deniz smiles and asks,",
+            "meaningTr": "Deniz gülümser ve sorar",
+            "note": "Smiles and asks iki hareketi birbirine bağlıyor. Önce gülümsüyor, sonra ödeme şeklini soruyor."
+          },
+          {
+            "surface": "“Can I pay by card",
+            "meaningTr": "Kartla ödeyebilir miyim",
+            "note": "Kasada Can I pay by card? diye sorabilirsin. Nakit için pay in cash denir."
+          }
+        ],
+        "ending": "?”",
+        "translationTr": "Deniz gülümser ve “Kartla ödeyebilir miyim?” diye sorar."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Deniz ekmeği neden almak istiyor?",
+        "optionsTr": [
+          "Akşam yemeği için",
+          "Piknik için",
+          "Kasiyer için"
+        ],
+        "answer": 1,
+        "feedbackTr": "İkinci cümledeki “for a picnic” ekmeğin piknik için olduğunu söylüyor.",
+        "evidence": 2
+      },
+      {
+        "promptTr": "Vitrindeki keklerin kaçının üzerinde limon var?",
+        "optionsTr": [
+          "Dördünün",
+          "Birinin",
+          "İkisinin"
+        ],
+        "answer": 2,
+        "feedbackTr": "“Two of the cakes” vitrindeki keklerin ikisini seçiyor.",
+        "evidence": 4
+      },
+      {
+        "promptTr": "Kasiyer kekle ekmeği nasıl paketliyor?",
+        "optionsTr": [
+          "Aynı kutuya koyuyor",
+          "Ayrı poşetlere koyuyor",
+          "Sadece keki paketliyor"
+        ],
+        "answer": 1,
+        "feedbackTr": "“In separate bags” deyince ikisinin ayrı poşetlerde olduğunu anlıyoruz.",
+        "evidence": 6
+      }
+    ]
+  },
+  {
+    "id": "en/plant-note",
+    "title": "A Note for the Neighbor",
+    "titleTr": "Komşuya Bir Not",
+    "level": "A1",
+    "readTime": "3 dk",
+    "contextTr": "Elif evden ayrılırken komşusu Nina'ya bitkileri için küçük bir not bırakıyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "Elif leaves home",
+            "meaningTr": "Elif evden ayrılır",
+            "note": "Leave home burada evden çıkmak demek. Eve dönse go home derdik."
+          },
+          {
+            "surface": "for the weekend",
+            "meaningTr": "hafta sonu için",
+            "note": "For the weekend, hafta sonu boyunca evde olmayacağını anlatıyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Elif hafta sonu için evden ayrılır."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Her neighbor Nina",
+            "meaningTr": "Komşusu Nina",
+            "note": "Her burada Elif'i gösteriyor. Yani Nina, Elif'in komşusu."
+          },
+          {
+            "surface": "has a spare key",
+            "meaningTr": "yedek anahtarı var",
+            "note": "Spare key, normalde kullandığın anahtara ek olarak tuttuğun yedek anahtar."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Komşusu Nina'da yedek anahtar vardır."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Elif leaves a note",
+            "meaningTr": "Elif bir not bırakır",
+            "note": "Leaves bu kez bir yere bir şey bırakmak demek. Bıraktığı şey a note."
+          },
+          {
+            "surface": "on the kitchen table",
+            "meaningTr": "mutfak masasının üstüne",
+            "note": "Not masanın yüzeyinde duruyor, bu yüzden on kullanılıyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Elif mutfak masasına bir not bırakır."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The note says,",
+            "meaningTr": "Notta şöyle yazar",
+            "note": "Say bir insanın söylediği sözleri anlatabildiği gibi, bir notta ne yazdığını da anlatabilir."
+          },
+          {
+            "surface": "“Water only the big plant”",
+            "meaningTr": "Yalnızca büyük bitkiyi sula",
+            "note": "Water fiil olunca sulamak demek. Only, küçük bitkinin sulanmayacağını söylüyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Notta “Yalnızca büyük bitkiyi sula” yazar."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The small plant",
+            "meaningTr": "Küçük bitki",
+            "note": "The small plant az önceki büyük bitkiden ayırdığımız öteki saksıyı gösteriyor."
+          },
+          {
+            "surface": "is by the window",
+            "meaningTr": "pencerenin yanında",
+            "note": "By burada yanında demek. By the door dersen kapının yanında olur."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Küçük bitki pencerenin yanındadır."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Nina comes on Saturday morning",
+            "meaningTr": "Nina cumartesi sabahı gelir",
+            "note": "Ziyaretin gününü ve saat dilimini birlikte verirken on Saturday morning diyebilirsin."
+          },
+          {
+            "surface": "and reads the note",
+            "meaningTr": "ve notu okur",
+            "note": "The note, Elif'in masaya bıraktığı not. Nina gördüğü başka bir kâğıdı okumuyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Nina cumartesi sabahı gelir ve notu okur."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "After watering the plant,",
+            "meaningTr": "Bitkiyi suladıktan sonra",
+            "note": "After watering ile ikinci işten önce ne yaptığını açıkça söylüyorsun."
+          },
+          {
+            "surface": "she sends Elif a photo",
+            "meaningTr": "Elif'e fotoğraf gönderir",
+            "note": "Send Elif a photo dizilişinde önce alıcı Elif, sonra gönderilen şey a photo geliyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Bitkiyi suladıktan sonra Elif'e fotoğraf gönderir."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Yedek anahtar kimde?",
+        "optionsTr": [
+          "Nina'da",
+          "Elif'in kardeşinde",
+          "Ev sahibinde"
+        ],
+        "answer": 0,
+        "feedbackTr": "“Her neighbor Nina has a spare key” ifadesi anahtarın Nina'da olduğunu söylüyor.",
+        "evidence": 2
+      },
+      {
+        "promptTr": "Notta hangi bitkinin sulanması isteniyor?",
+        "optionsTr": [
+          "İki bitkinin de",
+          "Yalnızca büyük bitkinin",
+          "Yalnızca küçük bitkinin"
+        ],
+        "answer": 1,
+        "feedbackTr": "“Only the big plant” deyince iş sadece büyük bitkiyle sınırlı kalıyor.",
+        "evidence": 4
+      },
+      {
+        "promptTr": "Nina bitkiyi suladıktan sonra ne yapıyor?",
+        "optionsTr": [
+          "Anahtarı geri veriyor",
+          "Notu çöpe atıyor",
+          "Elif'e fotoğraf gönderiyor"
+        ],
+        "answer": 2,
+        "feedbackTr": "Son cümledeki “sends Elif a photo” ifadesi Nina'nın Elif'e fotoğraf attığını anlatıyor.",
+        "evidence": 7
+      }
+    ]
+  },
+  {
+    "id": "en/changed-class",
+    "title": "A Different Time",
+    "titleTr": "Dersin Saati Değişti",
+    "level": "A2",
+    "readTime": "3 dk",
+    "contextTr": "Cem, akşamki İngilizce dersinin saatini değiştirmek için kursu arıyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "Cem has an English class",
+            "meaningTr": "Cem'in İngilizce dersi var",
+            "note": "Have burada planlanmış bir etkinliği anlatıyor. Have a lesson da bir dersin olduğunu söylemenin doğal yolu."
+          },
+          {
+            "surface": "at six on Thursday",
+            "meaningTr": "perşembe günü saat altıda",
+            "note": "Saat için at six, gün için on Thursday kullan. Birlikte de bu sırayla söyleyebilirsin."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Cem'in perşembe günü altıda İngilizce dersi var."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "But he works until half past five",
+            "meaningTr": "Ama beş buçuğa kadar çalışıyor",
+            "note": "Until işin bitiş saatini verir. Half past five da beşi yarım saat geçtiğini söylüyor."
+          },
+          {
+            "surface": "that day",
+            "meaningTr": "o gün",
+            "note": "That day önceden adı geçen perşembeyi gösteriyor. Ayrı bir günden bahsetmiyoruz."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Ama o gün saat beş buçuğa kadar çalışıyor."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The bus ride after work",
+            "meaningTr": "İş çıkışında otobüsle yolculuk",
+            "note": "Bus ride, otobüsle yapılan yolculuğun tamamı. After work bunu iş çıkışına bağlıyor."
+          },
+          {
+            "surface": "usually takes forty minutes",
+            "meaningTr": "genellikle kırk dakika sürer",
+            "note": "Take, yolculuk süresini anlatmak için de kullanılır. It takes ten minutes gibi."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "İş çıkışı otobüs yolculuğu genelde kırk dakika sürüyor."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Cem calls the school",
+            "meaningTr": "Cem kursu arar",
+            "note": "Call the school burada kursun telefonunu aramak demek."
+          },
+          {
+            "surface": "and asks about a later class",
+            "meaningTr": "ve daha geç bir dersi sorar",
+            "note": "A later class, başlangıç saati daha geç olan ders. Later than six desen altıdan sonrasını vurgularsın."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Cem kursu arar ve daha geç bir ders olup olmadığını sorar."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The receptionist says",
+            "meaningTr": "Danışmadaki görevli söyler",
+            "note": "Receptionist ilk karşılaştığın ve programı sorabileceğin görevli."
+          },
+          {
+            "surface": "there's one space in the class at half past seven",
+            "meaningTr": "yedi buçuktaki derste bir kişilik yer var",
+            "note": "Space burada odanın büyüklüğü değil, grupta bir kişilik boş yer demek."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Danışmadaki görevli yedi buçuktaki derste boş bir yer olduğunu söyler."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Cem chooses that time",
+            "meaningTr": "Cem o saati seçer",
+            "note": "That time burada az önce söylenen yedi buçuğu gösteriyor."
+          },
+          {
+            "surface": "and says thank you",
+            "meaningTr": "ve teşekkür eder",
+            "note": "Say thank you, teşekkür etmeyi anlatır. Direkt konuşurken sadece “Thank you!” diyebilirsin."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Cem o saati seçer ve teşekkür eder."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Now he has time",
+            "meaningTr": "Şimdi vakti var",
+            "note": "Has time ile programında bir iş için yer kaldığını söylüyorsun."
+          },
+          {
+            "surface": "to eat before class",
+            "meaningTr": "dersten önce yemek yemeye",
+            "note": "To eat neye vakti olduğunu, before class da bunu ne zaman yapacağını söylüyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Şimdi dersten önce yemek yemeye vakti var."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Otobüs yolculuğu genelde ne kadar sürer?",
+        "optionsTr": [
+          "Yarım saat",
+          "Kırk dakika",
+          "Bir saat"
+        ],
+        "answer": 1,
+        "feedbackTr": "“Takes forty minutes” yolculuğun kırk dakika sürdüğünü anlatıyor.",
+        "evidence": 3
+      },
+      {
+        "promptTr": "Görevli hangi saatte boş yer bulur?",
+        "optionsTr": [
+          "Yedi buçukta",
+          "Beş buçukta",
+          "Altıda"
+        ],
+        "answer": 0,
+        "feedbackTr": "“Half past seven” yedi buçuk demek. Cem'in altıdaki ilk dersinden daha geç.",
+        "evidence": 5
+      },
+      {
+        "promptTr": "Yeni saat Cem'e ne için vakit bırakır?",
+        "optionsTr": [
+          "İşe erken gitmek için",
+          "Tekrar otobüse binmek için",
+          "Dersten önce yemek yemek için"
+        ],
+        "answer": 2,
+        "feedbackTr": "“Time to eat before class” diyerek ders öncesi yemek için zamanı olduğunu söylüyor.",
+        "evidence": 7
+      }
+    ]
+  },
+  {
+    "id": "en/wrong-parcel",
+    "title": "The Wrong Box",
+    "titleTr": "Yanlış Kutu",
+    "level": "A2",
+    "readTime": "3 dk",
+    "contextTr": "Mark ofise gelen bir kutuyu açmadan önce etiketini kontrol ediyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "A box arrives at the office",
+            "meaningTr": "Ofise bir kutu gelir",
+            "note": "Arrive at'ten sonra ofis gibi belli bir yer gelebilir. Büyük bir şehir için genellikle arrive in deriz."
+          },
+          {
+            "surface": "on Tuesday",
+            "meaningTr": "salı günü",
+            "note": "Günü belirtirken on kullanılıyor. On Thursday dersen perşembe günü olur."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Salı günü ofise bir kutu gelir."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Mark sees his company's address",
+            "meaningTr": "Mark şirketinin adresini görür",
+            "note": "Company's kesmeyle yazılınca adresin kime ait olduğunu söylüyor."
+          },
+          {
+            "surface": "on the box",
+            "meaningTr": "kutunun üzerinde",
+            "note": "Adres kutunun dış yüzeyinde, bu yüzden on the box."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Mark kutunun üzerinde şirketinin adresini görür."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "But the name on the box",
+            "meaningTr": "Ama kutunun üzerindeki isim",
+            "note": "But önceki bilgiye ters düşen şeyi getiriyor. Adres doğru, birazdan bir fark göreceğiz."
+          },
+          {
+            "surface": "isn't the right one",
+            "meaningTr": "doğru isim değildir",
+            "note": "One burada name'i tekrar etmeden doğru alıcı adından söz etmemizi sağlıyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Ama alıcının adı kutunun üzerinde farklıdır."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Mark doesn't open",
+            "meaningTr": "Mark açmaz",
+            "note": "Doesn't sonrasında open yalın kalır. Mark kutunun kendisine ait olduğundan emin değil."
+          },
+          {
+            "surface": "the box",
+            "meaningTr": "kutuyu",
+            "note": "The box daha önce gelen kutuyu işaret ediyor. Yeni bir kutudan söz etmiyoruz."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Mark kutuyu açmaz."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "He calls the delivery company",
+            "meaningTr": "Teslimat şirketini arar",
+            "note": "Delivery company paketi getiren şirket. Call burada telefonla aramak."
+          },
+          {
+            "surface": "and asks what to do",
+            "meaningTr": "ve ne yapması gerektiğini sorar",
+            "note": "What to do kısa yoldan “ne yapmalı” demek. Mark nasıl ilerleyeceğini öğrenmek istiyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Teslimat şirketini arayıp ne yapması gerektiğini sorar."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The worker says",
+            "meaningTr": "Görevli söyler",
+            "note": "Worker burada telefonda Mark'a cevap veren görevli."
+          },
+          {
+            "surface": "the box is for another branch",
+            "meaningTr": "kutu başka bir şube için",
+            "note": "Another branch aynı şirketin başka bir şubesi. For kutunun aslında nereye gönderildiğini gösteriyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Görevli, kutunun başka bir şubeye ait olduğunu söyler."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "A driver picks up the box",
+            "meaningTr": "Bir kurye kutuyu alır",
+            "note": "Pick up burada kurye gelip kutuyu teslim alıyor demek."
+          },
+          {
+            "surface": "the next morning",
+            "meaningTr": "ertesi sabah",
+            "note": "The next morning hikâyedeki salıdan sonraki sabahı, yani çarşambayı gösteriyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Bir kurye kutuyu ertesi sabah gelip alır."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Mark kutunun üzerinde hangi doğru bilgiyi görür?",
+        "optionsTr": [
+          "Kendi adını",
+          "Şirketinin adresini",
+          "Teslimat saatini"
+        ],
+        "answer": 1,
+        "feedbackTr": "“His company's address” Mark'ın kendi şirketinin adresini gördüğünü anlatıyor.",
+        "evidence": 2
+      },
+      {
+        "promptTr": "Mark kutuyu açıyor mu?",
+        "optionsTr": [
+          "Hayır, açmıyor",
+          "Evet, etiketini kontrol etmeden açıyor",
+          "Evet, görevli söyleyince açıyor"
+        ],
+        "answer": 0,
+        "feedbackTr": "“Doesn't open” ile kutunun kapalı kaldığını öğreniyoruz.",
+        "evidence": 4
+      },
+      {
+        "promptTr": "Kurye kutuyu ne zaman alıyor?",
+        "optionsTr": [
+          "Aynı akşam",
+          "Bir hafta sonra",
+          "Ertesi sabah"
+        ],
+        "answer": 2,
+        "feedbackTr": "“The next morning” salıdan sonraki sabah, yani çarşamba sabahı demek.",
+        "evidence": 7
+      }
+    ]
+  }
+]

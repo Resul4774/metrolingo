@@ -1,0 +1,824 @@
+[
+  {
+    "id": "jp/from-until",
+    "title": "〜から・〜まで · Nereden nereye?",
+    "explanation": "Bir yerden çıkıyorsan o yerin arkasına から koy. 駅まで ise “istasyona kadar” demek. Aynı ikiliyi saatlerle de kullanabilirsin: 九時から五時まで “dokuzdan beşe kadar”.",
+    "formula": "Başlangıç + から · bitiş + まで",
+    "formulaRomaji": "kara · made",
+    "examples": [
+      {
+        "text": "九時から働きます。",
+        "furigana": "くじからはたらきます。",
+        "romaji": "kuji kara hatarakimasu.",
+        "translation": "Dokuzdan itibaren çalışıyorum."
+      },
+      {
+        "text": "五時まで働きます。",
+        "furigana": "ごじまではたらきます。",
+        "romaji": "goji made hatarakimasu.",
+        "translation": "Beşe kadar çalışıyorum."
+      },
+      {
+        "text": "家から駅まで歩きます。",
+        "furigana": "いえからえきまであるきます。",
+        "romaji": "ie kara eki made arukimasu.",
+        "translation": "Evden istasyona kadar yürüyorum."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/from-until/1",
+        "prompt": "“Dokuzdan itibaren çalışıyorum.”",
+        "feedback": "九時から işin başladığı saati söylüyor. Bitiş saatini vermek isteseydin まで derdin.",
+        "type": "fill",
+        "sentence": {
+          "text": "九時___働きます。",
+          "furigana": "くじ___はたらきます。",
+          "romaji": "kuji ___ hatarakimasu."
+        },
+        "options": [
+          {
+            "text": "から",
+            "furigana": "から",
+            "romaji": "kara"
+          },
+          {
+            "text": "まで",
+            "furigana": "まで",
+            "romaji": "made"
+          },
+          {
+            "text": "より",
+            "furigana": "より",
+            "romaji": "yori"
+          },
+          {
+            "text": "と",
+            "furigana": "と",
+            "romaji": "to"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "id": "jp/from-until/2",
+        "prompt": "“Beşe kadar çalışıyorum.”",
+        "feedback": "五時まで dediğinde beş, çalışmanın bittiği saat. “Beşten itibaren” için 五時から de.",
+        "type": "fill",
+        "sentence": {
+          "text": "五時___働きます。",
+          "furigana": "ごじ___はたらきます。",
+          "romaji": "goji ___ hatarakimasu."
+        },
+        "options": [
+          {
+            "text": "から",
+            "furigana": "から",
+            "romaji": "kara"
+          },
+          {
+            "text": "まで",
+            "furigana": "まで",
+            "romaji": "made"
+          },
+          {
+            "text": "と",
+            "furigana": "と",
+            "romaji": "to"
+          },
+          {
+            "text": "へ",
+            "furigana": "へ",
+            "romaji": "he"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "jp/from-until/3",
+        "prompt": "“Evden istasyona kadar yürüyorum.”",
+        "feedback": "Yürüyüş evde başlıyor, istasyonda bitiyor. Bu yüzden 家から önce, 駅まで sonra geliyor.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "歩きます。",
+            "furigana": "あるきます。",
+            "romaji": "arukimasu."
+          },
+          {
+            "text": "家から",
+            "furigana": "いえから",
+            "romaji": "ie kara"
+          },
+          {
+            "text": "駅まで",
+            "furigana": "えきまで",
+            "romaji": "eki made"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "jp/from-until/4",
+        "prompt": "“Buradan okula kadar koşuyorum.” Başlangıcı から, bitişi まで ile göster. Yürümek yerine 走る kullan.",
+        "feedback": "ここから “buradan”, 学校まで “okula kadar”. Sona 走ります ekleyince ne yaptığını da söylüyorsun.",
+        "type": "type",
+        "answer": {
+          "text": "ここから学校まで走ります。",
+          "furigana": "ここからがっこうまではしります。",
+          "romaji": "koko kara gakkou made hashirimasu."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "jp/comparison",
+    "title": "〜より・一番 · Daha mı, en mi?",
+    "explanation": "Trenle otobüsü kıyaslarken 電車はバスより速いです diyebilirsin. より, karşılaştırma ölçüsünün hemen arkasına gelir. Bir grupta ilk sırayı seçerken 一番 kullan: 乗り物の中で電車が一番好きです.",
+    "formula": "A は B より… · grup の中で A が一番…",
+    "formulaRomaji": "A wa B yori · no naka de A ga ichiban",
+    "examples": [
+      {
+        "text": "電車はバスより速いです。",
+        "furigana": "でんしゃはバスよりはやいです。",
+        "romaji": "densha wa basu yori hayai desu.",
+        "translation": "Tren otobüsten daha hızlı."
+      },
+      {
+        "text": "果物の中でりんごが一番好きです。",
+        "furigana": "くだもののなかでりんごがいちばんすきです。",
+        "romaji": "kudamono no naka de ringo ga ichiban suki desu.",
+        "translation": "Meyveler arasında en çok elmayı seviyorum."
+      },
+      {
+        "text": "この道はあの道より広いです。",
+        "furigana": "このみちはあのみちよりひろいです。",
+        "romaji": "kono michi wa ano michi yori hiroi desu.",
+        "translation": "Bu yol şu yoldan daha geniş."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/comparison/1",
+        "prompt": "“Tren otobüsten daha hızlı.”",
+        "feedback": "Otobüs burada kıyas noktası, o yüzden バスより. “En hızlı” deseydik 一番速い derdik.",
+        "type": "fill",
+        "sentence": {
+          "text": "電車はバス___速いです。",
+          "furigana": "でんしゃはバス___はやいです。",
+          "romaji": "densha wa basu ___ hayai desu."
+        },
+        "options": [
+          {
+            "text": "まで",
+            "furigana": "まで",
+            "romaji": "made"
+          },
+          {
+            "text": "より",
+            "furigana": "より",
+            "romaji": "yori"
+          },
+          {
+            "text": "だけ",
+            "furigana": "だけ",
+            "romaji": "dake"
+          },
+          {
+            "text": "から",
+            "furigana": "から",
+            "romaji": "kara"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "jp/comparison/2",
+        "prompt": "“Meyveler arasında en çok elmayı seviyorum.”",
+        "feedback": "果物の中で meyveler arasından seçtiğini söylüyor. 一番 da elmayı listenin başına koyuyor.",
+        "type": "fill",
+        "sentence": {
+          "text": "果物の中でりんごが___好きです。",
+          "furigana": "くだもののなかでりんごが___すきです。",
+          "romaji": "kudamono no naka de ringo ga ___ suki desu."
+        },
+        "options": [
+          {
+            "text": "より",
+            "furigana": "より",
+            "romaji": "yori"
+          },
+          {
+            "text": "もう",
+            "furigana": "もう",
+            "romaji": "mou"
+          },
+          {
+            "text": "一番",
+            "furigana": "いちばん",
+            "romaji": "ichiban"
+          },
+          {
+            "text": "まだ",
+            "furigana": "まだ",
+            "romaji": "mada"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "jp/comparison/3",
+        "prompt": "“Bu yol şu yoldan daha geniş.”",
+        "feedback": "Geniş olan yol この道. Kıyasladığın yol あの道 olduğu için より onun arkasında.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "広いです。",
+            "furigana": "ひろいです。",
+            "romaji": "hiroi desu."
+          },
+          {
+            "text": "この道は",
+            "furigana": "このみちは",
+            "romaji": "kono michi wa"
+          },
+          {
+            "text": "あの道より",
+            "furigana": "あのみちより",
+            "romaji": "ano michi yori"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "jp/comparison/4",
+        "prompt": "“İçecekler arasında en çok suyu seviyorum.” İçecekler grubunu 飲み物の中で ile ver ve seçimini 一番 ile söyle.",
+        "feedback": "飲み物の中で ile grubu belirle. Su ilk sıradaysa 水が一番好きです diye bitir.",
+        "type": "type",
+        "answer": {
+          "text": "飲み物の中で水が一番好きです。",
+          "furigana": "のみもののなかでみずがいちばんすきです。",
+          "romaji": "nomimono no naka de mizu ga ichiban suki desu."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "jp/permission",
+    "title": "〜てもいいですか・〜てはいけません · İzin ve yasak",
+    "explanation": "Boş bir sandalye mi gördün? 座ってもいいですか diye izin iste. Bir tabelada 入ってはいけません görürsen oraya girmek yasak. İki kalıp da て biçimiyle başlıyor, sonuna göre anlam değişiyor.",
+    "formula": "て形 + もいいですか · て形 + はいけません",
+    "formulaRomaji": "te-kei + mo ii desu ka · te-kei + wa ikemasen",
+    "examples": [
+      {
+        "text": "ここに座ってもいいですか。",
+        "furigana": "ここにすわってもいいですか。",
+        "romaji": "koko ni suwatte mo ii desu ka.",
+        "translation": "Buraya oturabilir miyim?"
+      },
+      {
+        "text": "ここで写真を撮ってはいけません。",
+        "furigana": "ここでしゃしんをとってはいけません。",
+        "romaji": "koko de shashin o totte wa ikemasen.",
+        "translation": "Burada fotoğraf çekmek yasak."
+      },
+      {
+        "text": "この本を借りてもいいですか。",
+        "furigana": "このほんをかりてもいいですか。",
+        "romaji": "kono hon o karite mo ii desu ka.",
+        "translation": "Bu kitabı ödünç alabilir miyim?"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/permission/1",
+        "prompt": "“Buraya oturabilir miyim?”",
+        "feedback": "座って tek başına eylemi verir. もいいですか ile kibarca izin istemiş oluyorsun.",
+        "type": "fill",
+        "sentence": {
+          "text": "ここに座って___。",
+          "furigana": "ここにすわって___。",
+          "romaji": "koko ni suwatte ___."
+        },
+        "options": [
+          {
+            "text": "はいけません",
+            "furigana": "はいけません",
+            "romaji": "wa ikemasen"
+          },
+          {
+            "text": "ください",
+            "furigana": "ください",
+            "romaji": "kudasai"
+          },
+          {
+            "text": "もいいですか",
+            "furigana": "もいいですか",
+            "romaji": "mo ii desu ka"
+          },
+          {
+            "text": "います",
+            "furigana": "います",
+            "romaji": "imasu"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "jp/permission/2",
+        "prompt": "“Burada fotoğraf çekmek yasak.”",
+        "feedback": "撮ってはいけません bir yasak bildiriyor. Buradaki は yazıda は, okurken wa.",
+        "type": "fill",
+        "sentence": {
+          "text": "ここで写真を撮って___。",
+          "furigana": "ここでしゃしんをとって___。",
+          "romaji": "koko de shashin o totte ___."
+        },
+        "options": [
+          {
+            "text": "もいいです",
+            "furigana": "もいいです",
+            "romaji": "mo ii desu"
+          },
+          {
+            "text": "もいいですか",
+            "furigana": "もいいですか",
+            "romaji": "mo ii desu ka"
+          },
+          {
+            "text": "ください",
+            "furigana": "ください",
+            "romaji": "kudasai"
+          },
+          {
+            "text": "はいけません",
+            "furigana": "はいけません",
+            "romaji": "wa ikemasen"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": "jp/permission/3",
+        "prompt": "“Bu kitabı ödünç alabilir miyim?”",
+        "feedback": "借りる fiilini 借りて yap. Ardından もいいですか ile izin iste.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "いいですか。",
+            "furigana": "いいですか。",
+            "romaji": "ii desu ka."
+          },
+          {
+            "text": "この本を",
+            "furigana": "このほんを",
+            "romaji": "kono hon o"
+          },
+          {
+            "text": "借りても",
+            "furigana": "かりても",
+            "romaji": "karite mo"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "jp/permission/4",
+        "prompt": "“Burada yüzmek yasak.” Yasak bildirmek için 泳ぐ fiilinin て biçimini kullan.",
+        "feedback": "泳ぐ fiilinin て biçimi 泳いで. Yasak bildirmek için sonuna はいけません getir.",
+        "type": "type",
+        "answer": {
+          "text": "ここで泳いではいけません。",
+          "furigana": "ここでおよいではいけません。",
+          "romaji": "koko de oyoide wa ikemasen."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "jp/negative-request",
+    "title": "〜ないでください · Lütfen yapmayın",
+    "explanation": "Birinden pencereyi açmamasını isterken 開けないでください de. Önce olumsuzu kur: 開ける → 開けない. Sonra でください ekle. Kapıyı kapatmamasını istemek için 閉めないでください aynı şekilde işliyor.",
+    "formula": "ない形 + でください",
+    "formulaRomaji": "nai-kei + de kudasai",
+    "examples": [
+      {
+        "text": "窓を開けないでください。",
+        "furigana": "まどをあけないでください。",
+        "romaji": "mado o akenaide kudasai.",
+        "translation": "Pencereyi açmayın lütfen."
+      },
+      {
+        "text": "ここに入らないでください。",
+        "furigana": "ここにはいらないでください。",
+        "romaji": "koko ni hairanaide kudasai.",
+        "translation": "Buraya girmeyin lütfen."
+      },
+      {
+        "text": "この水を飲まないでください。",
+        "furigana": "このみずをのまないでください。",
+        "romaji": "kono mizu o nomanaide kudasai.",
+        "translation": "Bu suyu içmeyin lütfen."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/negative-request/1",
+        "prompt": "“Pencereyi açmayın lütfen.”",
+        "feedback": "Açılmasını istemiyorsun, o yüzden 開けて değil, 開けないで kullan.",
+        "type": "fill",
+        "sentence": {
+          "text": "窓を___ください。",
+          "furigana": "まどを___ください。",
+          "romaji": "mado o ___ kudasai."
+        },
+        "options": [
+          {
+            "text": "開けて",
+            "furigana": "あけて",
+            "romaji": "akete"
+          },
+          {
+            "text": "開ける",
+            "furigana": "あける",
+            "romaji": "akeru"
+          },
+          {
+            "text": "開けない",
+            "furigana": "あけない",
+            "romaji": "akenai"
+          },
+          {
+            "text": "開けないで",
+            "furigana": "あけないで",
+            "romaji": "akenaide"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": "jp/negative-request/2",
+        "prompt": "“Buraya girmeyin lütfen.”",
+        "feedback": "入る fiili 入らない olur. Sonra でください ile ricaya dönüştür.",
+        "type": "fill",
+        "sentence": {
+          "text": "ここに___ください。",
+          "furigana": "ここに___ください。",
+          "romaji": "koko ni ___ kudasai."
+        },
+        "options": [
+          {
+            "text": "入らないで",
+            "furigana": "はいらないで",
+            "romaji": "hairanaide"
+          },
+          {
+            "text": "入って",
+            "furigana": "はいって",
+            "romaji": "haitte"
+          },
+          {
+            "text": "入る",
+            "furigana": "はいる",
+            "romaji": "hairu"
+          },
+          {
+            "text": "入らない",
+            "furigana": "はいらない",
+            "romaji": "hairanai"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "id": "jp/negative-request/3",
+        "prompt": "“Bu suyu içmeyin lütfen.”",
+        "feedback": "飲む → 飲まない. Rica ederken でください ekleyip 飲まないでください dersin.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "ください。",
+            "furigana": "ください。",
+            "romaji": "kudasai."
+          },
+          {
+            "text": "この水を",
+            "furigana": "このみずを",
+            "romaji": "kono mizu o"
+          },
+          {
+            "text": "飲まないで",
+            "furigana": "のまないで",
+            "romaji": "nomanaide"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "jp/negative-request/4",
+        "prompt": "“Burada koşmayın lütfen.” 走る fiiliyle 〜ないでください biçiminde bir rica kur.",
+        "feedback": "走る fiilini 走らない yap, sonra でください ekle. ここで koşmamanı istediğimiz yeri gösteriyor.",
+        "type": "type",
+        "answer": {
+          "text": "ここで走らないでください。",
+          "furigana": "ここではしらないでください。",
+          "romaji": "koko de hashiranaide kudasai."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "jp/ga-preferences",
+    "title": "好き・上手・分かる · Neyi seviyorsun?",
+    "explanation": "“Kedileri seviyorum” deyince kedileri Türkçede nesne gibi duyuyoruz. Japoncada 猫が好きです dersin. Birinin şarkıda iyi olduğunu söylerken 歌が上手です, Japoncayı anladığını söylerken 日本語が分かります de.",
+    "formula": "Kişi は + konu が + 好きです・上手です・分かります",
+    "formulaRomaji": "wa + ga + suki desu · jouzu desu · wakarimasu",
+    "examples": [
+      {
+        "text": "私は猫が好きです。",
+        "furigana": "わたしはねこがすきです。",
+        "romaji": "watashi wa neko ga suki desu.",
+        "translation": "Kedileri seviyorum."
+      },
+      {
+        "text": "妹は歌が上手です。",
+        "furigana": "いもうとはうたがじょうずです。",
+        "romaji": "imouto wa uta ga jouzu desu.",
+        "translation": "Kız kardeşim güzel şarkı söyler."
+      },
+      {
+        "text": "私はこの言葉の意味が分かります。",
+        "furigana": "わたしはこのことばのいみがわかります。",
+        "romaji": "watashi wa kono kotoba no imi ga wakarimasu.",
+        "translation": "Bu sözcüğün anlamını biliyorum."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/ga-preferences/1",
+        "prompt": "“Kedileri seviyorum.”",
+        "feedback": "猫が sevdiğin şeyi öne çıkarıyor. 私は ise kimin sevdiğini söylüyor.",
+        "type": "fill",
+        "sentence": {
+          "text": "私は猫___好きです。",
+          "furigana": "わたしはねこ___すきです。",
+          "romaji": "watashi wa neko ___ suki desu."
+        },
+        "options": [
+          {
+            "text": "が",
+            "furigana": "が",
+            "romaji": "ga"
+          },
+          {
+            "text": "を",
+            "furigana": "を",
+            "romaji": "o"
+          },
+          {
+            "text": "と",
+            "furigana": "と",
+            "romaji": "to"
+          },
+          {
+            "text": "で",
+            "furigana": "で",
+            "romaji": "de"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "id": "jp/ga-preferences/2",
+        "prompt": "“Kız kardeşim güzel şarkı söyler.”",
+        "feedback": "Kız kardeşinin iyi olduğu şey şarkı söylemek. Bu beceriyi 歌が ile gösteriyoruz.",
+        "type": "fill",
+        "sentence": {
+          "text": "妹は歌___上手です。",
+          "furigana": "いもうとはうた___じょうずです。",
+          "romaji": "imouto wa uta ___ jouzu desu."
+        },
+        "options": [
+          {
+            "text": "を",
+            "furigana": "を",
+            "romaji": "o"
+          },
+          {
+            "text": "が",
+            "furigana": "が",
+            "romaji": "ga"
+          },
+          {
+            "text": "へ",
+            "furigana": "へ",
+            "romaji": "e"
+          },
+          {
+            "text": "から",
+            "furigana": "から",
+            "romaji": "kara"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "jp/ga-preferences/3",
+        "prompt": "“Bu sözcüğün anlamını biliyorum.”",
+        "feedback": "Anladığın şey この言葉の意味, yani sözcüğün anlamı. 分かります öncesinde buna が ekle.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "分かります。",
+            "furigana": "わかります。",
+            "romaji": "wakarimasu."
+          },
+          {
+            "text": "私は",
+            "furigana": "わたしは",
+            "romaji": "watashi wa"
+          },
+          {
+            "text": "この言葉の意味が",
+            "furigana": "このことばのいみが",
+            "romaji": "kono kotoba no imi ga"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "jp/ga-preferences/4",
+        "prompt": "“Balık severim.” Cümleye 私は ile başla ve sevdiğin şeyi が ile ekle.",
+        "feedback": "Cümleyi 魚が好きです diye kur. Ne sevdiğin değişirse sadece 魚 kısmını değiştirebilirsin.",
+        "type": "type",
+        "answer": {
+          "text": "私は魚が好きです。",
+          "furigana": "わたしはさかながすきです。",
+          "romaji": "watashi wa sakana ga suki desu."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "jp/before-after",
+    "title": "〜前に・〜てから · Önce ve sonra",
+    "explanation": "Uykudan önce bir şey yapacaksan 寝る前に ile başla. Bir iş bitince diğerine geçiyorsan 手を洗ってからご飯を食べます gibi てから kullan. Böylece eller önce yıkanıyor, yemek sonra yeniyor.",
+    "formula": "Sözlük biçimi + 前に · て形 + から",
+    "formulaRomaji": "mae ni · te-kara",
+    "examples": [
+      {
+        "text": "寝る前に本を読みます。",
+        "furigana": "ねるまえにほんをよみます。",
+        "romaji": "neru mae ni hon o yomimasu.",
+        "translation": "Yatmadan önce kitap okuyorum."
+      },
+      {
+        "text": "手を洗ってからご飯を食べます。",
+        "furigana": "てをあらってからごはんをたべます。",
+        "romaji": "te o aratte kara gohan o tabemasu.",
+        "translation": "Ellerimi yıkadıktan sonra yemek yiyorum."
+      },
+      {
+        "text": "朝ご飯を食べてから学校に行きます。",
+        "furigana": "あさごはんをたべてからがっこうにいきます。",
+        "romaji": "asagohan o tabete kara gakkou ni ikimasu.",
+        "translation": "Kahvaltıdan sonra okula gidiyorum."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/before-after/1",
+        "prompt": "“Yatmadan önce kitap okuyorum.”",
+        "feedback": "Okuma daha önce. 寝る biçimini koruyup arkasına 前に getir.",
+        "type": "fill",
+        "sentence": {
+          "text": "寝る___本を読みます。",
+          "furigana": "ねる___ほんをよみます。",
+          "romaji": "neru ___ hon o yomimasu."
+        },
+        "options": [
+          {
+            "text": "あとで",
+            "furigana": "あとで",
+            "romaji": "ato de"
+          },
+          {
+            "text": "前に",
+            "furigana": "まえに",
+            "romaji": "mae ni"
+          },
+          {
+            "text": "までに",
+            "furigana": "までに",
+            "romaji": "made ni"
+          },
+          {
+            "text": "とき",
+            "furigana": "とき",
+            "romaji": "toki"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "jp/before-after/2",
+        "prompt": "“Ellerimi yıkadıktan sonra yemek yiyorum.”",
+        "feedback": "洗ってから önce el yıkandığını ve sonra yemeğe geçildiğini anlatıyor.",
+        "type": "fill",
+        "sentence": {
+          "text": "手を洗って___ご飯を食べます。",
+          "furigana": "てをあらって___ごはんをたべます。",
+          "romaji": "te o aratte ___ gohan o tabemasu."
+        },
+        "options": [
+          {
+            "text": "まで",
+            "furigana": "まで",
+            "romaji": "made"
+          },
+          {
+            "text": "より",
+            "furigana": "より",
+            "romaji": "yori"
+          },
+          {
+            "text": "から",
+            "furigana": "から",
+            "romaji": "kara"
+          },
+          {
+            "text": "も",
+            "furigana": "も",
+            "romaji": "mo"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "jp/before-after/3",
+        "prompt": "“Kahvaltıdan sonra okula gidiyorum.”",
+        "feedback": "Önce kahvaltıyı bitir, sonra okula git. 食べてから bu sırayı sabitliyor.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "学校に行きます。",
+            "furigana": "がっこうにいきます。",
+            "romaji": "gakkou ni ikimasu."
+          },
+          {
+            "text": "朝ご飯を",
+            "furigana": "あさごはんを",
+            "romaji": "asagohan o"
+          },
+          {
+            "text": "食べてから",
+            "furigana": "たべてから",
+            "romaji": "tabete kara"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "jp/before-after/4",
+        "prompt": "“Evden çıkmadan önce pencereyi kapatıyorum.” Önceyi 前に ile göster. Çıkarken kullanacağın fiil 出る.",
+        "feedback": "家を出る前に “evden çıkmadan önce”. Pencereyi kapatma işini onun arkasından söyle.",
+        "type": "type",
+        "answer": {
+          "text": "家を出る前に窓を閉めます。",
+          "furigana": "いえをでるまえにまどをしめます。",
+          "romaji": "ie o deru mae ni mado o shimemasu."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  }
+]

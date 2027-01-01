@@ -1,0 +1,177 @@
+.audio-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 7px 11px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  font-size: 0.875rem;
+  font-weight: 650;
+}
+
+.audio-button[aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--tint);
+}
+
+.audio-button:disabled,
+.drawing-picker button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+.silent-toggle {
+  align-self: flex-start;
+}
+main > .silent-toggle {
+  margin: -10px 0 14px;
+}
+.silent-toggle span {
+  color: var(--muted);
+}
+.voice-status,
+.listen-control {
+  display: grid;
+  gap: 5px;
+  justify-items: start;
+}
+.voice-status small,
+.listen-control small {
+  color: var(--muted);
+}
+
+.practice-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 13px;
+  padding: clamp(12px, 4vw, 22px);
+}
+
+.practice-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.practice-switch {
+  margin-bottom: 14px;
+}
+.practice-switch button,
+.drawing-check button {
+  flex: 1 1 0;
+}
+.practice-actions.drawing-tools button {
+  flex: 1 1 auto;
+}
+.practice-emphasis {
+  background: var(--tint);
+  color: var(--accent);
+  border-color: var(--accent);
+}
+.practice-notice {
+  padding: 10px;
+  border-radius: 9px;
+  background: var(--bg);
+}
+.practice-notice p,
+.practice-notice small {
+  overflow-wrap: anywhere;
+}
+.practice-notice p:lang(ja) {
+  overflow-x: auto;
+}
+.practice-panel progress {
+  margin: 0;
+}
+.practice-panel .grammar-choices button {
+  min-height: 48px;
+}
+
+.drawing-picker {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 8px;
+  align-items: center;
+}
+
+.drawing-picker select {
+  width: 100%;
+  padding: 6px 12px;
+  min-height: 44px;
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.drawing-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 9px;
+  align-items: baseline;
+}
+.drawing-meta strong {
+  font-size: 1.65rem;
+}
+.drawing-meta small {
+  color: var(--muted);
+}
+.drawing-grid {
+  position: relative;
+  isolation: isolate;
+  width: min(100%, 360px);
+  margin: auto;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--bg);
+  container-type: inline-size;
+}
+
+.drawing-grid::before,
+.drawing-grid::after {
+  position: absolute;
+  content: "";
+  opacity: 0.65;
+  pointer-events: none;
+}
+
+.drawing-grid::before {
+  inset: 50% 0 auto;
+  border-top: 1px dashed var(--muted);
+}
+
+.drawing-grid::after {
+  inset: 0 auto 0 50%;
+  border-left: 1px dashed var(--muted);
+}
+
+.drawing-guide {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+  opacity: 0.24;
+  font: 74cqi/1 serif;
+  pointer-events: none;
+}
+
+.drawing-grid canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  color: var(--text);
+  touch-action: none;
+  cursor: crosshair;
+}
+
+.practice-panel > [role="status"]:empty {
+  display: none;
+}

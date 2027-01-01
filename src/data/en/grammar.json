@@ -1,0 +1,1771 @@
+[
+  {
+    "id": "en/to-be",
+    "title": "To Be · am / is / are",
+    "explanation": "Kapıda arkadaşını bekliyorsun. “I am ready” diyerek hazır olduğunu söyleyebilirsin. Arkadaşına sorarken are başa geçer. Are you ready? Olumsuzda am, is ya da are sonrasına not ekle.",
+    "formula": "I + am · he/she/it + is · you/we/they + are · soru: am/is/are + özne",
+    "examples": [
+      {
+        "text": "I am cold.",
+        "translation": "Üşüyorum."
+      },
+      {
+        "text": "She isn't at home.",
+        "translation": "O evde değil."
+      },
+      {
+        "text": "Are you ready?",
+        "translation": "Hazır mısın?"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/to-be/1",
+        "type": "fill",
+        "prompt": "Boşluğa uygun seçeneği dokunarak seç.",
+        "feedback": "I öznesiyle am kullanılır. “Hazırım” derken I’m ready diye kısaltabilirsin.",
+        "sentence": {
+          "text": "I ___ ready."
+        },
+        "options": [
+          {
+            "text": "am"
+          },
+          {
+            "text": "is"
+          },
+          {
+            "text": "are"
+          },
+          {
+            "text": "be"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "id": "en/to-be/2",
+        "type": "fill",
+        "prompt": "Boşluğa uygun seçeneği dokunarak seç.",
+        "feedback": "Keys birden fazla anahtar demek. Tek anahtar olsaydı My key is in my bag derdik.",
+        "sentence": {
+          "text": "My keys ___ in my bag."
+        },
+        "options": [
+          {
+            "text": "is"
+          },
+          {
+            "text": "are"
+          },
+          {
+            "text": "am"
+          },
+          {
+            "text": "be"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "en/to-be/3",
+        "type": "build",
+        "prompt": "“O yorgun değil.” cümlesini kur. (she)",
+        "feedback": "Yorgun olmadığını söylemek için not sözcüğünü is ile tired arasına koy. She isn’t tired da aynı anlama gelir.",
+        "chips": [
+          {
+            "text": "tired."
+          },
+          {
+            "text": "She"
+          },
+          {
+            "text": "not"
+          },
+          {
+            "text": "is"
+          }
+        ],
+        "order": [
+          1,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "en/to-be/4",
+        "type": "type",
+        "prompt": "“Sen hazır mısın?” sorusunu İngilizce yaz.",
+        "feedback": "“You are ready” bir bilgi veriyor. Are başa geçince karşındakine hazır olup olmadığını soruyorsun.",
+        "answer": {
+          "text": "Are you ready?"
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "en/present-simple",
+    "title": "Geniş zaman · do / does",
+    "explanation": "Her gün yaptığın bir şeyi düşün. I drink tea every morning. Aynı alışkanlığı Ece için anlatırsan fiile -s gelir. She drinks tea. Soru sorarken bu işi does üstlenir.",
+    "formula": "Özne + fiil (-s) · do/does + özne + yalın fiil · don't/doesn't + yalın fiil",
+    "examples": [
+      {
+        "text": "I walk to work every day.",
+        "translation": "Her gün işe yürüyerek giderim."
+      },
+      {
+        "text": "He drinks tea in the morning.",
+        "translation": "Sabahları çay içer."
+      },
+      {
+        "text": "Does she live here?",
+        "translation": "Burada mı yaşıyor?"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/present-simple/1",
+        "type": "fill",
+        "prompt": "“Her sabah kahve içer.” cümlesini geniş zamanda tamamla.",
+        "feedback": "Every morning bunun bir alışkanlık olduğunu söylüyor. She ile drink sonuna -s alır.",
+        "sentence": {
+          "text": "She ___ coffee every morning."
+        },
+        "options": [
+          {
+            "text": "drink"
+          },
+          {
+            "text": "drinks"
+          },
+          {
+            "text": "drinking"
+          },
+          {
+            "text": "drank"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "en/present-simple/2",
+        "type": "fill",
+        "prompt": "Boşluğa uygun seçeneği dokunarak seç.",
+        "feedback": "Your brother yerine he diyebilirsin. Bu yüzden soruya does ile başla ve play fiilini olduğu gibi bırak.",
+        "sentence": {
+          "text": "___ your brother play chess?"
+        },
+        "options": [
+          {
+            "text": "Do"
+          },
+          {
+            "text": "Is"
+          },
+          {
+            "text": "Does"
+          },
+          {
+            "text": "Have"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "en/present-simple/3",
+        "type": "build",
+        "prompt": "“Onlar burada çalışmaz.” cümlesini kur.",
+        "feedback": "They ile olumsuzluk için do not kullan. Konuşurken They don’t work here de diyebilirsin.",
+        "chips": [
+          {
+            "text": "work"
+          },
+          {
+            "text": "They"
+          },
+          {
+            "text": "not"
+          },
+          {
+            "text": "here."
+          },
+          {
+            "text": "do"
+          }
+        ],
+        "order": [
+          1,
+          4,
+          2,
+          0,
+          3
+        ]
+      },
+      {
+        "id": "en/present-simple/4",
+        "type": "type",
+        "prompt": "“Müzik sever misin?” sorusunu İngilizce yaz.",
+        "feedback": "You ile bir alışkanlık ya da beğeni sorarken do başa gelir. Do you like tea? diye de sorabilirsin.",
+        "answer": {
+          "text": "Do you like music?"
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "en/present-continuous",
+    "title": "Şimdiki zaman",
+    "explanation": "“Ne yapıyorsun?” diye bir mesaj geldi. I’m waiting for the bus diyebilirsin. Şu an yaptığın işi anlatmak için am, is veya are seçip fiile -ing ekle.",
+    "formula": "Özne + am/is/are + fiil-ing · soru: am/is/are + özne + fiil-ing",
+    "examples": [
+      {
+        "text": "I'm making lunch.",
+        "translation": "Öğle yemeği hazırlıyorum."
+      },
+      {
+        "text": "They aren't watching TV.",
+        "translation": "Televizyon izlemiyorlar."
+      },
+      {
+        "text": "Is he sleeping?",
+        "translation": "Uyuyor mu?"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/present-continuous/1",
+        "type": "fill",
+        "prompt": "Boşluğa uygun seçeneği dokunarak seç.",
+        "feedback": "Arkadaşın da yanında. I am waiting yerine ikinizi birlikte anlatan We are waiting gerekiyor.",
+        "sentence": {
+          "text": "We ___ waiting for the bus."
+        },
+        "options": [
+          {
+            "text": "is"
+          },
+          {
+            "text": "am"
+          },
+          {
+            "text": "are"
+          },
+          {
+            "text": "do"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "en/present-continuous/2",
+        "type": "fill",
+        "prompt": "Boşluğa uygun seçeneği dokunarak seç.",
+        "feedback": "Look! diyerek dikkati şu ana çekiyoruz. Yağmur şu an yağıyor, bu yüzden is raining diyoruz.",
+        "sentence": {
+          "text": "Look! It is ___."
+        },
+        "options": [
+          {
+            "text": "rain"
+          },
+          {
+            "text": "rains"
+          },
+          {
+            "text": "rained"
+          },
+          {
+            "text": "raining"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": "en/present-continuous/3",
+        "type": "build",
+        "prompt": "“O kitap okuyor.” cümlesini kur. (she)",
+        "feedback": "She ile is kullan, ardından read fiiline -ing ekle. She reads dersek bir alışkanlıktan söz edebiliriz.",
+        "chips": [
+          {
+            "text": "a"
+          },
+          {
+            "text": "She"
+          },
+          {
+            "text": "reading"
+          },
+          {
+            "text": "book."
+          },
+          {
+            "text": "is"
+          }
+        ],
+        "order": [
+          1,
+          4,
+          2,
+          0,
+          3
+        ]
+      },
+      {
+        "id": "en/present-continuous/4",
+        "type": "type",
+        "prompt": "“Yemek yapıyorum.” cümlesini İngilizce yaz. (cook)",
+        "feedback": "I ile am bir arada. Pişirme işi sürüyor, bu yüzden cook yerine cooking gerekiyor.",
+        "answer": {
+          "text": "I am cooking."
+        },
+        "acceptedAnswers": [
+          "I'm cooking."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "en/past-simple",
+    "title": "Geçmiş zaman",
+    "explanation": "Dünkü gezini anlatırken I visited the park diyebilirsin. Visit düzenli, sonuna -ed eklemek yeterli. Go ise went olur. Olumsuzda geçmişi didn’t gösterir. I didn’t go.",
+    "formula": "Özne + fiilin geçmiş hâli · did/didn't + yalın fiil (+ soruda özne araya girer)",
+    "examples": [
+      {
+        "text": "We cleaned the kitchen yesterday.",
+        "translation": "Dün mutfağı temizledik."
+      },
+      {
+        "text": "I went home early.",
+        "translation": "Eve erken gittim."
+      },
+      {
+        "text": "Did you see Maya?",
+        "translation": "Maya'yı gördün mü?"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/past-simple/1",
+        "type": "fill",
+        "prompt": "Boşluğa uygun seçeneği dokunarak seç.",
+        "feedback": "Yesterday geziyi düne yerleştiriyor. Visit düzenli olduğu için visited oluyor.",
+        "sentence": {
+          "text": "We ___ the park yesterday."
+        },
+        "options": [
+          {
+            "text": "visit"
+          },
+          {
+            "text": "visits"
+          },
+          {
+            "text": "visiting"
+          },
+          {
+            "text": "visited"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": "en/past-simple/2",
+        "type": "fill",
+        "prompt": "Boşluğa uygun seçeneği dokunarak seç.",
+        "feedback": "Last night geçmişe işaret ediyor. Find biraz farklı, geçmişte found oluyor. I found my keys!",
+        "sentence": {
+          "text": "I ___ my keys last night. (find)"
+        },
+        "options": [
+          {
+            "text": "found"
+          },
+          {
+            "text": "find"
+          },
+          {
+            "text": "finded"
+          },
+          {
+            "text": "finding"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "id": "en/past-simple/3",
+        "type": "build",
+        "prompt": "“Dün çalışmadım.” cümlesini kur. (work)",
+        "feedback": "Did zaten geçmişi anlatıyor. Bu yüzden did not sonrasında work yalın kalıyor.",
+        "chips": [
+          {
+            "text": "work"
+          },
+          {
+            "text": "I"
+          },
+          {
+            "text": "not"
+          },
+          {
+            "text": "yesterday."
+          },
+          {
+            "text": "did"
+          }
+        ],
+        "order": [
+          1,
+          4,
+          2,
+          0,
+          3
+        ]
+      },
+      {
+        "id": "en/past-simple/4",
+        "type": "type",
+        "prompt": "“Eve gittik.” cümlesini İngilizce yaz. (go)",
+        "feedback": "Go fiilinin geçmişi went. Eve doğru hareketi anlatırken went home yeterli, araya to eklemiyoruz.",
+        "answer": {
+          "text": "We went home."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "en/future",
+    "title": "Gelecek · going to / will",
+    "explanation": "Yarın için biletin hazırsa I’m going to travel diyebilirsin. O sırada biri yardım isterse anlık teklifin I’ll help you olabilir. Will burada o anda verdiğin kararı anlatır.",
+    "formula": "Özne + am/is/are going to + yalın fiil · özne + will + yalın fiil",
+    "examples": [
+      {
+        "text": "I'm going to visit my aunt on Saturday.",
+        "translation": "Cumartesi günü teyzemi ziyaret edeceğim."
+      },
+      {
+        "text": "I'll carry that for you.",
+        "translation": "Onu senin için ben taşırım."
+      },
+      {
+        "text": "Look at those clouds. It's going to rain.",
+        "translation": "Şu bulutlara bak. Yağmur yağacak."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/future/1",
+        "type": "fill",
+        "prompt": "Boşluğa uygun seçeneği dokunarak seç.",
+        "feedback": "Roma planı önceden hazır. We ile are seçip ardından going to visit getir.",
+        "sentence": {
+          "text": "We ___ going to visit Rome next month."
+        },
+        "options": [
+          {
+            "text": "are"
+          },
+          {
+            "text": "will"
+          },
+          {
+            "text": "is"
+          },
+          {
+            "text": "do"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "id": "en/future/2",
+        "type": "fill",
+        "prompt": "Boşluğa uygun seçeneği dokunarak seç.",
+        "feedback": "Telefonu duyduğun anda karar veriyorsun. I’ll answer it, “Ben açarım” demenin kısa yolu.",
+        "sentence": {
+          "text": "A: The phone is ringing. B: I ___ answer it."
+        },
+        "options": [
+          {
+            "text": "am"
+          },
+          {
+            "text": "will"
+          },
+          {
+            "text": "was"
+          },
+          {
+            "text": "do"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "en/future/3",
+        "type": "build",
+        "prompt": "“Yarın ders çalışacağım.” cümlesini önceden yapılmış plan olarak kur.",
+        "feedback": "Planını I am going to ile başlat. Ardından ne yapacağını study ile söyle.",
+        "chips": [
+          {
+            "text": "to"
+          },
+          {
+            "text": "I"
+          },
+          {
+            "text": "tomorrow."
+          },
+          {
+            "text": "going"
+          },
+          {
+            "text": "study"
+          },
+          {
+            "text": "am"
+          }
+        ],
+        "order": [
+          1,
+          5,
+          3,
+          0,
+          4,
+          2
+        ]
+      },
+      {
+        "id": "en/future/4",
+        "type": "type",
+        "prompt": "“Sana yardım edeceğim.” cümlesini will ile yaz.",
+        "feedback": "Will bir teklif sunuyor. Yardım edeceğin kişiyi de help sonrasına ekle. I’ll help you.",
+        "answer": {
+          "text": "I will help you."
+        },
+        "acceptedAnswers": [
+          "I'll help you."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "en/can-could",
+    "title": "Can / Could",
+    "explanation": "Bugün yüzebiliyorsan I can swim de. Çocukluğundan bahsederken I could swim at six diyebilirsin. Could you help me? ise geçmişi anlatmadan nazikçe yardım ister.",
+    "formula": "Özne + can/could + yalın fiil · Can/Could + özne + yalın fiil?",
+    "examples": [
+      {
+        "text": "I can swim.",
+        "translation": "Yüzebilirim."
+      },
+      {
+        "text": "She could read when she was five.",
+        "translation": "Beş yaşındayken okuyabiliyordu."
+      },
+      {
+        "text": "Could you close the door?",
+        "translation": "Kapıyı kapatabilir misiniz?"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/can-could/1",
+        "type": "fill",
+        "prompt": "Boşluğa uygun seçeneği dokunarak seç.",
+        "feedback": "She rides a bike deriz. Ama can gelince ride değişmez. She can ride a bike.",
+        "sentence": {
+          "text": "She can ___ a bike."
+        },
+        "options": [
+          {
+            "text": "rides"
+          },
+          {
+            "text": "ride"
+          },
+          {
+            "text": "riding"
+          },
+          {
+            "text": "rode"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "en/can-could/2",
+        "type": "fill",
+        "prompt": "Boşluğa uygun seçeneği dokunarak seç.",
+        "feedback": "When I was six seni altı yaşına götürüyor. O dönemdeki becerini could ile anlat.",
+        "sentence": {
+          "text": "When I was six, I ___ swim."
+        },
+        "options": [
+          {
+            "text": "will"
+          },
+          {
+            "text": "am"
+          },
+          {
+            "text": "could"
+          },
+          {
+            "text": "do"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "en/can-could/3",
+        "type": "build",
+        "prompt": "“Bana yardım edebilir misiniz?” sorusunu could ile kur.",
+        "feedback": "Karşındakinden yardım isterken could başa geçer. Could you…? ricayı biraz yumuşatır.",
+        "chips": [
+          {
+            "text": "me?"
+          },
+          {
+            "text": "Could"
+          },
+          {
+            "text": "help"
+          },
+          {
+            "text": "you"
+          }
+        ],
+        "order": [
+          1,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "en/can-could/4",
+        "type": "type",
+        "prompt": "“Ben dans edemem.” cümlesini İngilizce yaz.",
+        "feedback": "Dans edemediğini söylemek için I can’t dance diyebilirsin. Can’t, cannot’ın kısa hâli.",
+        "answer": {
+          "text": "I cannot dance."
+        },
+        "acceptedAnswers": [
+          "I can't dance.",
+          "I can not dance."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "en/there-is-are",
+    "title": "There is / There are · some / any",
+    "explanation": "Buzdolabına bak. Tek bir elma için There is an apple, birkaç elma için There are some apples diyebilirsin. Su gibi tek tek saymadığın şeylerde yine is seç. Is there any water?",
+    "formula": "There is + tekil/sayılamayan · there are + çoğul · is/are + there ...?",
+    "examples": [
+      {
+        "text": "There is a bank near here.",
+        "translation": "Buralarda bir banka var."
+      },
+      {
+        "text": "There are some apples on the table.",
+        "translation": "Masada birkaç elma var."
+      },
+      {
+        "text": "Is there any milk?",
+        "translation": "Hiç süt var mı?"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/there-is-are/1",
+        "type": "fill",
+        "prompt": "Boşluğa uygun seçeneği dokunarak seç.",
+        "feedback": "Sandalyenin altında tek kedi var. A cat tekil olduğu için there is diyoruz.",
+        "sentence": {
+          "text": "There ___ a cat under the chair."
+        },
+        "options": [
+          {
+            "text": "are"
+          },
+          {
+            "text": "do"
+          },
+          {
+            "text": "is"
+          },
+          {
+            "text": "have"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "en/there-is-are/2",
+        "type": "fill",
+        "prompt": "Boşluğa uygun seçeneği dokunarak seç.",
+        "feedback": "Hiç yumurta kalmadığını anlatırken aren’t ile any iyi bir ikili. Biraz olsaydı some eggs derdik.",
+        "sentence": {
+          "text": "There aren't ___ eggs in the fridge."
+        },
+        "options": [
+          {
+            "text": "a"
+          },
+          {
+            "text": "an"
+          },
+          {
+            "text": "one"
+          },
+          {
+            "text": "any"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": "en/there-is-are/3",
+        "type": "build",
+        "prompt": "“Kutuda birkaç kitap var.” cümlesini kur.",
+        "feedback": "Books çoğul, bu yüzden there are gerekiyor. Sayısını bilmiyorsan some books yeterli.",
+        "chips": [
+          {
+            "text": "box."
+          },
+          {
+            "text": "books"
+          },
+          {
+            "text": "There"
+          },
+          {
+            "text": "the"
+          },
+          {
+            "text": "some"
+          },
+          {
+            "text": "in"
+          },
+          {
+            "text": "are"
+          }
+        ],
+        "order": [
+          2,
+          6,
+          4,
+          1,
+          5,
+          3,
+          0
+        ]
+      },
+      {
+        "id": "en/there-is-are/4",
+        "type": "type",
+        "prompt": "“Hiç su var mı?” sorusunu İngilizce yaz.",
+        "feedback": "İngilizcede water tek tek sayılmıyor. Bu yüzden soruya Is there ile başla, “hiç” anlamını any ile ver.",
+        "answer": {
+          "text": "Is there any water?"
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "en/prepositions",
+    "title": "Edatlar · in / on / at",
+    "explanation": "Takvimi yaklaştırır gibi düşün. In July bir ayı, on Monday bir günü, at nine bir saati gösterir. Yer anlatırken de in the bag çantanın içi, on the bag üstü demek.",
+    "formula": "in + alan/ay · on + yüzey/gün · at + nokta/saat",
+    "examples": [
+      {
+        "text": "The keys are in my pocket.",
+        "translation": "Anahtarlar cebimde."
+      },
+      {
+        "text": "We have a lesson on Monday.",
+        "translation": "Pazartesi dersimiz var."
+      },
+      {
+        "text": "Meet me at the station at noon.",
+        "translation": "Öğlen istasyonda buluşalım."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/prepositions/1",
+        "type": "fill",
+        "prompt": "Boşluğa uygun seçeneği dokunarak seç.",
+        "feedback": "Nine burada toplantının tam saatini veriyor. Saat değişse de at kalır. At ten, saat onda.",
+        "sentence": {
+          "text": "The meeting starts ___ nine."
+        },
+        "options": [
+          {
+            "text": "on"
+          },
+          {
+            "text": "in"
+          },
+          {
+            "text": "to"
+          },
+          {
+            "text": "at"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": "en/prepositions/2",
+        "type": "fill",
+        "prompt": "“Telefonun masanın üstünde.” cümlesini tamamla.",
+        "feedback": "Telefon masanın üstünde, bu yüzden on the table diyoruz. By the table deseydik masanın yanında olurdu.",
+        "sentence": {
+          "text": "Your phone is ___ the table."
+        },
+        "options": [
+          {
+            "text": "on"
+          },
+          {
+            "text": "to"
+          },
+          {
+            "text": "by"
+          },
+          {
+            "text": "from"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "id": "en/prepositions/3",
+        "type": "build",
+        "prompt": "“Temmuzda seyahat ederiz.” cümlesini kur.",
+        "feedback": "July bütün bir ayı anlatıyor. Aylarla in kullan. In July, temmuzda demek.",
+        "chips": [
+          {
+            "text": "July."
+          },
+          {
+            "text": "We"
+          },
+          {
+            "text": "in"
+          },
+          {
+            "text": "travel"
+          }
+        ],
+        "order": [
+          1,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "en/prepositions/4",
+        "type": "type",
+        "prompt": "“Pazartesi günü çalışıyorum.” cümlesini geniş zamanda yaz. (work)",
+        "feedback": "Monday belirli bir gün. Gün adının önüne on getir. On Tuesday de salı günü demek.",
+        "answer": {
+          "text": "I work on Monday."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "en/comparatives",
+    "title": "Karşılaştırma ve üstünlük",
+    "explanation": "İki biletten biri daha ucuzsa cheaper, hepsinin en ucuzuysa the cheapest dersin. Expensive gibi uzun sıfatlarda more ve most kullan. Good ise better ve best olur.",
+    "formula": "-er / more + sıfat + than · the + -est / most + sıfat",
+    "examples": [
+      {
+        "text": "This bag is lighter than mine.",
+        "translation": "Bu çanta benimkinden daha hafif."
+      },
+      {
+        "text": "The train is more comfortable than the bus.",
+        "translation": "Tren otobüsten daha konforlu."
+      },
+      {
+        "text": "That was the best day of my trip.",
+        "translation": "O, gezimin en güzel günüydü."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/comparatives/1",
+        "type": "fill",
+        "prompt": "Boşluğa uygun seçeneği dokunarak seç.",
+        "feedback": "Than iki odayı karşılaştırdığını gösteriyor. Small kısa olduğu için -er eklemen yeterli.",
+        "sentence": {
+          "text": "This room is ___ than mine. (small)"
+        },
+        "options": [
+          {
+            "text": "smaller"
+          },
+          {
+            "text": "smallest"
+          },
+          {
+            "text": "more small"
+          },
+          {
+            "text": "small"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "id": "en/comparatives/2",
+        "type": "fill",
+        "prompt": "Boşluğa uygun seçeneği dokunarak seç.",
+        "feedback": "Bütün biletler içinde en pahalı olanı arıyorsun. Expensive uzun olduğu için the most expensive de.",
+        "sentence": {
+          "text": "This is the ___ expensive ticket."
+        },
+        "options": [
+          {
+            "text": "more"
+          },
+          {
+            "text": "most"
+          },
+          {
+            "text": "much"
+          },
+          {
+            "text": "many"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "en/comparatives/3",
+        "type": "build",
+        "prompt": "“Bisikletim seninkinden daha hızlı.” cümlesini kur.",
+        "feedback": "Fast sıfatını faster yap. Than sonrasında yours diyerek “senin bisikletin” ifadesini kısaltabilirsin.",
+        "chips": [
+          {
+            "text": "faster"
+          },
+          {
+            "text": "My"
+          },
+          {
+            "text": "yours."
+          },
+          {
+            "text": "is"
+          },
+          {
+            "text": "than"
+          },
+          {
+            "text": "bike"
+          }
+        ],
+        "order": [
+          1,
+          5,
+          3,
+          0,
+          4,
+          2
+        ]
+      },
+      {
+        "id": "en/comparatives/4",
+        "type": "type",
+        "prompt": "“O en iyi.” cümlesini İngilizce yaz. (she)",
+        "feedback": "Good düzensiz bir sıfat. İki kişide better, grubun en iyisi için the best kullan.",
+        "answer": {
+          "text": "She is the best."
+        },
+        "acceptedAnswers": [
+          "She's the best."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "en/obligation",
+    "title": "Gereklilik · have to / must / should",
+    "explanation": "You mustn’t go in “İçeri giremezsin” demek. You don’t have to go in ise “İçeri girmen gerekmiyor” demek. İkincisinde karar senin. Tavsiye vermek istersen You should rest diyebilirsin.",
+    "formula": "have/has to + fiil · must/should + yalın fiil · mustn't = yasak",
+    "examples": [
+      {
+        "text": "I have to wear a uniform at work.",
+        "translation": "İşte üniforma giymek zorundayım."
+      },
+      {
+        "text": "You mustn't touch that wire.",
+        "translation": "O kabloya dokunmamalısın."
+      },
+      {
+        "text": "You should get some rest.",
+        "translation": "Biraz dinlensen iyi olur."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/obligation/1",
+        "type": "fill",
+        "prompt": "Boşluğa uygun seçeneği dokunarak seç.",
+        "feedback": "Should ile tavsiye veriyorsun. Arkasından drink yalın gelir. You should drink more water.",
+        "sentence": {
+          "text": "You should ___ more water."
+        },
+        "options": [
+          {
+            "text": "drinks"
+          },
+          {
+            "text": "drink"
+          },
+          {
+            "text": "drinking"
+          },
+          {
+            "text": "drank"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "en/obligation/2",
+        "type": "fill",
+        "prompt": "Boşluğa uygun seçeneği dokunarak seç.",
+        "feedback": "Entry is forbidden girişin yasak olduğunu söylüyor. Mustn’t bu yasağı anlatır. Don’t have to deseydik girmek serbest olurdu.",
+        "sentence": {
+          "text": "Entry is forbidden. You ___ go in."
+        },
+        "options": [
+          {
+            "text": "don't have to"
+          },
+          {
+            "text": "should"
+          },
+          {
+            "text": "mustn't"
+          },
+          {
+            "text": "have to"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "en/obligation/3",
+        "type": "build",
+        "prompt": "“O erken kalkmak zorunda.” cümlesini kur. (he)",
+        "feedback": "He ile have, has olur. Erken kalkma zorunluluğunu has to get up early ile anlat.",
+        "chips": [
+          {
+            "text": "get"
+          },
+          {
+            "text": "He"
+          },
+          {
+            "text": "early."
+          },
+          {
+            "text": "to"
+          },
+          {
+            "text": "up"
+          },
+          {
+            "text": "has"
+          }
+        ],
+        "order": [
+          1,
+          5,
+          3,
+          0,
+          4,
+          2
+        ]
+      },
+      {
+        "id": "en/obligation/4",
+        "type": "type",
+        "prompt": "“Gitmen gerekmiyor.” cümlesini have to ile yaz.",
+        "feedback": "Gitmek sana kalmış. Don’t have to zorunluluğu kaldırır. Mustn’t deseydin gitmeyi yasaklardın.",
+        "answer": {
+          "text": "You don't have to go."
+        },
+        "acceptedAnswers": [
+          "You do not have to go."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "en/present-perfect",
+    "title": "Present Perfect · temel kullanım",
+    "explanation": "Anahtarların hâlâ kayıp mı? I’ve lost my keys diyebilirsin. Sonuç şu an önemli. Have veya has sonrasında fiilin üçüncü hâlini kullan. Dün kaybettiğini söylersen I lost them yesterday de.",
+    "formula": "Özne + have/has + fiilin üçüncü hâli · soru: have/has + özne + üçüncü hâl",
+    "examples": [
+      {
+        "text": "I've lost my keys.",
+        "translation": "Anahtarlarımı kaybettim."
+      },
+      {
+        "text": "She has never been to Paris.",
+        "translation": "Paris'e hiç gitmedi."
+      },
+      {
+        "text": "Have you ever tried sushi?",
+        "translation": "Hiç suşi denedin mi?"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/present-perfect/1",
+        "type": "fill",
+        "prompt": "Boşluğa uygun seçeneği dokunarak seç.",
+        "feedback": "She ile has kullan. Finished ödevin bittiğini, artık hazır olduğunu anlatıyor.",
+        "sentence": {
+          "text": "She ___ finished her homework."
+        },
+        "options": [
+          {
+            "text": "have"
+          },
+          {
+            "text": "is"
+          },
+          {
+            "text": "has"
+          },
+          {
+            "text": "does"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "en/present-perfect/2",
+        "type": "fill",
+        "prompt": "Boşluğa uygun seçeneği dokunarak seç.",
+        "feedback": "See, saw, seen diye hatırla. Have sonrasında üçüncü biçim olan seen geliyor.",
+        "sentence": {
+          "text": "I have ___ that film before. (see)"
+        },
+        "options": [
+          {
+            "text": "saw"
+          },
+          {
+            "text": "see"
+          },
+          {
+            "text": "seeing"
+          },
+          {
+            "text": "seen"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": "en/present-perfect/3",
+        "type": "build",
+        "prompt": "“Hiç Londra'ya gittin mi?” sorusunu kur.",
+        "feedback": "Ever “hayatında hiç” anlamını katıyor. Have you ever been to…? ile başka şehirleri de sorabilirsin.",
+        "chips": [
+          {
+            "text": "been"
+          },
+          {
+            "text": "Have"
+          },
+          {
+            "text": "London?"
+          },
+          {
+            "text": "ever"
+          },
+          {
+            "text": "to"
+          },
+          {
+            "text": "you"
+          }
+        ],
+        "order": [
+          1,
+          5,
+          3,
+          0,
+          4,
+          2
+        ]
+      },
+      {
+        "id": "en/present-perfect/4",
+        "type": "type",
+        "prompt": "“Tom cüzdanını kaybetti.” cümlesini present perfect ile yaz.",
+        "feedback": "Tom tek kişi, bu yüzden has seç. Lose fiilinin üçüncü hâli lost. Cüzdan hâlâ kayıp.",
+        "answer": {
+          "text": "Tom has lost his wallet."
+        },
+        "acceptedAnswers": [
+          "Tom's lost his wallet."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "en/questions",
+    "title": "Soru sözcükleri · what, where, when, why, how",
+    "explanation": "Yeni biriyle tanışırken Where do you live? diyerek yer, What do you do? diyerek iş sorabilirsin. When zamanı, why nedeni, how ise bir şeyin nasıl yapıldığını sorar.",
+    "formula": "Soru sözcüğü + do/does/did + özne + yalın fiil? · soru sözcüğü + am/is/are + özne?",
+    "examples": [
+      {
+        "text": "What do you need?",
+        "translation": "Neye ihtiyacın var?"
+      },
+      {
+        "text": "When does the train leave?",
+        "translation": "Tren ne zaman kalkıyor?"
+      },
+      {
+        "text": "How do you get to work?",
+        "translation": "İşe nasıl gidiyorsun?"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/questions/1",
+        "type": "fill",
+        "prompt": "Boşluğa uygun seçeneği dokunarak seç.",
+        "feedback": "In Ankara bir yer bildiriyor. Bu cevabı almak için soruya Where ile başla.",
+        "sentence": {
+          "text": "___ do you live? — In Ankara."
+        },
+        "options": [
+          {
+            "text": "When"
+          },
+          {
+            "text": "Why"
+          },
+          {
+            "text": "How"
+          },
+          {
+            "text": "Where"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": "en/questions/2",
+        "type": "fill",
+        "prompt": "Boşluğa uygun seçeneği dokunarak seç.",
+        "feedback": "Because ile başlayan yanıt bir neden veriyor. “Neden gülüyorsun?” diye sorarken Why kullan.",
+        "sentence": {
+          "text": "___ are you laughing? — Because it's funny."
+        },
+        "options": [
+          {
+            "text": "Why"
+          },
+          {
+            "text": "What"
+          },
+          {
+            "text": "Where"
+          },
+          {
+            "text": "When"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "id": "en/questions/3",
+        "type": "build",
+        "prompt": "“Toplantı ne zaman?” sorusunu kur.",
+        "feedback": "Toplantının saatini öğrenmek istiyorsun. When ile başla, is fiilini the meeting önüne getir.",
+        "chips": [
+          {
+            "text": "meeting?"
+          },
+          {
+            "text": "When"
+          },
+          {
+            "text": "the"
+          },
+          {
+            "text": "is"
+          }
+        ],
+        "order": [
+          1,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "en/questions/4",
+        "type": "type",
+        "prompt": "“İşe nasıl gidiyorsun?” sorusunu İngilizce yaz. (get)",
+        "feedback": "Otobüsle mi, yürüyerek mi? Ulaşım biçimini öğrenmek için How ile başla. You ile do kullan.",
+        "answer": {
+          "text": "How do you get to work?"
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "en/some-any",
+    "title": "Some / Any · Biraz, hiç",
+    "explanation": "Pazara çıkmadan dolaba bakıyorsun. Süt varsa “We have some milk”, hiç kalmadıysa “We don't have any milk” dersin. Evde süt olup olmadığını öğrenmek için “Do we have any milk?” diye sorabilirsin. Birine çay teklif ederken ise “Would you like some tea?” daha doğal.",
+    "formula": "Olumlu: some · olumsuz ve bilgi sorusu: any · ikram: some",
+    "examples": [
+      {
+        "text": "I bought some apples.",
+        "translation": "Birkaç elma aldım."
+      },
+      {
+        "text": "We don't have any rice.",
+        "translation": "Hiç pilincimiz yok."
+      },
+      {
+        "text": "Would you like some tea?",
+        "translation": "Biraz çay ister misin?"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/some-any/1",
+        "prompt": "Dolapta yumurta olup olmadığını soruyorsun. Boşluğu doldur.",
+        "feedback": "Yumurta var mı diye sorarken any kullanabilirsin. Varsa “Yes, there are some” diye cevap ver.",
+        "type": "fill",
+        "sentence": {
+          "text": "Are there ___ eggs in the fridge?"
+        },
+        "options": [
+          {
+            "text": "some"
+          },
+          {
+            "text": "any"
+          },
+          {
+            "text": "much"
+          },
+          {
+            "text": "a"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "en/some-any/2",
+        "prompt": "Ekmek kalmadığını söylemek için doğru kelimeyi seç.",
+        "feedback": "Olumsuz cümlede any ile hiç ekmek kalmadığını vurguluyorsun. Bread burada tek tek sayılmıyor.",
+        "type": "fill",
+        "sentence": {
+          "text": "We don't have ___ bread left."
+        },
+        "options": [
+          {
+            "text": "many"
+          },
+          {
+            "text": "an"
+          },
+          {
+            "text": "some"
+          },
+          {
+            "text": "any"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": "en/some-any/3",
+        "prompt": "“Birkaç portakal aldım.” cümlesini kur.",
+        "feedback": "Sayısını söylemeden birkaç portakal aldığını belirtmek için some oranges yeterli.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "oranges."
+          },
+          {
+            "text": "bought"
+          },
+          {
+            "text": "I"
+          },
+          {
+            "text": "some"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          3,
+          0
+        ]
+      },
+      {
+        "id": "en/some-any/4",
+        "prompt": "“Mutfakta biraz peynir var.” yaz. “There is” ile başla.",
+        "feedback": "Cheese miktarını saymadığımız için there is ve some birlikte doğal duruyor.",
+        "type": "type",
+        "answer": {
+          "text": "There is some cheese in the kitchen."
+        },
+        "acceptedAnswers": [
+          "There's some cheese in the kitchen."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "en/how-much-many",
+    "title": "How much / How many · Ne kadar, kaç tane?",
+    "explanation": "Bir pasta için kaç yumurta gerektiğini sorarken “How many eggs?” de. Yumurtaları tek tek sayabiliyorsun. Şekerin miktarını sorarken “How much sugar?” de. Aynı kalıpla kasada fiyat da sorabilirsin. “How much is this?”",
+    "formula": "How many + sayılabilen çoğul · how much + sayılamayan sözcük",
+    "examples": [
+      {
+        "text": "How many cups do we need?",
+        "translation": "Kaç fincan lazım?"
+      },
+      {
+        "text": "How much water do you drink?",
+        "translation": "Ne kadar su içiyorsun?"
+      },
+      {
+        "text": "How much is this jacket?",
+        "translation": "Bu ceket ne kadar?"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/how-much-many/1",
+        "prompt": "İstasyona kaç durak kaldığını öğrenmek istiyorsun.",
+        "feedback": "Durakları tek tek sayabilirsin, o yüzden how many stops diyorsun.",
+        "type": "fill",
+        "sentence": {
+          "text": "___ stops are left?"
+        },
+        "options": [
+          {
+            "text": "How much"
+          },
+          {
+            "text": "How many"
+          },
+          {
+            "text": "How far"
+          },
+          {
+            "text": "How old"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "en/how-much-many/2",
+        "prompt": "Çorbaya konacak tuzun miktarını sor.",
+        "feedback": "Burada kaşık sayısını değil, tuzun miktarını soruyorsun. How much salt bu yüzden doğru.",
+        "type": "fill",
+        "sentence": {
+          "text": "___ salt should I add?"
+        },
+        "options": [
+          {
+            "text": "How many"
+          },
+          {
+            "text": "How often"
+          },
+          {
+            "text": "How long"
+          },
+          {
+            "text": "How much"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": "en/how-much-many/3",
+        "prompt": "“Kaç bilet istiyorsunuz?” sorusunu kur.",
+        "feedback": "How many'nin hemen arkasına çoğul tickets geliyor. Soruya sonra do you ile devam et.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "want?"
+          },
+          {
+            "text": "tickets"
+          },
+          {
+            "text": "How many"
+          },
+          {
+            "text": "do you"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          3,
+          0
+        ]
+      },
+      {
+        "id": "en/how-much-many/4",
+        "prompt": "“Ne kadar süte ihtiyacımız var?” yaz. Miktarı sor ve “we” kullan.",
+        "feedback": "Sütü litreyle ölçebilirsin ama milk sözcüğünü burada çoğul yapmıyoruz. How much milk diyebilirsin.",
+        "type": "type",
+        "answer": {
+          "text": "How much milk do we need?"
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "en/counting-frequency",
+    "title": "Sıklık · Always, often, never",
+    "explanation": "İşe genelde yürüdüğünü “I usually walk to work” diye anlat. Usually, walk'tan önce gelir. Ama “Ben genelde erken gelirim” derken “I'm usually early” de. Burada am önce geliyor. Tam sıklığı söylemek istersen sona “twice a week” ekleyebilirsin.",
+    "formula": "Özne + sıklık sözcüğü + eylem · özne + be + sıklık sözcüğü · twice a week genellikle sonda",
+    "examples": [
+      {
+        "text": "I often cook at home.",
+        "translation": "Sık sık evde yemek yaparım."
+      },
+      {
+        "text": "She is never late for class.",
+        "translation": "Derse hiç geç kalmaz."
+      },
+      {
+        "text": "We meet twice a month.",
+        "translation": "Ayda iki kez buluşuruz."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/counting-frequency/1",
+        "prompt": "“Kafeye her zaman bisikletle giderim.” anlamına uygun seçeneği seç.",
+        "feedback": "Always, her seferinde böyle yaptığını anlatıyor. Cycle eyleminin önüne koy.",
+        "type": "fill",
+        "sentence": {
+          "text": "I ___ cycle to the café."
+        },
+        "options": [
+          {
+            "text": "never"
+          },
+          {
+            "text": "yesterday"
+          },
+          {
+            "text": "once"
+          },
+          {
+            "text": "always"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": "en/counting-frequency/2",
+        "prompt": "“Pazar günleri nadiren evdeyim.” anlamını tamamla.",
+        "feedback": "Rarely “nadiren” demek ve am'den sonra geliyor. Evde pek bulunmadığını söylemiş oldun.",
+        "type": "fill",
+        "sentence": {
+          "text": "I am ___ home on Sundays."
+        },
+        "options": [
+          {
+            "text": "every"
+          },
+          {
+            "text": "once a week"
+          },
+          {
+            "text": "rarely"
+          },
+          {
+            "text": "ago"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "en/counting-frequency/3",
+        "prompt": "“Biz sık sık trende kitap okuruz.” cümlesini kur.",
+        "feedback": "Often, read'den önce. On the train de nerede okuduğunu anlatmak için sona geldi.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "on the train."
+          },
+          {
+            "text": "often"
+          },
+          {
+            "text": "We"
+          },
+          {
+            "text": "read"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          3,
+          0
+        ]
+      },
+      {
+        "id": "en/counting-frequency/4",
+        "prompt": "“O (she) işe hiç geç kalmaz.” yaz. “Late for work” ifadesini kullan.",
+        "feedback": "Never, geç kalmanın hiç olmadığını anlatıyor. She is never late dizilişine dikkat et.",
+        "type": "type",
+        "answer": {
+          "text": "She is never late for work."
+        },
+        "acceptedAnswers": [
+          "She's never late for work."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "en/polite-requests",
+    "title": "Nazik rica · Could you…? / Would you mind…?",
+    "explanation": "İş arkadaşından dosya isterken “Could you send me the file?” diyebilirsin. Daha yumuşak bir rica için “Would you mind sending me the file?” de. Would you mind'dan sonra eyleme -ing gelir. Rica sana geldiyse ve yapabilirsin, “No problem” güzel bir cevap.",
+    "formula": "Could you + yalın fiil? · Would you mind + fiil-ing?",
+    "examples": [
+      {
+        "text": "Could you speak a little more slowly?",
+        "translation": "Biraz daha yavaş konuşabilir misiniz?"
+      },
+      {
+        "text": "Would you mind opening the window?",
+        "translation": "Pencereyi açabilir misiniz?"
+      },
+      {
+        "text": "Could you send me the link again?",
+        "translation": "Bağlantıyı bana tekrar gönderebilir misin?"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/polite-requests/1",
+        "prompt": "Kablonun uzatılmasını rica et.",
+        "feedback": "Could you'dan sonra pass'i olduğu gibi kullan. Kabloyu sana uzatmasını rica ediyorsun.",
+        "type": "fill",
+        "sentence": {
+          "text": "Could you ___ me the cable, please?"
+        },
+        "options": [
+          {
+            "text": "passing"
+          },
+          {
+            "text": "passed"
+          },
+          {
+            "text": "pass"
+          },
+          {
+            "text": "to pass"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "en/polite-requests/2",
+        "prompt": "İçerisi çok gürültülü. Kapının kapatılmasını rica et.",
+        "feedback": "Would you mind'dan sonra closing geliyor. “Kapıyı kapatabilir misin?” diye nazikçe sordun.",
+        "type": "fill",
+        "sentence": {
+          "text": "Would you mind ___ the door?"
+        },
+        "options": [
+          {
+            "text": "close"
+          },
+          {
+            "text": "closing"
+          },
+          {
+            "text": "to close"
+          },
+          {
+            "text": "closed"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "en/polite-requests/3",
+        "prompt": "“Bir an bekleyebilir misiniz?” diye rica et.",
+        "feedback": "Could you wait rica kısmı. A moment “bir an” demek ve ne kadar bekleyeceğini söylüyor.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "please?"
+          },
+          {
+            "text": "wait"
+          },
+          {
+            "text": "Could you"
+          },
+          {
+            "text": "a moment"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          3,
+          0
+        ]
+      },
+      {
+        "id": "en/polite-requests/4",
+        "prompt": "“Bana adresi gönderebilir misiniz?” yaz. “Would you mind” ile başla ve “send me” kullan.",
+        "feedback": "Send'i sending yapınca Would you mind kalıbını tamamlıyorsun. Me de adresin sana gönderileceğini gösteriyor.",
+        "type": "type",
+        "answer": {
+          "text": "Would you mind sending me the address?"
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,94 @@
+.dashboard,
+.dashboard-languages {
+  display: grid;
+  gap: 14px;
+}
+
+.dashboard-panel {
+  padding: clamp(12px, 4vw, 24px);
+}
+
+.dashboard-overview {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.dashboard-overview > div {
+  display: grid;
+  gap: 3px;
+  align-content: start;
+}
+
+.dashboard-overview svg {
+  color: var(--accent);
+}
+.dashboard small {
+  color: var(--muted);
+}
+
+.activity-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 4px;
+  margin-top: 12px;
+}
+
+.activity-grid li {
+  display: grid;
+  text-align: center;
+  align-content: center;
+  min-height: 52px;
+  color: var(--muted);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.activity-grid time {
+  font-size: clamp(9px, 2.6vw, 12px);
+  line-height: 1.1;
+}
+
+.activity-grid li[data-level="1"],
+.activity-grid li[data-level="2"],
+.activity-grid li[data-level="3"] {
+  background: var(--tint);
+  color: var(--accent);
+}
+
+.activity-grid li[data-level="2"] {
+  border-color: var(--accent);
+}
+.activity-grid li[data-level="3"] {
+  background: var(--accent);
+  color: var(--bg);
+}
+.activity-grid [aria-current="date"] {
+  outline: 1px dashed var(--accent);
+  outline-offset: 1px;
+}
+
+.dashboard-metrics > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: center;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.dashboard-metrics > div:last-child {
+  border: 0;
+}
+.dashboard-metrics dd {
+  font-weight: 700;
+  color: var(--accent);
+}
+
+@media (min-width: 680px) {
+  .dashboard-languages {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

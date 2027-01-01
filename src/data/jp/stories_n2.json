@@ -1,0 +1,822 @@
+[
+  {
+    "id": "jp/n2-delivery",
+    "title": "納期を守るための選択",
+    "titleTr": "Teslim tarihi için verilen karar",
+    "level": "N2",
+    "readTime": "3 dk",
+    "contextTr": "Bir fabrika yaklaşan teslim tarihini korumaya çalışıyor. Hangi kararın zorunluluktan, hangisinin müşteriye verilen sözden çıktığını izle.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "部品を発注していたにもかかわらず",
+            "reading": "ぶひんをはっちゅうしていたにもかかわらず",
+            "romaji": "buhin o hatchuu shite ita ni mo kakawarazu",
+            "meaningTr": "parçalar sipariş edilmiş olmasına rağmen",
+            "note": "発注 tedarikçiye verilmiş siparişi söylüyor. Bu hazırlığın gecikmeyi önlemesi beklenirdi."
+          },
+          {
+            "surface": "約束の朝になっても届かなかった",
+            "reading": "やくそくのあさになってもとどかなかった",
+            "romaji": "yakusoku no asa ni natte mo todokanakatta",
+            "meaningTr": "söz verilen sabah da gelmedi",
+            "note": "になっても, teslim saati gelip çattığı hâlde durumun değişmediğini hissettiriyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Parçalar önceden sipariş edilmiş olmasına rağmen söz verilen sabah gelmedi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "担当者はまず倉庫を回り",
+            "reading": "たんとうしゃはまずそうこをまわり",
+            "romaji": "tantousha wa mazu souko o mawari",
+            "meaningTr": "görevli önce depoyu dolaşıp",
+            "note": "まず, dışarıya yeni bir sipariş vermeden önce attıkları ilk adımı gösteriyor."
+          },
+          {
+            "surface": "在庫の数量を確認した",
+            "reading": "ざいこのすうりょうをかくにんした",
+            "romaji": "zaiko no suuryou o kakunin shita",
+            "meaningTr": "elde kaç parça olduğunu kontrol etti",
+            "note": "数量, parçanın var olup olmadığından öte tam kaç tane olduğunu soruyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Görevli önce depodaki stok miktarını kontrol etti."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "予備の部品は見つかったものの",
+            "reading": "よびのぶひんはみつかったものの",
+            "romaji": "yobi no buhin wa mitsukatta mono no",
+            "meaningTr": "yedek parçalar bulunmuş olsa da",
+            "note": "ものの, parçaların bulunmasıyla doğan rahatlamayı bir sonraki sorunla dengeliyor."
+          },
+          {
+            "surface": "製品の品質基準を満たさなかった",
+            "reading": "せいひんのひんしつきじゅんをみたさなかった",
+            "romaji": "seihin no hinshitsu kijun o mitasanakatta",
+            "meaningTr": "ürünün kalite ölçütlerini karşılamadı",
+            "note": "基準を満たす, belirlenmiş eşiği karşılamak. Yedek parça bu işe teknik olarak uygun değil."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Yedek parçalar bulundu ama kalitesi ürünün şartlarını karşılamadı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "そこで購買担当は",
+            "reading": "そこでこうばいたんとうは",
+            "romaji": "soko de koubai tantou wa",
+            "meaningTr": "bunun üzerine satın alma sorumlusu",
+            "note": "そこで, uygun parça bulunamamasına verilen pratik tepkiyi başlatıyor."
+          },
+          {
+            "surface": "別の会社から調達せざるを得なかった",
+            "reading": "べつのかいしゃからちょうたつせざるをえなかった",
+            "romaji": "betsu no kaisha kara choutatsu sezaru o enakatta",
+            "meaningTr": "başka bir firmadan tedarik etmek zorunda kaldı",
+            "note": "調達せざるを得ない, diğer seçenek kapandığı için yeni tedarikçiye dönmek zorunda kaldıklarını anlatıyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Bunun üzerine satın alma ekibi başka bir firmadan tedarik sağlamaya mecbur kaldı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "費用は増えるが",
+            "reading": "ひようはふえるが",
+            "romaji": "hiyou wa fueru ga",
+            "meaningTr": "maliyet artacaktı ama",
+            "note": "が burada maliyet artışına rağmen üstlendikleri sorumluluğa geçiyor."
+          },
+          {
+            "surface": "取引先に知らせないわけにはいかなかった",
+            "reading": "とりひきさきにしらせないわけにはいかなかった",
+            "romaji": "torihikisaki ni shirasenai wake ni wa ikanakatta",
+            "meaningTr": "iş ortağına haber vermemek olmazdı",
+            "note": "知らせない ve いかなかった birlikte, haber vermenin kaçınılmaz olduğunu söylüyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Maliyeti artsa da müşteriye durumu söylemeden geçemezlerdi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "責任者の承認が下り次第",
+            "reading": "せきにんしゃのしょうにんがおりしだい",
+            "romaji": "sekininsha no shounin ga orishidai",
+            "meaningTr": "sorumlu kişinin onayı çıkar çıkmaz",
+            "note": "承認が下りる, üstten resmî onayın gelip işlemin önünü açması. 次第 beklenmeyecek bir sonraki adımı hazırlar."
+          },
+          {
+            "surface": "改めて発注すると伝えた",
+            "reading": "あらためてはっちゅうするとつたえた",
+            "romaji": "aratamete hatchuu suru to tsutaeta",
+            "meaningTr": "yeniden sipariş vereceklerini ilettiler",
+            "note": "改めて ilk siparişten ayrı yeni bir işlem yapıldığını anlatıyor. と ise ilettikleri sözü aktarıyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Yetkili onayı çıkar çıkmaz yeni siparişi ileteceklerini bildirdiler."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "別の会社は数量を確認し",
+            "reading": "べつのかいしゃはすうりょうをかくにんし",
+            "romaji": "betsu no kaisha wa suuryou o kakunin shi",
+            "meaningTr": "diğer firma miktarı doğrulayıp",
+            "note": "確認し ile cümle devam ediyor. İlk adımın kesinleşmesi ikinci sözü mümkün kılıyor."
+          },
+          {
+            "surface": "夕方の納品を約束した",
+            "reading": "ゆうがたののうひんをやくそくした",
+            "romaji": "yuugata no nouhin o yakusoku shita",
+            "meaningTr": "akşam teslim edeceğine söz verdi",
+            "note": "納品, tedarikçinin malı fiilen teslim etmesi. 納期 ise bu teslimin yetişmesi gereken tarih."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Diğer firma miktarı doğruladı ve akşam için teslim sözü verdi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "進捗を全員で共有した結果",
+            "reading": "しんちょくをぜんいんできょうゆうしたけっか",
+            "romaji": "shinchoku o zen'in de kyouyuu shita kekka",
+            "meaningTr": "ilerlemeyi herkesle paylaşınca",
+            "note": "結果, ondan önceki işin sonucunu bildiriyor. Herkes hangi adımda olunduğunu biliyordu."
+          },
+          {
+            "surface": "最終の納期に間に合った",
+            "reading": "さいしゅうののうきにまにあった",
+            "romaji": "saishuu no nouki ni maniatta",
+            "meaningTr": "son teslim tarihine yetiştiler",
+            "note": "納期に間に合う, söz verdikleri teslim süresini aşmadıklarını söylüyor. Gecikme yalnızca ilk parça siparişindeydi."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Herkesle ilerleme durumunu paylaşınca son teslim tarihine yetiştiler."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Depoda bulunan parçalar niçin kullanılmadı?",
+        "optionsTr": [
+          "Miktarı kimse saymadı.",
+          "Kalite ölçütlerini karşılamadı.",
+          "Müşteriye çoktan satılmıştı."
+        ],
+        "answer": 1,
+        "feedbackTr": "品質基準を満たさなかった, parçaların beklenen kalite eşiğinin altında kaldığını gösteriyor.",
+        "evidence": 3
+      },
+      {
+        "promptTr": "Ekip yeni siparişi ne zaman iletecekti?",
+        "optionsTr": [
+          "Son teslim tarihi geçince",
+          "Müşteri faturayı ödeyince",
+          "Yetkili onayı çıkar çıkmaz"
+        ],
+        "answer": 2,
+        "feedbackTr": "承認が下り次第, onayın ardından beklemeden sipariş verileceğini söylüyor.",
+        "evidence": 6
+      },
+      {
+        "promptTr": "Son teslim tarihiyle ilgili sonuç neydi?",
+        "optionsTr": [
+          "Ekip tarihe yetişti.",
+          "Tarih bir ay ertelendi.",
+          "Teslimat tamamen iptal edildi."
+        ],
+        "answer": 0,
+        "feedbackTr": "最終の納期に間に合った, ilk aksiliğe rağmen nihai tarihe yetiştikleri anlamına geliyor.",
+        "evidence": 8
+      }
+    ]
+  },
+  {
+    "id": "jp/n2-library",
+    "title": "夜まで開く図書館",
+    "titleTr": "Akşama kadar açık kütüphane",
+    "level": "N2",
+    "readTime": "3 dk",
+    "contextTr": "Bir belediye kütüphanesi çalışma saatlerini mahalleye göre değiştiriyor. İstatistikle mahalle sakinlerinin görüşlerinin nasıl birleştiğini izle.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "新しい統計によると",
+            "reading": "あたらしいとうけいによると",
+            "romaji": "atarashii toukei ni yoru to",
+            "meaningTr": "yeni istatistiklere göre",
+            "note": "によると, bu bilginin araştırmaya dayandığını anlatıyor. Anlatıcının kişisel izlenimiyle yetinmiyoruz."
+          },
+          {
+            "surface": "一人暮らしの世帯が増えている",
+            "reading": "ひとりぐらしのせたいがふえている",
+            "romaji": "hitorigurashi no setai ga fuete iru",
+            "meaningTr": "tek başına yaşayan haneler artıyor",
+            "note": "世帯 eve bağlı bir birim. Burada sayılan şey tek başına yaşayan kişilerin oluşturduğu haneler."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Yeni istatistikler tek kişilik hanelerin arttığını gösterdi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "アンケートでは働く人が",
+            "reading": "アンケートでははたらくひとが",
+            "romaji": "ankeeto de wa hataraku hito ga",
+            "meaningTr": "ankette çalışanların",
+            "note": "では ikinci dayanağı, mahalle anketini başa alıyor. Nispeten geç çıkan insanlar konuşuyor."
+          },
+          {
+            "surface": "平日の夜間開館を望んでいることも分かった",
+            "reading": "へいじつのやかんかいかんをのぞんでいることもわかった",
+            "romaji": "heijitsu no yakan kaikan o nozonde iru koto mo wakatta",
+            "meaningTr": "hafta içi akşam açık olmasını istedikleri de anlaşıldı",
+            "note": "夜間開館 özellikle kurumun akşam kapılarını açık tutmasına deniyor. Burada kütüphane saatinden söz ediliyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Ankette çalışanların hafta içi akşam saatlerini istediği de ortaya çıktı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "開館時間を見直すにあたって",
+            "reading": "かいかんじかんをみなおすにあたって",
+            "romaji": "kaikan jikan o minaosu ni atatte",
+            "meaningTr": "açılış saatlerini yeniden değerlendirirken",
+            "note": "にあたって, önemli değişiklikten önce yapılan işi getiriyor. Sonraki adım halkı dinlemek."
+          },
+          {
+            "surface": "自治体は住民の声を聞いた",
+            "reading": "じちたいはじゅうみんのこえをきいた",
+            "romaji": "jichitai wa juumin no koe o kiita",
+            "meaningTr": "yerel yönetim mahalle sakinlerini dinledi",
+            "note": "住民の声 burada tek tek seslerden çok görüş ve talepler anlamına geliyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Yerel yönetim saatleri gözden geçirirken mahalle sakinlerini dinledi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "夜間の開館は働く人ばかりでなく",
+            "reading": "やかんのかいかんははたらくひとばかりでなく",
+            "romaji": "yakan no kaikan wa hataraku hito bakari de naku",
+            "meaningTr": "akşamları açık olması çalışanların yanı sıra",
+            "note": "ばかりでなく ile ilk gruptan daha fazla kişinin yararlanacağını anlıyoruz."
+          },
+          {
+            "surface": "受験生にも役立つと見込まれた",
+            "reading": "じゅけんせいにもやくだつとみこまれた",
+            "romaji": "jukensei ni mo yakudatsu to mikomareta",
+            "meaningTr": "sınava hazırlananlara da yarayacağı öngörüldü",
+            "note": "見込まれた, deneme başlamadan önceki öngörüyü bildiriyor. も ise ikinci grubu ekliyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Akşam kararından yalnız çalışanlar değil, sınava hazırlananlar da yararlanacaktı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "一方で夜間に人員を増やすと",
+            "reading": "いっぽうでやかんにじんいんをふやすと",
+            "romaji": "ippou de yakan ni jin'in o fuyasu to",
+            "meaningTr": "öte yandan gece personeli artırılırsa",
+            "note": "一方で kararın diğer yüzüne geçiyor. Artan yararın yanında masraf konuşuluyor."
+          },
+          {
+            "surface": "費用がかさむという懸念が出た",
+            "reading": "ひようがかさむというけねんがでた",
+            "romaji": "hiyou ga kasamu to iu kenen ga deta",
+            "meaningTr": "giderlerin büyüyeceği endişesi doğdu",
+            "note": "費用がかさむ, tek bir küçük harcamadan öte maliyetlerin yığılmasını anlatıyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Buna karşılık gece personelini artırma maliyeti kaygı uyandırdı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "結局、水曜日だけ閉館を遅らせ",
+            "reading": "けっきょく、すいようびだけへいかんをおくらせ",
+            "romaji": "kekkyoku, suiyoubi dake heikan o okurase",
+            "meaningTr": "sonunda yalnız çarşamba kapanışı geciktirip",
+            "note": "だけ, geç saatin bütün haftaya yayılmayacağını belirtiyor. Bu, bütçeyi kontrol altında tutuyor."
+          },
+          {
+            "surface": "三か月試すことにした",
+            "reading": "さんかげつためすことにした",
+            "romaji": "sankagetsu tamesu koto ni shita",
+            "meaningTr": "üç ay denemeye karar verdiler",
+            "note": "試す ile bunun kalıcı uygulama değil, üç aylık bir deneme olduğunu öğreniyoruz."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Sonunda yalnızca çarşambaları geç kapatmayı üç ay denemeye karar verdiler."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "最初の水曜日は雨にもかかわらず",
+            "reading": "さいしょのすいようびはあめにもかかわらず",
+            "romaji": "saisho no suiyoubi wa ame ni mo kakawarazu",
+            "meaningTr": "ilk çarşamba yağmura rağmen",
+            "note": "雨にもかかわらず, yağmurda katılımın düşük kalacağı beklentisini kurup bozuyor."
+          },
+          {
+            "surface": "予想を上回る人数が来館した",
+            "reading": "よそうをうわまわるにんずうがらいかんした",
+            "romaji": "yosou o uwamawaru ninzuu ga raikan shita",
+            "meaningTr": "beklentiyi aşan sayıda kişi kütüphaneye geldi",
+            "note": "上回る, önceki tahminin üzerine çıkmak. 来館 binaya ziyaret için gelmeyi söylüyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "İlk çarşamba yağmura rağmen beklenenden daha çok kişi geldi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "継続するかどうかは",
+            "reading": "けいぞくするかどうかは",
+            "romaji": "keizoku suru ka dou ka wa",
+            "meaningTr": "uygulamanın sürüp sürmeyeceği",
+            "note": "かどうか açık bir evet-hayır sorusunu cümle içine taşıyor. Uygulamanın kaderi henüz belirlenmedi."
+          },
+          {
+            "surface": "試行後の利用者数と経費次第だ",
+            "reading": "しこうごのりようしゃすうとけいひしだいだ",
+            "romaji": "shikou go no riyoushasuu to keihishidai da",
+            "meaningTr": "deneme sonrası kullanıcı sayısına ve masrafa bağlı",
+            "note": "次第だ iki değerlendirme ölçütünü karara bağlıyor. İyi bir ilk akşam tek başına yetmiyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Uygulamanın devamı, deneme sonundaki kullanım sayısı ve masraflara bağlı."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Belediye saat değişikliğinden önce kimi dinledi?",
+        "optionsTr": [
+          "Sadece kütüphane müdürünü",
+          "Yayınevlerini",
+          "Mahalle sakinlerini"
+        ],
+        "answer": 2,
+        "feedbackTr": "自治体は住民の声を聞いた, saat kararından önce bölge sakinlerinin görüşlerinin alındığını gösteriyor.",
+        "evidence": 3
+      },
+      {
+        "promptTr": "Kütüphane hangi gün geç kapanacak?",
+        "optionsTr": [
+          "Çarşamba",
+          "Cuma",
+          "Pazar"
+        ],
+        "answer": 0,
+        "feedbackTr": "水曜日だけ ifadesindeki だけ, denemenin yalnız çarşambaları yapılacağını açıkça söylüyor.",
+        "evidence": 6
+      },
+      {
+        "promptTr": "Denemenin devam etmesi neye bağlı?",
+        "optionsTr": [
+          "İlk günkü yağmura",
+          "Kullanıcı sayısı ve masraflara",
+          "Kadroların kıdemine"
+        ],
+        "answer": 1,
+        "feedbackTr": "利用者数と経費次第だ içinde 次第だ, iki ölçütün kararı belirleyeceğini söylüyor.",
+        "evidence": 8
+      }
+    ]
+  },
+  {
+    "id": "jp/n2-survey",
+    "title": "数字だけでは見えない待ち時間",
+    "titleTr": "Rakamların tek başına göstermediği bekleme süresi",
+    "level": "N2",
+    "readTime": "3 dk",
+    "contextTr": "Bir klinikte uzun sıraların nedeni araştırılıyor. Ekip ilk varsayımdan hangi kanıtla uzaklaşıyor, bak.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "ある診療所では待ち時間を減らすため",
+            "reading": "あるしんりょうじょではまちじかんをへらすため",
+            "romaji": "aru shinryoujo de wa machijikan o herasu tame",
+            "meaningTr": "bir klinikte beklemeyi azaltmak için",
+            "note": "待ち時間 hedef alınan şey. ため, ölçüm yapmalarının amacını açıklıyor."
+          },
+          {
+            "surface": "調査が始まった",
+            "reading": "ちょうさがはじまった",
+            "romaji": "chousa ga hajimatta",
+            "meaningTr": "araştırma başladı",
+            "note": "調査 burada günlük işleyişe ilişkin veri toplama. Hastaların sağlığını değil, beklemeyi inceliyorlar."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Bir klinikte bekleme süresini kısaltmak için bir araştırma başladı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "当初は受付で遅れが生じるという",
+            "reading": "とうしょはうけつけでおくれがしょうじるという",
+            "romaji": "tousho wa uketsuke de okure ga shoujiru to iu",
+            "meaningTr": "başta gecikmenin danışmada doğduğu yönünde",
+            "note": "当初, ekibin henüz verileri görmediği başlangıç aşaması. という da fikrin içeriğini aktarıyor."
+          },
+          {
+            "surface": "仮説が立てられた",
+            "reading": "かせつがたてられた",
+            "romaji": "kasetsu ga taterareta",
+            "meaningTr": "bir varsayım ortaya atıldı",
+            "note": "仮説を立てる, sınamak üzere açıklama önermek. Bu daha kanıtlanmış sonuç değil."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "İlk varsayım, gecikmenin danışmada başladığı yönündeydi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "ところが区間ごとに計測すると",
+            "reading": "ところがくかんごとにけいそくすると",
+            "romaji": "tokoroga kukan goto ni keisoku suru to",
+            "meaningTr": "fakat her bir aralık ayrı ölçülünce",
+            "note": "ごとに, tek toplamın yerine her aşamaya ayrı bakıyorlar. Böylece gecikmenin yeri görünür oluyor."
+          },
+          {
+            "surface": "受付の処理は概ね速いと分かった",
+            "reading": "うけつけのしょりはおおむねはやいとわかった",
+            "romaji": "uketsuke no shori wa oomune hayai to wakatta",
+            "meaningTr": "danışma işlemlerinin genel olarak hızlı olduğu anlaşıldı",
+            "note": "概ね, her bir örnek yerine genel sonucu anlatıyor. Bazı istisnalar olabilir."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Fakat bölüm bölüm ölçüm yapınca danışmadaki işlemlerin genelde hızlı olduğu görüldü."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "実際に待ち時間が伸びたのは",
+            "reading": "じっさいにまちじかんがのびたのは",
+            "romaji": "jissai ni machijikan ga nobita no wa",
+            "meaningTr": "gerçekte beklemenin uzadığı an",
+            "note": "のは ile “asıl olan şuydu” havası geliyor. İlk varsayımdan ölçülen duruma geçiyoruz."
+          },
+          {
+            "surface": "診察室が変更されたときだった",
+            "reading": "しんさつしつがへんこうされたときだった",
+            "romaji": "shinsatsushitsu ga henkou sareta toki datta",
+            "meaningTr": "muayene odasının değiştiği zamandı",
+            "note": "変更された odanın değiştirilmiş olması. Gecikme, değişikliğin kendisi hastalara ulaşmayınca başlıyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Tıkanıklık, muayene odası değiştiğinde ortaya çıkıyordu."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "患者には変更が",
+            "reading": "かんじゃにはへんこうが",
+            "romaji": "kanja ni wa henkou ga",
+            "meaningTr": "hastalara değişikliğin",
+            "note": "には oda değişikliğinin bilgisini alması gereken grubu, hastaları vurguluyor."
+          },
+          {
+            "surface": "伝わっていなかったに違いない",
+            "reading": "つたわっていなかったにちがいない",
+            "romaji": "tsutawatte inakatta ni chigainai",
+            "meaningTr": "ulaşmadığına emin oldular",
+            "note": "に違いない güçlü bir çıkarım. Ekip beklemelerin odaların değiştiği zamanlarda yoğunlaşmasına dayanıyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Odanın değiştiği hastalara bildirilmemiş olmalıydı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "職員にも事情を聞いたうえで",
+            "reading": "しょくいんにもじじょうをきいたうえで",
+            "romaji": "shokuin ni mo jijou o kiita ue de",
+            "meaningTr": "çalışanlardan da durumu dinledikten sonra",
+            "note": "うえで, görüşleri dinlemenin sonraki adım için ön hazırlık olduğunu gösteriyor."
+          },
+          {
+            "surface": "患者の案内方法を見直した",
+            "reading": "かんじゃのあんないほうほうをみなおした",
+            "romaji": "kanja no annai houhou o minaoshita",
+            "meaningTr": "hastaları yönlendirme yöntemini gözden geçirdi",
+            "note": "見直す, sadece tekrar okumak değil. Gerekirse uygulamayı değiştirecek biçimde yeniden değerlendirmek."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Ekip bunu personelle de görüşüp hasta yönlendirmesini gözden geçirdi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "部屋が変わると通知が届き",
+            "reading": "へやがかわるとつうちがとどき",
+            "romaji": "heya ga kawaru to tsuuchi ga todoki",
+            "meaningTr": "oda değişince bildirim ulaşıp",
+            "note": "と, değişiklik olduğunda otomatik başlayan ilk tepkiyi açıklıyor."
+          },
+          {
+            "surface": "画面にも新しい番号が出るようにした",
+            "reading": "がめんにもあたらしいばんごうがでるようにした",
+            "romaji": "gamen ni mo atarashii bangou ga deru you ni shita",
+            "meaningTr": "yeni numaranın ekranda da çıkacağı şekilde ayarladılar",
+            "note": "にも, bildirimin yanında ekrandan da bilgi alınabileceğini söylüyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Oda değiştiğinde mesaj gitmesini ve ekranda da doğru odanın gösterilmesini sağladılar."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "その結果、平均の待ち時間は減ったものの",
+            "reading": "そのけっか、へいきんのまちじかんはへったものの",
+            "romaji": "sono kekka, heikin no machijikan wa hetta mono no",
+            "meaningTr": "sonuçta ortalama bekleme azalmış olsa da",
+            "note": "ものの, ortalamadaki iyileşmeden sonra bir çekince getirecek. Tek bir rakam tüm hastaları anlatmıyor."
+          },
+          {
+            "surface": "効果は患者によって違った",
+            "reading": "こうかはかんじゃによってちがった",
+            "romaji": "kouka wa kanja ni yotte chigatta",
+            "meaningTr": "etki hastaya göre değişti",
+            "note": "によって, ölçülen yararın hastadan hastaya aynı kalmadığını belirtiyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Sonuçta ortalama bekleme azaldı ama herkes aynı ölçüde fayda görmedi."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "İlk varsayıma göre gecikme nerede başlıyordu?",
+        "optionsTr": [
+          "Danışmada",
+          "Muayene odası değişince",
+          "Klinikten çıkarken"
+        ],
+        "answer": 0,
+        "feedbackTr": "受付で遅れが生じる, araştırma öncesindeki varsayımı söylüyor.",
+        "evidence": 2
+      },
+      {
+        "promptTr": "Ölçümlere göre bekleme asıl ne zaman uzadı?",
+        "optionsTr": [
+          "Danışma ilk açıldığında",
+          "Muayene odası değiştirildiğinde",
+          "Akşam kapılar kapanırken"
+        ],
+        "answer": 1,
+        "feedbackTr": "診察室が変更されたとき, verilerin gösterdiği kritik anı açıklıyor.",
+        "evidence": 4
+      },
+      {
+        "promptTr": "Yeni yönlendirme sistemi hangi sonucu verdi?",
+        "optionsTr": [
+          "Herkes tam olarak aynı süre bekledi.",
+          "Bekleme ortalaması arttı.",
+          "Ortalama bekleme düştü ama fayda hastaya göre değişti."
+        ],
+        "answer": 2,
+        "feedbackTr": "平均の待ち時間は減ったものの diyerek iyileşme veriliyor, ardından yararın kişiye göre değiştiği ekleniyor.",
+        "evidence": 8
+      }
+    ]
+  },
+  {
+    "id": "jp/n2-recycling",
+    "title": "回収日の新しい案内",
+    "titleTr": "Toplama günü için yeni duyuru",
+    "level": "N2",
+    "readTime": "3 dk",
+    "contextTr": "Yerel bir duyuru elektronik atık toplamayı anlatıyor. Uygulama değişirse nereden bilgi alınacağını metinden bul.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "市は来月から",
+            "reading": "しはらいげつから",
+            "romaji": "shi wa raigetsu kara",
+            "meaningTr": "belediye gelecek aydan itibaren",
+            "note": "来月から günün yalnız bir kez yapılacağını değil, yeni düzenin ne zaman başlayacağını söylüyor."
+          },
+          {
+            "surface": "小型機器の回収日を増やす",
+            "reading": "こがたききのかいしゅうびをふやす",
+            "romaji": "kogata kiki no kaishuubi o fuyasu",
+            "meaningTr": "küçük cihazların toplama günlerini artıracak",
+            "note": "回収日, eşyayı bırakabileceğin toplama günü. Küçük elektronik atıklar ayrı bir programda."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Belediye gelecek aydan itibaren küçük elektronik cihazlar için ek bir toplama günü koyacak."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "それに伴い駅前の",
+            "reading": "それにともないえきまえの",
+            "romaji": "sore ni tomonai ekimae no",
+            "meaningTr": "buna bağlı olarak istasyon önündeki",
+            "note": "それ yeni toplama düzenine dönüyor. 伴い, istasyon önündeki kutunun yer değişikliğini bu karara bağlıyor."
+          },
+          {
+            "surface": "回収箱の位置も変わる",
+            "reading": "かいしゅうばこのいちもかわる",
+            "romaji": "kaishuubako no ichi mo kawaru",
+            "meaningTr": "toplama kutusunun yeri de değişecek",
+            "note": "も, günlerin yanında kutunun yerinin de değiştiğini ekliyor. Eski noktaya gitmeden duyuruya bakmak işe yarar."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Buna bağlı olarak istasyon önündeki kutunun yeri de değişecek."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "持ち込みに際しては",
+            "reading": "もちこみにさいしては",
+            "romaji": "mochikomi ni saishite wa",
+            "meaningTr": "cihazı teslim etmek üzere getirirken",
+            "note": "に際して resmî bir işlem şartını tanıtıyor. Kutunun yanına gelmeden önce yapacağın iş birazdan geliyor."
+          },
+          {
+            "surface": "電池をあらかじめ外してください",
+            "reading": "でんちをあらかじめはずしてください",
+            "romaji": "denchi o arakajime hazushite kudasai",
+            "meaningTr": "lütfen pili önceden çıkarın",
+            "note": "あらかじめ, kutunun başında uğraşmayıp işi önceden yapmanı söylüyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Cihazı bırakırken pilini önceden çıkarın."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "回収は無料です",
+            "reading": "かいしゅうはむりょうです",
+            "romaji": "kaishuu wa muryou desu",
+            "meaningTr": "toplama ücretsiz",
+            "note": "無料 burada toplama hizmetinden ücret alınmadığını söylüyor. Ücretsiz olması her eşyanın alınacağı anlamına gelmiyor."
+          },
+          {
+            "surface": "ただし、大型の機器は受け付けません",
+            "reading": "ただし、おおがたのききはうけつけません",
+            "romaji": "tadashi, oogata no kiki wa uketsukemasen",
+            "meaningTr": "ancak büyük cihazlar kabul edilmiyor",
+            "note": "ただし, olumlu duyuruya açık bir sınır koyuyor. Kural özellikle büyük cihazlarla ilgili."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Toplama ücretsiz ancak büyük cihazlar kabul edilmiyor."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "利用者が多い場合は",
+            "reading": "りようしゃがおおいばあいは",
+            "romaji": "riyousha ga ooi baai wa",
+            "meaningTr": "kullanıcı sayısı fazla olursa",
+            "note": "場合は sabit bir sonucu değil, belirli bir duruma göre uygulanacak kararı işaretliyor."
+          },
+          {
+            "surface": "回収箱を順次追加する",
+            "reading": "かいしゅうばこをじゅんじついかする",
+            "romaji": "kaishuubako o junji tsuika suru",
+            "meaningTr": "toplama kutuları sırayla eklenecek",
+            "note": "順次, kutuların hepsinin bir anda değil, adım adım hizmete alınacağını anlatıyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Kullanıcı sayısı çok olursa kutular sırayla artırılacak."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "混み合う時間帯には",
+            "reading": "こみあうじかんたいには",
+            "romaji": "komiau jikantai ni wa",
+            "meaningTr": "kalabalık saat aralıklarında",
+            "note": "混み合う ile aynı anda çok kişinin geldiği saatlerden söz ediliyor. Duyuru özellikle bu zamanlara önlem alıyor."
+          },
+          {
+            "surface": "ボランティアも案内に加わる",
+            "reading": "ボランティアもあんないにくわわる",
+            "romaji": "borantia mo annai ni kuwawaru",
+            "meaningTr": "gönüllüler de yönlendirmeye katılacak",
+            "note": "案内 burada haritada yol göstermekten çok gelenleri doğru kutuya ve sıraya yönlendirmek."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Yoğun kullanım halinde gönüllüler yönlendirmeye de yardımcı olacak."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "なお、実施日は当日の天候次第で",
+            "reading": "なお、じっしびはとうじつのてんこうしだいで",
+            "romaji": "nao, jisshibi wa toujitsu no tenkoushidai de",
+            "meaningTr": "ayrıca uygulama tarihi o günkü havaya bağlı olarak",
+            "note": "なお ek duyuruyu başlatıyor. 天候次第で, tarih kararını hava koşullarına bağlıyor."
+          },
+          {
+            "surface": "延期される場合があります",
+            "reading": "えんきされるばあいがあります",
+            "romaji": "enki sareru baai ga arimasu",
+            "meaningTr": "ertelenebilir",
+            "note": "場合があります kesin erteleme duyurusu değil, böyle bir ihtimal bulunduğu uyarısı."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Ayrıca tarih, o günkü hava durumuna bağlı olarak ertelenebilir."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "延期が決まり次第",
+            "reading": "えんきがきまりしだい",
+            "romaji": "enki ga kimarishidai",
+            "meaningTr": "erteleme kararı çıkar çıkmaz",
+            "note": "決まり次第 bu kez bir fiil köküyle kullanılıyor. Kararla duyuru arasında bekleme olmayacağını söylüyor."
+          },
+          {
+            "surface": "市の掲示板でお知らせします",
+            "reading": "しのけいじばんでおしらせします",
+            "romaji": "shi no keijiban de oshirase shimasu",
+            "meaningTr": "belediyenin duyuru panosunda bildireceğiz",
+            "note": "掲示板, değişikliği kontrol edebileceğin resmî nokta. Burada telefonu tek tek aramalarından söz edilmiyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Erteleme kararı verilir verilmez belediyenin panosuna yazılacak."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Cihazı götürmeden önce ne yapmak gerekiyor?",
+        "optionsTr": [
+          "Ücret ödemek",
+          "Pilini çıkarmak",
+          "Kutuyu kayıt ettirmek"
+        ],
+        "answer": 1,
+        "feedbackTr": "電池をあらかじめ外してください, pili toplama yerine gelmeden çıkarmanı istiyor.",
+        "evidence": 3
+      },
+      {
+        "promptTr": "Hangi cihazlar kabul edilmiyor?",
+        "optionsTr": [
+          "Küçük cihazlar",
+          "İstasyon önüne getirilen tüm cihazlar",
+          "Büyük cihazlar"
+        ],
+        "answer": 2,
+        "feedbackTr": "大型の機器は受け付けません cümlesi, ücretsiz toplamanın büyük cihazları kapsamadığını söylüyor.",
+        "evidence": 4
+      },
+      {
+        "promptTr": "Erteleme kararı nerede duyurulacak?",
+        "optionsTr": [
+          "Belediyenin duyuru panosunda",
+          "İstasyon gişesinde",
+          "Eve gönderilen mektupla"
+        ],
+        "answer": 0,
+        "feedbackTr": "市の掲示板でお知らせします, duyuru için kontrol edeceğin yeri açıkça veriyor.",
+        "evidence": 8
+      }
+    ]
+  }
+]

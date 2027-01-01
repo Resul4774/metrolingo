@@ -1,0 +1,1763 @@
+[
+  {
+    "id": "jp/desu",
+    "title": "A は B です · isim cümleleri",
+    "explanation": "Kendini tanıtırken 私は学生です diyebilirsin. は burada “wa” okunur ve senden söz ettiğini gösterir. Öğrenci olmadığını söylerken 学生 aynı kalır, sonunu じゃありません yaparsın.",
+    "formula": "A は B です · A は B じゃありません",
+    "formulaRomaji": "A wa B desu · A wa B ja arimasen",
+    "examples": [
+      {
+        "text": "私は学生です。",
+        "furigana": "わたしはがくせいです。",
+        "romaji": "Watashi wa gakusei desu.",
+        "translation": "Ben öğrenciyim."
+      },
+      {
+        "text": "田中さんは先生です。",
+        "furigana": "たなかさんはせんせいです。",
+        "romaji": "Tanaka-san wa sensei desu.",
+        "translation": "Tanaka öğretmendir."
+      },
+      {
+        "text": "私は医者じゃありません。",
+        "furigana": "わたしはいしゃじゃありません。",
+        "romaji": "Watashi wa isha ja arimasen.",
+        "translation": "Ben doktor değilim."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/desu/1",
+        "type": "fill",
+        "prompt": "“Ben öğrenciyim.” cümlesini tamamla.",
+        "feedback": "学生 “öğrenci” demek. “Öğrenciyim” derken cümleyi kibarca bitirmek için です ekle. 私は学生です。",
+        "sentence": {
+          "text": "私は学生___。",
+          "furigana": "わたしはがくせい___。",
+          "romaji": "Watashi wa gakusei ___."
+        },
+        "options": [
+          {
+            "text": "です",
+            "furigana": "です",
+            "romaji": "desu"
+          },
+          {
+            "text": "ます",
+            "furigana": "ます",
+            "romaji": "masu"
+          },
+          {
+            "text": "でした",
+            "furigana": "でした",
+            "romaji": "deshita"
+          },
+          {
+            "text": "じゃありません",
+            "furigana": "じゃありません",
+            "romaji": "ja arimasen"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "id": "jp/desu/2",
+        "type": "fill",
+        "prompt": "“Ben öğretmen değilim.” cümlesini tamamla.",
+        "feedback": "Öğretmen olmadığını söylüyorsun. 先生 sonrasına じゃありません getirerek cümleyi olumsuz yap.",
+        "sentence": {
+          "text": "私は先生___。",
+          "furigana": "わたしはせんせい___。",
+          "romaji": "Watashi wa sensei ___."
+        },
+        "options": [
+          {
+            "text": "です",
+            "furigana": "です",
+            "romaji": "desu"
+          },
+          {
+            "text": "じゃありません",
+            "furigana": "じゃありません",
+            "romaji": "ja arimasen"
+          },
+          {
+            "text": "ません",
+            "furigana": "ません",
+            "romaji": "masen"
+          },
+          {
+            "text": "います",
+            "furigana": "います",
+            "romaji": "imasu"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "jp/desu/3",
+        "type": "build",
+        "prompt": "“Ben öğrenciyim.” cümlesini kur.",
+        "feedback": "Önce 私は ile kendini konu et. Sonra öğrenci olduğunu 学生です ile söyle.",
+        "chips": [
+          {
+            "text": "です。",
+            "furigana": "です。",
+            "romaji": "desu."
+          },
+          {
+            "text": "私",
+            "furigana": "わたし",
+            "romaji": "watashi"
+          },
+          {
+            "text": "学生",
+            "furigana": "がくせい",
+            "romaji": "gakusei"
+          },
+          {
+            "text": "は",
+            "furigana": "は",
+            "romaji": "wa"
+          }
+        ],
+        "order": [
+          1,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "jp/desu/4",
+        "type": "type",
+        "prompt": "“Ben doktor değilim.” cümlesini yaz. (私・医者)",
+        "feedback": "医者 “doktor” demek. Mesleğin adını değiştirmeden じゃありません ile doktor olmadığını söyleyebilirsin.",
+        "answer": {
+          "text": "私は医者じゃありません。",
+          "furigana": "わたしはいしゃじゃありません。",
+          "romaji": "Watashi wa isha ja arimasen."
+        },
+        "acceptedAnswers": [
+          "私は医者ではありません。",
+          "わたしはいしゃではありません。",
+          "watashi wa isha dewa arimasen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jp/ka-no",
+    "title": "Soru か ve aitlik の",
+    "explanation": "Masadaki kitabı göster. 私の本 benim kitabım demek. Sahibinden sonra の getiriyoruz. これはあなたの本ですか。 diyerek “Bu senin kitabın mı?” diye sorabilirsin.",
+    "formula": "A は B ですか · sahip の eşya",
+    "formulaRomaji": "A wa B desu ka · sahip no eşya",
+    "examples": [
+      {
+        "text": "学生ですか。",
+        "furigana": "がくせいですか。",
+        "romaji": "Gakusei desu ka.",
+        "translation": "Öğrenci misiniz?"
+      },
+      {
+        "text": "これは私の本です。",
+        "furigana": "これはわたしのほんです。",
+        "romaji": "Kore wa watashi no hon desu.",
+        "translation": "Bu benim kitabım."
+      },
+      {
+        "text": "それは田中さんの傘ですか。",
+        "furigana": "それはたなかさんのかさですか。",
+        "romaji": "Sore wa Tanaka-san no kasa desu ka.",
+        "translation": "Şu, Tanaka'nın şemsiyesi mi?"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/ka-no/1",
+        "type": "fill",
+        "prompt": "“Öğrenci misiniz?” sorusunu tamamla.",
+        "feedback": "学生です bir bilgi verir. Sona か eklediğinde “Öğrenci misiniz?” diye sorarsın.",
+        "sentence": {
+          "text": "学生です___。",
+          "furigana": "がくせいです___。",
+          "romaji": "Gakusei desu ___."
+        },
+        "options": [
+          {
+            "text": "の",
+            "furigana": "の",
+            "romaji": "no"
+          },
+          {
+            "text": "か",
+            "furigana": "か",
+            "romaji": "ka"
+          },
+          {
+            "text": "を",
+            "furigana": "を",
+            "romaji": "o"
+          },
+          {
+            "text": "で",
+            "furigana": "で",
+            "romaji": "de"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "jp/ka-no/2",
+        "type": "fill",
+        "prompt": "Boşluğa uygun seçeneği dokunarak seç.",
+        "feedback": "Kitap kime ait? Önce 私, sonra の ve en son 本. Böylece 私の本, benim kitabım olur.",
+        "sentence": {
+          "text": "私___本です。",
+          "furigana": "わたし___ほんです。",
+          "romaji": "Watashi ___ hon desu."
+        },
+        "options": [
+          {
+            "text": "か",
+            "furigana": "か",
+            "romaji": "ka"
+          },
+          {
+            "text": "で",
+            "furigana": "で",
+            "romaji": "de"
+          },
+          {
+            "text": "の",
+            "furigana": "の",
+            "romaji": "no"
+          },
+          {
+            "text": "を",
+            "furigana": "を",
+            "romaji": "o"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "jp/ka-no/3",
+        "type": "build",
+        "prompt": "“Bu benim kitabım.” cümlesini kur.",
+        "feedback": "これ elindeki şeyi gösterir. 私の本 kısmında sahibi önce söyle, ardından kitabı ekle.",
+        "chips": [
+          {
+            "text": "の",
+            "furigana": "の",
+            "romaji": "no"
+          },
+          {
+            "text": "これ",
+            "furigana": "これ",
+            "romaji": "kore"
+          },
+          {
+            "text": "です。",
+            "furigana": "です。",
+            "romaji": "desu."
+          },
+          {
+            "text": "私",
+            "furigana": "わたし",
+            "romaji": "watashi"
+          },
+          {
+            "text": "本",
+            "furigana": "ほん",
+            "romaji": "hon"
+          },
+          {
+            "text": "は",
+            "furigana": "は",
+            "romaji": "wa"
+          }
+        ],
+        "order": [
+          1,
+          5,
+          3,
+          0,
+          4,
+          2
+        ]
+      },
+      {
+        "id": "jp/ka-no/4",
+        "type": "type",
+        "prompt": "“Şu senin şemsiyen mi?” sorusunu yaz. (それ・あなた・傘)",
+        "feedback": "Şemsiye karşındakine yakınsa それ ile göster. あなたの傘 senin şemsiyen demek. Soru için sona か ekle.",
+        "answer": {
+          "text": "それはあなたの傘ですか。",
+          "furigana": "それはあなたのかさですか。",
+          "romaji": "Sore wa anata no kasa desu ka."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "jp/kore-sore-are",
+    "title": "İşaret sözcükleri · これ / それ / あれ",
+    "explanation": "Bir masada oturduğunuzu düşün. Elindeki kalem これ, arkadaşının önündeki それ, uzaktaki vitrinde duran ise あれ. Seçimini eşyanın kime yakın olduğuna göre yap.",
+    "formula": "これ / それ / あれ + は + isim + です",
+    "formulaRomaji": "kore / sore / are + wa + isim + desu",
+    "examples": [
+      {
+        "text": "これはノートです。",
+        "furigana": "これはのーとです。",
+        "romaji": "Kore wa nōto desu.",
+        "translation": "Bu bir defter."
+      },
+      {
+        "text": "それは鍵ですか。",
+        "furigana": "それはかぎですか。",
+        "romaji": "Sore wa kagi desu ka.",
+        "translation": "Şu bir anahtar mı?"
+      },
+      {
+        "text": "あれはバスです。",
+        "furigana": "あれはばすです。",
+        "romaji": "Are wa basu desu.",
+        "translation": "O, bir otobüs."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/kore-sore-are/1",
+        "type": "fill",
+        "prompt": "“Bu bir defter.” de. Defter konuşanın elinde.",
+        "feedback": "Defter senin yanında olduğu için これ kullan. “Bu bir defter” derken これはノートです de.",
+        "sentence": {
+          "text": "___はノートです。",
+          "furigana": "___はのーとです。",
+          "romaji": "___ wa nōto desu."
+        },
+        "options": [
+          {
+            "text": "それ",
+            "furigana": "それ",
+            "romaji": "sore"
+          },
+          {
+            "text": "あれ",
+            "furigana": "あれ",
+            "romaji": "are"
+          },
+          {
+            "text": "これ",
+            "furigana": "これ",
+            "romaji": "kore"
+          },
+          {
+            "text": "どれ",
+            "furigana": "どれ",
+            "romaji": "dore"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "jp/kore-sore-are/2",
+        "type": "fill",
+        "prompt": "“Şu bir kitap mı?” diye sor. Nesne dinleyenin yanında.",
+        "feedback": "Kitap dinleyene yakın. Bu yüzden それ ile gösterip sonuna か ekleyerek sor.",
+        "sentence": {
+          "text": "___は本ですか。",
+          "furigana": "___はほんですか。",
+          "romaji": "___ wa hon desu ka."
+        },
+        "options": [
+          {
+            "text": "これ",
+            "furigana": "これ",
+            "romaji": "kore"
+          },
+          {
+            "text": "あれ",
+            "furigana": "あれ",
+            "romaji": "are"
+          },
+          {
+            "text": "どれ",
+            "furigana": "どれ",
+            "romaji": "dore"
+          },
+          {
+            "text": "それ",
+            "furigana": "それ",
+            "romaji": "sore"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": "jp/kore-sore-are/3",
+        "type": "build",
+        "prompt": "İkinizden de uzakta duran otobüs için “O bir otobüs.” de.",
+        "feedback": "Otobüs ikinizden de uzak. あれ ile işaret et, ardından バスです ile ne olduğunu söyle.",
+        "chips": [
+          {
+            "text": "です。",
+            "furigana": "です。",
+            "romaji": "desu."
+          },
+          {
+            "text": "あれ",
+            "furigana": "あれ",
+            "romaji": "are"
+          },
+          {
+            "text": "バス",
+            "furigana": "ばす",
+            "romaji": "basu"
+          },
+          {
+            "text": "は",
+            "furigana": "は",
+            "romaji": "wa"
+          }
+        ],
+        "order": [
+          1,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "jp/kore-sore-are/4",
+        "type": "type",
+        "prompt": "“Bu bir anahtar.” cümlesini yaz. Anahtar elinde. (鍵)",
+        "feedback": "Anahtar elinde, yani sana yakın. これ ile başlayıp 鍵です ile bitir.",
+        "answer": {
+          "text": "これは鍵です。",
+          "furigana": "これはかぎです。",
+          "romaji": "Kore wa kagi desu."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "jp/wo-masu",
+    "title": "Nesne を ve ます / ません",
+    "explanation": "Bir kafede 水を飲みます dediğinde su içtiğini anlatırsın. Neyi içiyorsun? 水. Ardındaki を klavyede wo yazılır, parçacık olarak o okunur. İçmiyorsan 飲みません de.",
+    "formula": "Nesne を + fiil kökü + ます / ません",
+    "formulaRomaji": "Nesne o + fiil kökü + masu / masen",
+    "examples": [
+      {
+        "text": "水を飲みます。",
+        "furigana": "みずをのみます。",
+        "romaji": "Mizu o nomimasu.",
+        "translation": "Su içerim."
+      },
+      {
+        "text": "朝はパンを食べます。",
+        "furigana": "あさはぱんをたべます。",
+        "romaji": "Asa wa pan o tabemasu.",
+        "translation": "Sabahları ekmek yerim."
+      },
+      {
+        "text": "肉を食べません。",
+        "furigana": "にくをたべません。",
+        "romaji": "Niku o tabemasen.",
+        "translation": "Et yemem."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/wo-masu/1",
+        "type": "fill",
+        "prompt": "Boşluğa uygun seçeneği dokunarak seç.",
+        "feedback": "İçtiğin şey su. 水 sonrasına を getir, okurken “mizu o” de.",
+        "sentence": {
+          "text": "水___飲みます。",
+          "furigana": "みず___のみます。",
+          "romaji": "Mizu ___ nomimasu."
+        },
+        "options": [
+          {
+            "text": "に",
+            "furigana": "に",
+            "romaji": "ni"
+          },
+          {
+            "text": "で",
+            "furigana": "で",
+            "romaji": "de"
+          },
+          {
+            "text": "へ",
+            "furigana": "へ",
+            "romaji": "e"
+          },
+          {
+            "text": "を",
+            "furigana": "を",
+            "romaji": "o"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": "jp/wo-masu/2",
+        "type": "fill",
+        "prompt": "“Et yemem.” cümlesini tamamla.",
+        "feedback": "Et yemediğini söylemek için 食べます sonundaki ます yerine ません getir.",
+        "sentence": {
+          "text": "肉を___。",
+          "furigana": "にくを___。",
+          "romaji": "Niku o ___."
+        },
+        "options": [
+          {
+            "text": "食べません",
+            "furigana": "たべません",
+            "romaji": "tabemasen"
+          },
+          {
+            "text": "食べます",
+            "furigana": "たべます",
+            "romaji": "tabemasu"
+          },
+          {
+            "text": "食べました",
+            "furigana": "たべました",
+            "romaji": "tabemashita"
+          },
+          {
+            "text": "食べませんでした",
+            "furigana": "たべませんでした",
+            "romaji": "tabemasen deshita"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "id": "jp/wo-masu/3",
+        "type": "build",
+        "prompt": "“Kitap okurum.” cümlesini kur.",
+        "feedback": "Okuduğun şeyi önce söyle. 本を “kitabı”, 読みます “okurum” kısmını karşılar.",
+        "chips": [
+          {
+            "text": "本",
+            "furigana": "ほん",
+            "romaji": "hon"
+          },
+          {
+            "text": "読みます。",
+            "furigana": "よみます。",
+            "romaji": "yomimasu."
+          },
+          {
+            "text": "を",
+            "furigana": "を",
+            "romaji": "o"
+          }
+        ],
+        "order": [
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "id": "jp/wo-masu/4",
+        "type": "type",
+        "prompt": "“Su içmem.” cümlesini yaz. (水・飲む)",
+        "feedback": "飲みます içerim demek. Sonunu ません yapınca 飲みません, yani içmem olur.",
+        "answer": {
+          "text": "水を飲みません。",
+          "furigana": "みずをのみません。",
+          "romaji": "Mizu o nomimasen."
+        },
+        "acceptedAnswers": [
+          "mizu wo nomimasen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jp/past",
+    "title": "Geçmiş zaman · ました / ませんでした",
+    "explanation": "Dün bir film izlediysen 映画を見ました de. Kibar geçmiş için ます yerine ました gelir. İzlemediysen 見ませんでした kullan. Sondaki でした olumsuzluğu geçmişe taşır.",
+    "formula": "Fiil kökü + ました · fiil kökü + ませんでした",
+    "formulaRomaji": "Fiil kökü + mashita · fiil kökü + masen deshita",
+    "examples": [
+      {
+        "text": "昨日、映画を見ました。",
+        "furigana": "きのう、えいがをみました。",
+        "romaji": "Kinō, eiga o mimashita.",
+        "translation": "Dün film izledim."
+      },
+      {
+        "text": "朝ご飯を食べませんでした。",
+        "furigana": "あさごはんをたべませんでした。",
+        "romaji": "Asagohan o tabemasen deshita.",
+        "translation": "Kahvaltı etmedim."
+      },
+      {
+        "text": "昨日、勉強しましたか。",
+        "furigana": "きのう、べんきょうしましたか。",
+        "romaji": "Kinō, benkyō shimashita ka.",
+        "translation": "Dün ders çalıştın mı?"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/past/1",
+        "type": "fill",
+        "prompt": "“Dün film izledim.” cümlesini tamamla.",
+        "feedback": "昨日 dün demek. İzleme işi bittiği için 見ます yerine 見ました seç.",
+        "sentence": {
+          "text": "昨日、映画を___。",
+          "furigana": "きのう、えいがを___。",
+          "romaji": "Kinō, eiga o ___."
+        },
+        "options": [
+          {
+            "text": "見ました",
+            "furigana": "みました",
+            "romaji": "mimashita"
+          },
+          {
+            "text": "見ます",
+            "furigana": "みます",
+            "romaji": "mimasu"
+          },
+          {
+            "text": "見ません",
+            "furigana": "みません",
+            "romaji": "mimasen"
+          },
+          {
+            "text": "見ませんでした",
+            "furigana": "みませんでした",
+            "romaji": "mimasen deshita"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "id": "jp/past/2",
+        "type": "fill",
+        "prompt": "“Bu sabah kahve içmedim.” cümlesini tamamla.",
+        "feedback": "Bu sabah kahve içmedin. 飲みません içmem demek, sonuna でした gelince içmedim olur.",
+        "sentence": {
+          "text": "今朝、コーヒーを___。",
+          "furigana": "けさ、こーひーを___。",
+          "romaji": "Kesa, kōhī o ___."
+        },
+        "options": [
+          {
+            "text": "飲みません",
+            "furigana": "のみません",
+            "romaji": "nomimasen"
+          },
+          {
+            "text": "飲みませんでした",
+            "furigana": "のみませんでした",
+            "romaji": "nomimasen deshita"
+          },
+          {
+            "text": "飲みました",
+            "furigana": "のみました",
+            "romaji": "nomimashita"
+          },
+          {
+            "text": "飲みます",
+            "furigana": "のみます",
+            "romaji": "nomimasu"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "jp/past/3",
+        "type": "build",
+        "prompt": "“Dün ders çalıştım.” cümlesini kur.",
+        "feedback": "Dün anlamındaki 昨日 ile zamanı ver. 勉強します geçmişte 勉強しました olur.",
+        "chips": [
+          {
+            "text": "昨日",
+            "furigana": "きのう",
+            "romaji": "kinō"
+          },
+          {
+            "text": "しました。",
+            "furigana": "しました。",
+            "romaji": "shimashita."
+          },
+          {
+            "text": "勉強",
+            "furigana": "べんきょう",
+            "romaji": "benkyō"
+          }
+        ],
+        "order": [
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "id": "jp/past/4",
+        "type": "type",
+        "prompt": "“Kitabı okumadım.” cümlesini yaz. (本・読む)",
+        "feedback": "本を neyi okumadığını gösterir. Geçmişteki olumsuz eylemi 読みませんでした ile bitir.",
+        "answer": {
+          "text": "本を読みませんでした。",
+          "furigana": "ほんをよみませんでした。",
+          "romaji": "Hon o yomimasen deshita."
+        },
+        "acceptedAnswers": [
+          "hon wo yomimasen deshita"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jp/ni-de",
+    "title": "Parçacıklar · に / で",
+    "explanation": "Saat yedide okulda ders çalışıyorsun. 七時に zamanı, 学校で eylemin yerini gösterir. Okula giderken ise 学校に行きます dersin. Burada okul varış noktasıdır.",
+    "formula": "Yer に + varış/varlık · saat に + fiil · yer で + eylem",
+    "formulaRomaji": "Yer ni + varış/varlık · saat ni + fiil · yer de + eylem",
+    "examples": [
+      {
+        "text": "七時に起きます。",
+        "furigana": "しちじにおきます。",
+        "romaji": "Shichiji ni okimasu.",
+        "translation": "Saat yedide kalkarım."
+      },
+      {
+        "text": "学校に行きます。",
+        "furigana": "がっこうにいきます。",
+        "romaji": "Gakkō ni ikimasu.",
+        "translation": "Okula giderim."
+      },
+      {
+        "text": "学校で勉強します。",
+        "furigana": "がっこうでべんきょうします。",
+        "romaji": "Gakkō de benkyō shimasu.",
+        "translation": "Okulda ders çalışırım."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/ni-de/1",
+        "type": "fill",
+        "prompt": "Boşluğa uygun seçeneği dokunarak seç.",
+        "feedback": "七時 tam bir saat. “Saat yedide” demek için sonuna に ekle.",
+        "sentence": {
+          "text": "七時___起きます。",
+          "furigana": "しちじ___おきます。",
+          "romaji": "Shichiji ___ okimasu."
+        },
+        "options": [
+          {
+            "text": "で",
+            "furigana": "で",
+            "romaji": "de"
+          },
+          {
+            "text": "に",
+            "furigana": "に",
+            "romaji": "ni"
+          },
+          {
+            "text": "を",
+            "furigana": "を",
+            "romaji": "o"
+          },
+          {
+            "text": "へ",
+            "furigana": "へ",
+            "romaji": "e"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "jp/ni-de/2",
+        "type": "fill",
+        "prompt": "Boşluğa uygun seçeneği dokunarak seç.",
+        "feedback": "Okul ders çalışma eyleminin yapıldığı yer. Bu yüzden 学校 sonrasına で getir.",
+        "sentence": {
+          "text": "学校___勉強します。",
+          "furigana": "がっこう___べんきょうします。",
+          "romaji": "Gakkō ___ benkyō shimasu."
+        },
+        "options": [
+          {
+            "text": "に",
+            "furigana": "に",
+            "romaji": "ni"
+          },
+          {
+            "text": "を",
+            "furigana": "を",
+            "romaji": "o"
+          },
+          {
+            "text": "で",
+            "furigana": "で",
+            "romaji": "de"
+          },
+          {
+            "text": "へ",
+            "furigana": "へ",
+            "romaji": "e"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "jp/ni-de/3",
+        "type": "build",
+        "prompt": "“Kütüphanede kitap okurum.” cümlesini kur.",
+        "feedback": "Önce nerede okuduğunu 図書館で ile, sonra ne okuduğunu 本を ile söyle.",
+        "chips": [
+          {
+            "text": "を",
+            "furigana": "を",
+            "romaji": "o"
+          },
+          {
+            "text": "図書館",
+            "furigana": "としょかん",
+            "romaji": "toshokan"
+          },
+          {
+            "text": "本",
+            "furigana": "ほん",
+            "romaji": "hon"
+          },
+          {
+            "text": "読みます。",
+            "furigana": "よみます。",
+            "romaji": "yomimasu."
+          },
+          {
+            "text": "で",
+            "furigana": "で",
+            "romaji": "de"
+          }
+        ],
+        "order": [
+          1,
+          4,
+          2,
+          0,
+          3
+        ]
+      },
+      {
+        "id": "jp/ni-de/4",
+        "type": "type",
+        "prompt": "“Altıda kalkarım.” cümlesini yaz. (六時・起きる)",
+        "feedback": "六時 altı demek. “Saat altıda kalkarım” derken 六時に ile zamanı belirt, 起きます ile bitir.",
+        "answer": {
+          "text": "六時に起きます。",
+          "furigana": "ろくじにおきます。",
+          "romaji": "Rokuji ni okimasu."
+        },
+        "acceptedAnswers": [
+          "6時に起きます。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jp/direction",
+    "title": "Yön へ · gitmek, gelmek, dönmek",
+    "explanation": "İstasyona giderken 駅へ行きます diyebilirsin. Yönü gösteren へ burada “e” okunur. Biri sana doğru geliyorsa 来ます, eve dönüyorsan 帰ります kullan.",
+    "formula": "Yer へ + いきます / きます / かえります",
+    "formulaRomaji": "Yer e + ikimasu / kimasu / kaerimasu",
+    "examples": [
+      {
+        "text": "駅へ行きます。",
+        "furigana": "えきへいきます。",
+        "romaji": "Eki e ikimasu.",
+        "translation": "İstasyona giderim."
+      },
+      {
+        "text": "友達がうちへ来ます。",
+        "furigana": "ともだちがうちへきます。",
+        "romaji": "Tomodachi ga uchi e kimasu.",
+        "translation": "Arkadaşım bize geliyor."
+      },
+      {
+        "text": "家へ帰ります。",
+        "furigana": "いえへかえります。",
+        "romaji": "Ie e kaerimasu.",
+        "translation": "Eve dönüyorum."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/direction/1",
+        "type": "fill",
+        "prompt": "Boşluğa uygun seçeneği dokunarak seç.",
+        "feedback": "Hedefin istasyon. Yönü belirtmek için 駅 sonrasına へ yaz, “e” oku.",
+        "sentence": {
+          "text": "駅___行きます。",
+          "furigana": "えき___いきます。",
+          "romaji": "Eki ___ ikimasu."
+        },
+        "options": [
+          {
+            "text": "で",
+            "furigana": "で",
+            "romaji": "de"
+          },
+          {
+            "text": "を",
+            "furigana": "を",
+            "romaji": "o"
+          },
+          {
+            "text": "へ",
+            "furigana": "へ",
+            "romaji": "e"
+          },
+          {
+            "text": "が",
+            "furigana": "が",
+            "romaji": "ga"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "jp/direction/2",
+        "type": "fill",
+        "prompt": "“Eve dönüyorum.” cümlesini tamamla.",
+        "feedback": "Eve dönmek için Japoncada ayrı bir fiil var. 家へ帰ります derken 帰ります dönüşü anlatıyor.",
+        "sentence": {
+          "text": "家へ___。",
+          "furigana": "いえへ___。",
+          "romaji": "Ie e ___."
+        },
+        "options": [
+          {
+            "text": "来ます",
+            "furigana": "きます",
+            "romaji": "kimasu"
+          },
+          {
+            "text": "行きます",
+            "furigana": "いきます",
+            "romaji": "ikimasu"
+          },
+          {
+            "text": "あります",
+            "furigana": "あります",
+            "romaji": "arimasu"
+          },
+          {
+            "text": "帰ります",
+            "furigana": "かえります",
+            "romaji": "kaerimasu"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": "jp/direction/3",
+        "type": "build",
+        "prompt": "“Arkadaşım bize geliyor.” cümlesini へ ile kur.",
+        "feedback": "Arkadaşın senin bulunduğun yere geliyor. Bu yüzden うちへ sonrasında 来ます seç.",
+        "chips": [
+          {
+            "text": "へ",
+            "furigana": "へ",
+            "romaji": "e"
+          },
+          {
+            "text": "友達",
+            "furigana": "ともだち",
+            "romaji": "tomodachi"
+          },
+          {
+            "text": "うち",
+            "furigana": "うち",
+            "romaji": "uchi"
+          },
+          {
+            "text": "来ます。",
+            "furigana": "きます。",
+            "romaji": "kimasu."
+          },
+          {
+            "text": "が",
+            "furigana": "が",
+            "romaji": "ga"
+          }
+        ],
+        "order": [
+          1,
+          4,
+          2,
+          0,
+          3
+        ]
+      },
+      {
+        "id": "jp/direction/4",
+        "type": "type",
+        "prompt": "“İstasyona giderim.” cümlesini へ ile yaz. (駅・行く)",
+        "feedback": "Önce hedefi 駅へ ile söyle. Ardından 行きます ekleyince “İstasyona giderim” olur.",
+        "answer": {
+          "text": "駅へ行きます。",
+          "furigana": "えきへいきます。",
+          "romaji": "Eki e ikimasu."
+        },
+        "acceptedAnswers": [
+          "eki he ikimasu"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jp/existence",
+    "title": "Varlık · あります / います",
+    "explanation": "Parkta bir köpek ve bir ağaç gördün. 犬がいます ve 木があります dersin. İnsanlar ve hayvanlar için います, bitkiler ve eşyalar için あります kullan. Yeri 公園に ile ekleyebilirsin.",
+    "formula": "Yer に + varlık が + あります / います",
+    "formulaRomaji": "Yer ni + varlık ga + arimasu / imasu",
+    "examples": [
+      {
+        "text": "机の上に本があります。",
+        "furigana": "つくえのうえにほんがあります。",
+        "romaji": "Tsukue no ue ni hon ga arimasu.",
+        "translation": "Masanın üstünde kitap var."
+      },
+      {
+        "text": "公園に犬がいます。",
+        "furigana": "こうえんにいぬがいます。",
+        "romaji": "Kōen ni inu ga imasu.",
+        "translation": "Parkta köpek var."
+      },
+      {
+        "text": "庭に木があります。",
+        "furigana": "にわにきがあります。",
+        "romaji": "Niwa ni ki ga arimasu.",
+        "translation": "Bahçede ağaç var."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/existence/1",
+        "type": "fill",
+        "prompt": "Boşluğa uygun seçeneği dokunarak seç.",
+        "feedback": "Ağaç bir bitki. Japoncada bitkilerden söz ederken 木があります diyoruz.",
+        "sentence": {
+          "text": "庭に木が___。",
+          "furigana": "にわにきが___。",
+          "romaji": "Niwa ni ki ga ___."
+        },
+        "options": [
+          {
+            "text": "います",
+            "furigana": "います",
+            "romaji": "imasu"
+          },
+          {
+            "text": "行きます",
+            "furigana": "いきます",
+            "romaji": "ikimasu"
+          },
+          {
+            "text": "見ます",
+            "furigana": "みます",
+            "romaji": "mimasu"
+          },
+          {
+            "text": "あります",
+            "furigana": "あります",
+            "romaji": "arimasu"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": "jp/existence/2",
+        "type": "fill",
+        "prompt": "“Parkta köpek var.” cümlesini tamamla.",
+        "feedback": "Köpek bir hayvan olduğu için 犬がいます de. Aynı yerde bir bank olsaydı あります kullanırdın.",
+        "sentence": {
+          "text": "公園に犬が___。",
+          "furigana": "こうえんにいぬが___。",
+          "romaji": "Kōen ni inu ga ___."
+        },
+        "options": [
+          {
+            "text": "います",
+            "furigana": "います",
+            "romaji": "imasu"
+          },
+          {
+            "text": "あります",
+            "furigana": "あります",
+            "romaji": "arimasu"
+          },
+          {
+            "text": "食べます",
+            "furigana": "たべます",
+            "romaji": "tabemasu"
+          },
+          {
+            "text": "読みます",
+            "furigana": "よみます",
+            "romaji": "yomimasu"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "id": "jp/existence/3",
+        "type": "build",
+        "prompt": "“Odada kedi var.” cümlesini kur.",
+        "feedback": "Kedi için います kullan. Ağaç da canlı ama Japoncada ağaçtan söz ederken あります deriz.",
+        "chips": [
+          {
+            "text": "が",
+            "furigana": "が",
+            "romaji": "ga"
+          },
+          {
+            "text": "部屋",
+            "furigana": "へや",
+            "romaji": "heya"
+          },
+          {
+            "text": "猫",
+            "furigana": "ねこ",
+            "romaji": "neko"
+          },
+          {
+            "text": "います。",
+            "furigana": "います。",
+            "romaji": "imasu."
+          },
+          {
+            "text": "に",
+            "furigana": "に",
+            "romaji": "ni"
+          }
+        ],
+        "order": [
+          1,
+          4,
+          2,
+          0,
+          3
+        ]
+      },
+      {
+        "id": "jp/existence/4",
+        "type": "type",
+        "prompt": "“Bahçede ağaç var.” cümlesini yaz. (庭・木)",
+        "feedback": "庭に bahçede demek. Orada ne var? 木, yani ağaç. Bir bitki olduğu için あります ile bitir.",
+        "answer": {
+          "text": "庭に木があります。",
+          "furigana": "にわにきがあります。",
+          "romaji": "Niwa ni ki ga arimasu."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "jp/adjectives",
+    "title": "い ve な sıfatları",
+    "explanation": "Sessiz bir oda ararken 静かな部屋 dersin. 静か gibi sıfatlar isme な ile bağlanır. “Oda sessiz” derken 部屋は静かです yeterli. 新しい gibi い sıfatlarıysa isme doğrudan bağlanır.",
+    "formula": "い-sıfat + isim · な-sıfat + な + isim · sıfat + です",
+    "formulaRomaji": "i-sıfat + isim · na-sıfat + na + isim · sıfat + desu",
+    "examples": [
+      {
+        "text": "新しい本です。",
+        "furigana": "あたらしいほんです。",
+        "romaji": "Atarashii hon desu.",
+        "translation": "Yeni bir kitap."
+      },
+      {
+        "text": "静かな部屋です。",
+        "furigana": "しずかなへやです。",
+        "romaji": "Shizuka na heya desu.",
+        "translation": "Sessiz bir oda."
+      },
+      {
+        "text": "この町は静かです。",
+        "furigana": "このまちはしずかです。",
+        "romaji": "Kono machi wa shizuka desu.",
+        "translation": "Bu kasaba sessiz."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/adjectives/1",
+        "type": "fill",
+        "prompt": "Boşluğa uygun seçeneği dokunarak seç.",
+        "feedback": "静か bir な sıfatı. Hemen ardından 部屋 geldiği için araya な koy.",
+        "sentence": {
+          "text": "静か___部屋です。",
+          "furigana": "しずか___へやです。",
+          "romaji": "Shizuka ___ heya desu."
+        },
+        "options": [
+          {
+            "text": "な",
+            "furigana": "な",
+            "romaji": "na"
+          },
+          {
+            "text": "い",
+            "furigana": "い",
+            "romaji": "i"
+          },
+          {
+            "text": "の",
+            "furigana": "の",
+            "romaji": "no"
+          },
+          {
+            "text": "に",
+            "furigana": "に",
+            "romaji": "ni"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "id": "jp/adjectives/2",
+        "type": "fill",
+        "prompt": "“Yeni bir kitap.” ifadesini tamamla.",
+        "feedback": "新しい “yeni” demek. Sonundaki い ile doğrudan 本 önüne gelebilir.",
+        "sentence": {
+          "text": "___本です。",
+          "furigana": "___ほんです。",
+          "romaji": "___ hon desu."
+        },
+        "options": [
+          {
+            "text": "新しいな",
+            "furigana": "あたらしいな",
+            "romaji": "atarashii na"
+          },
+          {
+            "text": "新しい",
+            "furigana": "あたらしい",
+            "romaji": "atarashii"
+          },
+          {
+            "text": "新しく",
+            "furigana": "あたらしく",
+            "romaji": "atarashiku"
+          },
+          {
+            "text": "新しくない",
+            "furigana": "あたらしくない",
+            "romaji": "atarashikunai"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "jp/adjectives/3",
+        "type": "build",
+        "prompt": "“Bu kasaba sessiz.” cümlesini kur.",
+        "feedback": "Kasabayı この町は ile tanıt. 静か cümlenin sonunda です ile kullanıldığı için araya な gelmez.",
+        "chips": [
+          {
+            "text": "静か",
+            "furigana": "しずか",
+            "romaji": "shizuka"
+          },
+          {
+            "text": "この",
+            "furigana": "この",
+            "romaji": "kono"
+          },
+          {
+            "text": "は",
+            "furigana": "は",
+            "romaji": "wa"
+          },
+          {
+            "text": "です。",
+            "furigana": "です。",
+            "romaji": "desu."
+          },
+          {
+            "text": "町",
+            "furigana": "まち",
+            "romaji": "machi"
+          }
+        ],
+        "order": [
+          1,
+          4,
+          2,
+          0,
+          3
+        ]
+      },
+      {
+        "id": "jp/adjectives/4",
+        "type": "type",
+        "prompt": "“Sessiz bir oda.” ifadesini です ile yaz. (静か・部屋)",
+        "feedback": "Bu kez sessiz sözcüğü oda adının önünde. 静か ile 部屋 arasına な ekle.",
+        "answer": {
+          "text": "静かな部屋です。",
+          "furigana": "しずかなへやです。",
+          "romaji": "Shizuka na heya desu."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "jp/tai-mashou",
+    "title": "İstek ve öneri · 〜たいです / 〜ましょう",
+    "explanation": "Acıktığında 食べたいです diyerek yemek istediğini söyleyebilirsin. Arkadaşını da çağıracaksan 食べましょう de. 食べます sonundaki ます yerine istekte たいです, öneride ましょう gelir.",
+    "formula": "Fiilin ます öncesi kökü + たいです / ましょう",
+    "formulaRomaji": "Fiilin masu öncesi kökü + tai desu / mashō",
+    "examples": [
+      {
+        "text": "日本へ行きたいです。",
+        "furigana": "にほんへいきたいです。",
+        "romaji": "Nihon e ikitai desu.",
+        "translation": "Japonya'ya gitmek istiyorum."
+      },
+      {
+        "text": "お茶を飲みたいです。",
+        "furigana": "おちゃをのみたいです。",
+        "romaji": "Ocha o nomitai desu.",
+        "translation": "Çay içmek istiyorum."
+      },
+      {
+        "text": "一緒に帰りましょう。",
+        "furigana": "いっしょにかえりましょう。",
+        "romaji": "Issho ni kaerimashō.",
+        "translation": "Birlikte dönelim."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/tai-mashou/1",
+        "type": "fill",
+        "prompt": "“Japonya'ya gitmek istiyorum.” cümlesini tamamla.",
+        "feedback": "Japonya’ya gitmek istiyorsun. 行きます içinden 行き kısmını alıp たいです ekle.",
+        "sentence": {
+          "text": "日本へ___。",
+          "furigana": "にほんへ___。",
+          "romaji": "Nihon e ___."
+        },
+        "options": [
+          {
+            "text": "行きましょう",
+            "furigana": "いきましょう",
+            "romaji": "ikimashō"
+          },
+          {
+            "text": "行きたいです",
+            "furigana": "いきたいです",
+            "romaji": "ikitai desu"
+          },
+          {
+            "text": "行きました",
+            "furigana": "いきました",
+            "romaji": "ikimashita"
+          },
+          {
+            "text": "行きません",
+            "furigana": "いきません",
+            "romaji": "ikimasen"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "jp/tai-mashou/2",
+        "type": "fill",
+        "prompt": "“Birlikte dönelim.” cümlesini tamamla.",
+        "feedback": "一緒に “birlikte” demek. Birlikte dönmeyi önermek için 帰りましょう de.",
+        "sentence": {
+          "text": "一緒に___。",
+          "furigana": "いっしょに___。",
+          "romaji": "Issho ni ___."
+        },
+        "options": [
+          {
+            "text": "帰りたいです",
+            "furigana": "かえりたいです",
+            "romaji": "kaeritai desu"
+          },
+          {
+            "text": "帰りました",
+            "furigana": "かえりました",
+            "romaji": "kaerimashita"
+          },
+          {
+            "text": "帰りましょう",
+            "furigana": "かえりましょう",
+            "romaji": "kaerimashō"
+          },
+          {
+            "text": "帰りません",
+            "furigana": "かえりません",
+            "romaji": "kaerimasen"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "jp/tai-mashou/3",
+        "type": "build",
+        "prompt": "“Çay içmek istiyorum.” cümlesini kur.",
+        "feedback": "お茶を içmek istediğin şeyi gösterir. 飲みます sonunu değiştirip 飲みたいです de.",
+        "chips": [
+          {
+            "text": "です。",
+            "furigana": "です。",
+            "romaji": "desu."
+          },
+          {
+            "text": "お茶",
+            "furigana": "おちゃ",
+            "romaji": "ocha"
+          },
+          {
+            "text": "飲みたい",
+            "furigana": "のみたい",
+            "romaji": "nomitai"
+          },
+          {
+            "text": "を",
+            "furigana": "を",
+            "romaji": "o"
+          }
+        ],
+        "order": [
+          1,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "jp/tai-mashou/4",
+        "type": "type",
+        "prompt": "“Birlikte yiyelim.” cümlesini yaz. (一緒に・食べる)",
+        "feedback": "“Birlikte yiyelim” bir davet. 食べたいです sadece senin isteğini anlatır, 食べましょう arkadaşını da çağırır.",
+        "answer": {
+          "text": "一緒に食べましょう。",
+          "furigana": "いっしょにたべましょう。",
+          "romaji": "Issho ni tabemashō."
+        },
+        "acceptedAnswers": [
+          "issho ni tabemashou",
+          "issyo ni tabemasyou",
+          "issho ni tabemasho"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jp/te-kudasai",
+    "title": "Rica · 〜てください",
+    "explanation": "Biri kapıdan çıkmak üzere. 待ってください diyerek beklemesini rica edebilirsin. ください önünde fiilin て biçimi var. Bazen ses değişir. 読む için 読んでください deriz.",
+    "formula": "Fiilin て/で biçimi + ください",
+    "formulaRomaji": "Fiilin te/de biçimi + kudasai",
+    "examples": [
+      {
+        "text": "ここで待ってください。",
+        "furigana": "ここでまってください。",
+        "romaji": "Koko de matte kudasai.",
+        "translation": "Lütfen burada bekleyin."
+      },
+      {
+        "text": "名前を書いてください。",
+        "furigana": "なまえをかいてください。",
+        "romaji": "Namae o kaite kudasai.",
+        "translation": "Lütfen adınızı yazın."
+      },
+      {
+        "text": "これを読んでください。",
+        "furigana": "これをよんでください。",
+        "romaji": "Kore o yonde kudasai.",
+        "translation": "Lütfen bunu okuyun."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/te-kudasai/1",
+        "type": "fill",
+        "prompt": "Boşluğa uygun seçeneği dokunarak seç.",
+        "feedback": "待つ fiilinin て biçimi 待って. Küçük っ sesi kısa bir an tutmanı sağlar.",
+        "sentence": {
+          "text": "ここで___ください。",
+          "furigana": "ここで___ください。",
+          "romaji": "Koko de ___ kudasai."
+        },
+        "options": [
+          {
+            "text": "待ちます",
+            "furigana": "まちます",
+            "romaji": "machimasu"
+          },
+          {
+            "text": "待つ",
+            "furigana": "まつ",
+            "romaji": "matsu"
+          },
+          {
+            "text": "待って",
+            "furigana": "まって",
+            "romaji": "matte"
+          },
+          {
+            "text": "待ち",
+            "furigana": "まち",
+            "romaji": "machi"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "jp/te-kudasai/2",
+        "type": "fill",
+        "prompt": "Boşluğa uygun seçeneği dokunarak seç.",
+        "feedback": "Adını yazmasını rica ediyorsun. 書く, ください önünde 書いて olur.",
+        "sentence": {
+          "text": "名前を___ください。",
+          "furigana": "なまえを___ください。",
+          "romaji": "Namae o ___ kudasai."
+        },
+        "options": [
+          {
+            "text": "書きます",
+            "furigana": "かきます",
+            "romaji": "kakimasu"
+          },
+          {
+            "text": "書く",
+            "furigana": "かく",
+            "romaji": "kaku"
+          },
+          {
+            "text": "書き",
+            "furigana": "かき",
+            "romaji": "kaki"
+          },
+          {
+            "text": "書いて",
+            "furigana": "かいて",
+            "romaji": "kaite"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": "jp/te-kudasai/3",
+        "type": "build",
+        "prompt": "“Lütfen bunu okuyun.” cümlesini kur.",
+        "feedback": "これを okunacak şeyi gösterir. 読む fiili burada 読んで olur, sonuna ください ekle.",
+        "chips": [
+          {
+            "text": "ください。",
+            "furigana": "ください。",
+            "romaji": "kudasai."
+          },
+          {
+            "text": "これ",
+            "furigana": "これ",
+            "romaji": "kore"
+          },
+          {
+            "text": "読んで",
+            "furigana": "よんで",
+            "romaji": "yonde"
+          },
+          {
+            "text": "を",
+            "furigana": "を",
+            "romaji": "o"
+          }
+        ],
+        "order": [
+          1,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "jp/te-kudasai/4",
+        "type": "type",
+        "prompt": "“Lütfen su için.” cümlesini yaz. (水・飲む)",
+        "feedback": "飲む fiilinin て biçimi 飲んで. 水を飲んでください ile nazikçe su içmesini isteyebilirsin.",
+        "answer": {
+          "text": "水を飲んでください。",
+          "furigana": "みずをのんでください。",
+          "romaji": "Mizu o nonde kudasai."
+        },
+        "acceptedAnswers": [
+          "mizu wo nonde kudasai",
+          "水を飲んで下さい。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jp/te-imasu",
+    "title": "Süren eylem ve durum · 〜ています",
+    "explanation": "読んでいます “okuyor” demek. Ne okuduğunu da söyleyelim. 本を読んでいます。Kitap okuyor. て veya で sonrasına います ekleyerek süren bir işi ya da 座っています gibi devam eden bir durumu anlatabilirsin.",
+    "formula": "Fiilin て/で biçimi + います",
+    "formulaRomaji": "Fiilin te/de biçimi + imasu",
+    "examples": [
+      {
+        "text": "今、本を読んでいます。",
+        "furigana": "いま、ほんをよんでいます。",
+        "romaji": "Ima, hon o yonde imasu.",
+        "translation": "Şu anda kitap okuyorum."
+      },
+      {
+        "text": "犬が寝ています。",
+        "furigana": "いぬがねています。",
+        "romaji": "Inu ga nete imasu.",
+        "translation": "Köpek uyuyor."
+      },
+      {
+        "text": "椅子に座っています。",
+        "furigana": "いすにすわっています。",
+        "romaji": "Isu ni suwatte imasu.",
+        "translation": "Sandalyede oturuyorum."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/te-imasu/1",
+        "type": "fill",
+        "prompt": "“Şu anda kitap okuyorum.” cümlesini tamamla.",
+        "feedback": "今 “şimdi” demek. Okuma sürdüğü için 読む fiilini 読んで yapıp います ekle.",
+        "sentence": {
+          "text": "今、本を___。",
+          "furigana": "いま、ほんを___。",
+          "romaji": "Ima, hon o ___."
+        },
+        "options": [
+          {
+            "text": "読みました",
+            "furigana": "よみました",
+            "romaji": "yomimashita"
+          },
+          {
+            "text": "読みません",
+            "furigana": "よみません",
+            "romaji": "yomimasen"
+          },
+          {
+            "text": "読んでください",
+            "furigana": "よんでください",
+            "romaji": "yonde kudasai"
+          },
+          {
+            "text": "読んでいます",
+            "furigana": "よんでいます",
+            "romaji": "yonde imasu"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": "jp/te-imasu/2",
+        "type": "fill",
+        "prompt": "“Köpek uyuyor.” cümlesini tamamla.",
+        "feedback": "寝て tek başına eylemin sürdüğünü söylemez. 寝ています köpeğin hâlâ uyuduğunu anlatır.",
+        "sentence": {
+          "text": "犬が寝て___。",
+          "furigana": "いぬがねて___。",
+          "romaji": "Inu ga nete ___."
+        },
+        "options": [
+          {
+            "text": "います",
+            "furigana": "います",
+            "romaji": "imasu"
+          },
+          {
+            "text": "あります",
+            "furigana": "あります",
+            "romaji": "arimasu"
+          },
+          {
+            "text": "ます",
+            "furigana": "ます",
+            "romaji": "masu"
+          },
+          {
+            "text": "ください",
+            "furigana": "ください",
+            "romaji": "kudasai"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "id": "jp/te-imasu/3",
+        "type": "build",
+        "prompt": "“Sandalyede oturuyorum.” cümlesini kur.",
+        "feedback": "Sandalyeye oturdun ve hâlâ oturuyorsun. 椅子に yerini, 座っています süren durumu gösterir.",
+        "chips": [
+          {
+            "text": "います。",
+            "furigana": "います。",
+            "romaji": "imasu."
+          },
+          {
+            "text": "椅子",
+            "furigana": "いす",
+            "romaji": "isu"
+          },
+          {
+            "text": "座って",
+            "furigana": "すわって",
+            "romaji": "suwatte"
+          },
+          {
+            "text": "に",
+            "furigana": "に",
+            "romaji": "ni"
+          }
+        ],
+        "order": [
+          1,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "jp/te-imasu/4",
+        "type": "type",
+        "prompt": "“Şu anda su içiyorum.” cümlesini yaz. (今・水・飲む)",
+        "feedback": "Şu an içtiğin şeyi 水を ile belirt. 飲む fiili önce 飲んで olur, ardından います gelir.",
+        "answer": {
+          "text": "今、水を飲んでいます。",
+          "furigana": "いま、みずをのんでいます。",
+          "romaji": "Ima, mizu o nonde imasu."
+        },
+        "acceptedAnswers": [
+          "ima mizu wo nonde imasu"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,1032 @@
+[
+  {
+    "id": "en/c1-negative-inversion",
+    "title": "Negative Inversion",
+    "explanation": "“Rarely do we get a second chance” düz cümleye göre daha güçlü bir vurgu yapar. Rarely, little veya not only cümlenin başında bu işi üstlenince yardımcı fiil öznenin önüne geçer. “Little did I know” az şey bildiğini değil, sonradan ortaya çıkacak bir şeyden hiç haberin olmadığını anlatır. Not only ile başlayan ilk bölüm devrik olur, but also bölümü normal sıraya döner.",
+    "formula": "Rarely / Little / Not only + yardımcı fiil + özne + ana fiil",
+    "examples": [
+      {
+        "text": "Rarely do two witnesses remember the same detail in exactly the same way.",
+        "translation": "İki tanık aynı ayrıntıyı nadiren birebir aynı şekilde hatırlar."
+      },
+      {
+        "text": "Little did we know that the plan depended on a single supplier.",
+        "translation": "Planın tek bir tedarikçiye bağlı olduğundan haberimiz bile yoktu."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/c1-negative-inversion/1",
+        "prompt": "Sorunun boyutundan habersiz olduğunu sonradan fark ettiğin bir olay gibi anlat.",
+        "feedback": "Little did I know, sonradan öğreneceğin bir şeye baştan hiç ihtimal vermediğini hissettiriyor. Know, did'den sonra yalın.",
+        "type": "fill",
+        "sentence": {
+          "text": "Little ___ how much the repairs would cost."
+        },
+        "options": [
+          {
+            "text": "I did know"
+          },
+          {
+            "text": "did I know"
+          },
+          {
+            "text": "did I knew"
+          },
+          {
+            "text": "had I knowing"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "en/c1-negative-inversion/2",
+        "prompt": "Raporun yalnızca masrafları sıralamakla kalmadığını vurgula.",
+        "feedback": "Not only başa gelince ilk bölümde does the report list sırası gerekiyor. But bölümündeki it also ise normal sırada.",
+        "type": "fill",
+        "sentence": {
+          "text": "Not only ___ the costs, but it also explains who pays them."
+        },
+        "options": [
+          {
+            "text": "the report lists"
+          },
+          {
+            "text": "lists the report"
+          },
+          {
+            "text": "does the report list"
+          },
+          {
+            "text": "does the report lists"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "en/c1-negative-inversion/3",
+        "prompt": "“Bir gecikme bütün ağı nadiren etkiler.” cümlesini vurgulu kur.",
+        "feedback": "Rarely cümlenin başında. Does devrikliği taşıyor, affect yalın kalıyor.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "affect"
+          },
+          {
+            "text": "does a delay"
+          },
+          {
+            "text": "the entire network."
+          },
+          {
+            "text": "Rarely"
+          }
+        ],
+        "order": [
+          3,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "id": "en/c1-negative-inversion/4",
+        "prompt": "“Bu kadar net bir özrü nadiren duyuyoruz.” yaz. “Rarely”, “we” ve “hear such a clear apology” kullan.",
+        "feedback": "Rarely do we hear ile alışılmışın dışındaki bu durumu öne çıkarıyorsun.",
+        "type": "type",
+        "answer": {
+          "text": "Rarely do we hear such a clear apology."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "en/c1-inverted-conditionals",
+    "title": "Inverted Conditionals",
+    "explanation": "“If I had known” yerine “Had I known” dediğinde if'i çıkartıp had'i başa alırsın. Anlam yine “Bilseydim”. “Were it not for the lift” daha resmî bir “Asansör olmasa” demek. “Should you need a copy” ise bir e-postada “Olur da bir kopyaya ihtiyacınız olursa” diye nazikçe kapı açar.",
+    "formula": "Had + özne + V3 · Were it not for + isim · Should + özne + yalın fiil",
+    "examples": [
+      {
+        "text": "Had we known about the fee, we'd have budgeted for it.",
+        "translation": "Ücreti bilseydik bütçede ona yer ayırırdık."
+      },
+      {
+        "text": "Were it not for the lift, many visitors would have to turn back.",
+        "translation": "Asansör olmasa pek çok ziyaretçi geri dönmek zorunda kalırdı."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/c1-inverted-conditionals/1",
+        "prompt": "Eski dosyanın saklandığını bilseydin yeni bir kopya istemeyeceğini aktar.",
+        "feedback": "Had I known, If I had known ile aynı geçmiş varsayımı kuruyor. Bu kalıpta if'i çıkarıyoruz.",
+        "type": "fill",
+        "sentence": {
+          "text": "___ that the old file was still available, I wouldn't have requested another copy."
+        },
+        "options": [
+          {
+            "text": "Had I knew"
+          },
+          {
+            "text": "Were I know"
+          },
+          {
+            "text": "Had I known"
+          },
+          {
+            "text": "Should I have know"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "en/c1-inverted-conditionals/2",
+        "prompt": "Yardımın şu anda neyi mümkün kıldığını daha resmî biçimde söyle.",
+        "feedback": "Were it not for, “olmasa” anlamıyla bugünkü duruma ters bir varsayım kuruyor.",
+        "type": "fill",
+        "sentence": {
+          "text": "___ your help, I'd still be stuck on the first page."
+        },
+        "options": [
+          {
+            "text": "Had it not be for"
+          },
+          {
+            "text": "Were not it for"
+          },
+          {
+            "text": "Should it be not for"
+          },
+          {
+            "text": "Were it not for"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": "en/c1-inverted-conditionals/3",
+        "prompt": "“Kopyaya ihtiyacınız olursa bize haber verin.” cümlesini “Should” ile kur.",
+        "feedback": "Should you need burada “ihtiyacınız olursa” demek. Bir zorunluluk bildirmiyor.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "Should"
+          },
+          {
+            "text": "please"
+          },
+          {
+            "text": "let us know."
+          },
+          {
+            "text": "you need a copy,"
+          }
+        ],
+        "order": [
+          0,
+          3,
+          1,
+          2
+        ]
+      },
+      {
+        "id": "en/c1-inverted-conditionals/4",
+        "prompt": "“Uyarıyı görseydik güzergâhı değiştirirdik.” yaz. “Had we seen” ile başla ve “change the route” kullan.",
+        "feedback": "Had we seen geçmişte gerçekleşmeyen koşulu kuruyor. Would have changed da o koşula bağlı geçmiş sonucu veriyor.",
+        "type": "type",
+        "answer": {
+          "text": "Had we seen the warning, we would have changed the route."
+        },
+        "acceptedAnswers": [
+          "Had we seen the warning, we'd have changed the route."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "en/c1-formal-subjunctive",
+    "title": "Formal Subjunctive & Recommendations",
+    "explanation": "Bir kurul “We recommend that she submit a new form” derse henüz ne yaptığını bildirmiyor, ne yapmasını istediğini söylüyor. She'den sonra bile submit yalın kalıyor. Edilgende be kullan: “They requested that the dates be changed.” Britanya İngilizcesinde “should be changed” da duyabilirsin.",
+    "formula": "recommend / request / insist + that + özne + yalın fiil · edilgen: be + V3",
+    "examples": [
+      {
+        "text": "The panel recommended that the council publish the figures.",
+        "translation": "Kurul, belediye meclisinin rakamları yayımlamasını önerdi."
+      },
+      {
+        "text": "It's essential that every entrance be clearly marked.",
+        "translation": "Her girişin açıkça işaretlenmesi şart."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/c1-formal-subjunctive/1",
+        "prompt": "Kurulun fatura için resmî önerisini tamamla.",
+        "feedback": "That the supplier send ile öneriyi kuruyoruz. Özne tekil olsa da resmî öneride send'e s gelmiyor.",
+        "type": "fill",
+        "sentence": {
+          "text": "The board recommends that the supplier ___ a revised invoice."
+        },
+        "options": [
+          {
+            "text": "to send"
+          },
+          {
+            "text": "has sent"
+          },
+          {
+            "text": "sending"
+          },
+          {
+            "text": "send"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": "en/c1-formal-subjunctive/2",
+        "prompt": "Tutanağın yayımlanmamasına ilişkin resmî talebi tamamla.",
+        "feedback": "Resmî talepte not doğrudan be'nin önünde durabiliyor. Tutanak yayımlanan şey olduğu için be released edilgen.",
+        "type": "fill",
+        "sentence": {
+          "text": "They requested that the minutes ___ until Friday."
+        },
+        "options": [
+          {
+            "text": "not be released"
+          },
+          {
+            "text": "not releasing"
+          },
+          {
+            "text": "do not releasing"
+          },
+          {
+            "text": "are not release"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "id": "en/c1-formal-subjunctive/3",
+        "prompt": "“Her üyenin oy kullanması şart.” cümlesini kur.",
+        "feedback": "It is essential that bir gereklilik bildiriyor. Every member tekil olsa da vote yalın kalıyor.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "on the proposal."
+          },
+          {
+            "text": "vote"
+          },
+          {
+            "text": "It is essential"
+          },
+          {
+            "text": "that every member"
+          }
+        ],
+        "order": [
+          2,
+          3,
+          1,
+          0
+        ]
+      },
+      {
+        "id": "en/c1-formal-subjunctive/4",
+        "prompt": "“Belgenin değiştirilmesini öneriyoruz.” yaz. “We recommend that” ve edilgen “revise” kullan.",
+        "feedback": "Belgeye işlem yapılacak. Bu yüzden yalın be, ardından revised geliyor. Should be revised da kullanılabilir.",
+        "type": "type",
+        "answer": {
+          "text": "We recommend that the document be revised."
+        },
+        "acceptedAnswers": [
+          "We recommend that the document should be revised."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "en/c1-distancing-hedging",
+    "title": "Distancing & Hedging",
+    "explanation": "“The hall closed in March” kesin bir bilgi gibi duyulur. “The hall is widely believed to have closed in March” dersen martta kapandığının yaygın biçimde düşünüldüğünü aktarırsın. Tek bir gözleme dayanıyorsan “seems to” da iş görür. Bu ifadeler neyi bildiğinle neyin düşünüldüğü arasındaki mesafeyi açık tutar.",
+    "formula": "It appears that + cümle · is widely believed to + fiil / to have + V3 · would seem to + fiil",
+    "examples": [
+      {
+        "text": "The painting is widely believed to have been moved before the war.",
+        "translation": "Tablonun savaştan önce başka bir yere götürüldüğüne yaygın olarak inanılıyor."
+      },
+      {
+        "text": "The figures would seem to support a later closing time.",
+        "translation": "Rakamlar, kapanış saatini ileri almayı destekler gibi görünüyor."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/c1-distancing-hedging/1",
+        "prompt": "Bugünkü yaygın görüşün önceki bir imzayı konu aldığını belirt.",
+        "feedback": "Is widely believed bugünkü görüşü, to have been signed önceki imzayı veriyor. Anlaşma imzalanan şey, bu yüzden been gerekli.",
+        "type": "fill",
+        "sentence": {
+          "text": "The agreement ___ before the vote."
+        },
+        "options": [
+          {
+            "text": "is widely believed to have been signed"
+          },
+          {
+            "text": "is widely believing to sign"
+          },
+          {
+            "text": "is widely believed to have signed"
+          },
+          {
+            "text": "is widely believed to signing"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "id": "en/c1-distancing-hedging/2",
+        "prompt": "Kesin konuşmadan ekranda görünen durumu aktar.",
+        "feedback": "It appears that, ekrandan yaptığın çıkarımı kesin bilgi gibi sunmadan aktarmana yardım ediyor.",
+        "type": "fill",
+        "sentence": {
+          "text": "From what we can see on the dashboard, ___ the error affects only new bookings."
+        },
+        "options": [
+          {
+            "text": "it is appeared"
+          },
+          {
+            "text": "it appears that"
+          },
+          {
+            "text": "there appears that"
+          },
+          {
+            "text": "the error appears"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "en/c1-distancing-hedging/3",
+        "prompt": "“Arşivin yıllar önce taşındığı düşünülüyor.” cümlesini kur.",
+        "feedback": "To have been moved, arşivin geçmişte taşındığını söyleyen bir edilgen yapı. Is believed ile bunu bir görüş olarak aktarıyorsun.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "to have been moved"
+          },
+          {
+            "text": "The archive"
+          },
+          {
+            "text": "years ago."
+          },
+          {
+            "text": "is believed"
+          }
+        ],
+        "order": [
+          1,
+          3,
+          0,
+          2
+        ]
+      },
+      {
+        "id": "en/c1-distancing-hedging/4",
+        "prompt": "“Yeni kuralın yardımcı olduğu anlaşılıyor.” yaz. “It appears that” ile başla ve “has helped” kullan.",
+        "feedback": "It appears that, eldeki işaretlerden bir sonuca vardığını duyuruyor. Has helped ise önceki etkinin bugüne bağını koruyor.",
+        "type": "type",
+        "answer": {
+          "text": "It appears that the new rule has helped."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "en/c1-ellipsis-substitution",
+    "title": "Ellipsis & Substitution",
+    "explanation": "“Ece can cover Friday, but I can't” derken ikinci kez cover Friday demene gerek yok. Can't o işi üstlenemediğini anlatmaya yetiyor. “I hope so” ile önceki düşünceyi, “a quieter one” ile de az önce anılan türden bir şeyi işaret edebilirsin. Neyin yerine geçtiğinin dinleyene açık olması önemli.",
+    "formula": "Yardımcı fiil + eksiltilen fiil öbeği · so/not → önceki düşünce · one/ones → sayılabilir isim",
+    "examples": [
+      {
+        "text": "I thought he'd booked the room, but he hadn't.",
+        "translation": "Odayı ayırttığını sanmıştım, ama ayırtmamış."
+      },
+      {
+        "text": "Will there be a refund? I hope so.",
+        "translation": "Para iadesi olacak mı? Umarım olur."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/c1-ellipsis-substitution/1",
+        "prompt": "Daha sessiz bir oda istediğini “room”u tekrar etmeden söyle.",
+        "feedback": "One az önceki room'un yerini tutuyor. Daha sessiz herhangi bir oda istediğini anlatıyor.",
+        "type": "fill",
+        "sentence": {
+          "text": "This room is noisy. Do you have a quieter ___?"
+        },
+        "options": [
+          {
+            "text": "ones"
+          },
+          {
+            "text": "one"
+          },
+          {
+            "text": "so"
+          },
+          {
+            "text": "do"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "en/c1-ellipsis-substitution/2",
+        "prompt": "Yüklenicinin zamanında gelmesini bekliyorsun. Beklentiyi kısa biçimde onayla.",
+        "feedback": "Expect so, “zamanında geleceğini düşünüyorum” demenin kısa yolu. So önceki düşüncenin tamamını karşılıyor.",
+        "type": "fill",
+        "sentence": {
+          "text": "“Will the contractor be here by noon?” “I expect ___.”"
+        },
+        "options": [
+          {
+            "text": "one"
+          },
+          {
+            "text": "did"
+          },
+          {
+            "text": "so"
+          },
+          {
+            "text": "to it"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "en/c1-ellipsis-substitution/3",
+        "prompt": "“Ece dosyayı açabiliyor ama ben açamıyorum.” cümlesini tekrarsız kur.",
+        "feedback": "Can't'ten sonra open the file yazmasan da hangi işi yapamadığın belli.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "I can't."
+          },
+          {
+            "text": "open the file,"
+          },
+          {
+            "text": "Ece can"
+          },
+          {
+            "text": "but"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          3,
+          0
+        ]
+      },
+      {
+        "id": "en/c1-ellipsis-substitution/4",
+        "prompt": "“Ben masayı ayırtmıştım ama onlar ayırtmamıştı.” yaz. “Booked a table”ı tekrar etme.",
+        "feedback": "They hadn't, daha önceki booked a table bölümünü üstleniyor ve zaman ilişkisini koruyor.",
+        "type": "type",
+        "answer": {
+          "text": "I had booked a table, but they hadn't."
+        },
+        "acceptedAnswers": [
+          "I'd booked a table, but they hadn't.",
+          "I had booked a table, but they had not.",
+          "I'd booked a table, but they had not."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "en/c1-fronting-emphasis",
+    "title": "Fronting & Emphatic Structures",
+    "explanation": "“On the wall hung a faded map” cümlesi kamerayı önce duvara, sonra haritaya çevirir gibi çalışıyor. Yer ifadesi öne alınca bu tür anlatımlarda fiil isim öznenin önüne gelebilir. “What she did was call the station” ise yaptığı işi sona bırakıp vurgular. Her öne alma devriklik istemez: “That part I understand” normal özne-fiil sırasını korur.",
+    "formula": "Yer + hareket/konum fiili + isim özne · Nesne + özne + fiil · What + özne + did + was + yalın fiil",
+    "examples": [
+      {
+        "text": "Across the road stood an empty kiosk.",
+        "translation": "Yolun karşısında boş bir büfe duruyordu."
+      },
+      {
+        "text": "What she did was ask for the original receipt.",
+        "translation": "Yaptığı şey asıl fişi istemek oldu."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/c1-fronting-emphasis/1",
+        "prompt": "Manzarayı önce kapıdan, sonra insandan söz ederek kur.",
+        "feedback": "Derken gözümüz önce kapıya gidiyor. In the doorway stood a guard, yer ifadesinden sonra fiili getirip kişiyi sona saklıyor.",
+        "type": "fill",
+        "sentence": {
+          "text": "In the doorway ___, holding a torch."
+        },
+        "options": [
+          {
+            "text": "did a guard stood"
+          },
+          {
+            "text": "a guard standing"
+          },
+          {
+            "text": "stood a guard"
+          },
+          {
+            "text": "a guard was stand"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "en/c1-fronting-emphasis/2",
+        "prompt": "İlk bölümü nesneyi öne alarak vurgula. Ardından asıl çekinceni söyle.",
+        "feedback": "That part nesne olarak önde, I understand ise normal özne-fiil sırasında. Burada did eklemiyoruz.",
+        "type": "fill",
+        "sentence": {
+          "text": "___, but the final paragraph still puzzles me."
+        },
+        "options": [
+          {
+            "text": "That part understand I"
+          },
+          {
+            "text": "Did I that part understand"
+          },
+          {
+            "text": "That part understanding me"
+          },
+          {
+            "text": "That part I understand"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": "en/c1-fronting-emphasis/3",
+        "prompt": "“Yaptığı şey, kararı ertelemek oldu.” cümlesini kur.",
+        "feedback": "What she did önce çerçeveyi kuruyor. Asıl eylem olan postpone the decision sona geliyor.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "was"
+          },
+          {
+            "text": "the decision."
+          },
+          {
+            "text": "postpone"
+          },
+          {
+            "text": "What she did"
+          }
+        ],
+        "order": [
+          3,
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "id": "en/c1-fronting-emphasis/4",
+        "prompt": "“Koridorun sonunda dar bir merdiven vardı.” yaz. “At the end of the corridor” ile başla ve “stood a narrow staircase” kullan.",
+        "feedback": "Önce yeri gösterip ardından stood a narrow staircase ile orada duran şeyi anlatıyoruz.",
+        "type": "type",
+        "answer": {
+          "text": "At the end of the corridor stood a narrow staircase."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "en/c1-advanced-participles",
+    "title": "Advanced Participle Clauses",
+    "explanation": "“Having been warned about delays, we left early” derken hem gecikme konusunda uyarıldığımızı hem de uyarının daha önce geldiğini sıkıştırıp anlatıyoruz. Başı okuduğunda “Kim uyarılmış?” diye sor. Sonraki özne we ise cevap doğru. “Weather permitting” gibi kalıplar ise kendi öznesiyle gelir ve “hava izin verirse” anlamı taşır.",
+    "formula": "Having been + V3 → önceki edilgen olay · Having + V3 → önceki etkin olay · isim + V-ing → ayrı özneli yan durum",
+    "examples": [
+      {
+        "text": "Having been briefed on the changes, the guides answered confidently.",
+        "translation": "Değişiklikler kendilerine anlatıldığı için rehberler rahatça yanıt verdi."
+      },
+      {
+        "text": "Weather permitting, we'll hold the session outdoors.",
+        "translation": "Hava izin verirse oturumu açık havada yapacağız."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/c1-advanced-participles/1",
+        "prompt": "Bina sahiplerinin daha önce bilgilendirildiğini söyle.",
+        "feedback": "Having been informed ile bilgilendirmeyi yapanı belirtmeden sahiplerin önceden bilgilendirildiğini anlatıyoruz.",
+        "type": "fill",
+        "sentence": {
+          "text": "___ of the new rules, the owners updated the notices."
+        },
+        "options": [
+          {
+            "text": "Having informed the owners"
+          },
+          {
+            "text": "Informing themselves tomorrow"
+          },
+          {
+            "text": "Were informed"
+          },
+          {
+            "text": "Having been informed"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": "en/c1-advanced-participles/2",
+        "prompt": "Tüm formlar teslim edilmiş durumda. Bunu oylamadan önceki ayrı durum olarak ekle.",
+        "feedback": "All forms tek başına yan bölümün öznesi. Having been submitted ile formların teslim edilmiş olduğunu söylüyoruz.",
+        "type": "fill",
+        "sentence": {
+          "text": "All forms ___, the chair put the proposal to a vote."
+        },
+        "options": [
+          {
+            "text": "having been submitted"
+          },
+          {
+            "text": "having submitted themselves"
+          },
+          {
+            "text": "to submitting"
+          },
+          {
+            "text": "were submit"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "id": "en/c1-advanced-participles/3",
+        "prompt": "“Asansörün arızalı olduğu söylendiği için merdiveni kullandık.” cümlesini kur.",
+        "feedback": "Having been told ile söyleyen kişiyi atlayıp önceki uyarıya, sonra merdiveni kullanmamıza odaklanıyoruz.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "we used"
+          },
+          {
+            "text": "that the lift was out of order,"
+          },
+          {
+            "text": "the stairs."
+          },
+          {
+            "text": "Having been told"
+          }
+        ],
+        "order": [
+          3,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "id": "en/c1-advanced-participles/4",
+        "prompt": "“Zaman elverirse taslağı birlikte gözden geçireceğiz.” yaz. “Time permitting” ve “review the draft together” kullan.",
+        "feedback": "Time permitting, yetişirse yapacağımız işi kısa bir koşulla bağlıyor. Yan bölümün öznesi time.",
+        "type": "type",
+        "answer": {
+          "text": "Time permitting, we will review the draft together."
+        },
+        "acceptedAnswers": [
+          "Time permitting, we'll review the draft together."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "en/c1-discourse-cohesion",
+    "title": "Discourse Markers & Cohesion",
+    "explanation": "“Few people replied. Even so, the answers revealed a clear problem” dediğinde az yanıta rağmen bir şey öğrendiğini anlatırsın. “By contrast” iki durumu karşı karşıya koyar. “In other words” yeni bir gerekçe sunmak yerine aynı şeyi daha açık anlatır. Bağlayıcıyı seçmeden önce iki cümle arasında nasıl bir ilişki var diye bak.",
+    "formula": "even so → beklenene ters sonuç · by contrast → karşılaştırma · in other words → yeniden ifade · accordingly → sonuç",
+    "examples": [
+      {
+        "text": "The old desk was open all day. By contrast, the new desk closes at noon.",
+        "translation": "Eski gişe bütün gün açıktı. Yeni gişeyse öğlen kapanıyor."
+      },
+      {
+        "text": "We can't offer a refund in cash. In other words, the amount goes back to your card.",
+        "translation": "Nakit iade yapamıyoruz. Yani tutar kartınıza geri yatacak."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/c1-discourse-cohesion/1",
+        "prompt": "Yoğun yağmura rağmen katılımın yüksek kaldığını anlat.",
+        "feedback": "Even so, ilk cümlenin yarattığı beklentiyi tersine çeviriyor. Yağmur vardı ama gelen yine çok oldu.",
+        "type": "fill",
+        "sentence": {
+          "text": "It rained throughout the afternoon. ___, turnout remained high."
+        },
+        "options": [
+          {
+            "text": "Even so"
+          },
+          {
+            "text": "Accordingly"
+          },
+          {
+            "text": "In other words"
+          },
+          {
+            "text": "For instance"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "id": "en/c1-discourse-cohesion/2",
+        "prompt": "Gece ekibinin farklı düzenini gündüzle karşılaştır.",
+        "feedback": "By contrast, gündüz ve gece ekiplerinin farklı işleyişini yan yana getiriyor. İkinci cümle ilkine açıklama ya da örnek değil.",
+        "type": "fill",
+        "sentence": {
+          "text": "Day staff answer calls. ___, the night team mainly handles emails."
+        },
+        "options": [
+          {
+            "text": "In other words"
+          },
+          {
+            "text": "By contrast"
+          },
+          {
+            "text": "For example"
+          },
+          {
+            "text": "Accordingly"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "en/c1-discourse-cohesion/3",
+        "prompt": "“İade ödemeyi yapana gider. Yani para senin kartına dönmez.” cümlelerini bağla.",
+        "feedback": "In other words, iadenin kime gittiği kuralını bu kişinin durumuna uygulayıp daha anlaşılır kılıyor.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "The refund goes to the original payer."
+          },
+          {
+            "text": "it won't go back"
+          },
+          {
+            "text": "to your card."
+          },
+          {
+            "text": "In other words,"
+          }
+        ],
+        "order": [
+          0,
+          3,
+          1,
+          2
+        ]
+      },
+      {
+        "id": "en/c1-discourse-cohesion/4",
+        "prompt": "“Ücret arttı. Buna rağmen talep sabit kaldı.” yaz. İkinci cümleye “Even so” ile başla. “The fee rose” ve “demand stayed steady” kullan.",
+        "feedback": "Even so, ücret artınca talep düşer beklentisine ters bir sonucu gösteriyor.",
+        "type": "type",
+        "answer": {
+          "text": "The fee rose. Even so, demand stayed steady."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "en/c1-complex-prepositions",
+    "title": "Complex Prepositional Phrases",
+    "explanation": "“In light of the delay” gecikmeyi dikkate alarak karar verdiğini anlatır. “Subject to approval” ise kararın bir onay çıkarsa uygulanacağı anlamına gelir. “Pending review” inceleme bitene kadar beklemeyi, “in lieu of a fee” de ücret yerine başka bir şey geldiğini söyler. Kalıpların ardından çoğu zaman bir isim öbeği gelir.",
+    "formula": "in light of + isim · subject to + isim · pending + isim · in lieu of + isim",
+    "examples": [
+      {
+        "text": "The rent was reduced in light of the disruption.",
+        "translation": "Yaşanan aksaklıklar dikkate alınarak kira indirildi."
+      },
+      {
+        "text": "The route is suspended pending a safety review.",
+        "translation": "Güvenlik incelemesi sonuçlanana kadar hat durduruldu."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/c1-complex-prepositions/1",
+        "prompt": "Salonun açılmasını bir denetimin sonucuna bağla.",
+        "feedback": "Subject to a successful inspection, salonun ancak denetim iyi sonuçlanırsa açılacağını söylüyor.",
+        "type": "fill",
+        "sentence": {
+          "text": "The hall will reopen next month, ___ a successful inspection."
+        },
+        "options": [
+          {
+            "text": "in lieu of"
+          },
+          {
+            "text": "subject to"
+          },
+          {
+            "text": "by virtue of"
+          },
+          {
+            "text": "in spite of"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "en/c1-complex-prepositions/2",
+        "prompt": "Fazla mesai ödemesi yerine izin verildiğini söyle.",
+        "feedback": "In lieu of, izinle ödemenin birbirinin yerine geçtiğini anlatıyor. İkisini birlikte vermiyorlar.",
+        "type": "fill",
+        "sentence": {
+          "text": "Staff can take an afternoon off ___ overtime pay."
+        },
+        "options": [
+          {
+            "text": "subject to"
+          },
+          {
+            "text": "with a view to"
+          },
+          {
+            "text": "in lieu of"
+          },
+          {
+            "text": "in light of"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "en/c1-complex-prepositions/3",
+        "prompt": "“İnceleme sonuçlanana kadar başvurular kapalı kalacak.” cümlesini kur.",
+        "feedback": "Pending a review, başvuruların ne zamana dek kapalı kalacağını kısa ve resmî biçimde söylüyor.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "a review."
+          },
+          {
+            "text": "pending"
+          },
+          {
+            "text": "Applications"
+          },
+          {
+            "text": "will remain closed"
+          }
+        ],
+        "order": [
+          2,
+          3,
+          1,
+          0
+        ]
+      },
+      {
+        "id": "en/c1-complex-prepositions/4",
+        "prompt": "“Şikâyetleri dikkate alarak kuralları güncelledik.” yaz. “In light of” ile başla ve “updated the rules” kullan.",
+        "feedback": "In light of the complaints, kuralları değiştirme kararında şikâyetlerin etkisi olduğunu gösteriyor.",
+        "type": "type",
+        "answer": {
+          "text": "In light of the complaints, we updated the rules."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "en/c1-nuanced-modality",
+    "title": "Nuanced Modality & Speculation",
+    "explanation": "“Some passengers may have missed the announcement” derken bir ihtimali açık bırakıyorsun. “They can't have heard it” daha güçlü bir çıkarım: Duyduklarına inanmıyorsun. “The team could have left earlier” bağlama göre geçmişteki bir ihtimali ya da kullanılmamış bir seçeneği anlatabilir. Başka ne söylediğin, dinleyenin hangisini anlayacağını belirler.",
+    "formula": "may / might have + V3 → ihtimal · can't have + V3 → güçlü olumsuz çıkarım · could have + V3 → olasılık veya kullanılmayan imkân",
+    "examples": [
+      {
+        "text": "She may well have taken the earlier train.",
+        "translation": "Daha erken trene binmiş olması gayet mümkün."
+      },
+      {
+        "text": "They can't have received the notice; the address was wrong.",
+        "translation": "Bildirimi almış olamazlar, adres yanlıştı."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/c1-nuanced-modality/1",
+        "prompt": "Ödeme hakkında düşük kesinlikte bir geçmiş tahmini yap.",
+        "feedback": "Might have paid ihtimali açık bırakıyor. Kayıt tamamlanmadığı için kesin bir çıkarım yapmıyoruz.",
+        "type": "fill",
+        "sentence": {
+          "text": "The record is incomplete, but the customer ___ in cash."
+        },
+        "options": [
+          {
+            "text": "must be paying right now"
+          },
+          {
+            "text": "might paying"
+          },
+          {
+            "text": "might have paid"
+          },
+          {
+            "text": "had to paid"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "en/c1-nuanced-modality/2",
+        "prompt": "Eldeki kanıt sayesinde Selin'in dükkânda olmasını imkânsız gör.",
+        "feedback": "Can't have been güçlü olumsuz çıkarım. O saatlerde dükkânda olamayacağını söylüyorsun.",
+        "type": "fill",
+        "sentence": {
+          "text": "Selin ___ at the shop at noon; she was on a flight then."
+        },
+        "options": [
+          {
+            "text": "may well have been"
+          },
+          {
+            "text": "needn't be"
+          },
+          {
+            "text": "can't having been"
+          },
+          {
+            "text": "can't have been"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": "en/c1-nuanced-modality/3",
+        "prompt": "“Daha erken arayabilirdik ama beklemeyi seçtik.” cümlesini kur.",
+        "feedback": "Could have called burada kullanılmayan bir imkân. We chose to wait eklenince erken aramadığımız netleşiyor.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "but we chose"
+          },
+          {
+            "text": "We could have"
+          },
+          {
+            "text": "to wait."
+          },
+          {
+            "text": "called earlier,"
+          }
+        ],
+        "order": [
+          1,
+          3,
+          0,
+          2
+        ]
+      },
+      {
+        "id": "en/c1-nuanced-modality/4",
+        "prompt": "“Mesajı görmemiş olmaları gayet mümkün.” yaz. “They may well not have” ve “see the message” kullan.",
+        "feedback": "May well olasılığı ciddiye aldığını, not have seen ise olumsuz ihtimalin geçmişteki görme işiyle ilgili olduğunu anlatıyor.",
+        "type": "type",
+        "answer": {
+          "text": "They may well not have seen the message."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  }
+]

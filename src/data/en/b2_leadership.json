@@ -1,0 +1,152 @@
+[
+  {
+    "front": "take ownership",
+    "meaning": "bir işin sorumluluğunu üstlenmek",
+    "example": "If you take ownership of the rollout, I'll handle the training.",
+    "translation": "Yeni sistemi devreye alma işini sen üstlenirsen eğitimi ben hallederim."
+  },
+  {
+    "front": "set the tone",
+    "meaning": "ortamın havasını belirlemek",
+    "example": "The way you respond to the first complaint will set the tone for the rest of the meeting.",
+    "translation": "İlk şikâyete nasıl yanıt verdiğin toplantının geri kalanının havasını belirleyecek."
+  },
+  {
+    "front": "align priorities",
+    "meaning": "öncelikleri ortak bir çizgide buluşturmak",
+    "example": "We need to align priorities before we promise two different things to the same client.",
+    "translation": "Aynı müşteriye iki ayrı söz vermeden önce önceliklerimizi birbiriyle uyumlu hâle getirmeliyiz."
+  },
+  {
+    "front": "hand over the reins",
+    "meaning": "yönetimi devretmek",
+    "example": "Elif will hand over the reins once the new team lead has settled in.",
+    "translation": "Yeni ekip lideri işe alışınca Elif yönetimi ona devredecek."
+  },
+  {
+    "front": "lead by example",
+    "meaning": "davranışlarıyla örnek olmak",
+    "example": "If we expect people to leave on time, managers should lead by example.",
+    "translation": "İnsanların işten zamanında çıkmasını bekliyorsak yöneticiler de bunu yaparak örnek olmalı."
+  },
+  {
+    "front": "hold someone accountable",
+    "meaning": "birini yaptığından sorumlu tutmak",
+    "example": "It's hard to hold someone accountable if nobody told them what success looked like.",
+    "translation": "Başarının neye benzediğini kimse anlatmadıysa birinden hesap sormak zor."
+  },
+  {
+    "front": "make a judgment call",
+    "meaning": "eldeki bilgiyle kendi takdirine göre karar vermek",
+    "example": "The supervisor made a judgment call and closed the shop before the storm hit.",
+    "translation": "Sorumlu, fırtına başlamadan dükkânı kapatmanın en doğrusu olduğuna kendi karar verdi."
+  },
+  {
+    "front": "set clear expectations",
+    "meaning": "beklentileri açıkça ortaya koymak",
+    "example": "We set clear expectations about who would reply to customers over the weekend.",
+    "translation": "Hafta sonu müşterilere kimin yanıt vereceğini en baştan açıkça konuştuk."
+  },
+  {
+    "front": "keep someone in the loop",
+    "meaning": "birini gelişmelerden haberdar etmek",
+    "example": "Keep Aylin in the loop so she can update the Friday schedule.",
+    "translation": "Aylin'i gelişmelerden haberdar et ki cuma programını güncelleyebilsin."
+  },
+  {
+    "front": "flag a concern",
+    "meaning": "bir kaygıyı dile getirip dikkat çekmek",
+    "example": "Mert flagged a concern about sending the survey on a public holiday.",
+    "translation": "Mert anketi resmî tatilde göndermenin sorun olabileceğini söyledi."
+  },
+  {
+    "front": "give constructive feedback",
+    "meaning": "gelişime yardımcı geri bildirim vermek",
+    "example": "She gave constructive feedback by showing me where readers got lost in the report.",
+    "translation": "Okurların raporda nerede zorlandığını göstererek raporu nasıl iyileştirebileceğimi anlattı."
+  },
+  {
+    "front": "coach someone through something",
+    "meaning": "bir işi yaparken birine adım adım destek olmak",
+    "example": "My colleague coached me through my first difficult call.",
+    "translation": "İlk zor telefon görüşmemde iş arkadaşım bana adım adım destek oldu."
+  },
+  {
+    "front": "share the credit",
+    "meaning": "başarıdaki payı başkalarına da vermek",
+    "example": "When the pilot went well, Deniz shared the credit with the night shift.",
+    "translation": "Deneme başarılı olunca Deniz gece vardiyasının katkısını da dile getirdi."
+  },
+  {
+    "front": "recognize an effort",
+    "meaning": "gösterilen çabayı takdir etmek",
+    "example": "The note recognized the extra effort it took to keep the front desk open.",
+    "translation": "Notta, danışmayı açık tutmak için gösterilen ekstra çaba takdir ediliyordu."
+  },
+  {
+    "front": "earn someone's trust",
+    "meaning": "birinin güvenini kazanmak",
+    "example": "She earned the team's trust by admitting when she didn't have an answer.",
+    "translation": "Cevabını bilmediği şeyleri dürüstçe söyleyerek ekibin güvenini kazandı."
+  },
+  {
+    "front": "a steep learning curve",
+    "meaning": "başta öğrenmesi epey zor olan süreç",
+    "example": "The booking system has a steep learning curve, but the shortcuts help after the first week.",
+    "translation": "Rezervasyon sistemini öğrenmek başta epey zor, ama ilk haftadan sonra kısayollar işini kolaylaştırıyor."
+  },
+  {
+    "front": "a bottleneck",
+    "meaning": "akışı yavaşlatan darboğaz",
+    "example": "Having every refund approved by one person created a bottleneck.",
+    "translation": "Her iadeyi tek bir kişinin onaylaması bütün işi yavaşlattı."
+  },
+  {
+    "front": "a trial period",
+    "meaning": "deneme süresi",
+    "example": "We agreed on a two-week trial period with no obligation to continue.",
+    "translation": "Sonrasında devam etme zorunluluğu olmadan iki haftalık bir deneme süresinde anlaştık."
+  },
+  {
+    "front": "scope creep",
+    "meaning": "iş kapsamının fark ettirmeden genişlemesi",
+    "example": "Small requests turned into scope creep when each client asked for a separate dashboard.",
+    "translation": "Her müşteri ayrı bir kontrol paneli isteyince küçük talepler birikerek işin kapsamını genişletti."
+  },
+  {
+    "front": "push back respectfully",
+    "meaning": "itirazını saygılı biçimde dile getirmek",
+    "example": "Eda pushed back respectfully when the deadline left no time to check the figures.",
+    "translation": "Son tarih rakamları kontrol etmeye vakit bırakmayınca Eda saygılı bir şekilde itiraz etti."
+  },
+  {
+    "front": "make room for dissent",
+    "meaning": "karşı görüşlere alan açmak",
+    "example": "The chair made room for dissent by asking who would be affected by the change.",
+    "translation": "Toplantı başkanı değişiklikten kimin etkileneceğini sorarak itirazları dile getirmeye alan açtı."
+  },
+  {
+    "front": "step into a role",
+    "meaning": "bir görevi üstlenmeye başlamak",
+    "example": "I stepped into the role while my manager was on parental leave.",
+    "translation": "Yöneticim ebeveyn iznindeyken görevi ben üstlendim."
+  },
+  {
+    "front": "take the lead on something",
+    "meaning": "bir işin başını çekmek",
+    "example": "Would you take the lead on interviewing the new suppliers?",
+    "translation": "Yeni tedarikçilerle yapılacak görüşmeleri sen yönetir misin?"
+  },
+  {
+    "front": "carry weight",
+    "meaning": "etkili olmak, sözü dinlenmek",
+    "example": "Her opinion carries weight because she works directly with customers.",
+    "translation": "Müşterilerle doğrudan çalıştığı için onun görüşüne önem veriliyor."
+  },
+  {
+    "front": "strike a balance",
+    "meaning": "iki ihtiyaç arasında denge kurmak",
+    "example": "We struck a balance between giving people freedom and keeping shifts predictable.",
+    "translation": "Çalışanlara esneklik tanırken vardiyaların önceden planlanabilmesini de sağladık."
+  }
+]

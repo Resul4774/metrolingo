@@ -1,0 +1,115 @@
+import { test, expect } from "@playwright/test";
+import { review, streak } from "../src/engine/srs";
+import { readFileSync, readdirSync } from "node:fs";
+
+test("SM-2 ve günlük seri", () => {
+  const a = review(undefined, 4, 0),
+    b = review(a, 5, 0),
+    c = review(b, 4, 0);
+  expect([a.interval, b.interval, c.interval]).toEqual([1, 6, 16]);
+  expect(review(c, 1, 0)).toMatchObject({ reps: 0, due: 60000 });
+  expect(
+    streak({ "2026-12-31": 5, "2027-01-01": 2 }, new Date(2027, 0, 2)),
+  ).toBe(2);
+});
+test("1522 kart ve önbellek kapsamı", () => {
+  const sw = readFileSync("dist/sw.js", "utf8");
+  const sizes: Record<string, number> = {
+    n5: 60,
+    n5_expansion: 190,
+    n4: 180,
+    n3: 120,
+    n2: 100,
+    n1: 80,
+    hiragana: 46,
+    katakana: 46,
+    daily: 50,
+    travel: 40,
+    work: 40,
+    shopping: 40,
+    time: 40,
+    feelings: 40,
+    b1_phrasal: 30,
+    b1_workplace: 30,
+    b1_opinions: 30,
+    b1_idioms: 30,
+    b1_problems: 30,
+    b2_leadership: 25,
+    b2_coordination: 25,
+    b2_collocations: 25,
+    b2_debate: 25,
+    b2_idioms: 25,
+    b2_recovery: 25,
+    c1_precision: 30,
+    c1_executive: 30,
+    c1_idioms: 30,
+    c1_collocations: 30,
+    c1_rhetoric: 30,
+  };
+  let count = 0;
+  for (const file of readdirSync("dist/assets")) {
+    expect(sw).toContain("assets/" + file);
+    if (
+      file.endsWith(".json") &&
+      !/^(?:(?:grammar|stories)(?:_b[12]|_c1|_n[1-5])?|kanji_writing(?:_n[1-5])?|sounds)-/.test(
+        file,
+      )
+    ) {
+      const rows = JSON.parse(readFileSync("dist/assets/" + file, "utf8"));
+      expect(new Set(rows.map((r: any) => r.front)).size).toBe(rows.length);
+      expect(rows.length).toBe(sizes[file.split("-")[0]]);
+      count += rows.length;
+    }
+  }
+  expect(count).toBe(1522);
+  for (const file of [
+    "index.html",
+    "manifest.webmanifest",
+    "icon-192.png",
+    "icon-512.png",
+    "metro.svg",
+  ])
+    expect(sw).toContain(file);
+});
+test("çevrimdışı tur, ayarlar ve yedek", async ({ page, context }) => {
+  const click = (name: string) =>
+    page.getByRole("button", { name, exact: true }).click();
+  await page.goto("./");
+  await page.getByText("Çevrimdışı kullanıma hazır").waitFor();
+  await context.setOffline(true);
+  await page.reload();
+  await click("Tura Başla");
+  for (let i = 0; i < 10; i++) {
+    await click("Cevabı Göster");
+    await click(["Tekrar", "Zor", "İyi", "Kolay"][i % 4]);
+  }
+  await click("Ana sayfaya dön");
+  await page.reload();
+  await expect(page.locator(".goal b")).toHaveText("10");
+  await expect(page.locator(".numbers b").first()).toHaveText("7");
+  await click("Japonca (Kana–N1)");
+  await page.locator(".decks").getByText("Hiragana", { exact: true }).click();
+  await click("Romaji · Açık");
+  await click("Cevabı Göster");
+  await expect(page.locator(".face")).toContainText("yağmur");
+  await click("İyi");
+  await click("Turu bitir");
+  await click("Ayarlar");
+  const download = page.waitForEvent("download");
+  await click("İlerlemeyi Yedekle (JSON İndir)");
+  const file = await (await download).path();
+  await click("Açık temaya geç");
+  await expect(page.locator(".light")).toHaveCount(1);
+  page.on("dialog", (d) => d.accept());
+  await page.locator("input").setInputFiles(file);
+  await expect(page.locator(".light")).toHaveCount(0);
+  await page.reload();
+  await expect(page).toHaveURL(/settings$/);
+  await click("Yol");
+  await expect(page.locator(".goal b")).toHaveText("1");
+  await page.getByText("N5 Kelimeler", { exact: true }).click();
+  await expect(page.locator(".face")).toContainText("わたし");
+  await expect(page.locator(".face")).not.toContainText("watashi");
+  await click("Furigana · Açık");
+  await expect(page.locator(".face")).not.toContainText("わたし");
+});

@@ -1,0 +1,282 @@
+[
+  {
+    "front": "office",
+    "hint": "ofis",
+    "meaning": "ofis",
+    "example": "I work in a small office.",
+    "translation": "Küçük bir ofiste çalışıyorum."
+  },
+  {
+    "front": "meeting",
+    "hint": "miitinğ",
+    "meaning": "toplantı",
+    "example": "The meeting starts at ten.",
+    "translation": "Toplantı onda başlıyor."
+  },
+  {
+    "front": "colleague",
+    "hint": "koliig",
+    "meaning": "iş arkadaşı",
+    "example": "This is my colleague, Deniz.",
+    "translation": "Bu benim iş arkadaşım Deniz."
+  },
+  {
+    "front": "manager",
+    "hint": "menıcır",
+    "meaning": "yönetici",
+    "example": "My manager is here.",
+    "translation": "Yöneticim burada."
+  },
+  {
+    "front": "busy",
+    "hint": "bizi",
+    "meaning": "meşgul",
+    "example": "Are you busy right now?",
+    "translation": "Şu anda meşgul müsün?"
+  },
+  {
+    "front": "available",
+    "hint": "ıveylıbıl",
+    "meaning": "müsait",
+    "example": "I'm available after lunch.",
+    "translation": "Öğle yemeğinden sonra müsaitim."
+  },
+  {
+    "front": "schedule",
+    "hint": "skecul",
+    "meaning": "program",
+    "example": "Can I see your schedule?",
+    "translation": "Programını görebilir miyim?"
+  },
+  {
+    "front": "send",
+    "hint": "send",
+    "meaning": "göndermek",
+    "example": "Please send me the file.",
+    "translation": "Lütfen dosyayı bana gönder."
+  },
+  {
+    "front": "reply",
+    "hint": "riplay",
+    "meaning": "yanıt vermek",
+    "example": "I'll reply to your email today.",
+    "translation": "E-postana bugün yanıt vereceğim."
+  },
+  {
+    "front": "call back",
+    "hint": "kol bek",
+    "meaning": "geri aramak",
+    "example": "Can I call you back?",
+    "translation": "Seni geri arayabilir miyim?"
+  },
+  {
+    "front": "take a break",
+    "hint": "teyk ı breyk",
+    "meaning": "mola vermek",
+    "example": "Let's take a short break.",
+    "translation": "Kısa bir mola verelim."
+  },
+  {
+    "front": "lunch break",
+    "hint": "lanç breyk",
+    "meaning": "öğle arası",
+    "example": "My lunch break is at noon.",
+    "translation": "Öğle aram saat on ikide."
+  },
+  {
+    "front": "finish",
+    "hint": "finiş",
+    "meaning": "bitirmek",
+    "example": "I finish work at six.",
+    "translation": "İşi altıda bitiriyorum."
+  },
+  {
+    "front": "ready",
+    "hint": "redi",
+    "meaning": "hazır",
+    "example": "Is the report ready?",
+    "translation": "Rapor hazır mı?"
+  },
+  {
+    "front": "check",
+    "hint": "çek",
+    "meaning": "kontrol etmek",
+    "example": "Can you check these numbers?",
+    "translation": "Bu sayıları kontrol edebilir misin?"
+  },
+  {
+    "front": "desk",
+    "hint": "desk",
+    "meaning": "çalışma masası",
+    "example": "The keys are on my desk.",
+    "translation": "Anahtarlar masamın üstünde."
+  },
+  {
+    "front": "team",
+    "hint": "tiim",
+    "meaning": "ekip",
+    "example": "We work as a team.",
+    "translation": "Ekip olarak çalışıyoruz."
+  },
+  {
+    "front": "I agree",
+    "hint": "ay ıgrii",
+    "meaning": "Katılıyorum",
+    "example": "I agree with you.",
+    "translation": "Sana katılıyorum."
+  },
+  {
+    "front": "Could you repeat that?",
+    "hint": "kud yu ripiit det",
+    "meaning": "Tekrar eder misiniz?",
+    "example": "Could you repeat that, please?",
+    "translation": "Lütfen tekrar eder misiniz?"
+  },
+  {
+    "front": "See you tomorrow",
+    "hint": "sii yu tumorou",
+    "meaning": "Yarın görüşürüz",
+    "example": "See you tomorrow at work.",
+    "translation": "Yarın işte görüşürüz."
+  },
+  {
+    "front": "email",
+    "hint": "iimeyl",
+    "meaning": "e-posta",
+    "example": "I got an email from my manager.",
+    "translation": "Yöneticimden bir e-posta aldım."
+  },
+  {
+    "front": "file",
+    "hint": "fayl",
+    "meaning": "dosya",
+    "example": "Please save the file on your computer.",
+    "translation": "Dosyayı bilgisayarına kaydeder misin?"
+  },
+  {
+    "front": "folder",
+    "hint": "foldır",
+    "meaning": "klasör",
+    "example": "Put the invoices in this folder.",
+    "translation": "Faturaları bu klasöre koy."
+  },
+  {
+    "front": "password",
+    "hint": "pasvörd",
+    "meaning": "şifre",
+    "example": "I forgot my password again.",
+    "translation": "Şifremi yine unuttum."
+  },
+  {
+    "front": "printer",
+    "hint": "printır",
+    "meaning": "yazıcı",
+    "example": "The printer is out of paper.",
+    "translation": "Yazıcıda kâğıt kalmamış."
+  },
+  {
+    "front": "print",
+    "hint": "print",
+    "meaning": "yazıcıdan çıkarmak",
+    "example": "Could you print two copies for me?",
+    "translation": "Benim için iki kopya çıkarabilir misin?"
+  },
+  {
+    "front": "share",
+    "hint": "şer",
+    "meaning": "paylaşmak",
+    "example": "I'll share the notes after lunch.",
+    "translation": "Notları öğle yemeğinden sonra paylaşırım."
+  },
+  {
+    "front": "attach",
+    "hint": "ıteç",
+    "meaning": "dosya eklemek",
+    "example": "Don't forget to attach your photo.",
+    "translation": "Fotoğrafını eklemeyi unutma."
+  },
+  {
+    "front": "task",
+    "hint": "taask",
+    "meaning": "iş, görev",
+    "example": "My first task is to call the customer.",
+    "translation": "İlk işim müşteriyi aramak."
+  },
+  {
+    "front": "customer",
+    "hint": "kastımır",
+    "meaning": "müşteri",
+    "example": "A customer is waiting at the door.",
+    "translation": "Kapıda bir müşteri bekliyor."
+  },
+  {
+    "front": "part-time",
+    "hint": "part taym",
+    "meaning": "yarı zamanlı",
+    "example": "She works part-time at the library.",
+    "translation": "Kütüphanede yarı zamanlı çalışıyor."
+  },
+  {
+    "front": "full-time",
+    "hint": "ful taym",
+    "meaning": "tam zamanlı",
+    "example": "I'm looking for a full-time job.",
+    "translation": "Tam zamanlı bir iş arıyorum."
+  },
+  {
+    "front": "start work",
+    "hint": "start vörk",
+    "meaning": "işe başlamak",
+    "example": "I start work at nine on Mondays.",
+    "translation": "Pazartesileri işe dokuzda başlarım."
+  },
+  {
+    "front": "take notes",
+    "hint": "teyk nouts",
+    "meaning": "not almak",
+    "example": "Can you take notes during the meeting?",
+    "translation": "Toplantıda not alabilir misin?"
+  },
+  {
+    "front": "report",
+    "hint": "riport",
+    "meaning": "rapor",
+    "example": "We need a short report by Friday.",
+    "translation": "Cumaya kadar kısa bir rapor lazım."
+  },
+  {
+    "front": "shift",
+    "hint": "şift",
+    "meaning": "vardiya",
+    "example": "I have the evening shift this week.",
+    "translation": "Bu hafta akşam vardiyasındayım."
+  },
+  {
+    "front": "day off",
+    "hint": "dey of",
+    "meaning": "izin günü",
+    "example": "Tuesday is my day off.",
+    "translation": "Salı benim izin günüm."
+  },
+  {
+    "front": "training",
+    "hint": "treyninğ",
+    "meaning": "eğitim",
+    "example": "The new team gets two days of training.",
+    "translation": "Yeni ekip iki gün eğitim alıyor."
+  },
+  {
+    "front": "interview",
+    "hint": "intırvyu",
+    "meaning": "iş görüşmesi",
+    "example": "My interview is at ten tomorrow.",
+    "translation": "İş görüşmem yarın saat onda."
+  },
+  {
+    "front": "sign",
+    "hint": "sayn",
+    "meaning": "imzalamak",
+    "example": "Please sign your name at the bottom.",
+    "translation": "En alta imzanızı atar mısınız?"
+  }
+]

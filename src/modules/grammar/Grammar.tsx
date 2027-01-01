@@ -1,0 +1,536 @@
+import { useDraft, type Destination } from "../../engine/session";
+import type { Change } from "../../db/storage";
+import {
+  useEffect,
+  useRef,
+  useState,
+  type ReactNode,
+  type RefObject,
+} from "react";
+import {
+  ArrowRight,
+  BookOpen,
+  CheckCircle2,
+  ChevronRight,
+  Clock3,
+  RotateCcw,
+  X,
+} from "lucide-react";
+import type { State } from "../../db/storage";
+import { recordActivity } from "../../engine/activity";
+import { Options } from "../flashcards/Session";
+import { ListenButton, SilentToggle } from "../practice/Audio";
+import {
+  isBuiltAnswer,
+  isTypedAnswer,
+  masteryTarget,
+  recordAnswer,
+  type Exercise,
+  type GrammarText,
+  type Lesson,
+} from "./model";
+
+type Turn = { lesson: Lesson; exercise: Exercise };
+export type GrammarRound = {
+  kind: "lesson" | "mix" | "review";
+  title: string;
+  turns: Turn[];
+};
+type Settings = Pick<State, "lang" | "furigana" | "romaji">;
+const mixedTitle = "5 Dakikalık Karma Alıştırma";
+const reviewTitle = "Hatalı Soruları Tekrar Et";
+const exerciseTitles = {
+  fill: "Boşluk Doldurma",
+  build: "Cümle Kurma",
+  type: "Yazma Pratiği",
+};
+
+function shuffled<T>(values: T[]) {
+  const result = [...values];
+  for (let i = result.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [result[i], result[j]] = [result[j], result[i]];
+  }
+  return result;
+}
+
+export function GrammarList({
+  lessons,
+  state,
+  start,
+}: {
+  lessons: Lesson[];
+  state: State;
+  start: (round: GrammarRound) => void;
+}) {
+  const { grammar } = state;
+  const completed = lessons.filter(
+    ({ id }) => grammar.lessons[id]?.completions > 0,
+  ).length;
+  const pending = lessons.flatMap((lesson) =>
+    lesson.exercises.flatMap((exercise) => {
+      const mistake = grammar.mistakes[exercise.id];
+      return mistake && mistake.streak < masteryTarget
+        ? [{ lesson, exercise }]
+        : [];
+    }),
+  );
+  function startMix() {
+    const turns = shuffled(lessons)
+      .slice(0, 10)
+      .map((lesson, index) => ({
+        lesson,
+        exercise: lesson.exercises[index % lesson.exercises.length],
+      }));
+    start({ kind: "mix", title: mixedTitle, turns });
+  }
+  return (
+    <section className="grammar-list" aria-label="Dil bilgisi dersleri">
+      <div className="grammar-overview panel">
+        <div className="row">
+          <strong>
+            {completed} / {lessons.length} ders tamamlandı
+          </strong>
+          <BookOpen size={20} aria-hidden="true" />
+        </div>
+        <progress
+          aria-label="Tamamlanan dersler"
+          max={lessons.length}
+          value={completed}
+        />
+        <button className="primary" onClick={startMix}>
+          <Clock3 size={20} /> {mixedTitle}
+        </button>
+        <button
+          className="grammar-secondary"
+          disabled={!pending.length}
+          onClick={() =>
+            start({ kind: "review", title: reviewTitle, turns: pending })
+          }
+        >
+          <RotateCcw size={19} /> {reviewTitle} <span>{pending.length}</span>
+        </button>
+        {pending.length > 0 && (
+          <small className="grammar-review-help">
+            Bir soru, art arda iki doğru cevaptan sonra listeden çıkar.
+          </small>
+        )}
+      </div>
+      <ol className="grammar-lessons">
+        {lessons.map((lesson, index) => {
+          const progress = grammar.lessons[lesson.id];
+          return (
+            <li key={lesson.id}>
+              <button
+                className="deck panel"
+                onClick={() =>
+                  start({
+                    kind: "lesson",
+                    title: lesson.title,
+                    turns: lesson.exercises.map((exercise) => ({
+                      lesson,
+                      exercise,
+                    })),
+                  })
+                }
+              >
+                <i aria-hidden="true">{index + 1}</i>
+                <div>
+                  <strong>{lesson.title}</strong>
+                  {progress && (
+                    <small>
+                      %
+                      {Math.round((progress.correct / progress.attempts) * 100)}{" "}
+                      doğruluk
+                    </small>
+                  )}
+                  {progress?.completions > 0 && (
+                    <span className="grammar-badge">Tamamlandı</span>
+                  )}
+                </div>
+                <ChevronRight size={19} />
+              </button>
+            </li>
+          );
+        })}
+      </ol>
+    </section>
+  );
+}
+
+function Reading({
+  value,
+  settings,
+}: {
+  value: GrammarText;
+  settings: Settings;
+}) {
+  const { text, furigana, romaji } = value;
+  return (
+    <span className="grammar-reading">
+      {settings.furigana && furigana && furigana !== text && (
+        <small lang="ja">{furigana}</small>
+      )}
+      <span lang={settings.lang === "jp" ? "ja" : "en"}>{text}</span>
+      {settings.romaji && romaji && <small lang="ja-Latn">{romaji}</small>}
+    </span>
+  );
+}
+
+function joinText(parts: GrammarText[], separator: string): GrammarText {
+  return {
+    text: parts.map(({ text }) => text).join(separator),
+    furigana: parts.every((part) => part.furigana)
+      ? parts.map((part) => part.furigana).join("")
+      : undefined,
+    romaji: parts.every((part) => part.romaji)
+      ? parts.map((part) => part.romaji).join(" ")
+      : undefined,
+  };
+}
+
+function solution(exercise: Exercise, settings: Settings): GrammarText {
+  if (exercise.type === "type") return exercise.answer;
+  if (exercise.type === "build") {
+    return joinText(
+      exercise.order.map((id) => exercise.chips[id]),
+      settings.lang === "jp" ? "" : " ",
+    );
+  }
+  const option = exercise.options[exercise.answer];
+  const { sentence } = exercise;
+  return {
+    text: sentence.text.replace("___", option.text),
+    furigana: sentence.furigana?.replace("___", option.furigana ?? option.text),
+    romaji: sentence.romaji?.replace("___", option.romaji ?? option.text),
+  };
+}
+
+export function GrammarSession({
+  round,
+  state,
+  change,
+  close,
+  guided = false,
+}: {
+  round: GrammarRound;
+  state: State;
+  change: Change;
+  close: () => void;
+  guided?: boolean;
+}) {
+  const [intro, setIntro] = useDraft("intro", round.kind === "lesson");
+  const [index, setIndex] = useDraft("index", 0);
+  const [score, setScore] = useDraft("score", 0);
+  const turn = round.turns[index];
+  const heading = useRef<HTMLHeadingElement>(null);
+  useEffect(() => {
+    window.scrollTo(0, 0);
+    heading.current?.focus({ preventScroll: true });
+  }, [intro, index]);
+
+  if (!turn)
+    return (
+      <section className="session items-center justify-center text-center">
+        <CheckCircle2 size={64} color="var(--accent)" />
+        <h1 ref={heading} tabIndex={-1}>
+          {round.kind === "lesson"
+            ? "Ders tamamlandı!"
+            : "Alıştırma tamamlandı!"}
+        </h1>
+        <p>
+          {score} / {round.turns.length} doğru · %
+          {Math.round((score / round.turns.length) * 100)} doğruluk
+        </p>
+        <button className="primary" onClick={close}>
+          {guided ? "Yola dön" : "Derslere dön"} <ArrowRight size={20} />
+        </button>
+      </section>
+    );
+
+  const { lesson, exercise } = turn;
+  async function record(correct: boolean) {
+    const completed =
+      round.kind === "lesson" && index === round.turns.length - 1;
+    if (
+      !(await change(
+        (current) => ({
+          ...current,
+          grammar: recordAnswer(
+            current.grammar,
+            lesson.id,
+            exercise.id,
+            correct,
+            completed,
+          ),
+          activity: recordActivity(current.activity, state.lang),
+        }),
+        index === round.turns.length - 1,
+        index,
+      ))
+    )
+      return false;
+    if (correct) setScore((score) => score + 1);
+    return true;
+  }
+  return (
+    <section className="session grammar-session">
+      <div className="row grammar-session-bar">
+        <button
+          className="square"
+          aria-label={guided ? "Yola dön" : "Dil bilgisi derslerine dön"}
+          onClick={close}
+        >
+          <X />
+        </button>
+        <strong>{round.title}</strong>
+        {!intro && (
+          <span>
+            {index + 1} / {round.turns.length}
+          </span>
+        )}
+      </div>
+      <SilentToggle {...{ state, change }} />
+      {!intro && (
+        <progress
+          aria-label="Alıştırma ilerlemesi"
+          max={round.turns.length}
+          value={index}
+        />
+      )}
+      {state.lang === "jp" && <Options state={state} change={change} />}
+      {intro ? (
+        <>
+          <article className="panel grammar-intro">
+            <h1 ref={heading} tabIndex={-1}>
+              Konu anlatımı
+            </h1>
+            <p>{lesson.explanation}</p>
+            <div className="grammar-formula">
+              {lesson.formula}
+              {state.romaji && lesson.formulaRomaji && (
+                <small>{lesson.formulaRomaji}</small>
+              )}
+            </div>
+            <h2>Örnekler</h2>
+            <ul>
+              {lesson.examples.map((example) => (
+                <li key={example.text}>
+                  <Reading value={example} settings={state} />
+                  <small>{example.translation}</small>
+                  <ListenButton text={example.text} lang={state.lang} />
+                </li>
+              ))}
+            </ul>
+          </article>
+          <button
+            className="primary grammar-start"
+            onClick={() => setIntro(false)}
+          >
+            Alıştırmaya Başla <ArrowRight size={20} />
+          </button>
+        </>
+      ) : (
+        <Question
+          key={exercise.id}
+          {...{ exercise, state, record, heading }}
+          next={() => setIndex((index) => index + 1)}
+          last={index === round.turns.length - 1}
+          context={round.kind !== "lesson" ? lesson.title : undefined}
+        />
+      )}
+    </section>
+  );
+}
+
+function Question({
+  exercise,
+  state,
+  record,
+  next,
+  heading,
+  context,
+  last,
+}: {
+  exercise: Exercise;
+  state: State;
+  record: (correct: boolean) => Promise<boolean>;
+  next: () => void;
+  heading: RefObject<HTMLHeadingElement | null>;
+  context?: string;
+  last: boolean;
+}) {
+  const [placed, place] = useDraft<number[]>(exercise.id + "placed", []);
+  const [typed, type] = useDraft(exercise.id + "typed", "");
+  const [result, setResult] = useDraft<
+    { correct: boolean; choice?: number } | undefined
+  >(exercise.id + "result", undefined);
+  const [order] = useDraft(exercise.id + "options", () =>
+    shuffled([0, 1, 2, 3]),
+  );
+  const [saving, setSaving] = useState(false);
+  const submitting = useRef(false);
+  const nextButton = useRef<HTMLButtonElement>(null);
+  const locked = saving || !!result;
+  useEffect(() => {
+    if (result) {
+      nextButton.current?.focus({ preventScroll: true });
+      nextButton.current?.scrollIntoView({ block: "nearest" });
+    }
+  }, [result]);
+
+  async function submit(correct: boolean, choice?: number) {
+    if (submitting.current || result) return;
+    submitting.current = true;
+    setSaving(true);
+    try {
+      if (await record(correct)) setResult({ correct, choice });
+    } finally {
+      submitting.current = false;
+      setSaving(false);
+    }
+  }
+
+  let controls: ReactNode;
+  if (exercise.type === "fill") {
+    controls = (
+      <div className="grammar-choices">
+        {order.map((index) => (
+          <button
+            key={index}
+            disabled={locked}
+            data-mark={
+              result &&
+              (index === exercise.answer
+                ? "correct"
+                : index === result.choice
+                  ? "incorrect"
+                  : undefined)
+            }
+            onClick={() => submit(index === exercise.answer, index)}
+          >
+            <Reading value={exercise.options[index]} settings={state} />
+          </button>
+        ))}
+      </div>
+    );
+  } else if (exercise.type === "build") {
+    controls = (
+      <div className="grammar-build">
+        <div className="grammar-built" role="group" aria-label="Kurulan cümle">
+          {placed.length === 0 && <small>Sözcükleri sırayla seç.</small>}
+          {placed.map((id) => (
+            <button
+              key={id}
+              disabled={locked}
+              onClick={() => place(placed.filter((chip) => chip !== id))}
+            >
+              <Reading value={exercise.chips[id]} settings={state} />
+            </button>
+          ))}
+        </div>
+        <div className="grammar-bank" role="group" aria-label="Sözcükler">
+          {exercise.chips.map((chip, index) => (
+            <button
+              key={index}
+              disabled={locked || placed.includes(index)}
+              onClick={() => place([...placed, index])}
+            >
+              <Reading value={chip} settings={state} />
+            </button>
+          ))}
+        </div>
+        {!result && (
+          <div className="grammar-actions">
+            <button
+              className="grammar-secondary"
+              disabled={locked || !placed.length}
+              onClick={() => place([])}
+            >
+              Temizle
+            </button>
+            <button
+              className="primary"
+              disabled={locked || placed.length < exercise.order.length}
+              onClick={() => submit(isBuiltAnswer(exercise, placed))}
+            >
+              Kontrol Et
+            </button>
+          </div>
+        )}
+      </div>
+    );
+  } else {
+    controls = (
+      <form
+        className="grammar-typing"
+        onSubmit={(event) => {
+          event.preventDefault();
+          if (typed.trim())
+            void submit(isTypedAnswer(exercise, typed, state.lang));
+        }}
+      >
+        <label htmlFor="grammar-answer">Cevabın</label>
+        <input
+          id="grammar-answer"
+          autoComplete="off"
+          autoCapitalize="off"
+          spellCheck={false}
+          enterKeyHint="done"
+          value={typed}
+          readOnly={locked}
+          onChange={(event) => type(event.target.value)}
+        />
+        {state.lang === "jp" && (
+          <small>Kana, kanji veya romaji kullanabilirsin.</small>
+        )}
+        {!result && (
+          <button
+            type="submit"
+            className="primary"
+            disabled={locked || !typed.trim()}
+          >
+            Kontrol Et
+          </button>
+        )}
+      </form>
+    );
+  }
+
+  return (
+    <>
+      <div className="panel grammar-question">
+        {context && <small>{context}</small>}
+        <h1 ref={heading} tabIndex={-1}>
+          {exerciseTitles[exercise.type]}
+        </h1>
+        <p>{exercise.prompt}</p>
+        {exercise.type === "fill" && (
+          <Reading value={exercise.sentence} settings={state} />
+        )}
+      </div>
+      <div className="grammar-controls">
+        {controls}
+        <div aria-live="polite" aria-atomic="true">
+          {result && (
+            <div
+              className="panel grammar-feedback"
+              data-mark={result.correct ? "correct" : "incorrect"}
+            >
+              <strong>{result.correct ? "Doğru!" : "Bu kez olmadı."}</strong>
+              {!result.correct && (
+                <Reading value={solution(exercise, state)} settings={state} />
+              )}
+              <p>{exercise.feedback}</p>
+            </div>
+          )}
+        </div>
+        {result && (
+          <button ref={nextButton} className="primary" onClick={next}>
+            {last ? "Sonucu Gör" : "Devam Et"} <ArrowRight size={20} />
+          </button>
+        )}
+      </div>
+    </>
+  );
+}

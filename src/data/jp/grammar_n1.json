@@ -1,0 +1,1090 @@
+[
+  {
+    "id": "jp/n1-unique",
+    "title": "〜ならでは · Ancak ona özgü",
+    "formula": "Ad + ならではの + ad · ad + ならではだ",
+    "explanation": "Bir liman kentindeki sabah pazarı, balıkçı teknelerinin gelişiyle şekilleniyorsa 港町ならではの風景 diyebilirsin. O görüntüyü başkasında kolay kolay bulamayacağını vurguluyorsun.",
+    "examples": [
+      {
+        "text": "この細やかな案内は、地元のガイドならではだ。",
+        "furigana": "このこまやかなあんないは、じもとのガイドならではだ。",
+        "romaji": "kono komayaka na annai wa, jimoto no gaido naradewa da.",
+        "translation": "Bu incelikli anlatım ancak yerel bir rehberden çıkar."
+      },
+      {
+        "text": "雪国ならではの工夫で、玄関を二重にした。",
+        "furigana": "ゆきぐにならではのくふうで、げんかんをにじゅうにした。",
+        "romaji": "yukiguni naradewa no kufuu de, genkan o nijuu ni shita.",
+        "translation": "Karlı bölgelere özgü bir çözüm olarak girişi çift kapılı yaptılar."
+      },
+      {
+        "text": "使い込んだ木材ならではの艶が美しい。",
+        "furigana": "つかいこんだもくざいならではのつやがうつくしい。",
+        "romaji": "tsukaikonda mokuzai naradewa no tsuya ga utsukushii.",
+        "translation": "Yıllarca kullanılmış ahşaba özgü parlaklık çok güzel."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n1-unique/1",
+        "type": "fill",
+        "prompt": "“Bu yöntem deneyimli bir zanaatkâra özgü.”",
+        "sentence": {
+          "text": "熟練の職人___やり方だ。",
+          "furigana": "じゅくれんのしょくにん___やりかただ。",
+          "romaji": "jukuren no shokunin ___ yarikata da."
+        },
+        "options": [
+          {
+            "text": "にとどまらず",
+            "furigana": "にとどまらず",
+            "romaji": "ni todomarazu"
+          },
+          {
+            "text": "ならではの",
+            "furigana": "ならではの",
+            "romaji": "naradewa no"
+          },
+          {
+            "text": "いかんで",
+            "furigana": "いかんで",
+            "romaji": "ikan de"
+          },
+          {
+            "text": "を余儀なくされる",
+            "furigana": "をよぎなくされる",
+            "romaji": "o yoginaku sareru"
+          }
+        ],
+        "answer": 1,
+        "feedback": "Öne çıkan şey zanaatkârın deneyiminden gelen yöntem. Arkasından やり方 adı geldiği için ならではの de."
+      },
+      {
+        "id": "jp/n1-unique/2",
+        "type": "fill",
+        "prompt": "“Bu uğultu ancak sahile yakın bir kentte duyulur.”",
+        "sentence": {
+          "text": "この響きは海辺の町___。",
+          "furigana": "このひびきはうみべのまち___。",
+          "romaji": "kono hibiki wa umibe no machi ___."
+        },
+        "options": [
+          {
+            "text": "ともなると",
+            "furigana": "ともなると",
+            "romaji": "tomo naru to"
+          },
+          {
+            "text": "次第で",
+            "furigana": "しだいで",
+            "romaji": "shidai de"
+          },
+          {
+            "text": "ならではだ",
+            "furigana": "ならではだ",
+            "romaji": "naradewa da"
+          },
+          {
+            "text": "べくだ",
+            "furigana": "べくだ",
+            "romaji": "beku da"
+          }
+        ],
+        "answer": 2,
+        "feedback": "海辺の町ならではだ ile sesi o kente has bir deneyim olarak öne çıkarıyorsun."
+      },
+      {
+        "id": "jp/n1-unique/3",
+        "type": "build",
+        "prompt": "“Buraya özgü bir tat peşine düştüler.”",
+        "chips": [
+          {
+            "text": "味を求めた。",
+            "furigana": "あじをもとめた。",
+            "romaji": "aji o motometa."
+          },
+          {
+            "text": "ならではの",
+            "furigana": "ならではの",
+            "romaji": "naradewa no"
+          },
+          {
+            "text": "この土地",
+            "furigana": "このとち",
+            "romaji": "kono tochi"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "feedback": "この土地 neresi olduğunu, ならではの味 ise neden özellikle orada arandığını anlatıyor."
+      },
+      {
+        "id": "jp/n1-unique/4",
+        "type": "type",
+        "prompt": "“Geleneksel hanlara özgü bir cazibesi var.” 旅館 ile başla ve 魅力がある ile bitir.",
+        "answer": {
+          "text": "旅館ならではの魅力がある。",
+          "furigana": "りょかんならではのみりょくがある。",
+          "romaji": "ryokan naradewa no miryoku ga aru."
+        },
+        "acceptedAnswers": [],
+        "feedback": "ならではの, 魅力’yu 旅館’a özgü kılıyor. Sıradan bir otelde aynı deneyimi bulmak zor olabilir."
+      }
+    ]
+  },
+  {
+    "id": "jp/n1-compelled",
+    "title": "〜を余儀なくされる · Mecbur bırakılmak",
+    "formula": "Eylem adı + を余儀なくされる",
+    "explanation": "Sel yüzünden tahliyeye mecbur kalanları 避難を余儀なくされた diye anlatabilirsin. Haber dilinde koşulların bir kişi ya da kurumu istemediği bir adımı atmaya ittiğini gösterir. Kalıbın önüne “tahliye” gibi eylem adı gelir.",
+    "examples": [
+      {
+        "text": "豪雨で住民は避難を余儀なくされた。",
+        "furigana": "ごううでじゅうみんはひなんをよぎなくされた。",
+        "romaji": "gouu de juumin wa hinan o yoginaku sareta.",
+        "translation": "Şiddetli yağmur yüzünden bölge sakinleri tahliye edilmek zorunda kaldı."
+      },
+      {
+        "text": "観客の安全を考え、主催者は公演の中止を余儀なくされた。",
+        "furigana": "かんきゃくのあんぜんをかんがえ、しゅさいしゃはこうえんのちゅうしをよぎなくされた。",
+        "romaji": "kankyaku no anzen o kangae, shusaisha wa kouen no chuushi o yoginaku sareta.",
+        "translation": "Seyirci güvenliği nedeniyle organizatörler gösteriyi iptal etmek zorunda kaldı."
+      },
+      {
+        "text": "部品不足で工場は操業の縮小を余儀なくされた。",
+        "furigana": "ぶひんぶそくでこうじょうはそうぎょうのしゅくしょうをよぎなくされた。",
+        "romaji": "buhin busoku de koujou wa sougyou no shukushou o yoginaku sareta.",
+        "translation": "Parça eksikliği fabrikayı üretimi azaltmaya mecbur bıraktı."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n1-compelled/1",
+        "type": "fill",
+        "prompt": "“Hasar yüzünden şirket dükkânı kapatmak zorunda kaldı.”",
+        "sentence": {
+          "text": "被害が大きく、会社は店舗の閉鎖___。",
+          "furigana": "ひがいがおおきく、かいしゃはてんぽのへいさ___。",
+          "romaji": "higai ga ookiku, kaisha wa tenpo no heisa ___."
+        },
+        "options": [
+          {
+            "text": "にとどまらなかった",
+            "furigana": "にとどまらなかった",
+            "romaji": "ni todomaranakatta"
+          },
+          {
+            "text": "を禁じ得なかった",
+            "furigana": "をきんじえなかった",
+            "romaji": "o kinjienakatta"
+          },
+          {
+            "text": "を余儀なくされた",
+            "furigana": "をよぎなくされた",
+            "romaji": "o yoginaku sareta"
+          },
+          {
+            "text": "ならではだった",
+            "furigana": "ならではだった",
+            "romaji": "naradewa datta"
+          }
+        ],
+        "answer": 2,
+        "feedback": "閉鎖 burada kapatma eyleminin adı. を余儀なくされた şirketin koşullar yüzünden bu adımı attığını söylüyor."
+      },
+      {
+        "id": "jp/n1-compelled/2",
+        "type": "fill",
+        "prompt": "“Kar yüzünden otobüs seferleri askıya alınmak zorunda kalacak.”",
+        "sentence": {
+          "text": "大雪が続けば、バス会社は運休___だろう。",
+          "furigana": "おおゆきがつづけば、バスがいしゃはうんきゅう___だろう。",
+          "romaji": "ooyuki ga tsuzukeba, basu gaisha wa unkyuu ___ darou."
+        },
+        "options": [
+          {
+            "text": "てやまない",
+            "furigana": "てやまない",
+            "romaji": "te yamanai"
+          },
+          {
+            "text": "ともなる",
+            "furigana": "ともなる",
+            "romaji": "tomo naru"
+          },
+          {
+            "text": "べくある",
+            "furigana": "べくある",
+            "romaji": "beku aru"
+          },
+          {
+            "text": "を余儀なくされる",
+            "furigana": "をよぎなくされる",
+            "romaji": "o yoginaku sareru"
+          }
+        ],
+        "answer": 3,
+        "feedback": "運休, seferleri durdurma eyleminin adı. Kar devam ederse şirketin buna mecbur kalacağını anlatıyorsun."
+      },
+      {
+        "id": "jp/n1-compelled/3",
+        "type": "build",
+        "prompt": "“Şiddetli rüzgâr nedeniyle güzergâhı değiştirmek zorunda kaldık.”",
+        "chips": [
+          {
+            "text": "余儀なくされた。",
+            "furigana": "よぎなくされた。",
+            "romaji": "yoginaku sareta."
+          },
+          {
+            "text": "経路の変更を",
+            "furigana": "けいろのへんこうを",
+            "romaji": "keiro no henkou o"
+          },
+          {
+            "text": "強風のため",
+            "furigana": "きょうふうのため",
+            "romaji": "kyoufuu no tame"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "feedback": "Önce koşulu, sonra dayatılan değişikliği söyle. 経路の変更を tam bu ikinci bölümü kuruyor."
+      },
+      {
+        "id": "jp/n1-compelled/4",
+        "type": "type",
+        "prompt": "“Ertelemek zorunda kaldık.” 延期 eylem adını ve を余儀なくされた kalıbını kullan.",
+        "answer": {
+          "text": "延期を余儀なくされた。",
+          "furigana": "えんきをよぎなくされた。",
+          "romaji": "enki o yoginaku sareta."
+        },
+        "acceptedAnswers": [],
+        "feedback": "延期’nin arkasına を koy. された, koşulların bizi mecbur bıraktığı geçmiş durumu anlatıyor."
+      }
+    ]
+  },
+  {
+    "id": "jp/n1-regardless",
+    "title": "〜いかんにかかわらず · Nasıl olursa olsun",
+    "formula": "Ad + のいかんにかかわらず · bazı adlarda の kullanılmayabilir",
+    "explanation": "Bir kurum sonuç ne çıkarsa çıksın raporu yayımlayacaksa 結果のいかんにかかわらず der. Karar, sözünü ettiğin şeyin nasıl sonuçlanacağına bağlanmıyor. Duyuru, sözleşme ve yönetmeliklerde karşına çıkabilir.",
+    "examples": [
+      {
+        "text": "理由のいかんにかかわらず、無断での転載は認めない。",
+        "furigana": "りゆうのいかんにかかわらず、むだんでのてんさいはみとめない。",
+        "romaji": "riyuu no ikan ni kakawarazu, mudan de no tensai wa mitomenai.",
+        "translation": "Gerekçe ne olursa olsun, izinsiz yeniden yayımlamaya izin verilmez."
+      },
+      {
+        "text": "採否のいかんにかかわらず、応募者全員に連絡する。",
+        "furigana": "さいひのいかんにかかわらず、おうぼしゃぜんいんにれんらくする。",
+        "romaji": "saihi no ikan ni kakawarazu, oubosha zen'in ni renraku suru.",
+        "translation": "Kabul edilip edilmediğine bakılmaksızın bütün adaylara haber verilecek."
+      },
+      {
+        "text": "規模のいかんにかかわらず、事故は記録される。",
+        "furigana": "きぼのいかんにかかわらず、じこはきろくされる。",
+        "romaji": "kibo no ikan ni kakawarazu, jiko wa kiroku sareru.",
+        "translation": "Büyüklüğü ne olursa olsun kazalar kayda alınır."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n1-regardless/1",
+        "type": "fill",
+        "prompt": "“Sonuç ne olursa olsun toplantı tutanağını paylaşacağız.”",
+        "sentence": {
+          "text": "結果の___、議事録を共有します。",
+          "furigana": "けっかの___、ぎじろくをきょうゆうします。",
+          "romaji": "kekka no ___, gijiroku o kyouyuu shimasu."
+        },
+        "options": [
+          {
+            "text": "いかんによっては",
+            "furigana": "いかんによっては",
+            "romaji": "ikan ni yotte wa"
+          },
+          {
+            "text": "次第で",
+            "furigana": "しだいで",
+            "romaji": "shidai de"
+          },
+          {
+            "text": "いかん次第では",
+            "furigana": "いかんしだいでは",
+            "romaji": "ikan shidai de wa"
+          },
+          {
+            "text": "いかんにかかわらず",
+            "furigana": "いかんにかかわらず",
+            "romaji": "ikan ni kakawarazu"
+          }
+        ],
+        "answer": 3,
+        "feedback": "Tutanağın paylaşılması sonuca bağlı değil. いかんにかかわらず her sonucu kapsıyor."
+      },
+      {
+        "id": "jp/n1-regardless/2",
+        "type": "fill",
+        "prompt": "“Gerekçe ne olursa olsun, önceden haber verin.”",
+        "sentence": {
+          "text": "事情___、事前に連絡してください。",
+          "furigana": "じじょう___、じぜんにれんらくしてください。",
+          "romaji": "jijou ___, jizen ni renraku shite kudasai."
+        },
+        "options": [
+          {
+            "text": "のいかんにかかわらず",
+            "furigana": "のいかんにかかわらず",
+            "romaji": "no ikan ni kakawarazu"
+          },
+          {
+            "text": "にとどまらず",
+            "furigana": "にとどまらず",
+            "romaji": "ni todomarazu"
+          },
+          {
+            "text": "ならではで",
+            "furigana": "ならではで",
+            "romaji": "naradewa de"
+          },
+          {
+            "text": "ともなれば",
+            "furigana": "ともなれば",
+            "romaji": "tomo nareba"
+          }
+        ],
+        "answer": 0,
+        "feedback": "事情のいかんにかかわらず, durumunuzun nasıl olduğuna bakmadan herkes için aynı isteği dile getiriyor."
+      },
+      {
+        "id": "jp/n1-regardless/3",
+        "type": "build",
+        "prompt": "“Hava nasıl olursa olsun kontrol çalışması yapılacak.”",
+        "chips": [
+          {
+            "text": "点検を行う。",
+            "furigana": "てんけんをおこなう。",
+            "romaji": "tenken o okonau."
+          },
+          {
+            "text": "いかんにかかわらず",
+            "furigana": "いかんにかかわらず",
+            "romaji": "ikan ni kakawarazu"
+          },
+          {
+            "text": "天候の",
+            "furigana": "てんこうの",
+            "romaji": "tenkou no"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "feedback": "Önce 天候の ile hangi değişkenden söz ettiğini söyle. Hava nasıl olursa olsun geçerli olan eylemi sona koy."
+      },
+      {
+        "id": "jp/n1-regardless/4",
+        "type": "type",
+        "prompt": "“Sebebi ne olursa olsun kabul etmiyoruz.” 理由の ile başla ve 認めない ile bitir.",
+        "answer": {
+          "text": "理由のいかんにかかわらず認めない。",
+          "furigana": "りゆうのいかんにかかわらずみとめない。",
+          "romaji": "riyuu no ikan ni kakawarazu mitomenai."
+        },
+        "acceptedAnswers": [],
+        "feedback": "理由のいかんにかかわらず her türlü gerekçeyi kapsıyor. 認めない istisnasız uygulanan kararı belirtiyor."
+      }
+    ]
+  },
+  {
+    "id": "jp/n1-at-that-point",
+    "title": "〜ともなると · O düzeye gelince",
+    "formula": "Ad + ともなると · fiilin sözlük biçimi + ともなると",
+    "explanation": "Bir dükkânı tek başına açmakla zincir işletmek aynı ölçekte işler değil. 全国展開ともなると dersen ulusal ölçeğe çıkınca sorumluluk gibi şeylerin nasıl değiştiğini anlatmaya hazırlanıyorsun.",
+    "examples": [
+      {
+        "text": "全国大会ともなると、観客の数が桁違いだ。",
+        "furigana": "ぜんこくたいかいともなると、かんきゃくのかずがけたちがいだ。",
+        "romaji": "zenkoku taikai tomo naru to, kankyaku no kazu ga ketachigai da.",
+        "translation": "İş ulusal turnuvaya gelince seyirci sayısı bambaşka bir düzeye çıkıyor."
+      },
+      {
+        "text": "家を買うともなると、将来の収入まで考える。",
+        "furigana": "いえをかうともなると、しょうらいのしゅうにゅうまでかんがえる。",
+        "romaji": "ie o kau tomo naru to, shourai no shuunyuu made kangaeru.",
+        "translation": "İş ev almaya gelince gelecekteki geliri bile hesaba katıyorsun."
+      },
+      {
+        "text": "市長ともなると、一つの発言の影響が大きい。",
+        "furigana": "しちょうともなると、ひとつのはつげんのえいきょうがおおきい。",
+        "romaji": "shichou tomo naru to, hitotsu no hatsugen no eikyou ga ookii.",
+        "translation": "Belediye başkanı olunca bir sözünün bile etkisi büyük oluyor."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n1-at-that-point/1",
+        "type": "fill",
+        "prompt": "“İş yurt dışı şubesi açmaya gelince yerel mevzuatı da incelemek lazım.”",
+        "sentence": {
+          "text": "海外に支店を出す___、現地の法律も調べる必要がある。",
+          "furigana": "かいがいにしてんをだす___、げんちのほうりつもしらべるひつようがある。",
+          "romaji": "kaigai ni shiten o dasu ___, genchi no houritsu mo shiraberu hitsuyou ga aru."
+        },
+        "options": [
+          {
+            "text": "ともなると",
+            "furigana": "ともなると",
+            "romaji": "tomo naru to"
+          },
+          {
+            "text": "を余儀なくされると",
+            "furigana": "をよぎなくされると",
+            "romaji": "o yoginaku sareru to"
+          },
+          {
+            "text": "極まりないと",
+            "furigana": "きわまりないと",
+            "romaji": "kiwamarinai to"
+          },
+          {
+            "text": "いかんにかかわらず",
+            "furigana": "いかんにかかわらず",
+            "romaji": "ikan ni kakawarazu"
+          }
+        ],
+        "answer": 0,
+        "feedback": "支店を出す, ölçeğin büyüdüğü aşama. ともなると sonrasındaki yeni gereklilikleri ortaya çıkarıyor."
+      },
+      {
+        "id": "jp/n1-at-that-point/2",
+        "type": "fill",
+        "prompt": "“İş zirve toplantısı düzeyine vardığında güvenlik başka boyuta geçiyor.”",
+        "sentence": {
+          "text": "首脳会議___、警備の規模が違う。",
+          "furigana": "しゅのうかいぎ___、けいびのきぼがちがう。",
+          "romaji": "shunou kaigi ___, keibi no kibo ga chigau."
+        },
+        "options": [
+          {
+            "text": "にとどまらず",
+            "furigana": "にとどまらず",
+            "romaji": "ni todomarazu"
+          },
+          {
+            "text": "ともなると",
+            "furigana": "ともなると",
+            "romaji": "tomo naru to"
+          },
+          {
+            "text": "ならではの",
+            "furigana": "ならではの",
+            "romaji": "naradewa no"
+          },
+          {
+            "text": "べく",
+            "furigana": "べく",
+            "romaji": "beku"
+          }
+        ],
+        "answer": 1,
+        "feedback": "首脳会議, karşılaştırdığın yüksek düzey. Kalıptan sonra güvenliğin ölçeğinde nelerin değiştiğini söylüyorsun."
+      },
+      {
+        "id": "jp/n1-at-that-point/3",
+        "type": "build",
+        "prompt": "“İş yüz kişilik bir organizasyona gelince görev paylaşımı önem kazanıyor.”",
+        "chips": [
+          {
+            "text": "役割分担が大切だ。",
+            "furigana": "やくわりぶんたんがたいせつだ。",
+            "romaji": "yakuwari buntan ga taisetsu da."
+          },
+          {
+            "text": "ともなると",
+            "furigana": "ともなると",
+            "romaji": "tomo naru to"
+          },
+          {
+            "text": "百人規模の催し",
+            "furigana": "ひゃくにんきぼのもよおし",
+            "romaji": "hyakunin kibo no moyooshi"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "feedback": "百人規模 büyüklüğü baştan kuruyor. ともなると ile görev paylaşımının o ölçekte önem kazandığını bağlıyorsun."
+      },
+      {
+        "id": "jp/n1-at-that-point/4",
+        "type": "type",
+        "prompt": "“İş final maçına gelince gerilim farklı oluyor.” 決勝戦 ile başla ve 緊張感が違う ile bitir.",
+        "answer": {
+          "text": "決勝戦ともなると緊張感が違う。",
+          "furigana": "けっしょうせんともなるときんちょうかんがちがう。",
+          "romaji": "kesshousen tomo naru to kinchoukan ga chigau."
+        },
+        "acceptedAnswers": [],
+        "feedback": "決勝戦, turnuvanın daha yüksek baskılı aşaması. ともなると o aşamanın farkını öne çıkarıyor."
+      }
+    ]
+  },
+  {
+    "id": "jp/n1-deep-wish",
+    "title": "〜てやまない · İçtenlikle ve hep dilemek",
+    "formula": "Duygu veya dilek fiilinin て biçimi + やまない",
+    "explanation": "Bir veda konuşmasında ご活躍を願ってやみません dersen “başarılı olmanızı yürekten diliyorum” anlamı çıkar. Bu kalıbı 祈る, 願う ve 愛する gibi güçlü, süren duygularla kullan.",
+    "examples": [
+      {
+        "text": "皆さんのご健康を願ってやみません。",
+        "furigana": "みなさんのごけんこうをねがってやみません。",
+        "romaji": "minasan no gokenkou o negatte yamimasen.",
+        "translation": "Hepinizin sağlıklı olmasını yürekten diliyorum."
+      },
+      {
+        "text": "彼女はこの町の風景を愛してやまなかった。",
+        "furigana": "かのじょはこのまちのふうけいをあいしてやまなかった。",
+        "romaji": "kanojo wa kono machi no fuukei o aishite yamanakatta.",
+        "translation": "Bu kasabanın manzarasına hep büyük bir sevgi duydu."
+      },
+      {
+        "text": "一日も早い復興を祈ってやまない。",
+        "furigana": "いちにちもはやいふっこうをいのってやまない。",
+        "romaji": "ichinichi mo hayai fukkou o inotte yamanai.",
+        "translation": "Bölgenin bir an önce toparlanmasını yürekten diliyorum."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n1-deep-wish/1",
+        "type": "fill",
+        "prompt": "“Projenin başarılı olmasını yürekten diliyorum.”",
+        "sentence": {
+          "text": "事業の成功を願って___。",
+          "furigana": "じぎょうのせいこうをねがって___。",
+          "romaji": "jigyou no seikou o negatte ___."
+        },
+        "options": [
+          {
+            "text": "とどまらない",
+            "furigana": "とどまらない",
+            "romaji": "todomaranai"
+          },
+          {
+            "text": "やまない",
+            "furigana": "やまない",
+            "romaji": "yamanai"
+          },
+          {
+            "text": "べきでない",
+            "furigana": "べきでない",
+            "romaji": "beki de nai"
+          },
+          {
+            "text": "しかたない",
+            "furigana": "しかたない",
+            "romaji": "shikatanai"
+          }
+        ],
+        "answer": 1,
+        "feedback": "願ってやまない bir anlık istekten daha güçlü, devam eden bir dilek anlatıyor."
+      },
+      {
+        "id": "jp/n1-deep-wish/2",
+        "type": "fill",
+        "prompt": "“Dedenin o dağları ne kadar çok sevdiği vurgulanıyor.”",
+        "sentence": {
+          "text": "祖父はあの山々を___やまなかった。",
+          "furigana": "そふはあのやまやまを___やまなかった。",
+          "romaji": "sofu wa ano yamayama o ___ yamanakatta."
+        },
+        "options": [
+          {
+            "text": "愛する",
+            "furigana": "あいする",
+            "romaji": "aisuru"
+          },
+          {
+            "text": "愛せば",
+            "furigana": "あいせば",
+            "romaji": "aiseba"
+          },
+          {
+            "text": "愛して",
+            "furigana": "あいして",
+            "romaji": "aishite"
+          },
+          {
+            "text": "愛さず",
+            "furigana": "あいさず",
+            "romaji": "aisazu"
+          }
+        ],
+        "answer": 2,
+        "feedback": "愛する fiilini て biçimine getir. 愛してやまなかった deden hayattayken süren sevgiyi anlatıyor."
+      },
+      {
+        "id": "jp/n1-deep-wish/3",
+        "type": "build",
+        "prompt": "“Çocukların mutlu olmasını yürekten diliyoruz.”",
+        "chips": [
+          {
+            "text": "やみません。",
+            "furigana": "やみません。",
+            "romaji": "yamimasen."
+          },
+          {
+            "text": "幸せを祈って",
+            "furigana": "しあわせをいのって",
+            "romaji": "shiawase o inotte"
+          },
+          {
+            "text": "子供たちの",
+            "furigana": "こどもたちの",
+            "romaji": "kodomotachi no"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "feedback": "祈って duyguyu adlandırıyor, やみません kibar bir konuşmada onun sürekliliğini hissettiriyor."
+      },
+      {
+        "id": "jp/n1-deep-wish/4",
+        "type": "type",
+        "prompt": "“Barışı yürekten diliyorum.” 平和を祈って ile başla ve やまない ile tamamla.",
+        "answer": {
+          "text": "平和を祈ってやまない。",
+          "furigana": "へいわをいのってやまない。",
+          "romaji": "heiwa o inotte yamanai."
+        },
+        "acceptedAnswers": [],
+        "feedback": "祈ってやまない, barışın gelmesini içten ve sürekli olarak dilediğini söylüyor."
+      }
+    ]
+  },
+  {
+    "id": "jp/n1-extreme",
+    "title": "〜極まりない · Son derece, haddinden fazla",
+    "formula": "Genellikle な sıfatı kökü + 極まりない",
+    "explanation": "Hiç düşünmeden ağır bir suçlama yapmak için 無責任極まりない diyebilirsin. Burada konuşan kişi davranışı sertçe kınıyor. 極まりない’yi her sıfatın arkasına getirme, 失礼 ve 危険 gibi yerleşik kullanımlarla öğren.",
+    "examples": [
+      {
+        "text": "根拠のない非難は失礼極まりない。",
+        "furigana": "こんきょのないひなんはしつれいきわまりない。",
+        "romaji": "konkyo no nai hinan wa shitsurei kiwamarinai.",
+        "translation": "Dayanaksız suçlamada bulunmak son derece saygısızca."
+      },
+      {
+        "text": "柵のない場所で作業するのは危険極まりない。",
+        "furigana": "さくのないばしょでさぎょうするのはきけんきわまりない。",
+        "romaji": "saku no nai basho de sagyou suru no wa kiken kiwamarinai.",
+        "translation": "Korkuluk olmayan yerde çalışmak son derece tehlikeli."
+      },
+      {
+        "text": "警告を無視するとは、無責任極まりない。",
+        "furigana": "けいこくをむしするとは、むせきにんきわまりない。",
+        "romaji": "keikoku o mushi suru to wa, musekinin kiwamarinai.",
+        "translation": "Uyarıyı yok saymak son derece sorumsuzca."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n1-extreme/1",
+        "type": "fill",
+        "prompt": "“Açıkça hakaret etmek son derece kaba.”",
+        "sentence": {
+          "text": "面と向かって侮辱するとは、失礼___。",
+          "furigana": "めんとむかってぶじょくするとは、しつれい___。",
+          "romaji": "men to mukatte bujoku suru to wa, shitsurei ___."
+        },
+        "options": [
+          {
+            "text": "にとどまらず",
+            "furigana": "にとどまらず",
+            "romaji": "ni todomarazu"
+          },
+          {
+            "text": "してやまない",
+            "furigana": "してやまない",
+            "romaji": "shite yamanai"
+          },
+          {
+            "text": "極まりない",
+            "furigana": "きわまりない",
+            "romaji": "kiwamarinai"
+          },
+          {
+            "text": "ともなると",
+            "furigana": "ともなると",
+            "romaji": "tomo naru to"
+          }
+        ],
+        "answer": 2,
+        "feedback": "失礼極まりない, davranışın kabalığı hakkında sert bir yargı bildiriyor."
+      },
+      {
+        "id": "jp/n1-extreme/2",
+        "type": "fill",
+        "prompt": "“Karanlıkta bariyersiz çalışmak son derece tehlikeli.”",
+        "sentence": {
+          "text": "暗い場所で柵もなく作業するのは___極まりない。",
+          "furigana": "くらいばしょでさくもなくさぎょうするのは___きわまりない。",
+          "romaji": "kurai basho de saku mo naku sagyou suru no wa ___ kiwamarinai."
+        },
+        "options": [
+          {
+            "text": "危険な",
+            "furigana": "きけんな",
+            "romaji": "kiken na"
+          },
+          {
+            "text": "危険に",
+            "furigana": "きけんに",
+            "romaji": "kiken ni"
+          },
+          {
+            "text": "危険だ",
+            "furigana": "きけんだ",
+            "romaji": "kiken da"
+          },
+          {
+            "text": "危険",
+            "furigana": "きけん",
+            "romaji": "kiken"
+          }
+        ],
+        "answer": 3,
+        "feedback": "Bu yerleşik ifadede 危険’in kökünü kullan. な eklemeden 危険極まりない de."
+      },
+      {
+        "id": "jp/n1-extreme/3",
+        "type": "build",
+        "prompt": "“Gerekli uyarıyı yapmamak son derece sorumsuzca.”",
+        "chips": [
+          {
+            "text": "無責任極まりない。",
+            "furigana": "むせきにんきわまりない。",
+            "romaji": "musekinin kiwamarinai."
+          },
+          {
+            "text": "しないのは",
+            "furigana": "しないのは",
+            "romaji": "shinai no wa"
+          },
+          {
+            "text": "必要な注意を",
+            "furigana": "ひつようなちゅういを",
+            "romaji": "hitsuyou na chuui o"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "feedback": "しないのは ile eleştirdiğin davranışı göster. Sonra 無責任極まりない ile güçlü değerlendirmeni ekle."
+      },
+      {
+        "id": "jp/n1-extreme/4",
+        "type": "type",
+        "prompt": "“Son derece saygısızca.” 失礼 sözcüğünü 極まりない ile birleştir.",
+        "answer": {
+          "text": "失礼極まりない。",
+          "furigana": "しつれいきわまりない。",
+          "romaji": "shitsurei kiwamarinai."
+        },
+        "acceptedAnswers": [],
+        "feedback": "失礼極まりない tek başına da sert bir tepkidir. Araya な ya da だ ekleme."
+      }
+    ]
+  },
+  {
+    "id": "jp/n1-beyond",
+    "title": "〜にとどまらず · Bununla sınırlı kalmayıp",
+    "formula": "Ad veya eylem adı + にとどまらず",
+    "explanation": "Arızanın etkisi bir şubeden tüm bölgeye yayıldıysa 一つの支店にとどまらず diye başla. İlk sınırı işaret edip kapsamın orayı aştığını söylüyorsun. Yazılı ve resmî anlatımda çok işe yarar.",
+    "examples": [
+      {
+        "text": "影響は市内にとどまらず、周辺の町にも及んだ。",
+        "furigana": "えいきょうはしないにとどまらず、しゅうへんのまちにもおよんだ。",
+        "romaji": "eikyou wa shinai ni todomarazu, shuuhen no machi ni mo oyonda.",
+        "translation": "Etki kent merkeziyle sınırlı kalmayıp çevredeki kasabalara da ulaştı."
+      },
+      {
+        "text": "活動は資料の保存にとどまらず、公開にも広がった。",
+        "furigana": "かつどうはしりょうのほぞんにとどまらず、こうかいにもひろがった。",
+        "romaji": "katsudou wa shiryou no hozon ni todomarazu, koukai ni mo hirogatta.",
+        "translation": "Çalışma belgeleri korumakla sınırlı kalmadı, onları erişime açmayı da kapsadı."
+      },
+      {
+        "text": "要望は料金の見直しにとどまらず、窓口の改善にも及ぶ。",
+        "furigana": "ようぼうはりょうきんのみなおしにとどまらず、まどぐちのかいぜんにもおよぶ。",
+        "romaji": "youbou wa ryoukin no minaoshi ni todomarazu, madoguchi no kaizen ni mo oyobu.",
+        "translation": "Talepler ücretleri gözden geçirmekle sınırlı kalmıyor, hizmet noktasının iyileştirilmesini de içeriyor."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n1-beyond/1",
+        "type": "fill",
+        "prompt": "“Destek tek seferlik bağışla sınırlı kalmadı, uzun vadeli bir çalışmaya dönüştü.”",
+        "sentence": {
+          "text": "支援は一度の寄付___、長期の活動に発展した。",
+          "furigana": "しえんはいちどのきふ___、ちょうきのかつどうにはってんした。",
+          "romaji": "shien wa ichido no kifu ___, chouki no katsudou ni hatten shita."
+        },
+        "options": [
+          {
+            "text": "ともなると",
+            "furigana": "ともなると",
+            "romaji": "tomo naru to"
+          },
+          {
+            "text": "いかんにかかわらず",
+            "furigana": "いかんにかかわらず",
+            "romaji": "ikan ni kakawarazu"
+          },
+          {
+            "text": "を余儀なくされ",
+            "furigana": "をよぎなくされ",
+            "romaji": "o yoginaku sare"
+          },
+          {
+            "text": "にとどまらず",
+            "furigana": "にとどまらず",
+            "romaji": "ni todomarazu"
+          }
+        ],
+        "answer": 3,
+        "feedback": "一度の寄付 ilk aşama. にとどまらず desteğin o aşamada durmadığını ve büyüdüğünü söylüyor."
+      },
+      {
+        "id": "jp/n1-beyond/2",
+        "type": "fill",
+        "prompt": "“Sergi ülke içinde kalmadı, yurt dışına da yayıldı.”",
+        "sentence": {
+          "text": "展覧会は国内___、海外にも広がった。",
+          "furigana": "てんらんかいはこくない___、かいがいにもひろがった。",
+          "romaji": "tenrankai wa kokunai ___, kaigai ni mo hirogatta."
+        },
+        "options": [
+          {
+            "text": "にとどまらず",
+            "furigana": "にとどまらず",
+            "romaji": "ni todomarazu"
+          },
+          {
+            "text": "のいかんで",
+            "furigana": "のいかんで",
+            "romaji": "no ikan de"
+          },
+          {
+            "text": "のまま",
+            "furigana": "のまま",
+            "romaji": "no mama"
+          },
+          {
+            "text": "ならではで",
+            "furigana": "ならではで",
+            "romaji": "naradewa de"
+          }
+        ],
+        "answer": 0,
+        "feedback": "国内 başlangıç sınırı. 海外にも ile yeni kapsamı eklemek için araya にとどまらず koy."
+      },
+      {
+        "id": "jp/n1-beyond/3",
+        "type": "build",
+        "prompt": "“Hasar çatıyla sınırlı kalmadı, duvarlara da ulaştı.”",
+        "chips": [
+          {
+            "text": "壁にも及んだ。",
+            "furigana": "かべにもおよんだ。",
+            "romaji": "kabe ni mo oyonda."
+          },
+          {
+            "text": "にとどまらず",
+            "furigana": "にとどまらず",
+            "romaji": "ni todomarazu"
+          },
+          {
+            "text": "被害は屋根",
+            "furigana": "ひがいはやね",
+            "romaji": "higai wa yane"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "feedback": "Önce en dar kapsamı, 屋根’yi, ver. Ardından etkilenen başka kısmı 壁にも ile ekle."
+      },
+      {
+        "id": "jp/n1-beyond/4",
+        "type": "type",
+        "prompt": "“Sorun bu bölgeyle sınırlı kalmayıp ülke çapına yayıldı.” 問題はこの地域 ile başla, 全国に広がった ile bitir.",
+        "answer": {
+          "text": "問題はこの地域にとどまらず全国に広がった。",
+          "furigana": "もんだいはこのちいきにとどまらずぜんこくにひろがった。",
+          "romaji": "mondai wa kono chiiki ni todomarazu zenkoku ni hirogatta."
+        },
+        "acceptedAnswers": [],
+        "feedback": "この地域 ilk çevreyi tanımlıyor. にとどまらず sonrasındaki 全国 çok daha geniş bir alan."
+      }
+    ]
+  },
+  {
+    "id": "jp/n1-purpose",
+    "title": "〜べく · Amacıyla, yapmak üzere",
+    "formula": "Fiilin sözlük biçimi + べく · する → すべく veya するべく",
+    "explanation": "Bir kurum “kazaların tekrarını önlemek amacıyla” derken 再発を防ぐべく kullanabilir. べく resmî ve yazılı bir tını taşır. Kalıbın ardından o hedefe doğru atılan somut adım gelir.",
+    "examples": [
+      {
+        "text": "再発を防ぐべく、全工程を点検した。",
+        "furigana": "さいはつをふせぐべく、ぜんこうていをてんけんした。",
+        "romaji": "saihatsu o fusegu beku, zenkoutei o tenken shita.",
+        "translation": "Tekrarını önlemek amacıyla bütün aşamaları denetledik."
+      },
+      {
+        "text": "合意を得るべく、関係者と協議を重ねた。",
+        "furigana": "ごういをえるべく、かんけいしゃときょうぎをかさねた。",
+        "romaji": "goui o eru beku, kankeisha to kyougi o kasaneta.",
+        "translation": "Uzlaşma sağlamak amacıyla ilgili taraflarla defalarca görüştük."
+      },
+      {
+        "text": "記録を公開すべく、個人情報を確認した。",
+        "furigana": "きろくをこうかいすべく、こじんじょうほうをかくにんした。",
+        "romaji": "kiroku o koukai subeku, kojin jouhou o kakunin shita.",
+        "translation": "Kayıtları yayımlamak üzere kişisel bilgileri kontrol ettik."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n1-purpose/1",
+        "type": "fill",
+        "prompt": "“Maliyeti düşürmek amacıyla tedarikçileri gözden geçirdik.”",
+        "sentence": {
+          "text": "費用を抑える___、仕入れ先を見直した。",
+          "furigana": "ひようをおさえる___、しいれさきをみなおした。",
+          "romaji": "hiyou o osaeru ___, shiiresaki o minaoshita."
+        },
+        "options": [
+          {
+            "text": "べく",
+            "furigana": "べく",
+            "romaji": "beku"
+          },
+          {
+            "text": "にとどまらず",
+            "furigana": "にとどまらず",
+            "romaji": "ni todomarazu"
+          },
+          {
+            "text": "にもかかわらず",
+            "furigana": "にもかかわらず",
+            "romaji": "ni mo kakawarazu"
+          },
+          {
+            "text": "てやまず",
+            "furigana": "てやまず",
+            "romaji": "te yamazu"
+          }
+        ],
+        "answer": 0,
+        "feedback": "Önce hedefi 費用を抑える ile ver. べく sonrasındaki tedarikçi incelemesi o hedefe hizmet ediyor."
+      },
+      {
+        "id": "jp/n1-purpose/2",
+        "type": "fill",
+        "prompt": "“Bölgeyle iş birliği yapmak amacıyla yeni bir birim kurduk. 連携する fiilinin す biçimini seç.”",
+        "sentence": {
+          "text": "地域と連携___、新しい部署を設けた。",
+          "furigana": "ちいきとれんけい___、あたらしいぶしょをもうけた。",
+          "romaji": "chiiki to renkei ___, atarashii busho o mouketa."
+        },
+        "options": [
+          {
+            "text": "せべく",
+            "furigana": "せべく",
+            "romaji": "sebeku"
+          },
+          {
+            "text": "すべく",
+            "furigana": "すべく",
+            "romaji": "subeku"
+          },
+          {
+            "text": "しべく",
+            "furigana": "しべく",
+            "romaji": "shibeku"
+          },
+          {
+            "text": "したべく",
+            "furigana": "したべく",
+            "romaji": "shitabeku"
+          }
+        ],
+        "answer": 1,
+        "feedback": "Bu boşlukta 連携すべく bekleniyor. 連携するべく biçimi de kullanılır, fakat せべく diye çekilmez."
+      },
+      {
+        "id": "jp/n1-purpose/3",
+        "type": "build",
+        "prompt": "“Güvenliği sağlamak amacıyla aracı durdurduk.”",
+        "chips": [
+          {
+            "text": "車両を止めた。",
+            "furigana": "しゃりょうをとめた。",
+            "romaji": "sharyou o tometa."
+          },
+          {
+            "text": "確保すべく",
+            "furigana": "かくほすべく",
+            "romaji": "kakuho subeku"
+          },
+          {
+            "text": "安全を",
+            "furigana": "あんぜんを",
+            "romaji": "anzen o"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "feedback": "Amaç 安全を確保する. Bunu 確保すべく ile öne alıp amaç uğruna yapılan eylemi sona koy."
+      },
+      {
+        "id": "jp/n1-purpose/4",
+        "type": "type",
+        "prompt": "“Veriyi korumak için bir kopyasını sakladık.” データを守る ile başla, 写しを保存した ile bitir. Resmî amaç kalıbını kullan.",
+        "answer": {
+          "text": "データを守るべく写しを保存した。",
+          "furigana": "データをまもるべくうつしをほぞんした。",
+          "romaji": "deeta o mamoru beku utsushi o hozon shita."
+        },
+        "acceptedAnswers": [],
+        "feedback": "守る sözlük biçiminde kalıp べく alıyor. Kopyayı saklamak hedefe ulaşmak için attığın adım."
+      }
+    ]
+  }
+]

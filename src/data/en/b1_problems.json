@@ -1,0 +1,182 @@
+[
+  {
+    "front": "issue",
+    "meaning": "çözülmesi gereken konu, sorun",
+    "example": "There's an issue with the lift on the second floor.",
+    "translation": "İkinci kattaki asansörde bir sorun var."
+  },
+  {
+    "front": "cause",
+    "meaning": "neden, sebep",
+    "example": "We're still trying to find the cause of the leak.",
+    "translation": "Sızıntının nedenini hâlâ bulmaya çalışıyoruz."
+  },
+  {
+    "front": "solution",
+    "meaning": "çözüm",
+    "example": "A later start might be a solution for both teams.",
+    "translation": "Daha geç başlamak iki ekip için de çözüm olabilir."
+  },
+  {
+    "front": "option",
+    "meaning": "seçenek",
+    "example": "The cheapest option is to repair the old table.",
+    "translation": "En ucuz seçenek eski masayı tamir etmek."
+  },
+  {
+    "front": "alternative",
+    "meaning": "başka bir seçenek",
+    "example": "Is there an alternative to taking a taxi?",
+    "translation": "Taksiye binmekten başka bir seçenek var mı?"
+  },
+  {
+    "front": "priority",
+    "meaning": "öncelik",
+    "example": "Our first priority is to help the customers who are waiting.",
+    "translation": "İlk önceliğimiz bekleyen müşterilere yardım etmek."
+  },
+  {
+    "front": "urgent",
+    "meaning": "acil",
+    "example": "Please call me if anything urgent comes up.",
+    "translation": "Acil bir şey çıkarsa beni ara."
+  },
+  {
+    "front": "prevent",
+    "meaning": "önlemek",
+    "example": "Clear labels can prevent mistakes in the kitchen.",
+    "translation": "Okunaklı etiketler mutfakta hataları önleyebilir."
+  },
+  {
+    "front": "avoid",
+    "meaning": "kaçınmak",
+    "example": "We left early to avoid the evening traffic.",
+    "translation": "Akşam trafiğine kalmamak için erken çıktık."
+  },
+  {
+    "front": "fix",
+    "meaning": "tamir etmek, düzeltmek",
+    "example": "We managed to fix the printer before class.",
+    "translation": "Dersten önce yazıcıyı tamir edebildik."
+  },
+  {
+    "front": "replace",
+    "meaning": "yenisiyle değiştirmek",
+    "example": "We had to replace two broken windows.",
+    "translation": "Kırılan iki pencereyi değiştirmek zorunda kaldık."
+  },
+  {
+    "front": "test",
+    "meaning": "denemek, test etmek",
+    "example": "Let's test the new locks before we leave.",
+    "translation": "Çıkmadan önce yeni kilitleri deneyelim."
+  },
+  {
+    "front": "spot a mistake",
+    "meaning": "bir hatayı fark etmek",
+    "example": "Dan spotted a mistake in the booking number.",
+    "translation": "Dan rezervasyon numarasındaki bir hatayı fark etti."
+  },
+  {
+    "front": "check twice",
+    "meaning": "iki kez kontrol etmek",
+    "example": "I always check the address twice before sending a parcel.",
+    "translation": "Paket göndermeden önce adresi hep iki kez kontrol ederim."
+  },
+  {
+    "front": "narrow down",
+    "meaning": "seçenekleri azaltmak",
+    "example": "We narrowed down the list to three possible dates.",
+    "translation": "Listeyi üç olası tarihe indirdik."
+  },
+  {
+    "front": "compare",
+    "meaning": "karşılaştırmak",
+    "example": "We compared the two repairs before choosing one.",
+    "translation": "Karar vermeden önce iki tamir seçeneğini karşılaştırdık."
+  },
+  {
+    "front": "weigh up",
+    "meaning": "artısını eksisini tartmak",
+    "example": "We need to weigh up the cost and the time it'll take.",
+    "translation": "Maliyeti ve ne kadar süreceğini birlikte değerlendirmeliyiz."
+  },
+  {
+    "front": "trade-off",
+    "meaning": "bir kazanç için verilen ödün",
+    "example": "The trade-off for cheaper rent is a longer journey to work.",
+    "translation": "Daha düşük kira için işe gidip gelirken daha çok zaman harcamayı göze alıyoruz."
+  },
+  {
+    "front": "workaround",
+    "meaning": "geçici çözüm",
+    "example": "As a workaround, we printed the tickets at home.",
+    "translation": "Geçici çözüm olarak biletleri evde yazdırdık."
+  },
+  {
+    "front": "backup plan",
+    "meaning": "yedek plan",
+    "example": "Our backup plan is to meet online if it snows.",
+    "translation": "Kar yağarsa çevrim içi buluşmak yedek planımız."
+  },
+  {
+    "front": "step by step",
+    "meaning": "adım adım",
+    "example": "I'll show you how to use the machine step by step.",
+    "translation": "Makineyi nasıl kullanacağını adım adım göstereceğim."
+  },
+  {
+    "front": "get help",
+    "meaning": "yardım almak",
+    "example": "We got help from the shop across the road.",
+    "translation": "Yolun karşısındaki dükkândan yardım aldık."
+  },
+  {
+    "front": "ask for advice",
+    "meaning": "akıl danışmak",
+    "example": "I asked a friend for advice about the noise.",
+    "translation": "Gürültü konusunda bir arkadaşıma danıştım."
+  },
+  {
+    "front": "make progress",
+    "meaning": "ilerleme kaydetmek",
+    "example": "We made progress when we started sharing daily updates.",
+    "translation": "Son durumu her gün paylaşmaya başlayınca ilerleme kaydettik."
+  },
+  {
+    "front": "measure the result",
+    "meaning": "sonucu ölçmek",
+    "example": "We measured the result by counting how long customers waited.",
+    "translation": "Müşterilerin ne kadar beklediğini ölçerek sonucu değerlendirdik."
+  },
+  {
+    "front": "learn from",
+    "meaning": "ders çıkarmak",
+    "example": "We can learn from what went wrong yesterday.",
+    "translation": "Dün ters giden şeylerden ders çıkarabiliriz."
+  },
+  {
+    "front": "recover",
+    "meaning": "toparlanmak",
+    "example": "The shop recovered after a difficult winter.",
+    "translation": "Dükkân zorlu bir kışın ardından toparlandı."
+  },
+  {
+    "front": "resolve a conflict",
+    "meaning": "anlaşmazlığı çözmek",
+    "example": "A short chat helped them resolve the conflict.",
+    "translation": "Kısa bir sohbet anlaşmazlığı çözmelerine yardımcı oldu."
+  },
+  {
+    "front": "reliable",
+    "meaning": "güvenilir",
+    "example": "We need a reliable way to send payment reminders.",
+    "translation": "Ödeme hatırlatmalarını göndermek için güvenilir bir yol lazım."
+  },
+  {
+    "front": "unexpected",
+    "meaning": "beklenmedik",
+    "example": "An unexpected change meant we had to move the lesson online.",
+    "translation": "Beklenmedik bir değişiklik yüzünden dersi çevrim içine almak zorunda kaldık."
+  }
+]

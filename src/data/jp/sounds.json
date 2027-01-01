@@ -1,0 +1,742 @@
+[
+  {
+    "kana": "が",
+    "romaji": "ga",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "ガ",
+    "romaji": "ga",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "ぎ",
+    "romaji": "gi",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "ギ",
+    "romaji": "gi",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "ぐ",
+    "romaji": "gu",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "グ",
+    "romaji": "gu",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "げ",
+    "romaji": "ge",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "ゲ",
+    "romaji": "ge",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "ご",
+    "romaji": "go",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "ゴ",
+    "romaji": "go",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "ざ",
+    "romaji": "za",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "ザ",
+    "romaji": "za",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "じ",
+    "romaji": "ji",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "ジ",
+    "romaji": "ji",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "ず",
+    "romaji": "zu",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "ズ",
+    "romaji": "zu",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "ぜ",
+    "romaji": "ze",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "ゼ",
+    "romaji": "ze",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "ぞ",
+    "romaji": "zo",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "ゾ",
+    "romaji": "zo",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "だ",
+    "romaji": "da",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "ダ",
+    "romaji": "da",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "ぢ",
+    "romaji": "ji",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "ヂ",
+    "romaji": "ji",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "づ",
+    "romaji": "zu",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "ヅ",
+    "romaji": "zu",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "で",
+    "romaji": "de",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "デ",
+    "romaji": "de",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "ど",
+    "romaji": "do",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "ド",
+    "romaji": "do",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "ば",
+    "romaji": "ba",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "バ",
+    "romaji": "ba",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "び",
+    "romaji": "bi",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "ビ",
+    "romaji": "bi",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "ぶ",
+    "romaji": "bu",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "ブ",
+    "romaji": "bu",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "べ",
+    "romaji": "be",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "ベ",
+    "romaji": "be",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "ぼ",
+    "romaji": "bo",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "ボ",
+    "romaji": "bo",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "ぱ",
+    "romaji": "pa",
+    "kind": "Handakuten"
+  },
+  {
+    "kana": "パ",
+    "romaji": "pa",
+    "kind": "Handakuten"
+  },
+  {
+    "kana": "ぴ",
+    "romaji": "pi",
+    "kind": "Handakuten"
+  },
+  {
+    "kana": "ピ",
+    "romaji": "pi",
+    "kind": "Handakuten"
+  },
+  {
+    "kana": "ぷ",
+    "romaji": "pu",
+    "kind": "Handakuten"
+  },
+  {
+    "kana": "プ",
+    "romaji": "pu",
+    "kind": "Handakuten"
+  },
+  {
+    "kana": "ぺ",
+    "romaji": "pe",
+    "kind": "Handakuten"
+  },
+  {
+    "kana": "ペ",
+    "romaji": "pe",
+    "kind": "Handakuten"
+  },
+  {
+    "kana": "ぽ",
+    "romaji": "po",
+    "kind": "Handakuten"
+  },
+  {
+    "kana": "ポ",
+    "romaji": "po",
+    "kind": "Handakuten"
+  },
+  {
+    "kana": "ゔ",
+    "romaji": "vu",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "ヴ",
+    "romaji": "vu",
+    "kind": "Dakuten"
+  },
+  {
+    "kana": "きゃ",
+    "romaji": "kya",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "キャ",
+    "romaji": "kya",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "きゅ",
+    "romaji": "kyu",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "キュ",
+    "romaji": "kyu",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "きょ",
+    "romaji": "kyo",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "キョ",
+    "romaji": "kyo",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ぎゃ",
+    "romaji": "gya",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ギャ",
+    "romaji": "gya",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ぎゅ",
+    "romaji": "gyu",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ギュ",
+    "romaji": "gyu",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ぎょ",
+    "romaji": "gyo",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ギョ",
+    "romaji": "gyo",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "しゃ",
+    "romaji": "sha",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "シャ",
+    "romaji": "sha",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "しゅ",
+    "romaji": "shu",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "シュ",
+    "romaji": "shu",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "しょ",
+    "romaji": "sho",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ショ",
+    "romaji": "sho",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "じゃ",
+    "romaji": "ja",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ジャ",
+    "romaji": "ja",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "じゅ",
+    "romaji": "ju",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ジュ",
+    "romaji": "ju",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "じょ",
+    "romaji": "jo",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ジョ",
+    "romaji": "jo",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ちゃ",
+    "romaji": "cha",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "チャ",
+    "romaji": "cha",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ちゅ",
+    "romaji": "chu",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "チュ",
+    "romaji": "chu",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ちょ",
+    "romaji": "cho",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "チョ",
+    "romaji": "cho",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ぢゃ",
+    "romaji": "ja",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ヂャ",
+    "romaji": "ja",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ぢゅ",
+    "romaji": "ju",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ヂュ",
+    "romaji": "ju",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ぢょ",
+    "romaji": "jo",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ヂョ",
+    "romaji": "jo",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "にゃ",
+    "romaji": "nya",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ニャ",
+    "romaji": "nya",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "にゅ",
+    "romaji": "nyu",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ニュ",
+    "romaji": "nyu",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "にょ",
+    "romaji": "nyo",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ニョ",
+    "romaji": "nyo",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ひゃ",
+    "romaji": "hya",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ヒャ",
+    "romaji": "hya",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ひゅ",
+    "romaji": "hyu",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ヒュ",
+    "romaji": "hyu",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ひょ",
+    "romaji": "hyo",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ヒョ",
+    "romaji": "hyo",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "びゃ",
+    "romaji": "bya",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ビャ",
+    "romaji": "bya",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "びゅ",
+    "romaji": "byu",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ビュ",
+    "romaji": "byu",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "びょ",
+    "romaji": "byo",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ビョ",
+    "romaji": "byo",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ぴゃ",
+    "romaji": "pya",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ピャ",
+    "romaji": "pya",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ぴゅ",
+    "romaji": "pyu",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ピュ",
+    "romaji": "pyu",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ぴょ",
+    "romaji": "pyo",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ピョ",
+    "romaji": "pyo",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "みゃ",
+    "romaji": "mya",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ミャ",
+    "romaji": "mya",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "みゅ",
+    "romaji": "myu",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ミュ",
+    "romaji": "myu",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "みょ",
+    "romaji": "myo",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ミョ",
+    "romaji": "myo",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "りゃ",
+    "romaji": "rya",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "リャ",
+    "romaji": "rya",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "りゅ",
+    "romaji": "ryu",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "リュ",
+    "romaji": "ryu",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "りょ",
+    "romaji": "ryo",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "リョ",
+    "romaji": "ryo",
+    "kind": "Birleşik Sesler"
+  },
+  {
+    "kana": "ねこ",
+    "romaji": "neko",
+    "meaning": "kedi",
+    "kind": "Gerçek Kelime Okuma"
+  },
+  {
+    "kana": "みず",
+    "romaji": "mizu",
+    "meaning": "su",
+    "kind": "Gerçek Kelime Okuma"
+  },
+  {
+    "kana": "えき",
+    "romaji": "eki",
+    "meaning": "istasyon",
+    "kind": "Gerçek Kelime Okuma"
+  },
+  {
+    "kana": "でんしゃ",
+    "romaji": "densha",
+    "meaning": "tren",
+    "kind": "Gerçek Kelime Okuma"
+  },
+  {
+    "kana": "おちゃ",
+    "romaji": "ocha",
+    "meaning": "çay",
+    "kind": "Gerçek Kelime Okuma"
+  },
+  {
+    "kana": "きっぷ",
+    "romaji": "kippu",
+    "meaning": "bilet",
+    "kind": "Gerçek Kelime Okuma"
+  },
+  {
+    "kana": "さかな",
+    "romaji": "sakana",
+    "meaning": "balık",
+    "kind": "Gerçek Kelime Okuma"
+  },
+  {
+    "kana": "かばん",
+    "romaji": "kaban",
+    "meaning": "çanta",
+    "kind": "Gerçek Kelime Okuma"
+  },
+  {
+    "kana": "じてんしゃ",
+    "romaji": "jitensha",
+    "meaning": "bisiklet",
+    "kind": "Gerçek Kelime Okuma"
+  },
+  {
+    "kana": "りんご",
+    "romaji": "ringo",
+    "meaning": "elma",
+    "kind": "Gerçek Kelime Okuma"
+  },
+  {
+    "kana": "パン",
+    "romaji": "pan",
+    "meaning": "ekmek",
+    "kind": "Gerçek Kelime Okuma"
+  },
+  {
+    "kana": "バス",
+    "romaji": "basu",
+    "meaning": "otobüs",
+    "kind": "Gerçek Kelime Okuma"
+  },
+  {
+    "kana": "ホテル",
+    "romaji": "hoteru",
+    "meaning": "otel",
+    "kind": "Gerçek Kelime Okuma"
+  },
+  {
+    "kana": "カメラ",
+    "romaji": "kamera",
+    "meaning": "kamera",
+    "kind": "Gerçek Kelime Okuma"
+  },
+  {
+    "kana": "コーヒー",
+    "romaji": "kōhī",
+    "meaning": "kahve",
+    "kind": "Gerçek Kelime Okuma"
+  },
+  {
+    "kana": "タクシー",
+    "romaji": "takushī",
+    "meaning": "taksi",
+    "kind": "Gerçek Kelime Okuma"
+  },
+  {
+    "kana": "シャツ",
+    "romaji": "shatsu",
+    "meaning": "gömlek",
+    "kind": "Gerçek Kelime Okuma"
+  },
+  {
+    "kana": "スーパー",
+    "romaji": "sūpā",
+    "meaning": "süpermarket",
+    "kind": "Gerçek Kelime Okuma"
+  },
+  {
+    "kana": "テレビ",
+    "romaji": "terebi",
+    "meaning": "televizyon",
+    "kind": "Gerçek Kelime Okuma"
+  },
+  {
+    "kana": "トイレ",
+    "romaji": "toire",
+    "meaning": "tuvalet",
+    "kind": "Gerçek Kelime Okuma"
+  }
+]

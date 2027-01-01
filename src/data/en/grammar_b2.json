@@ -1,0 +1,1244 @@
+[
+  {
+    "id": "en/b2-past-perfect",
+    "title": "Past Perfect & Past Perfect Continuous",
+    "explanation": "Dün istasyona vardığında tren çoktan gitmişse “The train had left” de. Vardığın andan önce biten bir işi anlatıyorsun. “We had been waiting for an hour” dersen bu kez o ana kadar süren bekleyişi öne çıkarıyorsun. İlki “Ne olmuştu?”, ikincisi “Ne zamandır oluyordu?” sorusuna iyi bir cevap verir.",
+    "formula": "Önce biten iş: had + V3 · Öncesinde süren iş: had been + V-ing",
+    "examples": [
+      {
+        "text": "By the time we got to the office, the courier had left.",
+        "translation": "Biz ofise varana kadar kurye gitmişti."
+      },
+      {
+        "text": "My legs ached because I had been standing for two hours.",
+        "translation": "İki saattir ayakta olduğum için bacaklarım ağrıyordu."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/b2-past-perfect/1",
+        "prompt": "Anahtarların sen çıkmadan önce teslim edildiğini söyle.",
+        "feedback": "Teslim işi çıkışından önce bitmişti. Bu yüzden had dropped off ile önceki olayı anlatıyoruz.",
+        "type": "fill",
+        "sentence": {
+          "text": "Before I left, Ece ___ the keys."
+        },
+        "options": [
+          {
+            "text": "has dropped off"
+          },
+          {
+            "text": "had dropped off"
+          },
+          {
+            "text": "will drop off"
+          },
+          {
+            "text": "was about to drop off"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "en/b2-past-perfect/2",
+        "prompt": "Bağlantı kesilene kadar süren görüşmeyi vurgula.",
+        "feedback": "For forty minutes bekleme gibi bir süreyi öne çıkarıyor. Had been talking, kesintiye kadar devam eden konuşmayı gösteriyor.",
+        "type": "fill",
+        "sentence": {
+          "text": "We ___ for forty minutes when the call cut out."
+        },
+        "options": [
+          {
+            "text": "have been talking"
+          },
+          {
+            "text": "will be talking"
+          },
+          {
+            "text": "had been talking"
+          },
+          {
+            "text": "are talking"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "en/b2-past-perfect/3",
+        "prompt": "“Toplantı başladığında raporu çoktan okumuştuk.” cümlesini kur.",
+        "feedback": "Had already read, okuma işinin toplantı başlamadan bittiğini söylüyor.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "by the time"
+          },
+          {
+            "text": "We had"
+          },
+          {
+            "text": "the meeting started."
+          },
+          {
+            "text": "already read the report"
+          }
+        ],
+        "order": [
+          1,
+          3,
+          0,
+          2
+        ]
+      },
+      {
+        "id": "en/b2-past-perfect/4",
+        "prompt": "“Ben gelmeden önce iki saattir çalışıyordu.” yaz. “She”, “work” ve “before I arrived” kullan.",
+        "feedback": "Had been working ile ben gelmeden önceki iki saatlik çalışma sürecini öne çıkarıyorsun.",
+        "type": "type",
+        "answer": {
+          "text": "She had been working for two hours before I arrived."
+        },
+        "acceptedAnswers": [
+          "Before I arrived, she had been working for two hours."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "en/b2-third-mixed-conditionals",
+    "title": "Third & Mixed Conditionals",
+    "explanation": "“Bileti alsaydım konsere giderdim” derken geçmişi kafanda yeniden kuruyorsun: If I had bought a ticket, I would have gone. “Bileti alsaydım şimdi içeride olurdum” dersen geçmişteki kararın bugünkü sonucunu anlatıyorsun. Bu kez sonuç bölümünde would be kullan.",
+    "formula": "Geçmiş → geçmiş: if + had + V3, would have + V3 · Geçmiş → şimdi: if + had + V3, would + yalın fiil",
+    "examples": [
+      {
+        "text": "If we'd taken the earlier train, we would have caught the ferry.",
+        "translation": "Daha erken trene binseydik vapura yetişirdik."
+      },
+      {
+        "text": "If I'd saved her number, I could call her now.",
+        "translation": "Numarasını kaydetseydim şimdi onu arayabilirdim."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/b2-third-mixed-conditionals/1",
+        "prompt": "Dün kaçırılan bir rezervasyonun dünkü sonucunu söyle.",
+        "feedback": "Had booked geçmişte gerçekleşmeyen rezervasyonu kuruyor. Would have had o gün gerçekleşmeyen sonucu anlatıyor.",
+        "type": "fill",
+        "sentence": {
+          "text": "If we had booked ahead, we ___ a table last night."
+        },
+        "options": [
+          {
+            "text": "will have"
+          },
+          {
+            "text": "had had"
+          },
+          {
+            "text": "would have had"
+          },
+          {
+            "text": "have had"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "en/b2-third-mixed-conditionals/2",
+        "prompt": "Dünkü şarjın bugünkü sonucunu anlat.",
+        "feedback": "Now bize sonucun şu anla ilgili olduğunu söylüyor. Bu yüzden would have been yerine would be kullanıyoruz.",
+        "type": "fill",
+        "sentence": {
+          "text": "If I'd charged my phone last night, it ___ on right now."
+        },
+        "options": [
+          {
+            "text": "will have been"
+          },
+          {
+            "text": "is"
+          },
+          {
+            "text": "had been"
+          },
+          {
+            "text": "would be"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": "en/b2-third-mixed-conditionals/3",
+        "prompt": "“Onu dinleseydik çıkışı kaçırmazdık.” cümlesini kur.",
+        "feedback": "Had listened ve wouldn't have missed geçmişteki iki gerçekleşmemiş olasılığı birbirine bağlıyor.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "missed the exit."
+          },
+          {
+            "text": "to her,"
+          },
+          {
+            "text": "If we had listened"
+          },
+          {
+            "text": "we wouldn't have"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          3,
+          0
+        ]
+      },
+      {
+        "id": "en/b2-third-mixed-conditionals/4",
+        "prompt": "“Dosyayı kaydetseydim şimdi bir kopyam olurdu.” yaz. “Save” ve “have a copy now” kullan.",
+        "feedback": "If I had saved ile geçmişteki kararı değiştirip I'd have a copy now ile bugünkü sonucu anlatıyoruz.",
+        "type": "type",
+        "answer": {
+          "text": "If I had saved the file, I would have a copy now."
+        },
+        "acceptedAnswers": [
+          "If I'd saved the file, I'd have a copy now."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "en/b2-future-continuous-perfect",
+    "title": "Future Continuous & Future Perfect",
+    "explanation": "“Yarın bu saatte yolda olacağım” derken o saatte devam eden işi hayal et: I'll be travelling. “Altıya kadar varmış olacağım” dediğinde ise altıda yolculuk bitmiş olacak: I'll have arrived. Saatin içini mi, o saate kadar tamamlanacak işi mi anlattığına bak.",
+    "formula": "O anda süren: will be + V-ing · O ana kadar biten: will have + V3",
+    "examples": [
+      {
+        "text": "At six, I'll be driving home.",
+        "translation": "Saat altıda eve doğru araba sürüyor olacağım."
+      },
+      {
+        "text": "By six, we'll have packed all the orders.",
+        "translation": "Altıya kadar bütün siparişleri paketlemiş olacağız."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/b2-future-continuous-perfect/1",
+        "prompt": "Saat ikide seminer devam ediyor olacak. Bunu anlatan biçimi seç.",
+        "feedback": "At two bize seminerin ortasından bir an gösteriyor. Will be attending o anda süren işi anlatıyor.",
+        "type": "fill",
+        "sentence": {
+          "text": "At two tomorrow, I'll be in the middle of the seminar. I ___ the afternoon session then."
+        },
+        "options": [
+          {
+            "text": "will have attended"
+          },
+          {
+            "text": "had attended"
+          },
+          {
+            "text": "have been attending"
+          },
+          {
+            "text": "will be attending"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": "en/b2-future-continuous-perfect/2",
+        "prompt": "Cuma mesai bitiminde tüm faturaların gönderilmiş olacağını söyle.",
+        "feedback": "By the end of Friday bitiş sınırını koyuyor. Will have sent ile o saate kadar tamamlanacak işi söylüyorsun.",
+        "type": "fill",
+        "sentence": {
+          "text": "By the end of Friday, we ___ all the invoices."
+        },
+        "options": [
+          {
+            "text": "will have sent"
+          },
+          {
+            "text": "had been sending"
+          },
+          {
+            "text": "have sent"
+          },
+          {
+            "text": "were sending"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "id": "en/b2-future-continuous-perfect/3",
+        "prompt": "“Sen uyandığında ben kahvaltıyı bitirmiş olacağım.” cümlesini kur.",
+        "feedback": "Will have finished kahvaltının önce biteceğini gösteriyor. When you wake up bölümünde will gerekmiyor.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "breakfast"
+          },
+          {
+            "text": "you wake up."
+          },
+          {
+            "text": "by the time"
+          },
+          {
+            "text": "I will have finished"
+          }
+        ],
+        "order": [
+          3,
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "id": "en/b2-future-continuous-perfect/4",
+        "prompt": "“Yarın bu saatte sınava giriyor olacağım.” yaz. “This time tomorrow” ve “take the exam” kullan.",
+        "feedback": "Bu saatte sınav devam ediyor olacak, o yüzden will be taking tam denk geliyor.",
+        "type": "type",
+        "answer": {
+          "text": "This time tomorrow, I will be taking the exam."
+        },
+        "acceptedAnswers": [
+          "This time tomorrow, I'll be taking the exam.",
+          "I will be taking the exam this time tomorrow.",
+          "I'll be taking the exam this time tomorrow."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "en/b2-passive-reporting",
+    "title": "Passive with Modals & Reporting Verbs",
+    "explanation": "“Biletler gösterilmeli” dediğinde işi kimin yaptığı yerine biletleri öne alırsın: Tickets must be shown. Haber dilinde “The bridge is said to be safe” dersen köprünün güvenli olduğunun söylendiğini aktarırsın. İddia geçmişteki bir iş hakkındaysa “is said to have reopened” gibi to have + V3 kullanabilirsin.",
+    "formula": "Modal + be + V3 · Özne + is/are said/believed + to + fiil / to have + V3",
+    "examples": [
+      {
+        "text": "All devices must be switched off before take-off.",
+        "translation": "Kalkıştan önce bütün cihazlar kapatılmalı."
+      },
+      {
+        "text": "The old hall is thought to have reopened last year.",
+        "translation": "Eski salonun geçen yıl yeniden açıldığı düşünülüyor."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/b2-passive-reporting/1",
+        "prompt": "Önce kimliğin kontrol edilmesi gerektiğini bildir.",
+        "feedback": "Kimlik kontrol edilen şey. Must be checked ile zorunluluğu ve edilgenliği bir arada veriyoruz.",
+        "type": "fill",
+        "sentence": {
+          "text": "Your ID ___ before you can collect the parcel."
+        },
+        "options": [
+          {
+            "text": "must be checked"
+          },
+          {
+            "text": "must check"
+          },
+          {
+            "text": "must being checked"
+          },
+          {
+            "text": "must have checking"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "id": "en/b2-passive-reporting/2",
+        "prompt": "Uzmanların tünelin 1920'lerde inşa edildiğini düşündüğünü aktar.",
+        "feedback": "Bugün dile getirilen bir düşünce geçmişteki inşaatla ilgili. Is thought to have been built ikisini de karşılıyor.",
+        "type": "fill",
+        "sentence": {
+          "text": "The tunnel ___ in the 1920s."
+        },
+        "options": [
+          {
+            "text": "is thinking to build"
+          },
+          {
+            "text": "is thought to have been built"
+          },
+          {
+            "text": "is thought to building"
+          },
+          {
+            "text": "is believed to be building"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "en/b2-passive-reporting/3",
+        "prompt": "“Bu form internetten doldurulabilir.” cümlesini kur.",
+        "feedback": "Formu kimin doldurduğu önemli değil. Can be completed olanağı ve edilgen yapıyı kuruyor.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "completed"
+          },
+          {
+            "text": "can be"
+          },
+          {
+            "text": "online."
+          },
+          {
+            "text": "This form"
+          }
+        ],
+        "order": [
+          3,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "id": "en/b2-passive-reporting/4",
+        "prompt": "“Yeni hattın güvenilir olduğu söyleniyor.” yaz. “The new line”, “said” ve “reliable” kullan.",
+        "feedback": "Is said to be, birinin söylediğini aktarırken konuşan kişiyi belirtmeden hattı öne alıyor.",
+        "type": "type",
+        "answer": {
+          "text": "The new line is said to be reliable."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "en/b2-wish-if-only",
+    "title": "Wish / If only",
+    "explanation": "“Keşke evim daha yakın olsa” derken “I wish I lived closer” diyebilirsin. Lived burada geçmişi anlatmıyor, şu anki durumun farklı olmasını istiyorsun. Geçmişe dönüp “Keşke sorsaydım” dersen “If only I'd asked” kullan. Birinin davranışı değişsin istiyorsan “I wish they'd stop” da işine yarar.",
+    "formula": "Şimdi: wish / if only + V2 · Geçmiş: + had + V3 · Değişim isteği: wish + would + fiil",
+    "examples": [
+      {
+        "text": "I wish I knew the door code.",
+        "translation": "Keşke kapının şifresini bilsem."
+      },
+      {
+        "text": "If only we'd brought a spare key.",
+        "translation": "Keşke yedek anahtar getirseydik."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/b2-wish-if-only/1",
+        "prompt": "Şu an doğru cevabı bilmediğin için hayıflan.",
+        "feedback": "Knew geçmiş gibi görünüyor ama şu anda bilmediğin bir şeyi dile getiriyorsun.",
+        "type": "fill",
+        "sentence": {
+          "text": "I wish I ___ the answer right now."
+        },
+        "options": [
+          {
+            "text": "know"
+          },
+          {
+            "text": "knew"
+          },
+          {
+            "text": "will know"
+          },
+          {
+            "text": "have known"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "en/b2-wish-if-only/2",
+        "prompt": "Dün mesajı okumadığın için pişman olduğunu söyle.",
+        "feedback": "Dün değiştirilemeyecek bir geçmiş. Had read ile “keşke okusaydım” diyorsun.",
+        "type": "fill",
+        "sentence": {
+          "text": "If only I ___ the message yesterday."
+        },
+        "options": [
+          {
+            "text": "will read"
+          },
+          {
+            "text": "read it tomorrow"
+          },
+          {
+            "text": "had read"
+          },
+          {
+            "text": "have read"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "en/b2-wish-if-only/3",
+        "prompt": "“Keşke sürekli sözümü kesmeyi bıraksalar.” cümlesini kur.",
+        "feedback": "Would stop, başkalarının tekrar eden davranışında değişiklik istediğini gösteriyor.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "I wish"
+          },
+          {
+            "text": "stop"
+          },
+          {
+            "text": "interrupting me."
+          },
+          {
+            "text": "they would"
+          }
+        ],
+        "order": [
+          0,
+          3,
+          1,
+          2
+        ]
+      },
+      {
+        "id": "en/b2-wish-if-only/4",
+        "prompt": "“Keşke sana daha erken haber verseydim.” yaz. “If only” ve “tell you sooner” kullan.",
+        "feedback": "Had told ile artık değiştiremeyeceğin bir geçmişe dönüp bakıyoruz.",
+        "type": "type",
+        "answer": {
+          "text": "If only I had told you sooner."
+        },
+        "acceptedAnswers": [
+          "If only I'd told you sooner."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "en/b2-past-modals",
+    "title": "Past Modals",
+    "explanation": "Kahvenin soğuduğunu görünce “She must have left ages ago” diye güçlü bir tahminde bulunabilirsin. “I should have locked the door” dersen yapmadığın bir şeyi yapmanın daha doğru olacağını söylersin. “I needn't have brought a chair” ise sandalyeyi gerçekten getirdiğini ama gerek olmadığını anlatır.",
+    "formula": "should / must / needn't + have + V3",
+    "examples": [
+      {
+        "text": "You should have warned me about the stairs.",
+        "translation": "Merdivenler konusunda beni uyarmalıydın."
+      },
+      {
+        "text": "We needn't have bought plates; the venue had plenty.",
+        "translation": "Tabak almamıza gerek yokmuş, mekânda zaten bolca varmış."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/b2-past-modals/1",
+        "prompt": "Işıklar açık ve kapı kilitsiz. Buradan birinin yakın zamanda ayrıldığı sonucunu çıkar.",
+        "feedback": "Elindeki ipuçlarına dayanarak güçlü bir tahminde bulunuyorsun. Must have left tam bunu yapıyor.",
+        "type": "fill",
+        "sentence": {
+          "text": "The lights are on and the door is unlocked. Someone ___ recently."
+        },
+        "options": [
+          {
+            "text": "must leave tomorrow"
+          },
+          {
+            "text": "should lock up later"
+          },
+          {
+            "text": "must have left"
+          },
+          {
+            "text": "needn't have arrived"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "en/b2-past-modals/2",
+        "prompt": "Haritayı yazdırdın ama orada basılı harita varmış. Gereksiz olduğunu söyle.",
+        "feedback": "Needn't have printed ile haritayı gerçekten yazdırdığını ve sonradan bunun gereksiz çıktığını anlatıyorsun.",
+        "type": "fill",
+        "sentence": {
+          "text": "I ___ the map; they handed out copies at the door."
+        },
+        "options": [
+          {
+            "text": "should print"
+          },
+          {
+            "text": "must be printing"
+          },
+          {
+            "text": "needn't print tomorrow"
+          },
+          {
+            "text": "needn't have printed"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": "en/b2-past-modals/3",
+        "prompt": "“Depoyu daha önce kontrol etmeliydik.” cümlesini kur.",
+        "feedback": "Should have checked, geçmişte kontrol etmenin daha iyi olacağını anlatıyor.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "earlier."
+          },
+          {
+            "text": "checked the storeroom"
+          },
+          {
+            "text": "We"
+          },
+          {
+            "text": "should have"
+          }
+        ],
+        "order": [
+          2,
+          3,
+          1,
+          0
+        ]
+      },
+      {
+        "id": "en/b2-past-modals/4",
+        "prompt": "“Bizi duymuş olmalı.” yaz. “She” ve “hear us” kullan.",
+        "feedback": "Must have heard geçmişe dair güçlü bir tahmin. Hear fiilinin üçüncü hâli heard.",
+        "type": "type",
+        "answer": {
+          "text": "She must have heard us."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "en/b2-causative",
+    "title": "Causative: have / get something done",
+    "explanation": "“Bisikletimi tamir ettirdim” derken bisikleti sen tamir etmedin. Birine yaptırdın: I had my bike repaired. Get de benzer anlamda kullanılır ve günlük konuşmada sık duyulur. Önce yaptırdığın şeyi, ardından ona yapılan işi söyle.",
+    "formula": "have / get + nesne + V3",
+    "examples": [
+      {
+        "text": "I had my glasses repaired on my way home.",
+        "translation": "Eve dönerken gözlüğümü tamir ettirdim."
+      },
+      {
+        "text": "We're getting the locks changed on Tuesday.",
+        "translation": "Salı günü kilitleri değiştirtip yenileteceğiz."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/b2-causative/1",
+        "prompt": "Ekranı bir servise değiştirtmiş olmayı anlat.",
+        "feedback": "Ekranı servis değiştirdi. Had my screen replaced sırası, önce ekranı sonra ona yapılan işi veriyor.",
+        "type": "fill",
+        "sentence": {
+          "text": "I ___ at a repair shop yesterday."
+        },
+        "options": [
+          {
+            "text": "had replaced my screen myself"
+          },
+          {
+            "text": "have my screen replace"
+          },
+          {
+            "text": "got my screen replacing"
+          },
+          {
+            "text": "had my screen replaced"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": "en/b2-causative/2",
+        "prompt": "Dükkânı açmadan önce fotoğrafları bastırman gerekiyor.",
+        "feedback": "Fotoğrafları bastıracaksın. Get the photos printed deyince işi başka biri yapacak anlamı çıkıyor.",
+        "type": "fill",
+        "sentence": {
+          "text": "We need to ___ before the shop opens."
+        },
+        "options": [
+          {
+            "text": "get the photos printed"
+          },
+          {
+            "text": "get the photos print"
+          },
+          {
+            "text": "get printed the photos"
+          },
+          {
+            "text": "get the photos printing"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "id": "en/b2-causative/3",
+        "prompt": "“Kapıyı cuma günü boyatacağız.” cümlesini kur.",
+        "feedback": "Have the door painted derken kapıyı boyayacak kişiyi söylemene gerek kalmıyor.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "painted"
+          },
+          {
+            "text": "We'll"
+          },
+          {
+            "text": "on Friday."
+          },
+          {
+            "text": "have the door"
+          }
+        ],
+        "order": [
+          1,
+          3,
+          0,
+          2
+        ]
+      },
+      {
+        "id": "en/b2-causative/4",
+        "prompt": "“Saçımı dün kestirdim.” yaz. “Had” veya “got” kullan.",
+        "feedback": "Had veya got'tan sonra my hair, ardından cut geliyor. Cut burada yapılan işi anlatıyor.",
+        "type": "type",
+        "answer": {
+          "text": "I had my hair cut yesterday."
+        },
+        "acceptedAnswers": [
+          "I got my hair cut yesterday."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "en/b2-nondefining-relatives",
+    "title": "Non-defining Relative Clauses",
+    "explanation": "“Derya, who lives upstairs, has a spare key” derken hangi Derya olduğunu zaten biliyoruz. Aradaki bölüm komşun hakkında ek bilgi veriyor ve iki virgülle ayrılıyor. Kişide who, eşyada which kullan. Bu tür ek bilgi cümlelerinde that kullanma.",
+    "formula": "Bilinen kişi/şey + , who / which / whose / where + ek bilgi + ,",
+    "examples": [
+      {
+        "text": "Our lift, which is nearly forty years old, has broken down again.",
+        "translation": "Neredeyse kırk yıllık olan asansörümüz yine bozuldu."
+      },
+      {
+        "text": "My neighbour, whose son works here, brought us lunch.",
+        "translation": "Oğlu burada çalışan komşum bize öğle yemeği getirdi."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/b2-nondefining-relatives/1",
+        "prompt": "Bilinen bir kişi hakkında ek bilgi ver.",
+        "feedback": "Pelin zaten belli. Who ek bilgiyi kişiye bağlıyor ve virgüller o bilgiyi ayırıyor.",
+        "type": "fill",
+        "sentence": {
+          "text": "Pelin, ___ lives next door, has offered to help."
+        },
+        "options": [
+          {
+            "text": "who"
+          },
+          {
+            "text": "that"
+          },
+          {
+            "text": "which"
+          },
+          {
+            "text": "whose"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "id": "en/b2-nondefining-relatives/2",
+        "prompt": "Çantanın su geçirmez oluşunu ek bilgi olarak söyle.",
+        "feedback": "Çanta bir eşya ve virgülle ayrılan bölüm ek bilgi. Which burada uygun seçim.",
+        "type": "fill",
+        "sentence": {
+          "text": "My bag, ___ is waterproof, kept the papers dry."
+        },
+        "options": [
+          {
+            "text": "that"
+          },
+          {
+            "text": "which"
+          },
+          {
+            "text": "who"
+          },
+          {
+            "text": "whose"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "en/b2-nondefining-relatives/3",
+        "prompt": "“Denize bakan kafe, bu hafta kapalı.” cümlesini şu kafeden zaten söz ettiğimizi düşünerek kur.",
+        "feedback": "Which overlooks the sea, belli bir kafenin manzarasını araya ekliyor.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "this week."
+          },
+          {
+            "text": "which overlooks the sea,"
+          },
+          {
+            "text": "The café,"
+          },
+          {
+            "text": "is closed"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          3,
+          0
+        ]
+      },
+      {
+        "id": "en/b2-nondefining-relatives/4",
+        "prompt": "“İzmir'de yaşayan kardeşim bizi aradı.” yaz. “My sister” ve virgüllü ek bilgi kullan.",
+        "feedback": "Virgüller, İzmir bilgisinin kardeşini seçmek için gerekli olmadığını, yalnızca ek bilgi olduğunu gösteriyor.",
+        "type": "type",
+        "answer": {
+          "text": "My sister, who lives in Izmir, called us."
+        },
+        "acceptedAnswers": [
+          "My sister, who lives in İzmir, called us."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "en/b2-participle-clauses",
+    "title": "Participle Clauses",
+    "explanation": "“E-postayı görünce hemen aradım” cümlesini “Seeing the email, I called straight away” diye kısaltabilirsin. Hem gören hem arayan kişi benim. “Having checked the address” kontrolün önce bittiğini, “Shaken by the news” ise kişinin haberden etkilendiğini anlatır. Baştaki kısım kiminle ilgili diye kontrol et.",
+    "formula": "Aynı özne: V-ing · Önce biten iş: Having + V3 · Edilgen anlam: V3",
+    "examples": [
+      {
+        "text": "Hearing the alarm, we went outside.",
+        "translation": "Alarmı duyunca dışarı çıktık."
+      },
+      {
+        "text": "Having checked the dates, she booked the tickets.",
+        "translation": "Tarihleri kontrol ettikten sonra biletleri ayırttı."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/b2-participle-clauses/1",
+        "prompt": "Hem kontrol eden hem gönderen kişinin aynı olduğunu ve kontrolün önce bittiğini göster.",
+        "feedback": "Having checked, kontrolün gönderimden önce bittiğini söylüyor. İki işi de ekip yapıyor.",
+        "type": "fill",
+        "sentence": {
+          "text": "___ the figures, the team sent the report."
+        },
+        "options": [
+          {
+            "text": "Having been checked"
+          },
+          {
+            "text": "Having checked"
+          },
+          {
+            "text": "To have been checked"
+          },
+          {
+            "text": "Were checking"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "en/b2-participle-clauses/2",
+        "prompt": "Yağmurda kalan şeyin paket olduğunu anlat.",
+        "feedback": "Left out burada “dışarıda bırakılan” demek. Dışarıda bırakılan da ıslanan da paket.",
+        "type": "fill",
+        "sentence": {
+          "text": "___ in the rain, the parcel got soaked."
+        },
+        "options": [
+          {
+            "text": "Having left the driver"
+          },
+          {
+            "text": "Leaving the driver"
+          },
+          {
+            "text": "Left out"
+          },
+          {
+            "text": "To leave out"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "en/b2-participle-clauses/3",
+        "prompt": "“Arka çıkışı fark edince grubu oraya yönlendirdik.” cümlesini kur.",
+        "feedback": "Noticing ile yönlendirme kararını neyin tetiklediğini gösteriyoruz. İki işi de we yapıyor.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "the back exit,"
+          },
+          {
+            "text": "the group that way."
+          },
+          {
+            "text": "we led"
+          },
+          {
+            "text": "Noticing"
+          }
+        ],
+        "order": [
+          3,
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "id": "en/b2-participle-clauses/4",
+        "prompt": "“Kapıyı kilitledikten sonra otobüs durağına yürüdüm.” yaz. “Having locked” ile başla.",
+        "feedback": "Having locked, yürümeye başlamadan önce kilitleme işini bitirdiğini anlatıyor.",
+        "type": "type",
+        "answer": {
+          "text": "Having locked the door, I walked to the bus stop."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "en/b2-concession-contrast",
+    "title": "Concession & Contrast",
+    "explanation": "İki farklı durumu karşılaştırırken “Mert works mornings, whereas Ada works nights” diyebilirsin. “Even though the room was cold, we stayed” dersen soğuğa rağmen kaldığınızı söylersin. Despite'dan sonra tek başına tam cümle getirme: despite the cold ya da despite the fact that it was cold de.",
+    "formula": "whereas / even though + cümle · despite + isim veya V-ing · despite the fact that + cümle",
+    "examples": [
+      {
+        "text": "The café closes at six, whereas the bakery stays open until eight.",
+        "translation": "Kafe altıda kapanırken fırın sekize kadar açık kalıyor."
+      },
+      {
+        "text": "Even though the road was icy, the bus arrived on time.",
+        "translation": "Yol buzlu olmasına rağmen otobüs vaktinde geldi."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/b2-concession-contrast/1",
+        "prompt": "İki ekibin çalışma saatlerini karşılaştır.",
+        "feedback": "Whereas iki grubun farklı çalışma saatlerini yan yana koyuyor.",
+        "type": "fill",
+        "sentence": {
+          "text": "Our team starts early, ___ the support team works late."
+        },
+        "options": [
+          {
+            "text": "despite"
+          },
+          {
+            "text": "as a result"
+          },
+          {
+            "text": "whereas"
+          },
+          {
+            "text": "so that"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "en/b2-concession-contrast/2",
+        "prompt": "Soğuğa rağmen etkinliğin sürdüğünü anlat. Boşluktan sonra yalnızca isim öbeği var.",
+        "feedback": "The cold weather bir isim öbeği. Onu doğrudan bağlamak için despite yeterli, araya of eklemiyoruz.",
+        "type": "fill",
+        "sentence": {
+          "text": "The match went ahead ___ the cold weather."
+        },
+        "options": [
+          {
+            "text": "even though"
+          },
+          {
+            "text": "whereas"
+          },
+          {
+            "text": "because"
+          },
+          {
+            "text": "despite"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": "en/b2-concession-contrast/3",
+        "prompt": "“Kuyruk uzun olmasına rağmen bekledik.” cümlesini kur.",
+        "feedback": "Despite the fact that'ten sonra the queue was long gibi tam bir cümle gelebiliyor.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "that the queue"
+          },
+          {
+            "text": "despite the fact"
+          },
+          {
+            "text": "was long."
+          },
+          {
+            "text": "We waited"
+          }
+        ],
+        "order": [
+          3,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "id": "en/b2-concession-contrast/4",
+        "prompt": "“Çok yorgun olmasına rağmen işe bisikletle gitti.” yaz. “Even though” ve “cycled to work” kullan.",
+        "feedback": "Even though kısmı yorgunluğa rağmen ne yaptığını anlatıyor. Çok yorgun olmak bisiklete binmesine engel olmamış.",
+        "type": "type",
+        "answer": {
+          "text": "Even though she was very tired, she cycled to work."
+        },
+        "acceptedAnswers": [
+          "She cycled to work even though she was very tired."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "en/b2-cleft-sentences",
+    "title": "Cleft Sentences",
+    "explanation": "“Bildirimleri Ece kapattı” derken Ece'yi özellikle vurgulamak istersen “It was Ece who turned off the notifications” de. İhtiyacının ne olduğunu sona bırakmak için “What I need is a quiet room” kullan. Bu iki kalıp dinleyenin dikkatini cümlenin belli bir yerine çeker.",
+    "formula": "It is/was + vurgulanan bölüm + that/who + cümlenin kalanı · What + cümle + is/was + vurgu",
+    "examples": [
+      {
+        "text": "It was the backup that saved the files.",
+        "translation": "Dosyaları kurtaran şey yedekti."
+      },
+      {
+        "text": "What I need is a quiet place to work.",
+        "translation": "İhtiyacım olan şey çalışabileceğim sessiz bir yer."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/b2-cleft-sentences/1",
+        "prompt": "Dosyayı gönderenin kim olduğunu özellikle vurgula.",
+        "feedback": "It was Ada who dediğinde dinleyicinin dikkati işi yapan kişiye gidiyor.",
+        "type": "fill",
+        "sentence": {
+          "text": "It was Ada ___ sent the final file."
+        },
+        "options": [
+          {
+            "text": "what"
+          },
+          {
+            "text": "where"
+          },
+          {
+            "text": "whose"
+          },
+          {
+            "text": "who"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": "en/b2-cleft-sentences/2",
+        "prompt": "Ek süre istemediğini, asıl istediğinin net bir tarih olduğunu söyle.",
+        "feedback": "What we need, ihtiyaç duyduğun şeyi sona saklıyor. A clear deadline vurgulanan bölüm.",
+        "type": "fill",
+        "sentence": {
+          "text": "___ is a clear deadline, not extra time."
+        },
+        "options": [
+          {
+            "text": "What we need"
+          },
+          {
+            "text": "It was we need"
+          },
+          {
+            "text": "Where do we need"
+          },
+          {
+            "text": "Who needs us"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "id": "en/b2-cleft-sentences/3",
+        "prompt": "“Bizi şaşırtan şey sessizlikti.” cümlesini kur.",
+        "feedback": "What surprised us soruyu hazırlar, the silence asıl bilgiyi verir.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "What"
+          },
+          {
+            "text": "was"
+          },
+          {
+            "text": "the silence."
+          },
+          {
+            "text": "surprised us"
+          }
+        ],
+        "order": [
+          0,
+          3,
+          1,
+          2
+        ]
+      },
+      {
+        "id": "en/b2-cleft-sentences/4",
+        "prompt": "“Ben telefonu mutfakta buldum.” yaz ve yeri vurgulamak için “It was in the kitchen” ile başla.",
+        "feedback": "It was in the kitchen that diye başlayınca öne çıkan bilgi telefonu kimin bulduğu değil, nerede bulduğu oluyor.",
+        "type": "type",
+        "answer": {
+          "text": "It was in the kitchen that I found the phone."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "en/b2-emphasis-inversion",
+    "title": "Inversion for Emphasis",
+    "explanation": "“Only then did I notice the sign” biraz “Tabelayı ancak o zaman fark ettim” diye vurgulamak gibi. Only then veya never before başa gelirse yardımcı fiili öznenin önüne al. Geçmiş zamanda yardımcı fiil yoksa did ekle ve ana fiili yalın bırak: did I notice.",
+    "formula": "Only then / Never before / Not until + yardımcı fiil + özne + ana fiil",
+    "examples": [
+      {
+        "text": "Only then did I notice the missing page.",
+        "translation": "Eksik sayfayı ancak o zaman fark ettim."
+      },
+      {
+        "text": "Never before have we had so many enquiries.",
+        "translation": "Daha önce hiç bu kadar çok bilgi talebi almamıştık."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/b2-emphasis-inversion/1",
+        "prompt": "Sorunu ancak o zaman gördüğünü vurgula.",
+        "feedback": "Only then başta. Did geçmiş zamanı taşıdığı için see yalın kalıyor.",
+        "type": "fill",
+        "sentence": {
+          "text": "Only then ___ the problem."
+        },
+        "options": [
+          {
+            "text": "did I see"
+          },
+          {
+            "text": "I saw"
+          },
+          {
+            "text": "did I saw"
+          },
+          {
+            "text": "saw I"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "id": "en/b2-emphasis-inversion/2",
+        "prompt": "Bu kadar sessiz bir tren yolculuğunu daha önce hiç yapmadığını söyle.",
+        "feedback": "Never before başa gelince have öznenin önüne geçiyor. Sonrasında travelled geliyor.",
+        "type": "fill",
+        "sentence": {
+          "text": "Never before ___ on such a quiet train."
+        },
+        "options": [
+          {
+            "text": "I have travelled"
+          },
+          {
+            "text": "have I travelled"
+          },
+          {
+            "text": "have travelled I"
+          },
+          {
+            "text": "I travelled ever"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "en/b2-emphasis-inversion/3",
+        "prompt": "“Ancak durak kapandıktan sonra değişikliği öğrendik.” cümlesini kur.",
+        "feedback": "Not until the stop closed bölümü normal sıra ile kalır. Devriklik ana cümlede: did we learn.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "the change."
+          },
+          {
+            "text": "about"
+          },
+          {
+            "text": "Not until the stop closed"
+          },
+          {
+            "text": "did we learn"
+          }
+        ],
+        "order": [
+          2,
+          3,
+          1,
+          0
+        ]
+      },
+      {
+        "id": "en/b2-emphasis-inversion/4",
+        "prompt": "“Gerçeği ancak o zaman anladı.” yaz. “Only then”, “she” ve “realise the truth” kullan.",
+        "feedback": "Only then başa geldiği için did she realise diyoruz. Did varken realised kullanma.",
+        "type": "type",
+        "answer": {
+          "text": "Only then did she realise the truth."
+        },
+        "acceptedAnswers": [
+          "Only then did she realize the truth."
+        ]
+      }
+    ]
+  }
+]

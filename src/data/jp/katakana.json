@@ -1,0 +1,324 @@
+[
+  {
+    "front": "ア",
+    "romaji": "a",
+    "hint": "Kısa bir “a” sesi.",
+    "example": "アイス",
+    "translation": "dondurma"
+  },
+  {
+    "front": "イ",
+    "romaji": "i",
+    "hint": "Kısa bir “i” sesi.",
+    "example": "インク",
+    "translation": "mürekkep"
+  },
+  {
+    "front": "ウ",
+    "romaji": "u",
+    "hint": "Kısa bir “u” sesi. Dudaklarını yuvarlama.",
+    "example": "ウール",
+    "translation": "yün"
+  },
+  {
+    "front": "エ",
+    "romaji": "e",
+    "hint": "Kısa bir “e” sesi.",
+    "example": "エアコン",
+    "translation": "klima"
+  },
+  {
+    "front": "オ",
+    "romaji": "o",
+    "hint": "Kısa bir “o” sesi.",
+    "example": "オレンジ",
+    "translation": "portakal"
+  },
+  {
+    "front": "カ",
+    "romaji": "ka",
+    "hint": "Kısa bir “ka” sesi.",
+    "example": "カメラ",
+    "translation": "kamera"
+  },
+  {
+    "front": "キ",
+    "romaji": "ki",
+    "hint": "Kısa bir “ki” sesi.",
+    "example": "キウイ",
+    "translation": "kivi"
+  },
+  {
+    "front": "ク",
+    "romaji": "ku",
+    "hint": "Kısa bir “ku” sesi. Dudaklarını yuvarlama.",
+    "example": "クラス",
+    "translation": "sınıf"
+  },
+  {
+    "front": "ケ",
+    "romaji": "ke",
+    "hint": "Kısa bir “ke” sesi.",
+    "example": "ケーキ",
+    "translation": "pasta"
+  },
+  {
+    "front": "コ",
+    "romaji": "ko",
+    "hint": "Kısa bir “ko” sesi.",
+    "example": "コーヒー",
+    "translation": "kahve"
+  },
+  {
+    "front": "サ",
+    "romaji": "sa",
+    "hint": "Kısa bir “sa” sesi.",
+    "example": "サラダ",
+    "translation": "salata"
+  },
+  {
+    "front": "シ",
+    "romaji": "shi",
+    "hint": "“Şi” gibi.",
+    "example": "シャツ",
+    "translation": "gömlek"
+  },
+  {
+    "front": "ス",
+    "romaji": "su",
+    "hint": "Kısa bir “su” sesi. Dudaklarını yuvarlama.",
+    "example": "スープ",
+    "translation": "çorba"
+  },
+  {
+    "front": "セ",
+    "romaji": "se",
+    "hint": "Kısa bir “se” sesi.",
+    "example": "セーター",
+    "translation": "kazak"
+  },
+  {
+    "front": "ソ",
+    "romaji": "so",
+    "hint": "Kısa bir “so” sesi.",
+    "example": "ソファ",
+    "translation": "kanepe"
+  },
+  {
+    "front": "タ",
+    "romaji": "ta",
+    "hint": "Kısa bir “ta” sesi.",
+    "example": "タクシー",
+    "translation": "taksi"
+  },
+  {
+    "front": "チ",
+    "romaji": "chi",
+    "hint": "“Çi” gibi.",
+    "example": "チーズ",
+    "translation": "peynir"
+  },
+  {
+    "front": "ツ",
+    "romaji": "tsu",
+    "hint": "“T” ve “su” seslerini birleştir.",
+    "example": "ツアー",
+    "translation": "tur"
+  },
+  {
+    "front": "テ",
+    "romaji": "te",
+    "hint": "Kısa bir “te” sesi.",
+    "example": "テレビ",
+    "translation": "televizyon"
+  },
+  {
+    "front": "ト",
+    "romaji": "to",
+    "hint": "Kısa bir “to” sesi.",
+    "example": "トマト",
+    "translation": "domates"
+  },
+  {
+    "front": "ナ",
+    "romaji": "na",
+    "hint": "Kısa bir “na” sesi.",
+    "example": "ナイフ",
+    "translation": "bıçak"
+  },
+  {
+    "front": "ニ",
+    "romaji": "ni",
+    "hint": "Kısa bir “ni” sesi.",
+    "example": "ニュース",
+    "translation": "haberler"
+  },
+  {
+    "front": "ヌ",
+    "romaji": "nu",
+    "hint": "Kısa bir “nu” sesi. Dudaklarını yuvarlama.",
+    "example": "ヌードル",
+    "translation": "erişte"
+  },
+  {
+    "front": "ネ",
+    "romaji": "ne",
+    "hint": "Kısa bir “ne” sesi.",
+    "example": "ネクタイ",
+    "translation": "kravat"
+  },
+  {
+    "front": "ノ",
+    "romaji": "no",
+    "hint": "Kısa bir “no” sesi.",
+    "example": "ノート",
+    "translation": "defter"
+  },
+  {
+    "front": "ハ",
+    "romaji": "ha",
+    "hint": "Kısa bir “ha” sesi.",
+    "example": "ハム",
+    "translation": "jambon"
+  },
+  {
+    "front": "ヒ",
+    "romaji": "hi",
+    "hint": "Kısa bir “hi” sesi.",
+    "example": "ヒーター",
+    "translation": "ısıtıcı"
+  },
+  {
+    "front": "フ",
+    "romaji": "fu",
+    "hint": "Dudaklarını hafifçe yuvarlayıp üfle. “Fu” ile “hu” arası.",
+    "example": "フォーク",
+    "translation": "çatal"
+  },
+  {
+    "front": "ヘ",
+    "romaji": "he",
+    "hint": "Kısa bir “he” sesi.",
+    "example": "ヘルメット",
+    "translation": "kask"
+  },
+  {
+    "front": "ホ",
+    "romaji": "ho",
+    "hint": "Kısa bir “ho” sesi.",
+    "example": "ホテル",
+    "translation": "otel"
+  },
+  {
+    "front": "マ",
+    "romaji": "ma",
+    "hint": "Kısa bir “ma” sesi.",
+    "example": "マスク",
+    "translation": "maske"
+  },
+  {
+    "front": "ミ",
+    "romaji": "mi",
+    "hint": "Kısa bir “mi” sesi.",
+    "example": "ミルク",
+    "translation": "süt"
+  },
+  {
+    "front": "ム",
+    "romaji": "mu",
+    "hint": "Kısa bir “mu” sesi. Dudaklarını yuvarlama.",
+    "example": "ムース",
+    "translation": "mus"
+  },
+  {
+    "front": "メ",
+    "romaji": "me",
+    "hint": "Kısa bir “me” sesi.",
+    "example": "メール",
+    "translation": "e-posta"
+  },
+  {
+    "front": "モ",
+    "romaji": "mo",
+    "hint": "Kısa bir “mo” sesi.",
+    "example": "モデル",
+    "translation": "model"
+  },
+  {
+    "front": "ヤ",
+    "romaji": "ya",
+    "hint": "Kısa bir “ya” sesi.",
+    "example": "ヤク",
+    "translation": "yak"
+  },
+  {
+    "front": "ユ",
+    "romaji": "yu",
+    "hint": "Kısa bir “yu” sesi. Dudaklarını yuvarlama.",
+    "example": "ユーロ",
+    "translation": "avro"
+  },
+  {
+    "front": "ヨ",
+    "romaji": "yo",
+    "hint": "Kısa bir “yo” sesi.",
+    "example": "ヨーグルト",
+    "translation": "yoğurt"
+  },
+  {
+    "front": "ラ",
+    "romaji": "ra",
+    "hint": "Kısa bir “ra” sesi. Dilini damağına bir kez hafifçe vur.",
+    "example": "ラジオ",
+    "translation": "radyo"
+  },
+  {
+    "front": "リ",
+    "romaji": "ri",
+    "hint": "Kısa bir “ri” sesi. Dilini damağına bir kez hafifçe vur.",
+    "example": "リボン",
+    "translation": "kurdele"
+  },
+  {
+    "front": "ル",
+    "romaji": "ru",
+    "hint": "Kısa bir “ru” sesi. Dilini damağına bir kez hafifçe vur. Dudaklarını yuvarlama.",
+    "example": "ルール",
+    "translation": "kural"
+  },
+  {
+    "front": "レ",
+    "romaji": "re",
+    "hint": "Kısa bir “re” sesi. Dilini damağına bir kez hafifçe vur.",
+    "example": "レモン",
+    "translation": "limon"
+  },
+  {
+    "front": "ロ",
+    "romaji": "ro",
+    "hint": "Kısa bir “ro” sesi. Dilini damağına bir kez hafifçe vur.",
+    "example": "ロボット",
+    "translation": "robot"
+  },
+  {
+    "front": "ワ",
+    "romaji": "wa",
+    "hint": "Kısa bir “wa” sesi.",
+    "example": "ワイン",
+    "translation": "şarap"
+  },
+  {
+    "front": "ヲ",
+    "romaji": "wo",
+    "hint": "Klavyede wo yazılır, parçacık olarak o okunur. Örneğin 水を飲みます, “mizu o nomimasu” diye okunur.",
+    "example": "ヲタク",
+    "translation": "tutkulu hayran"
+  },
+  {
+    "front": "ン",
+    "romaji": "n",
+    "hint": "Genizden gelen “n” sesi. Sonuna ünlü ekleme.",
+    "example": "パン",
+    "translation": "ekmek"
+  }
+]

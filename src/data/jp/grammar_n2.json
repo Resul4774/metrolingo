@@ -1,0 +1,1090 @@
+[
+  {
+    "id": "jp/n2-despite",
+    "title": "〜にもかかわらず · Buna rağmen",
+    "formula": "Düz cümle / ad + にもかかわらず",
+    "explanation": "Yağmur yağarken kimse gelmez diye beklersin. Yağmura rağmen salon doluysa 雨にもかかわらず ile şaşırtıcı sonucu bağla. Haber ve raporlarda sık duyacağın, のに’ye göre daha resmî bir kalıp.",
+    "examples": [
+      {
+        "text": "大雨にもかかわらず、説明会には多くの人が集まった。",
+        "furigana": "おおあめにもかかわらず、せつめいかいにはおおくのひとがあつまった。",
+        "romaji": "ooame ni mo kakawarazu, setsumeikai ni wa ooku no hito ga atsumatta.",
+        "translation": "Sağanağa rağmen bilgilendirme toplantısına çok kişi geldi."
+      },
+      {
+        "text": "連絡したにもかかわらず、返事が来なかった。",
+        "furigana": "れんらくしたにもかかわらず、へんじがこなかった。",
+        "romaji": "renraku shita ni mo kakawarazu, henji ga konakatta.",
+        "translation": "Haber verdiğim hâlde cevap gelmedi."
+      },
+      {
+        "text": "平日にもかかわらず、窓口には列ができていた。",
+        "furigana": "へいじつにもかかわらず、まどぐちにはれつができていた。",
+        "romaji": "heijitsu ni mo kakawarazu, madoguchi ni wa retsu ga dekite ita.",
+        "translation": "Hafta içi olmasına rağmen gişede sıra vardı."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n2-despite/1",
+        "type": "fill",
+        "prompt": "“Önceden uyarmamıza rağmen aynı sorun tekrar yaşandı.”",
+        "sentence": {
+          "text": "事前に注意した___、同じ問題が起きた。",
+          "furigana": "じぜんにちゅういした___、おなじもんだいがおきた。",
+          "romaji": "jizen ni chuui shita ___, onaji mondai ga okita."
+        },
+        "options": [
+          {
+            "text": "にあたって",
+            "furigana": "にあたって",
+            "romaji": "ni atatte"
+          },
+          {
+            "text": "にもかかわらず",
+            "furigana": "にもかかわらず",
+            "romaji": "ni mo kakawarazu"
+          },
+          {
+            "text": "に応じて",
+            "furigana": "におうじて",
+            "romaji": "ni oujite"
+          },
+          {
+            "text": "次第",
+            "furigana": "しだい",
+            "romaji": "shidai"
+          }
+        ],
+        "answer": 1,
+        "feedback": "Uyarıdan sonra sorunun tekrarlanmamasını beklerdin. にもかかわらず beklenenle olanı karşı karşıya getiriyor."
+      },
+      {
+        "id": "jp/n2-despite/2",
+        "type": "fill",
+        "prompt": "“Yüksek fiyatına rağmen ürün hemen tükendi.”",
+        "sentence": {
+          "text": "値段が高い___、商品はすぐに売り切れた。",
+          "furigana": "ねだんがたかい___、しょうひんはすぐにうりきれた。",
+          "romaji": "nedan ga takai ___, shouhin wa sugu ni urikireta."
+        },
+        "options": [
+          {
+            "text": "ばかりでなく",
+            "furigana": "ばかりでなく",
+            "romaji": "bakari de naku"
+          },
+          {
+            "text": "にしたがって",
+            "furigana": "にしたがって",
+            "romaji": "ni shitagatte"
+          },
+          {
+            "text": "にもかかわらず",
+            "furigana": "にもかかわらず",
+            "romaji": "ni mo kakawarazu"
+          },
+          {
+            "text": "に基づいて",
+            "furigana": "にもとづいて",
+            "romaji": "ni motozuite"
+          }
+        ],
+        "answer": 2,
+        "feedback": "Fiyat yüksekse daha yavaş satılacağını düşünürüz. Buradaki sonuç tersine döndüğü için にもかかわらず kullan."
+      },
+      {
+        "id": "jp/n2-despite/3",
+        "type": "build",
+        "prompt": "“Pazar günü olmasına rağmen istasyon kalabalıktı.”",
+        "chips": [
+          {
+            "text": "駅は混んでいた。",
+            "furigana": "えきはこんでいた。",
+            "romaji": "eki wa konde ita."
+          },
+          {
+            "text": "にもかかわらず",
+            "furigana": "にもかかわらず",
+            "romaji": "ni mo kakawarazu"
+          },
+          {
+            "text": "日曜日",
+            "furigana": "にちようび",
+            "romaji": "nichiyoubi"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "feedback": "日曜日’nden sonra doğrudan にもかかわらず geliyor. Sonra şaşırtıcı gözlemini ekle."
+      },
+      {
+        "id": "jp/n2-despite/4",
+        "type": "type",
+        "prompt": "“Soğuğa rağmen dışarıda bekledim.” 寒い ile başla, 外で待った ile bitir.",
+        "answer": {
+          "text": "寒いにもかかわらず外で待った。",
+          "furigana": "さむいにもかかわらずそとでまった。",
+          "romaji": "samui ni mo kakawarazu soto de matta."
+        },
+        "acceptedAnswers": [],
+        "feedback": "寒い biçimini koruyup にもかかわらず ekle. Buna rağmen yaptığın eylem dışarıda beklemek."
+      }
+    ]
+  },
+  {
+    "id": "jp/n2-cannot",
+    "title": "〜わけにはいかない · Şimdi bunu yapamam",
+    "formula": "Sözlük biçimi + わけにはいかない · ない biçimi + わけにはいかない",
+    "explanation": "Toplantıdan çıkacak gücün var ama sorumlu kişi olarak çıkamazsın: 帰るわけにはいかない. Çift olumsuzdaki 行かないわけにはいかない ise gitmeme seçeneğinin olmadığını, yani gitmen gerektiğini anlatır.",
+    "examples": [
+      {
+        "text": "明日が締め切りだから、今日は休むわけにはいかない。",
+        "furigana": "あしたがしめきりだから、きょうはやすむわけにはいかない。",
+        "romaji": "ashita ga shimekiri da kara, kyou wa yasumu wake ni wa ikanai.",
+        "translation": "Son gün yarın olduğu için bugün izin alamam."
+      },
+      {
+        "text": "証拠がある以上、報告しないわけにはいかない。",
+        "furigana": "しょうこがあるいじょう、ほうこくしないわけにはいかない。",
+        "romaji": "shouko ga aru ijou, houkoku shinai wake ni wa ikanai.",
+        "translation": "Kanıt varken durumu bildirmemek olmaz."
+      },
+      {
+        "text": "約束したからには、今さら断るわけにはいかない。",
+        "furigana": "やくそくしたからには、いまさらことわるわけにはいかない。",
+        "romaji": "yakusoku shita kara ni wa, imasara kotowaru wake ni wa ikanai.",
+        "translation": "Söz verdim, bu saatten sonra geri çeviremem."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n2-cannot/1",
+        "type": "fill",
+        "prompt": "“Sırrı saklayacağıma söz verdim, bunu başkasına anlatamam.”",
+        "sentence": {
+          "text": "秘密にすると約束したので、人に話す___。",
+          "furigana": "ひみつにするとやくそくしたので、ひとにはなす___。",
+          "romaji": "himitsu ni suru to yakusoku shita node, hito ni hanasu ___."
+        },
+        "options": [
+          {
+            "text": "に違いない",
+            "furigana": "にちがいない",
+            "romaji": "ni chigainai"
+          },
+          {
+            "text": "ばかりでなく",
+            "furigana": "ばかりでなく",
+            "romaji": "bakari de naku"
+          },
+          {
+            "text": "わけにはいかない",
+            "furigana": "わけにはいかない",
+            "romaji": "wake ni wa ikanai"
+          },
+          {
+            "text": "に際して",
+            "furigana": "にさいして",
+            "romaji": "ni saishite"
+          }
+        ],
+        "answer": 2,
+        "feedback": "Konuşacak durumdasın ama verdiğin söz seni durduruyor. 話すわけにはいかない bu sınırı anlatıyor."
+      },
+      {
+        "id": "jp/n2-cannot/2",
+        "type": "fill",
+        "prompt": "“Hata bizim, müşteriden özür dilememek olmaz.”",
+        "sentence": {
+          "text": "こちらのミスなので、お客様に___わけにはいかない。",
+          "furigana": "こちらのミスなので、おきゃくさまに___わけにはいかない。",
+          "romaji": "kochira no misu na no de, okyakusama ni ___ wake ni wa ikanai."
+        },
+        "options": [
+          {
+            "text": "謝る",
+            "furigana": "あやまる",
+            "romaji": "ayamaru"
+          },
+          {
+            "text": "謝って",
+            "furigana": "あやまって",
+            "romaji": "ayamatte"
+          },
+          {
+            "text": "謝れば",
+            "furigana": "あやまれば",
+            "romaji": "ayamareba"
+          },
+          {
+            "text": "謝らない",
+            "furigana": "あやまらない",
+            "romaji": "ayamaranai"
+          }
+        ],
+        "answer": 3,
+        "feedback": "Özür dilemek zorundasın. 謝らない biçimi kalıpla birleşince özür dilememe seçeneğini ortadan kaldırıyor."
+      },
+      {
+        "id": "jp/n2-cannot/3",
+        "type": "build",
+        "prompt": "“Şimdi vazgeçemem.”",
+        "chips": [
+          {
+            "text": "わけにはいかない。",
+            "furigana": "わけにはいかない。",
+            "romaji": "wake ni wa ikanai."
+          },
+          {
+            "text": "諦める",
+            "furigana": "あきらめる",
+            "romaji": "akirameru"
+          },
+          {
+            "text": "今さら",
+            "furigana": "いまさら",
+            "romaji": "imasara"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "feedback": "今さら “bu saatten sonra” havasını veriyor. Ne yapamayacağını 諦める ile söyleyip kalıbı sonuna getir."
+      },
+      {
+        "id": "jp/n2-cannot/4",
+        "type": "type",
+        "prompt": "“Sorumlu olduğum için eve gidemem.” 担当だから ile başla, 帰る fiilinden sonra わけにはいかない kullan.",
+        "answer": {
+          "text": "担当だから帰るわけにはいかない。",
+          "furigana": "たんとうだからかえるわけにはいかない。",
+          "romaji": "tantou da kara kaeru wake ni wa ikanai."
+        },
+        "acceptedAnswers": [],
+        "feedback": "Eve gidebilecek durumdasın ama görevin buna izin vermiyor. Sözlük biçimi 帰る tam burada lazım."
+      }
+    ]
+  },
+  {
+    "id": "jp/n2-must-be",
+    "title": "〜に違いない · Öyle olduğuna eminim",
+    "formula": "Düz fiil / い sıfatı / ad + に違いない · な sıfatı + に違いない",
+    "explanation": "Ayak sesini tanıyıp “kesin o” dediğinde あの人に違いない diyebilirsin. Bir ipucun vardır ve kendinden emin bir çıkarım yaparsın. Bu, olayın doğrudan doğrulandığı anlamına gelmez.",
+    "examples": [
+      {
+        "text": "机の上が片付いている。もう帰ったに違いない。",
+        "furigana": "つくえのうえがかたづいている。もうかえったにちがいない。",
+        "romaji": "tsukue no ue ga katazuite iru. mou kaetta ni chigainai.",
+        "translation": "Masası toplanmış. Kesin çoktan çıkmıştır."
+      },
+      {
+        "text": "制服を着ているから、この店の店員に違いない。",
+        "furigana": "せいふくをきているから、このみせのてんいんにちがいない。",
+        "romaji": "seifuku o kite iru kara, kono mise no ten'in ni chigainai.",
+        "translation": "Üniforma giymiş, kesin bu dükkânın çalışanı."
+      },
+      {
+        "text": "あれほど練習したのだから、上達したに違いない。",
+        "furigana": "あれほどれんしゅうしたのだから、じょうたつしたにちがいない。",
+        "romaji": "are hodo renshuu shita no da kara, joutatsu shita ni chigainai.",
+        "translation": "O kadar çalıştıysa kesin ilerlemiştir."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n2-must-be/1",
+        "type": "fill",
+        "prompt": "“Bütün zemin ıslak. Gece kesin yağmur yağdı.”",
+        "sentence": {
+          "text": "地面が全部ぬれている。夜中に雨が降った___。",
+          "furigana": "じめんがぜんぶぬれている。よなかにあめがふった___。",
+          "romaji": "jimen ga zenbu nurete iru. yonaka ni ame ga futta ___."
+        },
+        "options": [
+          {
+            "text": "にあたる",
+            "furigana": "にあたる",
+            "romaji": "ni ataru"
+          },
+          {
+            "text": "ばかりでなく",
+            "furigana": "ばかりでなく",
+            "romaji": "bakari de naku"
+          },
+          {
+            "text": "ざるを得ない",
+            "furigana": "ざるをえない",
+            "romaji": "zaru o enai"
+          },
+          {
+            "text": "に違いない",
+            "furigana": "にちがいない",
+            "romaji": "ni chigainai"
+          }
+        ],
+        "answer": 3,
+        "feedback": "Islak zemin senin ipucun. Buradan geçmişte yağmur yağdığı sonucuna güvenle varıyorsun."
+      },
+      {
+        "id": "jp/n2-must-be/2",
+        "type": "fill",
+        "prompt": "“Fırından yeni çıktı, kesin lezzetlidir.”",
+        "sentence": {
+          "text": "焼きたてだから、おいしい___。",
+          "furigana": "やきたてだから、おいしい___。",
+          "romaji": "yakitate da kara, oishii ___."
+        },
+        "options": [
+          {
+            "text": "に違いない",
+            "furigana": "にちがいない",
+            "romaji": "ni chigainai"
+          },
+          {
+            "text": "に際して",
+            "furigana": "にさいして",
+            "romaji": "ni saishite"
+          },
+          {
+            "text": "ものの",
+            "furigana": "ものの",
+            "romaji": "mono no"
+          },
+          {
+            "text": "わけにはいかない",
+            "furigana": "わけにはいかない",
+            "romaji": "wake ni wa ikanai"
+          }
+        ],
+        "answer": 0,
+        "feedback": "Daha tadına bakmadın ama yeni piştiğini biliyorsun. おいしい’den sonra に違いない ekleyince güçlü tahminini söylüyorsun."
+      },
+      {
+        "id": "jp/n2-must-be/3",
+        "type": "build",
+        "prompt": "“Bu ses kesin komşunun kedisine ait.”",
+        "chips": [
+          {
+            "text": "に違いない。",
+            "furigana": "にちがいない。",
+            "romaji": "ni chigainai."
+          },
+          {
+            "text": "隣の猫",
+            "furigana": "となりのねこ",
+            "romaji": "tonari no neko"
+          },
+          {
+            "text": "この声は",
+            "furigana": "このこえは",
+            "romaji": "kono koe wa"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "feedback": "猫 adından sonra だ gelmeden に違いない’ye geç. Sesten kim olduğunu çıkarıyorsun."
+      },
+      {
+        "id": "jp/n2-must-be/4",
+        "type": "type",
+        "prompt": "“Kesin yorgun.” 疲れている sözünü kullanarak güçlü çıkarım yap.",
+        "answer": {
+          "text": "疲れているに違いない。",
+          "furigana": "つかれているにちがいない。",
+          "romaji": "tsukarete iru ni chigainai."
+        },
+        "acceptedAnswers": [],
+        "feedback": "疲れている kişinin hâlini anlatıyor. に違いない o hâl hakkında ne kadar emin olduğunu ekliyor."
+      }
+    ]
+  },
+  {
+    "id": "jp/n2-also",
+    "title": "〜ばかりでなく · Üstelik bir de",
+    "formula": "Ad veya düz ifade + ばかりでなく + ikinci unsur da",
+    "explanation": "İki olumlu özelliği bir araya getirirken 安いばかりでなく、軽い de: ucuz, üstelik hafif. Kalıp şikâyette de çalışır. İkinci unsurda も kullanmak sıklıkla vurguyu güçlendirir.",
+    "examples": [
+      {
+        "text": "この店は値段が安いばかりでなく、品ぞろえもいい。",
+        "furigana": "このみせはねだんがやすいばかりでなく、しなぞろえもいい。",
+        "romaji": "kono mise wa nedan ga yasui bakari de naku, shinazoroe mo ii.",
+        "translation": "Bu dükkân ucuz, üstelik çeşidi de bol."
+      },
+      {
+        "text": "この説明書は分かりにくいばかりでなく、字も小さい。",
+        "furigana": "このせつめいしょはわかりにくいばかりでなく、じもちいさい。",
+        "romaji": "kono setsumeisho wa wakarinikui bakari de naku, ji mo chiisai.",
+        "translation": "Bu kılavuzu anlamak zor, üstelik yazısı da küçük."
+      },
+      {
+        "text": "参加者ばかりでなく、家族も会場に入れる。",
+        "furigana": "さんかしゃばかりでなく、かぞくもかいじょうにはいれる。",
+        "romaji": "sankasha bakari de naku, kazoku mo kaijou ni haireru.",
+        "translation": "Katılımcılarla birlikte aileleri de salona girebiliyor."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n2-also/1",
+        "type": "fill",
+        "prompt": "“Bu uygulama kullanışlı, üstelik veriyi de az tüketiyor.”",
+        "sentence": {
+          "text": "このアプリは便利な___、通信量も少ない。",
+          "furigana": "このアプリはべんりな___、つうしんりょうもすくない。",
+          "romaji": "kono apuri wa benri na ___, tsuushinryou mo sukunai."
+        },
+        "options": [
+          {
+            "text": "ばかりでなく",
+            "furigana": "ばかりでなく",
+            "romaji": "bakari de naku"
+          },
+          {
+            "text": "せいで",
+            "furigana": "せいで",
+            "romaji": "sei de"
+          },
+          {
+            "text": "わけにはいかず",
+            "furigana": "わけにはいかず",
+            "romaji": "wake ni wa ikazu"
+          },
+          {
+            "text": "おかげで",
+            "furigana": "おかげで",
+            "romaji": "okage de"
+          }
+        ],
+        "answer": 0,
+        "feedback": "İkinci avantajı ekliyorsun. 便利 bir な sıfatı olduğu için 便利なばかりでなく kullan."
+      },
+      {
+        "id": "jp/n2-also/2",
+        "type": "fill",
+        "prompt": "“Kütüphane kitaplarla birlikte masa oyunları da ödünç veriyor.”",
+        "sentence": {
+          "text": "図書館では本___、ボードゲームも借りられる。",
+          "furigana": "としょかんではほん___、ボードゲームもかりられる。",
+          "romaji": "toshokan de wa hon ___, boodogeemu mo karirareru."
+        },
+        "options": [
+          {
+            "text": "のせいで",
+            "furigana": "のせいで",
+            "romaji": "no sei de"
+          },
+          {
+            "text": "ばかりでなく",
+            "furigana": "ばかりでなく",
+            "romaji": "bakari de naku"
+          },
+          {
+            "text": "のうちに",
+            "furigana": "のうちに",
+            "romaji": "no uchi ni"
+          },
+          {
+            "text": "のついでに",
+            "furigana": "のついでに",
+            "romaji": "no tsuide ni"
+          }
+        ],
+        "answer": 1,
+        "feedback": "本 ilk ödünç alınan şey. Sonra aynı imkânın masa oyunları için de geçerli olduğunu ekle."
+      },
+      {
+        "id": "jp/n2-also/3",
+        "type": "build",
+        "prompt": "“Sipariş geç geldi, üstelik içeriği de yanlıştı.”",
+        "chips": [
+          {
+            "text": "中身も違った。",
+            "furigana": "なかみもちがった。",
+            "romaji": "nakami mo chigatta."
+          },
+          {
+            "text": "ばかりでなく",
+            "furigana": "ばかりでなく",
+            "romaji": "bakari de naku"
+          },
+          {
+            "text": "注文が遅れた",
+            "furigana": "ちゅうもんがおくれた",
+            "romaji": "chuumon ga okureta"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "feedback": "Gecikme ilk sorun. 中身も ile ikinci sorunu ekleyerek şikâyetini tamamla."
+      },
+      {
+        "id": "jp/n2-also/4",
+        "type": "type",
+        "prompt": "“Hem yerel halk hem de turistler katıldı.” 地元の人 ile başla, 観光客も参加した ile bitir.",
+        "answer": {
+          "text": "地元の人ばかりでなく観光客も参加した。",
+          "furigana": "じもとのひとばかりでなくかんこうきゃくもさんかした。",
+          "romaji": "jimoto no hito bakari de naku kankoukyaku mo sanka shita."
+        },
+        "acceptedAnswers": [],
+        "feedback": "地元の人 ad öbeğinden sonra kalıbı getir. 観光客も iki grubun da katıldığını tamamlıyor."
+      }
+    ]
+  },
+  {
+    "id": "jp/n2-occasion",
+    "title": "〜にあたって / 〜に際して · Önemli bir işe girişirken",
+    "formula": "Ad veya fiilin sözlük biçimi + にあたって / に際して",
+    "explanation": "Yeni bir proje başlatırken yapılan hazırlıkları にあたって ile tanıtabilirsin. に際して daha resmî duyulur ve iade işlemi gibi belirli bir işlem sırasında gerekli şartı da söyleyebilir. İkisi de sıradan “çay içerken” anlatımı için gereğinden resmî kalır.",
+    "examples": [
+      {
+        "text": "新しい店舗を開くにあたって、近所の方に挨拶した。",
+        "furigana": "あたらしいてんぽをひらくにあたって、きんじょのかたにあいさつした。",
+        "romaji": "atarashii tenpo o hiraku ni atatte, kinjo no kata ni aisatsu shita.",
+        "translation": "Yeni dükkânı açmaya hazırlanırken komşularla tanıştık."
+      },
+      {
+        "text": "返品に際しては、領収書をご提示ください。",
+        "furigana": "へんぴんにさいしては、りょうしゅうしょをごていじください。",
+        "romaji": "henpin ni saishite wa, ryoushuusho o goteiji kudasai.",
+        "translation": "İade sırasında lütfen fişi gösterin."
+      },
+      {
+        "text": "事業の開始にあたって、地域の要望を聞いた。",
+        "furigana": "じぎょうのかいしにあたって、ちいきのようぼうをきいた。",
+        "romaji": "jigyou no kaishi ni atatte, chiiki no youbou o kiita.",
+        "translation": "Projeye başlarken bölge halkının taleplerini dinledik."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n2-occasion/1",
+        "type": "fill",
+        "prompt": "“Taşınmaya hazırlanırken müşteri kayıtlarını kontrol ettik.”",
+        "sentence": {
+          "text": "移転に___、顧客の記録を確認した。",
+          "furigana": "いてんに___、こきゃくのきろくをかくにんした。",
+          "romaji": "iten ni ___, kokyaku no kiroku o kakunin shita."
+        },
+        "options": [
+          {
+            "text": "違いなく",
+            "furigana": "ちがいなく",
+            "romaji": "chigainaku"
+          },
+          {
+            "text": "あたって",
+            "furigana": "あたって",
+            "romaji": "atatte"
+          },
+          {
+            "text": "かかわらず",
+            "furigana": "かかわらず",
+            "romaji": "kakawarazu"
+          },
+          {
+            "text": "とどまらず",
+            "furigana": "とどまらず",
+            "romaji": "todomarazu"
+          }
+        ],
+        "answer": 1,
+        "feedback": "移転 önemli bir geçiş. Hazırlık sırasında yaptığın kontrolü にあたって ile bu geçişe bağla."
+      },
+      {
+        "id": "jp/n2-occasion/2",
+        "type": "fill",
+        "prompt": "“Üyelik işlemi sırasında kimliğinizi gösterin.”",
+        "sentence": {
+          "text": "入会に___、身分証明書をお見せください。",
+          "furigana": "にゅうかいに___、みぶんしょうめいしょをおみせください。",
+          "romaji": "nyuukai ni ___, mibun shoumeisho o omise kudasai."
+        },
+        "options": [
+          {
+            "text": "違って",
+            "furigana": "ちがって",
+            "romaji": "chigatte"
+          },
+          {
+            "text": "つけて",
+            "furigana": "つけて",
+            "romaji": "tsukete"
+          },
+          {
+            "text": "際して",
+            "furigana": "さいして",
+            "romaji": "saishite"
+          },
+          {
+            "text": "応えて",
+            "furigana": "こたえて",
+            "romaji": "kotaete"
+          }
+        ],
+        "answer": 2,
+        "feedback": "Resmî bir üyelik işleminin şartını söylüyorsun. 入会に際して tam bu işlem anını işaret ediyor."
+      },
+      {
+        "id": "jp/n2-occasion/3",
+        "type": "build",
+        "prompt": "“Araştırmaya başlarken mahalle sakinlerine bilgi verdik.”",
+        "chips": [
+          {
+            "text": "住民に説明した。",
+            "furigana": "じゅうみんにせつめいした。",
+            "romaji": "juumin ni setsumei shita."
+          },
+          {
+            "text": "にあたって",
+            "furigana": "にあたって",
+            "romaji": "ni atatte"
+          },
+          {
+            "text": "調査を始める",
+            "furigana": "ちょうさをはじめる",
+            "romaji": "chousa o hajimeru"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "feedback": "始める biçimini değiştirmeden にあたって ile bağla. Açıklama, başlamadan önceki hazırlık."
+      },
+      {
+        "id": "jp/n2-occasion/4",
+        "type": "type",
+        "prompt": "“Başvuru sırasında ek ücret ödenir.” 申請 ile başla, 手数料がかかる ile bitir ve に際して kullan.",
+        "answer": {
+          "text": "申請に際して手数料がかかる。",
+          "furigana": "しんせいにさいしててすうりょうがかかる。",
+          "romaji": "shinsei ni saishite tesuuryou ga kakaru."
+        },
+        "acceptedAnswers": [],
+        "feedback": "申請に際して ücretin ne zaman söz konusu olduğunu açıklıyor. 手数料がかかる masrafı bildiriyor."
+      }
+    ]
+  },
+  {
+    "id": "jp/n2-forced",
+    "title": "〜ざるを得ない · Başka çare kalmamak",
+    "formula": "Fiilin ない öncesindeki kısmı + ざるを得ない · する → せざるを得ない",
+    "explanation": "Köprü kapandıysa dolanmak zorunda kalırsın: 遠回りせざるを得ない. Bu kalıp, istemesen de koşulların seni bir seçeneğe ittiğini anlatır. する fiilinin せ’ye dönmesine, 来る’nun da 来ざる’da こ diye okunmasına dikkat.",
+    "examples": [
+      {
+        "text": "台風で船が出ず、旅行を延期せざるを得なかった。",
+        "furigana": "たいふうでふねがでず、りょこうをえんきせざるをえなかった。",
+        "romaji": "taifuu de fune ga dezu, ryokou o enki sezaru o enakatta.",
+        "translation": "Tayfun yüzünden gemi kalkmayınca seyahati ertelemek zorunda kaldık."
+      },
+      {
+        "text": "道が閉鎖されたので、引き返さざるを得ない。",
+        "furigana": "みちがへいさされたので、ひきかえさざるをえない。",
+        "romaji": "michi ga heisa sareta node, hikikaesazaru o enai.",
+        "translation": "Yol kapatıldığı için geri dönmekten başka çaremiz yok."
+      },
+      {
+        "text": "在庫がなく、予定より高い材料を買わざるを得なかった。",
+        "furigana": "ざいこがなく、よていよりたかいざいりょうをかわざるをえなかった。",
+        "romaji": "zaiko ga naku, yotei yori takai zairyou o kawazaru o enakatta.",
+        "translation": "Stok olmayınca düşündüğümüzden pahalı malzeme almak zorunda kaldık."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n2-forced/1",
+        "type": "fill",
+        "prompt": "“Arıza giderilemedi, etkinliği iptal etmek zorunda kaldık.”",
+        "sentence": {
+          "text": "故障が直らず、行事を中止___を得なかった。",
+          "furigana": "こしょうがなおらず、ぎょうじをちゅうし___をえなかった。",
+          "romaji": "koshou ga naorazu, gyouji o chuushi ___ o enakatta."
+        },
+        "options": [
+          {
+            "text": "しざる",
+            "furigana": "しざる",
+            "romaji": "shizaru"
+          },
+          {
+            "text": "するざる",
+            "furigana": "するざる",
+            "romaji": "suruzaru"
+          },
+          {
+            "text": "せざる",
+            "furigana": "せざる",
+            "romaji": "sezaru"
+          },
+          {
+            "text": "してざる",
+            "furigana": "してざる",
+            "romaji": "shitezaru"
+          }
+        ],
+        "answer": 2,
+        "feedback": "中止する bir する fiili. Bu kalıpta する yerine せ koyup 中止せざるを得ない yap."
+      },
+      {
+        "id": "jp/n2-forced/2",
+        "type": "fill",
+        "prompt": "“Başka araç olmadığı için yürümek zorundayım.”",
+        "sentence": {
+          "text": "ほかに交通手段がなく、歩___を得ない。",
+          "furigana": "ほかにこうつうしゅだんがなく、ある___をえない。",
+          "romaji": "hoka ni koutsuu shudan ga naku, aru ___ o enai."
+        },
+        "options": [
+          {
+            "text": "きざる",
+            "furigana": "きざる",
+            "romaji": "kizaru"
+          },
+          {
+            "text": "くざる",
+            "furigana": "くざる",
+            "romaji": "kuzaru"
+          },
+          {
+            "text": "けざる",
+            "furigana": "けざる",
+            "romaji": "kezaru"
+          },
+          {
+            "text": "かざる",
+            "furigana": "かざる",
+            "romaji": "kazaru"
+          }
+        ],
+        "answer": 3,
+        "feedback": "歩かない biçiminin 歩か kısmını al. 歩かざるを得ない yürümekten başka çare olmadığını anlatıyor."
+      },
+      {
+        "id": "jp/n2-forced/3",
+        "type": "build",
+        "prompt": "“Yağmur yüzünden maçı ertelemek zorunda kaldık.”",
+        "chips": [
+          {
+            "text": "得なかった。",
+            "furigana": "えなかった。",
+            "romaji": "enakatta."
+          },
+          {
+            "text": "延期せざるを",
+            "furigana": "えんきせざるを",
+            "romaji": "enki sezaru o"
+          },
+          {
+            "text": "雨のため試合を",
+            "furigana": "あめのためしあいを",
+            "romaji": "ame no tame shiai o"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "feedback": "延期する, 延期せざる olur. Geçmişte mecbur kaldığını 得なかった ile tamamla."
+      },
+      {
+        "id": "jp/n2-forced/4",
+        "type": "type",
+        "prompt": "“Eve dönmek zorundayım.” 帰る fiilini ve ざるを得ない kalıbını kullan.",
+        "answer": {
+          "text": "帰らざるを得ない。",
+          "furigana": "かえらざるをえない。",
+          "romaji": "kaerazaru o enai."
+        },
+        "acceptedAnswers": [],
+        "feedback": "帰らない biçiminden 帰ら’yı al. Geri dönmek elindeki tek yolsa 帰らざるを得ない diyebilirsin."
+      }
+    ]
+  },
+  {
+    "id": "jp/n2-although",
+    "title": "〜ものの · Öyle olsa da",
+    "formula": "Düz biçim + ものの · な sıfatı + なものの",
+    "explanation": "Bir işi yaptıktan sonra beklediğin sonuç çıkmadığında bu kalıp işine yarar. 予約したものの、行けなかった “rezervasyon yaptım ama gidemedim” diye, ilk durumun ardından gelen tersliği öne çıkarır.",
+    "examples": [
+      {
+        "text": "道具はそろえたものの、使い方が分からない。",
+        "furigana": "どうぐはそろえたものの、つかいかたがわからない。",
+        "romaji": "dougu wa soroeta mono no, tsukaikata ga wakaranai.",
+        "translation": "Aletleri hazırladım ama nasıl kullanacağımı bilmiyorum."
+      },
+      {
+        "text": "暑さは弱まったものの、まだ窓は開けられない。",
+        "furigana": "あつさはよわまったものの、まだまどはあけられない。",
+        "romaji": "atsusa wa yowamatta mono no, mada mado wa akerarenai.",
+        "translation": "Sıcak hafifledi ama hâlâ pencereyi açamıyoruz."
+      },
+      {
+        "text": "駅には近いものの、夜はバスが少ない。",
+        "furigana": "えきにはちかいものの、よるはバスがすくない。",
+        "romaji": "eki ni wa chikai mono no, yoru wa basu ga sukunai.",
+        "translation": "İstasyona yakın ama geceleri otobüs az."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n2-although/1",
+        "type": "fill",
+        "prompt": "“Planı okudum ama ayrıntılarını anlamadım.”",
+        "sentence": {
+          "text": "計画書を読んだ___、細かい点は理解できなかった。",
+          "furigana": "けいかくしょをよんだ___、こまかいてんはりかいできなかった。",
+          "romaji": "keikakusho o yonda ___, komakai ten wa rikai dekinakatta."
+        },
+        "options": [
+          {
+            "text": "次第",
+            "furigana": "しだい",
+            "romaji": "shidai"
+          },
+          {
+            "text": "ばかりでなく",
+            "furigana": "ばかりでなく",
+            "romaji": "bakari de naku"
+          },
+          {
+            "text": "にあたって",
+            "furigana": "にあたって",
+            "romaji": "ni atatte"
+          },
+          {
+            "text": "ものの",
+            "furigana": "ものの",
+            "romaji": "mono no"
+          }
+        ],
+        "answer": 3,
+        "feedback": "Okumuş olman, her ayrıntıyı anladığın anlamına gelmemiş. 読んだものの bu boşluğu anlatıyor."
+      },
+      {
+        "id": "jp/n2-although/2",
+        "type": "fill",
+        "prompt": "“Yeni cihaz kullanışlı ama bakımı zahmetli.”",
+        "sentence": {
+          "text": "新しい機器は便利な___、手入れに時間がかかる。",
+          "furigana": "あたらしいききはべんりな___、ていれにじかんがかかる。",
+          "romaji": "atarashii kiki wa benri na ___, teire ni jikan ga kakaru."
+        },
+        "options": [
+          {
+            "text": "ものの",
+            "furigana": "ものの",
+            "romaji": "mono no"
+          },
+          {
+            "text": "おかげで",
+            "furigana": "おかげで",
+            "romaji": "okage de"
+          },
+          {
+            "text": "ついでに",
+            "furigana": "ついでに",
+            "romaji": "tsuide ni"
+          },
+          {
+            "text": "はずで",
+            "furigana": "はずで",
+            "romaji": "hazu de"
+          }
+        ],
+        "answer": 0,
+        "feedback": "Kullanışlılık olumlu, bakım süresi ise çekince. 便利’nin な’sından sonra ものの getir."
+      },
+      {
+        "id": "jp/n2-although/3",
+        "type": "build",
+        "prompt": "“Cevap yazdım ama hâlâ göndermedim.”",
+        "chips": [
+          {
+            "text": "まだ送っていない。",
+            "furigana": "まだおくっていない。",
+            "romaji": "mada okutte inai."
+          },
+          {
+            "text": "ものの",
+            "furigana": "ものの",
+            "romaji": "mono no"
+          },
+          {
+            "text": "返事は書いた",
+            "furigana": "へんじはかいた",
+            "romaji": "henji wa kaita"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "feedback": "Yazmak ilk adım, göndermek beklenen sonraki adım. ものの ikisinin arasındaki tersliği gösteriyor."
+      },
+      {
+        "id": "jp/n2-although/4",
+        "type": "type",
+        "prompt": "“Denemiş olsam da işe yaramadı.” 試した ile başla, うまくいかなかった ile bitir.",
+        "answer": {
+          "text": "試したもののうまくいかなかった。",
+          "furigana": "ためしたもののうまくいかなかった。",
+          "romaji": "tameshita mono no umaku ikanakatta."
+        },
+        "acceptedAnswers": [],
+        "feedback": "試したものの denemenin gerçekleştiğini kabul ediyor. Sonrası beklediğin sonucu alamadığını söylüyor."
+      }
+    ]
+  },
+  {
+    "id": "jp/n2-as-soon",
+    "title": "〜次第 · Olur olmaz; şuna bağlı",
+    "formula": "Fiilin ます kökü + 次第 · ad + 次第で / 次第だ",
+    "explanation": "届き次第ご連絡します, “gelir gelmez haber vereceğim” diye bir sonraki adımı taahhüt eder. 天気次第で ise “havaya bağlı olarak” demek. 次第’nin önüne fiil kökü mü, isim mi geldiğine bak.",
+    "examples": [
+      {
+        "text": "結果が分かり次第、電話します。",
+        "furigana": "けっかがわかりしだい、でんわします。",
+        "romaji": "kekka ga wakarishidai, denwa shimasu.",
+        "translation": "Sonucu öğrenir öğrenmez arayacağım."
+      },
+      {
+        "text": "当日の天気次第で、会場を変更します。",
+        "furigana": "とうじつのてんきしだいで、かいじょうをへんこうします。",
+        "romaji": "toujitsu no tenkishidai de, kaijou o henkou shimasu.",
+        "translation": "O günkü havaya göre etkinliğin yerini değiştireceğiz."
+      },
+      {
+        "text": "準備が整い次第、順にご案内します。",
+        "furigana": "じゅんびがととのいしだい、じゅんにごあんないします。",
+        "romaji": "junbi ga totonoishidai, jun ni goannai shimasu.",
+        "translation": "Hazırlık tamamlanır tamamlanmaz sizi sırayla içeri alacağız."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n2-as-soon/1",
+        "type": "fill",
+        "prompt": "“Onay çıkar çıkmaz evrakları göndereceğim.”",
+        "sentence": {
+          "text": "承認が___次第、書類を発送します。",
+          "furigana": "しょうにんが___しだい、しょるいをはっそうします。",
+          "romaji": "shounin ga ___ shidai, shorui o hassou shimasu."
+        },
+        "options": [
+          {
+            "text": "下り",
+            "furigana": "おり",
+            "romaji": "ori"
+          },
+          {
+            "text": "下りる",
+            "furigana": "おりる",
+            "romaji": "oriru"
+          },
+          {
+            "text": "下りた",
+            "furigana": "おりた",
+            "romaji": "orita"
+          },
+          {
+            "text": "下りて",
+            "furigana": "おりて",
+            "romaji": "orite"
+          }
+        ],
+        "answer": 0,
+        "feedback": "下ります’ten ます’ı atınca 下り kalıyor. Sonraki işi gecikmeden yapacağını 下り次第 ile söyle."
+      },
+      {
+        "id": "jp/n2-as-soon/2",
+        "type": "fill",
+        "prompt": "“Katılımcı sayısına bağlı olarak daha büyük bir oda ayırırız.”",
+        "sentence": {
+          "text": "参加者の数___、広い部屋を取ります。",
+          "furigana": "さんかしゃのかず___、ひろいへやをとります。",
+          "romaji": "sankasha no kazu ___, hiroi heya o torimasu."
+        },
+        "options": [
+          {
+            "text": "にもかかわらず",
+            "furigana": "にもかかわらず",
+            "romaji": "ni mo kakawarazu"
+          },
+          {
+            "text": "次第で",
+            "furigana": "しだいで",
+            "romaji": "shidai de"
+          },
+          {
+            "text": "に違いなく",
+            "furigana": "にちがいなく",
+            "romaji": "ni chigainaku"
+          },
+          {
+            "text": "のうちに",
+            "furigana": "のうちに",
+            "romaji": "no uchi ni"
+          }
+        ],
+        "answer": 1,
+        "feedback": "参加者の数 bir ad öbeği. 数次第で, oda kararının bu sayıya bağlı olduğunu anlatır."
+      },
+      {
+        "id": "jp/n2-as-soon/3",
+        "type": "build",
+        "prompt": "“Varır varmaz haber vereceğim.”",
+        "chips": [
+          {
+            "text": "連絡します。",
+            "furigana": "れんらくします。",
+            "romaji": "renraku shimasu."
+          },
+          {
+            "text": "次第",
+            "furigana": "しだい",
+            "romaji": "shidai"
+          },
+          {
+            "text": "到着し",
+            "furigana": "とうちゃくし",
+            "romaji": "touchaku shi"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "feedback": "到着します sözündeki ます’ı çıkarıp 次第 ekle. Haber vereceğin an böyle belirleniyor."
+      },
+      {
+        "id": "jp/n2-as-soon/4",
+        "type": "type",
+        "prompt": "“Hava durumuna bağlı.” 天気 sözcüğünü kullan ve 次第だ ile cümleyi tamamla.",
+        "answer": {
+          "text": "天気次第だ。",
+          "furigana": "てんきしだいだ。",
+          "romaji": "tenkishidai da."
+        },
+        "acceptedAnswers": [],
+        "feedback": "天気 bir ad, bu yüzden 次第 doğrudan ona ekleniyor. だ ile kararın havaya kalmış olduğunu söylüyorsun."
+      }
+    ]
+  }
+]

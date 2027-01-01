@@ -1,0 +1,867 @@
+[
+  {
+    "id": "en/c1-satisfaction-average",
+    "title": "What the Average Conceals",
+    "titleTr": "Ortalamanın Gizlediği",
+    "level": "C1",
+    "readTime": "5 dk",
+    "contextTr": "Bir kütüphane, memnuniyet puanı yüksek görünse de bazı okurların neden artık gelmediğini araştırıyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "Rarely does a single figure capture",
+            "meaningTr": "Tek bir rakam nadiren yansıtır",
+            "note": "Rarely öne alınınca does, öznenin önüne geliyor. İlk cümle sayının sınırına dikkat çekiyor."
+          },
+          {
+            "surface": "who is being left behind by a public service",
+            "meaningTr": "bir kamu hizmetinden kimlerin yeterince yararlanamadığını",
+            "note": "Left behind burada geride yürümek değil, hizmetten başkaları kadar yararlanamamak demek."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Kamu hizmetinden kimlerin yeterince yararlanamadığını tek bir rakam nadiren gösterir."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The annual survey reported high satisfaction,",
+            "meaningTr": "Yıllık anket yüksek memnuniyet gösterdi",
+            "note": "Reported burada anketin neyi ortaya koyduğunu aktarıyor. Görüşlerin tamamını temsil ettiği henüz belli değil."
+          },
+          {
+            "surface": "but it had only reached people who still visited",
+            "meaningTr": "ama yalnızca gelmeye devam edenlere ulaşmıştı",
+            "note": "Still visited, hâlâ gelenlerle artık uğramayanları ayırıyor. İkinci grubun sesi ankette duyulmamış."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Yıllık ankette memnuniyet yüksekti, ama anket yalnızca hâlâ kütüphaneye gelenlere ulaşmıştı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Little did the staff know",
+            "meaningTr": "Çalışanların o sırada hiç haberi yoktu",
+            "note": "Little did, sonradan ortaya çıkacak bir durumu o sırada bilmediklerini vurguluyor."
+          },
+          {
+            "surface": "how many older readers had stopped coming after dusk",
+            "meaningTr": "hava karardıktan sonra kaç yaşlı okurun gelmeyi bıraktığından",
+            "note": "Dusk havanın karardığı saatler. Had stopped, bıraktıkları zamanın bunu öğrenmelerinden önce olduğunu gösteriyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Çalışanlar, hava karardıktan sonra gelmeyi bırakan yaşlı okurların sayısından habersizdi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Having contacted former members by phone,",
+            "meaningTr": "Eski üyeleri telefonla aradıktan sonra",
+            "note": "Having contacted, önce aramaların yapıldığını söylüyor. Hem arayan hem de sonuca varan araştırmacılar."
+          },
+          {
+            "surface": "the researchers found that the unlit path mattered more than opening hours",
+            "meaningTr": "araştırmacılar karanlık yolun saatlerden daha önemli olduğunu gördü",
+            "note": "Mattered more bir öncelik karşılaştırması. Okurların ilk derdi kapının ne zaman açık olduğu değilmiş."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Eski üyelerle görüşen araştırmacılar, karanlık yolun açılış saatlerinden daha büyük sorun olduğunu gördü."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The rating was genuine",
+            "meaningTr": "Puan gerçeği yansıtıyordu",
+            "note": "Genuine puanın uydurma olmadığını söylüyor. Mesele puanın kimleri temsil ettiğinde."
+          },
+          {
+            "surface": "insofar as it represented people who could easily get to the building",
+            "meaningTr": "binaya kolayca ulaşabilenleri temsil ettiği ölçüde",
+            "note": "Insofar as, rakamın ne kadar geniş bir gruba uygulanabileceğine sınır çiziyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Puan, binaya kolayca ulaşabilenleri temsil ettiği ölçüde gerçeği yansıtıyordu."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "A second survey separated daytime visitors",
+            "meaningTr": "İkinci anket gündüz gelenleri ayrı değerlendirdi",
+            "note": "Separated burada insanları fiziksel olarak ayırmak değil, yanıtlarını ayrı gruplarda incelemek demek."
+          },
+          {
+            "surface": "from those who could only come in the evening",
+            "meaningTr": "yalnızca akşam gelebilenlerden",
+            "note": "Only akşamın bir tercih değil, bazı okurlar için tek seçenek olduğunu gösteriyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "İkinci ankette gündüz gelenlerle sadece akşam gelebilenler ayrı ayrı değerlendirildi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The results gave the council a clear rationale",
+            "meaningTr": "Sonuçlar belediye meclisine açık bir gerekçe sundu",
+            "note": "Rationale, bir kararın neden mantıklı olduğuna dair dayanak demek. Bu dayanak yeni verilerden geliyor."
+          },
+          {
+            "surface": "for lighting the path instead of extending opening hours",
+            "meaningTr": "saatleri uzatmak yerine yolu aydınlatmak için",
+            "note": "Instead of, kaynakların saatlere değil aydınlatmaya ayrılması seçeneğini anlatıyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Sonuçlar, meclise kütüphanenin saatlerini uzatmak yerine yolu aydınlatmak için açık bir gerekçe sundu."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "In the final analysis, both surveys proved valuable,",
+            "meaningTr": "Son değerlendirmede iki anket de değerli çıktı",
+            "note": "In the final analysis, ayrıntılar konuşulduktan sonra varılan yargıyı sunuyor."
+          },
+          {
+            "surface": "provided the council kept their different scopes in view",
+            "meaningTr": "yeter ki meclis kapsamlarının farklı olduğunu göz önünde tutsun",
+            "note": "Provided “şu koşulla ki” demek. İki anketin aynı insanlara ulaşmadığını hatırlamak gerekiyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Sonuçta iki anket de işe yaradı, yeter ki meclis kapsamlarının farklı olduğunu aklında tutsun."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "İlk anket kime ulaşamadı?",
+        "optionsTr": [
+          "Kütüphaneye artık gelmeyenlere",
+          "Gündüz kütüphaneye gelenlere",
+          "Hafta sonu kitap ödünç alan herkese"
+        ],
+        "answer": 0,
+        "feedbackTr": "Anket hâlâ kütüphaneye gelenlerle yapıldı. Gelmeyi bırakanlar için başka bir yol denendi.",
+        "evidence": 2
+      },
+      {
+        "promptTr": "Eski üyelerin yanıtları hangi sorunun daha önemli olduğunu gösterdi?",
+        "optionsTr": [
+          "Ödünç verme süresinin kısalığı",
+          "Işıklandırılmamış yol",
+          "Üyelik formunun uzunluğu"
+        ],
+        "answer": 1,
+        "feedbackTr": "Işıksız yol, okurlar için kütüphanenin kapanış saatinden daha büyük engelmiş.",
+        "evidence": 4
+      },
+      {
+        "promptTr": "Sonuçlar hangi karar için gerekçe sundu?",
+        "optionsTr": [
+          "Kütüphaneyi öğlen kapatmak",
+          "Telefonla görüşmeyi bırakmak",
+          "Saatleri uzatmak yerine yolu aydınlatmak"
+        ],
+        "answer": 2,
+        "feedbackTr": "Kütüphaneye giden yolu aydınlatmak, çalışma saatlerini uzatmaktan daha işe yarar görünüyordu.",
+        "evidence": 7
+      }
+    ]
+  },
+  {
+    "id": "en/c1-pilot-owned",
+    "title": "Who Owns the Pilot?",
+    "titleTr": "Denemeyi Kim Üstleniyor?",
+    "level": "C1",
+    "readTime": "5 dk",
+    "contextTr": "Belediye ekibi, geçici otobüs seferinin başarısının neye göre ölçüleceğini tartışıyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "Had the team defined success sooner,",
+            "meaningTr": "Ekip başarıyı daha önce tanımlasaydı",
+            "note": "Had the team defined, If the team had defined'ın if kullanılmayan daha resmî biçimi."
+          },
+          {
+            "surface": "its members wouldn't be arguing about it now",
+            "meaningTr": "üyeleri şimdi bunu tartışıyor olmazdı",
+            "note": "Wouldn't be arguing now geçmişteki eksik kararın şu anki sonucunu gösteriyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Ekip başarıyı daha önce tanımlasaydı üyeleri şimdi bunu tartışıyor olmazdı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The weekend pilot connected a hillside estate",
+            "meaningTr": "Hafta sonu deneme seferi yamaçtaki konut bölgesini bağlıyordu",
+            "note": "Hillside estate burada tek bir malikâne değil, yamaçta inşa edilmiş bir konut bölgesi."
+          },
+          {
+            "surface": "to the market at the bottom of the hill",
+            "meaningTr": "yokuşun aşağısındaki pazara",
+            "note": "At the bottom, pazarın yamaçla ilişkisini kuruyor. Otobüs olmadan bu yolu yürümek gerekebilir."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Hafta sonu deneme seferi yamaçtaki konutları yokuşun aşağısındaki pazara bağlıyordu."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The report treated full buses",
+            "meaningTr": "Rapor dolu otobüsleri değerlendiriyordu",
+            "note": "Treat something as, bir şeyi belirli bir anlama gelecek şekilde yorumlamak demek."
+          },
+          {
+            "surface": "as evidence that every interested resident had a seat",
+            "meaningTr": "gitmek isteyen herkesin yer bulduğuna kanıt olarak",
+            "note": "Every interested resident bütün gitmek isteyenleri kapsıyor. Elimizdeki doluluk verisi bu kadarını söylemeyebilir."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Rapor, otobüslerin dolu olmasını gitmek isteyen herkesin yer bulduğuna kanıt saydı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "What nobody had counted",
+            "meaningTr": "Kimsenin saymadığı şey",
+            "note": "What nobody had counted, gözden kaçan sayıyı sonraki bölüme bırakıp vurguluyor."
+          },
+          {
+            "surface": "was how many people the driver had turned away at the first stop",
+            "meaningTr": "sürücünün ilk durakta kaç kişiyi geri çevirdiğiydi",
+            "note": "Turn away burada otobüse alamamak. Araç dolunca durakta bekleyenler kalmış."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Kimse sürücünün ilk durakta kaç kişiyi geri çevirdiğini saymamıştı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Baran recommended that each driver record missed boardings",
+            "meaningTr": "Baran her sürücünün binemeyenleri kaydetmesini önerdi",
+            "note": "Recommended that each driver record resmî bir öneri. Each driver tekil olsa da record yalın kalıyor."
+          },
+          {
+            "surface": "before the committee committed to a permanent service",
+            "meaningTr": "kurul kalıcı seferi üstlenmeden önce",
+            "note": "Commit to, bir planı sürdürmek için bağlayıcı adım atmak. Baran önce eksik sayının öğrenilmesini istiyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Baran, kurul seferi kalıcı hâle getirmeden önce sürücülerin binemeyen yolcuları kaydetmesini önerdi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Mel called for a short survey",
+            "meaningTr": "Mel kısa bir anket istedi",
+            "note": "Called for burada telefon etmek değil, yapılmasını istemek demek."
+          },
+          {
+            "surface": "with a paper version for anyone who didn't book online",
+            "meaningTr": "çevrimiçi rezervasyon yapmayanlara basılı seçeneği de olan",
+            "note": "A paper version, internet üzerinden görünmeyen yolcuların da sesini duymanın yolu."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Mel, internetten rezervasyon yapmayanlar için basılı seçeneği de olan kısa bir anket istedi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Pending a review in June,",
+            "meaningTr": "Hazirandaki inceleme sonuçlanana kadar",
+            "note": "Pending, inceleme bitmeden kalıcı karar verilmeyeceğini söylüyor."
+          },
+          {
+            "surface": "the service would continue on its existing budget",
+            "meaningTr": "sefer mevcut bütçeyle sürecekti",
+            "note": "On its existing budget, ek bir bütçe ayrılmadan denemenin sürdüğü anlamına geliyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Hazirandaki inceleme sonuçlanana kadar sefer mevcut bütçeyle devam edecekti."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "That way the decision would reflect",
+            "meaningTr": "Böylece karar yansıtabilecekti",
+            "note": "That way, önceki iki önlemin sonucu olarak nelerin değişebileceğini anlatıyor."
+          },
+          {
+            "surface": "who still couldn't travel as well as who already did",
+            "meaningTr": "zaten gidebilenlerin yanı sıra hâlâ gidemeyenleri",
+            "note": "Who already did kısmındaki did, travelled tekrarının yerini tutuyor. İki grubu birlikte hesaba katıyorlar."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Böylece karar verilirken zaten gidebilenlerin yanı sıra hâlâ gidemeyenler de dikkate alınacaktı."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Raporun ilk hâlinde hangi bilgi eksikti?",
+        "optionsTr": [
+          "Pazarın nerede kurulduğu",
+          "İlk duraktan kaç kişinin binemediği",
+          "Seferin hafta sonu yapıldığı"
+        ],
+        "answer": 1,
+        "feedbackTr": "Otobüsün dolu olması, ilk durakta kaç kişinin geride kaldığını göstermiyordu.",
+        "evidence": 4
+      },
+      {
+        "promptTr": "Baran sürücülerden ne istenmesini önerdi?",
+        "optionsTr": [
+          "Her durakta tarifeyi değiştirmeleri",
+          "Bütün rezervasyonları iptal etmeleri",
+          "Binemeyen yolcuları kaydetmeleri"
+        ],
+        "answer": 2,
+        "feedbackTr": "Kurul karar vermeden önce sürücülerin araca binemeyenleri kaydetmesini istiyor.",
+        "evidence": 5
+      },
+      {
+        "promptTr": "Anketin kâğıt seçeneği kimler içindi?",
+        "optionsTr": [
+          "İnternetten rezervasyon yapmayanlar",
+          "Yalnızca sürücüler",
+          "Yalnızca kurul üyeleri"
+        ],
+        "answer": 0,
+        "feedbackTr": "Mel, internetten rezervasyon yapmayanları da ankete katmak istedi.",
+        "evidence": 6
+      }
+    ]
+  },
+  {
+    "id": "en/c1-tram-postcard",
+    "title": "The Postcard at the Depot",
+    "titleTr": "Depodaki Kartpostal",
+    "level": "C1",
+    "readTime": "5 dk",
+    "contextTr": "Bir ulaşım müzesinde eski bir kartpostaldaki ayrıntı, yıllardır tekrarlanan açılış tarihini gündeme getiriyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "The depot is widely believed to have opened in 1934,",
+            "meaningTr": "Deponun 1934'te açıldığı yaygın olarak düşünülüyor",
+            "note": "To have opened geçmişteki olayı, is widely believed bugünkü yaygın kabulü veriyor."
+          },
+          {
+            "surface": "a date repeated on plaques throughout the city",
+            "meaningTr": "şehrin dört bir yanında levhalarda tekrarlanan bir tarih",
+            "note": "Repeated on plaques, tarihin levhalara yazıldığını söylüyor. Çok levha olması ayrı ayrı kanıt bulunduğu anlamına gelmez."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Deponun 1934'te açıldığı kabul ediliyor, şehrin dört bir yanında da levhalarda bu tarih yazıyor."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Tucked between two maps in the archive",
+            "meaningTr": "Arşivde iki haritanın arasına sıkışmış olarak",
+            "note": "Tucked, küçük bir şeyin arada kalıp gözden uzak durduğunu anlatıyor. Önce arşivi görüyoruz."
+          },
+          {
+            "surface": "was a postcard showing a tram inside the depot",
+            "meaningTr": "depo içinde bir tramvay gösteren bir kartpostal vardı",
+            "note": "Was a postcard öbeğinde kartpostal sona kalıyor. Okur da sanki kartı arşivde o anda buluyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Arşivde iki haritanın arasına sıkışmış bir kartpostal deponun içindeki bir tramvayı gösteriyordu."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The card bore an earlier postmark,",
+            "meaningTr": "Kartta daha eski bir posta damgası vardı",
+            "note": "Bore, bear fiilinin geçmiş biçimi. Burada kartın üzerinde damga bulunması demek."
+          },
+          {
+            "surface": "though that didn't establish when the photograph was taken",
+            "meaningTr": "ama bu fotoğrafın ne zaman çekildiğini kesinleştirmiyordu",
+            "note": "Establish bir bilgiyi sağlamca ortaya koymak. Damga gönderime işaret ediyor, çekim gününü vermiyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Kartın posta damgası daha eskiydi, ama bu, fotoğrafın ne zaman çekildiğini kesinleştirmiyordu."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "One curator thought the hall looked finished;",
+            "meaningTr": "Bir küratör salonun bitmiş göründüğünü düşündü",
+            "note": "Looked finished görünüşe dayanan bir yargı. İnşaatın gerçekten tamamlandığını buradan kesin bilemeyiz."
+          },
+          {
+            "surface": "another wasn't sure it did",
+            "meaningTr": "bir başkası bundan emin değildi",
+            "note": "Did, looked finished tekrarının yerini tutuyor. İkinci kişi binanın bitmiş göründüğüne katılmıyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Bir küratör salonu bitmiş buldu, diğeri emin değildi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Having enlarged the photograph,",
+            "meaningTr": "Fotoğrafı büyüttükten sonra",
+            "note": "Having enlarged, incelemenin ilk adımını veriyor. Hem büyüten hem fark eden müze ekibi."
+          },
+          {
+            "surface": "they noticed a temporary sign announcing a staff demonstration",
+            "meaningTr": "personele gösterim duyuran geçici bir tabela fark ettiler",
+            "note": "Staff demonstration, gösterimin çalışanlara yönelik olduğunu söylüyor. Halka açık bir sefer olmak zorunda değil."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Fotoğrafı büyütünce personel için bir gösterim duyuran geçici bir tabela gördüler."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "That detail pointed to a rehearsal",
+            "meaningTr": "Bu ayrıntı bir provaya işaret ediyordu",
+            "note": "Pointed to bir açıklamayı güçlendirir ama kesin kanıt sunmaz. Müze bu yüzden acele etmiyor."
+          },
+          {
+            "surface": "rather than a public opening",
+            "meaningTr": "halka açık açılıştan ziyade",
+            "note": "Rather than iki açıklama arasında ayrım yapıyor. Tabela iç provayla daha uyumlu."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Bu ayrıntı halka açık bir açılıştan çok provaya işaret ediyordu."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Pending a review of maintenance records,",
+            "meaningTr": "Bakım kayıtları incelenene kadar",
+            "note": "Pending, inceleme bitmeden kesin değişiklik yapılmayacağını anlatıyor."
+          },
+          {
+            "surface": "the museum kept the old date and added a note about the find",
+            "meaningTr": "müze eski tarihi korudu ve buluntu hakkında bir not ekledi",
+            "note": "The find, bu çalışmada yeni bulunan şey, yani kartpostal. Müze yeni bilgiyi saklamıyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Müze, bakım kayıtları incelenene kadar eski tarihi korudu ve kartpostalla ilgili bir not ekledi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "What the card revealed was a distinction",
+            "meaningTr": "Kartın ortaya çıkardığı şey bir ayrımdı",
+            "note": "What the card revealed, asıl çıkarımı sonraki bölüme bırakıyor. Kart yalnızca farklı bir tarih göstermiyor."
+          },
+          {
+            "surface": "between the start of testing and the admission of paying passengers",
+            "meaningTr": "denemelerin başlamasıyla ücretli yolcu alınması arasındaki",
+            "note": "Admission burada içeri kabul edilme. Testte içeride tramvay görmek, biletli yolcu alındığını anlatmaz."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Kart, denemelerin başlamasıyla ücretli yolcu alınması arasındaki farkı görünür kıldı."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Posta damgası tek başına neyi kesinleştirmiyordu?",
+        "optionsTr": [
+          "Kartta damga bulunup bulunmadığını",
+          "Kartın posta yoluyla gönderildiğini",
+          "Fotoğrafın ne zaman çekildiğini"
+        ],
+        "answer": 2,
+        "feedbackTr": "Damga kartın gönderimiyle ilgiliydi. Fotoğrafın çekildiği günü tek başına vermiyordu.",
+        "evidence": 3
+      },
+      {
+        "promptTr": "Fotoğraf büyütülünce hangi ayrıntı görüldü?",
+        "optionsTr": [
+          "Personel gösterimini duyuran geçici bir tabela",
+          "Ücretli yolcular için bilet makinesi",
+          "Deponun yeni logosu"
+        ],
+        "answer": 0,
+        "feedbackTr": "Tabelada personel için bir gösterim duyuruluyordu. Bu, halka açık açılıştan farklı bir etkinlik.",
+        "evidence": 5
+      },
+      {
+        "promptTr": "Bakım kayıtları incelenirken müze ne yaptı?",
+        "optionsTr": [
+          "Açılış tarihini hemen damgayla değiştirdi.",
+          "Eski tarihi koruyup kartpostalla ilgili not ekledi.",
+          "Kartı arşivden tamamen çıkardı."
+        ],
+        "answer": 1,
+        "feedbackTr": "Eski tarihi kaldırmadan kartpostalın bulunuşuyla ilgili bir not ekledi.",
+        "evidence": 7
+      }
+    ]
+  },
+  {
+    "id": "en/c1-pause-counter",
+    "title": "The Queue That Could Wait",
+    "titleTr": "Bekleyebilen Kuyruk",
+    "level": "C1",
+    "readTime": "5 dk",
+    "contextTr": "Bir hizmet merkezinde hız hedefleriyle insanların yardım almak için ihtiyaç duyduğu süre karşı karşıya geliyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "At the end of the corridor stood a small desk",
+            "meaningTr": "Koridorun sonunda küçük bir gişe duruyordu",
+            "note": "Yer en başta, stood da isimden önce. Gözümüz önce koridorun sonuna gidiyor."
+          },
+          {
+            "surface": "where people could ask for help with council forms",
+            "meaningTr": "insanların belediye formları için yardım isteyebildiği",
+            "note": "Help with forms, formu doldururken destek almak demek. Gişe yalnızca boş formları dağıtmıyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Koridorun sonunda belediye formları için yardım alınabilen küçük bir gişe vardı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The director initially judged the service",
+            "meaningTr": "Müdür başta hizmeti değerlendirdi",
+            "note": "Initially ilk yaklaşımı gösteriyor. Ölçütün ileride değişip değişmeyeceğine henüz gelmedik."
+          },
+          {
+            "surface": "by how quickly the queue moved",
+            "meaningTr": "kuyruğun ne kadar çabuk ilerlediğine bakarak",
+            "note": "By how quickly, hangi ölçüte baktığını söylüyor. Burada hız ölçülüyor, işlemin bitmesi değil."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Müdür başta hizmeti kuyruğun ilerleme hızına göre değerlendiriyordu."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "In light of complaints about rushed appointments,",
+            "meaningTr": "Aceleye gelen görüşme şikâyetleri dikkate alınarak",
+            "note": "In light of, karar verirken bir bilgiyi hesaba katmak demek. Buradaki dayanak ziyaretçilerin şikâyetleri."
+          },
+          {
+            "surface": "one adviser offered longer slots on Mondays",
+            "meaningTr": "bir danışman pazartesileri daha uzun randevular verdi",
+            "note": "Slots, takvimde bir kişiye ayrılan süreler. Güç bir form için birkaç dakika daha demek olabilir."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Görüşmelerin aceleye geldiği şikâyetleri üzerine bir danışman pazartesileri daha uzun süre ayırmaya başladı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "By contrast, the other desks",
+            "meaningTr": "Buna karşılık diğer gişeler",
+            "note": "By contrast, pazartesi değişiklik yapan danışmanla diğer gişeleri karşılaştırıyor."
+          },
+          {
+            "surface": "kept the same short slots throughout the week",
+            "meaningTr": "hafta boyunca aynı kısa randevu sürelerini korudu",
+            "note": "Throughout, yalnızca bir gün değil haftanın tümü demek. Diğer gişelerde eski düzen sürüyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Diğer gişelerse hafta boyunca aynı kısa görüşme sürelerine devam etti."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The longer appointments looked inefficient",
+            "meaningTr": "Uzun görüşmeler verimsiz görünüyordu",
+            "note": "Looked ilk bakıştaki izlenimi veriyor. Gerçek verim henüz ölçülmüş değil."
+          },
+          {
+            "surface": "if you counted only the people seen each hour",
+            "meaningTr": "yalnızca saatte görüşülen kişi sayısını sayınca",
+            "note": "People seen, bir saat içinde görevliyle görüşebilenler. Formun sonuçlanıp sonuçlanmadığı buna dâhil değil."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Yalnızca saatte kaç kişiyle görüşüldüğüne bakılınca uzun randevular verimsiz görünüyordu."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Even so, fewer visitors had to come back",
+            "meaningTr": "Buna rağmen daha az ziyaretçi geri gelmek zorunda kaldı",
+            "note": "Even so, eski ölçüte göre kötü görünen değişikliğin beklenmedik yararına geçiyor."
+          },
+          {
+            "surface": "because they finished their applications the first time",
+            "meaningTr": "çünkü başvurularını ilk seferde tamamladılar",
+            "note": "The first time, ilk gelişleri demek. Aynı iş için yeni bir sıra beklemeleri gerekmiyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Yine de daha az kişi geri dönmek zorunda kaldı, çünkü başvurusunu ilk gelişte bitirmişti."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "What the director measured next",
+            "meaningTr": "Müdürün bu kez ölçtüğü şey",
+            "note": "What the director measured next, yeni ölçütü biraz bekletip öne çıkarmaya hazırlanıyor."
+          },
+          {
+            "surface": "was the total staff time per completed application",
+            "meaningTr": "tamamlanan başvuru başına toplam personel süresiydi",
+            "note": "Per completed application, her bitmiş başvuru başına diye okunuyor. Birden çok ziyaretin süresi de sayılıyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Müdür bu kez tamamlanan her başvuru için personelin harcadığı toplam süreyi ölçtü."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The experiment reframed the debate",
+            "meaningTr": "Deneme tartışmanın çerçevesini değiştirdi",
+            "note": "Reframed, aynı hizmetin başarısına bakılan açıyı değiştirmek demek. Kuyruğun hızı tek soru olmaktan çıktı."
+          },
+          {
+            "surface": "around getting the job done in one visit",
+            "meaningTr": "işin tek ziyarette bitmesi etrafında",
+            "note": "Get the job done, işi gerçekten sonuca bağlamak. Burada birden fazla gelişe gerek kalmaması önemli."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Deneme, tartışmanın odağını işi tek ziyarette bitirmeye çevirdi."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Müdür hizmeti başta neye göre değerlendiriyordu?",
+        "optionsTr": [
+          "Kuyruğun ilerleme hızına",
+          "Danışmanların kıdemine",
+          "Tamamlanan her başvurunun toplam süresine"
+        ],
+        "answer": 0,
+        "feedbackTr": "İlk ölçüt kuyruğun hızıydı. Başvurunun kaç ziyarette tamamlandığına daha sonra baktılar.",
+        "evidence": 2
+      },
+      {
+        "promptTr": "Uzun görüşmeler tekrar ziyaretleri neden azalttı?",
+        "optionsTr": [
+          "Aynı kişinin ikinci kez gelmesi yasaklandı.",
+          "Başvurular ilk ziyarette tamamlanabildi.",
+          "Daha az form dağıtılmaya başlandı."
+        ],
+        "answer": 1,
+        "feedbackTr": "Başvuru ilk seferde bitince aynı evrak için yeniden gelmek gerekmiyordu.",
+        "evidence": 6
+      },
+      {
+        "promptTr": "Müdür bu kez hangi süreyi ölçtü?",
+        "optionsTr": [
+          "Gişenin açılış saatini",
+          "Randevudan önce beklenen süreyi",
+          "Tamamlanan başvuru başına toplam personel süresini"
+        ],
+        "answer": 2,
+        "feedbackTr": "Yeni ölçüt, başvuru tamamlanana dek çalışanların ayırdığı toplam zamanı hesaba katıyordu.",
+        "evidence": 7
+      }
+    ]
+  },
+  {
+    "id": "en/c1-quiet-carriage",
+    "title": "A Quiet Carriage for Whom?",
+    "titleTr": "Sessiz Vagon Kime Sessiz?",
+    "level": "C1",
+    "readTime": "5 dk",
+    "contextTr": "Bir banliyö hattı sessiz vagonu deniyor. İlk tepkiler, uygulamanın kime nasıl anlatıldığı sorusunu gündeme getiriyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "The operator introduced a quiet carriage",
+            "meaningTr": "İşletmeci sessiz vagon uygulaması başlattı",
+            "note": "Introduced burada yeni bir uygulamayı devreye almak. Vagonun kendisinin yeni olması gerekmiyor."
+          },
+          {
+            "surface": "in response to complaints about loud calls on crowded trains",
+            "meaningTr": "kalabalık trenlerdeki sesli telefon konuşması şikâyetlerine yanıt olarak",
+            "note": "In response to, uygulamayı neyin tetiklediğini anlatıyor. Yolcular yüksek sesli konuşmalardan bunalmış."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "İşletmeci, kalabalık trenlerdeki yüksek sesli telefon konuşmalarından gelen şikâyetler üzerine sessiz vagon uygulaması başlattı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Admittedly, early feedback was encouraging:",
+            "meaningTr": "Kabul etmek gerekir ki ilk tepkiler umut vericiydi",
+            "note": "Admittedly, olumlu bir noktayı teslim ediyor ve birazdan uygulamanın sınırını anlatabileceğimizi sezdiriyor."
+          },
+          {
+            "surface": "some passengers could finally read without interruption",
+            "meaningTr": "bazı yolcular sonunda bölünmeden okuyabiliyordu",
+            "note": "Without interruption, bir konuşma yüzünden dikkatin dağılmamasını anlatıyor. Bazı yolcular için bu yeni bir rahatlık."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "İlk tepkiler gerçekten umut vericiydi: Bazı yolcular sonunda bölünmeden kitap okuyabiliyordu."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "For all its merits, the scheme relied on signs",
+            "meaningTr": "Bütün iyi yanlarına rağmen uygulama tabelalara dayanıyordu",
+            "note": "For all its merits, faydaları kabul edip bir eksiğe geçiyor. Sesin kısılması başlı başına bir sorun değil."
+          },
+          {
+            "surface": "that could only be read from inside the carriage",
+            "meaningTr": "sadece vagonun içinden okunabilen",
+            "note": "Could only be read, uyarının perondayken görünmediğini söylüyor. Binmeden sessiz vagonu ayırt etmek zor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Yararlarına rağmen uygulama yalnızca vagonun içinden okunabilen tabelalara dayanıyordu."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "One commuter may well have missed the sign",
+            "meaningTr": "Bir yolcu tabelayı pekâlâ kaçırmış olabilir",
+            "note": "May well have missed, geçmişteki ciddi bir ihtimali gösteriyor. Yolcunun ne gördüğünü kesin bilmiyoruz."
+          },
+          {
+            "surface": "while helping a child through the door",
+            "meaningTr": "bir çocuğun kapıdan geçmesine yardım ederken",
+            "note": "While helping, iki işin aynı anda olabileceğini anlatıyor. Yolcunun dikkati kapıdaki çocuktaymış olabilir."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Bir yolcu çocuğun kapıdan geçmesine yardım ederken tabelayı gözden kaçırmış olabilir."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "A complaint about the ensuing conversation",
+            "meaningTr": "Ardından gelen konuşmayla ilgili şikâyet",
+            "note": "Ensuing, bundan hemen sonra olanı anlatıyor. Burada söz konusu olan vagona bindikten sonraki konuşma."
+          },
+          {
+            "surface": "was logged as evidence that the rules needed tighter enforcement",
+            "meaningTr": "kuralların daha sıkı uygulanması gerektiğine kanıt olarak kaydedildi",
+            "note": "Tighter enforcement, mevcut kuralı daha sıkı uygulatmak demek. Şikâyeti kayda geçirenler böyle yorumlamış."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Ardından gelen konuşmayla ilgili şikâyet, kuralların daha sıkı uygulanması gerektiğine kanıt diye kaydedildi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The same incident could equally have pointed",
+            "meaningTr": "Aynı olay pekâlâ işaret edebilirdi",
+            "note": "Could equally have, aynı olaya dair başka bir açıklamanın da benzer ölçüde mümkün olduğunu anlatıyor."
+          },
+          {
+            "surface": "to a need for clearer information on the platform",
+            "meaningTr": "peronda daha açık bilgiye ihtiyaç olduğuna",
+            "note": "On the platform, trene binmeden önce görülebilecek bir bilgi. Çözüm cezadan önce duyuruyu iyileştirmek olabilir."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Oysa aynı olay peronda daha açık bilgi gerektiğine de işaret ediyor olabilirdi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The operator put a notice above each door",
+            "meaningTr": "İşletmeci her kapının üstüne bir uyarı koydu",
+            "note": "Notice, görülebilir yazılı uyarı. Kapıya konunca yolculara karar vermeden önce ulaşması bekleniyor."
+          },
+          {
+            "surface": "and asked staff to explain the scheme before passengers boarded",
+            "meaningTr": "ve yolcular binmeden çalışanlardan uygulamayı anlatmalarını istedi",
+            "note": "Before passengers boarded, bilginin zamanını değiştiriyor. Kural ancak içeri girince öğrenilmiyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "İşletmeci her kapının üstüne uyarı koydu ve çalışanlardan yolcular binmeden uygulamayı açıklamalarını istedi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "In the final analysis, the change sharpened the question",
+            "meaningTr": "Son değerlendirmede değişiklik soruyu belirginleştirdi",
+            "note": "Sharpened burada bir soruyu keskinleştirmek, yani neyi çözmek gerektiğini net görmek demek."
+          },
+          {
+            "surface": "of how to make silence a genuine choice for everyone",
+            "meaningTr": "sessizliğin herkes için nasıl gerçek bir seçenek olacağıyla ilgili",
+            "note": "A genuine choice, kişinin neye karar verdiğini önceden bilmesi. Uyarıyı içeride görmek bu seçimi zorlaştırıyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Sonuçta değişiklik şu soruyu belirginleştirdi: Sessizlik herkes için nasıl gerçek bir seçenek olabilir?"
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "İlk tabelaların sorunu neydi?",
+        "optionsTr": [
+          "Yalnızca son istasyona asılmıştı.",
+          "Sadece vagonun içinden okunuyordu.",
+          "Telefon kullanımından hiç söz etmiyordu."
+        ],
+        "answer": 1,
+        "feedbackTr": "Tabelalar içeriden görüldüğü için yolcular sessiz vagona bindiklerini sonradan fark edebiliyordu.",
+        "evidence": 3
+      },
+      {
+        "promptTr": "Yazar şikâyetin başka hangi ihtiyacı gösterebileceğini söylüyor?",
+        "optionsTr": [
+          "Vagona daha az koltuk konmasını",
+          "Yolculara para iadesi yapılmasını",
+          "Peronda daha açık bilgi verilmesini"
+        ],
+        "answer": 2,
+        "feedbackTr": "Şikâyet, kuralı sıkı uygulamaktan önce peronda daha iyi bilgilendirmenin gerekebileceğini gösteriyor.",
+        "evidence": 6
+      },
+      {
+        "promptTr": "Çalışanlardan yolcuları ne zaman bilgilendirmeleri istendi?",
+        "optionsTr": [
+          "Yolcular trene binmeden önce",
+          "Ancak yolculuk bittikten sonra",
+          "Yalnızca şikâyet gelirse"
+        ],
+        "answer": 0,
+        "feedbackTr": "Kuralı binmeden anlatınca yolcu hangi vagona bineceğine önceden karar verebiliyor.",
+        "evidence": 7
+      }
+    ]
+  }
+]

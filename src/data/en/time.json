@@ -1,0 +1,282 @@
+[
+  {
+    "front": "early",
+    "hint": "örli",
+    "meaning": "erken",
+    "example": "I got to class early today.",
+    "translation": "Bugün derse erken geldim."
+  },
+  {
+    "front": "soon",
+    "hint": "suun",
+    "meaning": "yakında, birazdan",
+    "example": "The bus will be here soon.",
+    "translation": "Otobüs birazdan burada olur."
+  },
+  {
+    "front": "now",
+    "hint": "nau",
+    "meaning": "şimdi",
+    "example": "Can we leave now?",
+    "translation": "Şimdi çıkabilir miyiz?"
+  },
+  {
+    "front": "later",
+    "hint": "leytır",
+    "meaning": "daha sonra",
+    "example": "Let's talk later.",
+    "translation": "Sonra konuşalım."
+  },
+  {
+    "front": "today",
+    "hint": "tıdey",
+    "meaning": "bugün",
+    "example": "I'm working from home today.",
+    "translation": "Bugün evden çalışıyorum."
+  },
+  {
+    "front": "yesterday",
+    "hint": "yestırdey",
+    "meaning": "dün",
+    "example": "It rained all day yesterday.",
+    "translation": "Dün bütün gün yağmur yağdı."
+  },
+  {
+    "front": "tonight",
+    "hint": "tınayt",
+    "meaning": "bu akşam",
+    "example": "We're making pizza tonight.",
+    "translation": "Bu akşam pizza yapıyoruz."
+  },
+  {
+    "front": "this morning",
+    "hint": "dis morninğ",
+    "meaning": "bu sabah",
+    "example": "I saw Leo this morning.",
+    "translation": "Leo'yu bu sabah gördüm."
+  },
+  {
+    "front": "at noon",
+    "hint": "et nuun",
+    "meaning": "öğle vakti",
+    "example": "The café opens at noon.",
+    "translation": "Kafe öğlen açılıyor."
+  },
+  {
+    "front": "midnight",
+    "hint": "midnayt",
+    "meaning": "gece yarısı",
+    "example": "The shop closes at midnight.",
+    "translation": "Dükkân gece yarısı kapanıyor."
+  },
+  {
+    "front": "weekday",
+    "hint": "viikdey",
+    "meaning": "hafta içi günü",
+    "example": "We usually meet on a weekday.",
+    "translation": "Genelde hafta içi bir gün buluşuruz."
+  },
+  {
+    "front": "weekend",
+    "hint": "viikend",
+    "meaning": "hafta sonu",
+    "example": "Are you free this weekend?",
+    "translation": "Bu hafta sonu boş musun?"
+  },
+  {
+    "front": "every day",
+    "hint": "evri dey",
+    "meaning": "her gün",
+    "example": "I walk to school every day.",
+    "translation": "Her gün okula yürüyerek giderim."
+  },
+  {
+    "front": "once a week",
+    "hint": "vans ı viik",
+    "meaning": "haftada bir",
+    "example": "We play tennis once a week.",
+    "translation": "Haftada bir tenis oynarız."
+  },
+  {
+    "front": "always",
+    "hint": "olveyz",
+    "meaning": "her zaman",
+    "example": "I always keep a pen in my bag.",
+    "translation": "Çantamda hep bir kalem taşırım."
+  },
+  {
+    "front": "often",
+    "hint": "ofın",
+    "meaning": "sık sık",
+    "example": "They often eat together.",
+    "translation": "Sık sık birlikte yemek yerler."
+  },
+  {
+    "front": "sometimes",
+    "hint": "samtaymz",
+    "meaning": "bazen",
+    "example": "I sometimes take the bus.",
+    "translation": "Bazen otobüse binerim."
+  },
+  {
+    "front": "never",
+    "hint": "nevır",
+    "meaning": "hiçbir zaman",
+    "example": "She never drinks coffee after lunch.",
+    "translation": "Öğle yemeğinden sonra hiç kahve içmez."
+  },
+  {
+    "front": "before",
+    "hint": "bifor",
+    "meaning": "önce",
+    "example": "Wash your hands before dinner.",
+    "translation": "Yemekten önce ellerini yıka."
+  },
+  {
+    "front": "after",
+    "hint": "aftır",
+    "meaning": "sonra",
+    "example": "Call me after class.",
+    "translation": "Dersten sonra beni ara."
+  },
+  {
+    "front": "next week",
+    "hint": "nekst viik",
+    "meaning": "gelecek hafta",
+    "example": "I'm starting a new course next week.",
+    "translation": "Gelecek hafta yeni bir kursa başlıyorum."
+  },
+  {
+    "front": "last month",
+    "hint": "last mant",
+    "meaning": "geçen ay",
+    "example": "We moved here last month.",
+    "translation": "Buraya geçen ay taşındık."
+  },
+  {
+    "front": "in an hour",
+    "hint": "in ın auır",
+    "meaning": "bir saat sonra",
+    "example": "I'll call you in an hour.",
+    "translation": "Seni bir saat sonra ararım."
+  },
+  {
+    "front": "ten minutes ago",
+    "hint": "ten minits ıgou",
+    "meaning": "on dakika önce",
+    "example": "Sam left ten minutes ago.",
+    "translation": "Sam on dakika önce çıktı."
+  },
+  {
+    "front": "half past",
+    "hint": "haaf past",
+    "meaning": "buçuk",
+    "example": "The film starts at half past six.",
+    "translation": "Film altı buçukta başlıyor."
+  },
+  {
+    "front": "a quarter to",
+    "hint": "ı kuvortır tu",
+    "meaning": "çeyrek kala",
+    "example": "Let's meet at a quarter to eight.",
+    "translation": "Sekize çeyrek kala buluşalım."
+  },
+  {
+    "front": "appointment",
+    "hint": "ıpoyntmınt",
+    "meaning": "randevu",
+    "example": "I have a dentist's appointment tomorrow.",
+    "translation": "Yarın dişçi randevum var."
+  },
+  {
+    "front": "calendar",
+    "hint": "kelındır",
+    "meaning": "takvim",
+    "example": "I'll put the date in my calendar.",
+    "translation": "Tarihi takvimime ekleyeceğim."
+  },
+  {
+    "front": "make plans",
+    "hint": "meyk plenz",
+    "meaning": "plan yapmak",
+    "example": "Have you made plans for Saturday?",
+    "translation": "Cumartesi için bir plan yaptın mı?"
+  },
+  {
+    "front": "make time",
+    "hint": "meyk taym",
+    "meaning": "zaman ayırmak",
+    "example": "I try to make time for a short walk.",
+    "translation": "Kısa bir yürüyüşe zaman ayırmaya çalışıyorum."
+  },
+  {
+    "front": "reschedule",
+    "hint": "riiskecul",
+    "meaning": "başka bir zamana almak",
+    "example": "Can we reschedule our lesson for Tuesday?",
+    "translation": "Dersimizi salıya alabilir miyiz?"
+  },
+  {
+    "front": "cancel",
+    "hint": "kensıl",
+    "meaning": "iptal etmek",
+    "example": "We had to cancel the picnic because of the rain.",
+    "translation": "Yağmur yüzünden pikniği iptal etmek zorunda kaldık."
+  },
+  {
+    "front": "remind",
+    "hint": "rimaynd",
+    "meaning": "hatırlatmak",
+    "example": "Please remind me to buy bread.",
+    "translation": "Ekmek almayı bana hatırlatır mısın?"
+  },
+  {
+    "front": "invite",
+    "hint": "invayt",
+    "meaning": "davet etmek",
+    "example": "Let's invite Ada to dinner.",
+    "translation": "Ada'yı akşam yemeğine çağıralım."
+  },
+  {
+    "front": "be free",
+    "hint": "bii frii",
+    "meaning": "müsait olmak",
+    "example": "Will you be free after three?",
+    "translation": "Üçten sonra müsait olacak mısın?"
+  },
+  {
+    "front": "be due",
+    "hint": "bii duu",
+    "meaning": "son teslim zamanı gelmek",
+    "example": "The homework is due on Friday.",
+    "translation": "Ödevi en geç cuma günü teslim etmek gerekiyor."
+  },
+  {
+    "front": "in advance",
+    "hint": "in ıdvens",
+    "meaning": "önceden",
+    "example": "You need to book in advance.",
+    "translation": "Önceden yer ayırtman gerekiyor."
+  },
+  {
+    "front": "until",
+    "hint": "antil",
+    "meaning": "-e kadar",
+    "example": "The library is open until eight.",
+    "translation": "Kütüphane sekize kadar açık."
+  },
+  {
+    "front": "during",
+    "hint": "durinğ",
+    "meaning": "sırasında",
+    "example": "Please turn off your phone during the film.",
+    "translation": "Film sırasında telefonunu kapatır mısın?"
+  },
+  {
+    "front": "at the same time",
+    "hint": "et dı seym taym",
+    "meaning": "aynı anda, aynı saatte",
+    "example": "Both buses arrived at the same time.",
+    "translation": "İki otobüs de aynı anda geldi."
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "front": "agenda",
+    "meaning": "toplantı gündemi",
+    "example": "Can we add the training dates to the agenda?",
+    "translation": "Eğitim tarihlerini gündeme ekleyebilir miyiz?"
+  },
+  {
+    "front": "minutes",
+    "meaning": "toplantı tutanağı",
+    "example": "Who is taking the minutes this afternoon?",
+    "translation": "Bu öğleden sonraki toplantının tutanağını kim tutacak?"
+  },
+  {
+    "front": "deadline",
+    "meaning": "son teslim tarihi",
+    "example": "Let me know if the deadline is too tight.",
+    "translation": "Teslim için verilen süre çok kısaysa bana söyle."
+  },
+  {
+    "front": "handover",
+    "meaning": "iş devri",
+    "example": "We planned a short handover before Lena's last day.",
+    "translation": "Lena'nın son gününden önce kısa bir iş devri planladık."
+  },
+  {
+    "front": "workload",
+    "meaning": "iş yükü",
+    "example": "My workload usually gets lighter after Friday.",
+    "translation": "İş yüküm genelde cumadan sonra hafifliyor."
+  },
+  {
+    "front": "delegate",
+    "meaning": "görevi birine devretmek",
+    "example": "Rosa delegated the phone calls to someone on her team.",
+    "translation": "Rosa telefon görüşmelerini ekibinden birine devretti."
+  },
+  {
+    "front": "assign",
+    "meaning": "görev vermek",
+    "example": "The manager assigned two tasks to each person.",
+    "translation": "Yönetici herkese iki görev verdi."
+  },
+  {
+    "front": "brief",
+    "meaning": "kısa bilgilendirme",
+    "example": "The designer read the brief before drawing any sketches.",
+    "translation": "Tasarımcı çizimlere başlamadan önce işin özetini okudu."
+  },
+  {
+    "front": "feedback",
+    "meaning": "geri bildirim",
+    "example": "Thanks for the feedback on my first draft.",
+    "translation": "İlk taslağımla ilgili görüşlerini paylaştığın için teşekkürler."
+  },
+  {
+    "front": "draft",
+    "meaning": "taslak",
+    "example": "The first draft is ready for you to read.",
+    "translation": "İlk taslak hazır, okuyabilirsin."
+  },
+  {
+    "front": "revise",
+    "meaning": "gözden geçirip düzeltmek",
+    "example": "I revised the opening after our call.",
+    "translation": "Görüşmemizden sonra giriş bölümünü düzelttim."
+  },
+  {
+    "front": "proposal",
+    "meaning": "teklif, öneri metni",
+    "example": "The client asked for a shorter proposal.",
+    "translation": "Müşteri daha kısa bir teklif metni istedi."
+  },
+  {
+    "front": "approve",
+    "meaning": "onaylamak",
+    "example": "We can't order the chairs until Maya approves the cost.",
+    "translation": "Maya masrafı onaylayana kadar sandalyeleri sipariş edemeyiz."
+  },
+  {
+    "front": "budget",
+    "meaning": "bütçe",
+    "example": "We don't have enough money in the budget for another trip.",
+    "translation": "Bütçemizde bir gezi daha yapacak para yok."
+  },
+  {
+    "front": "estimate",
+    "meaning": "tahmini tutar",
+    "example": "The repair shop gave me an estimate over the phone.",
+    "translation": "Tamirci telefonda yaklaşık bir fiyat verdi."
+  },
+  {
+    "front": "update",
+    "meaning": "son durum bilgisi",
+    "example": "Could you give us an update before lunch?",
+    "translation": "Öğle yemeğinden önce son durumu paylaşabilir misin?"
+  },
+  {
+    "front": "follow up",
+    "meaning": "sonrasında tekrar iletişime geçmek",
+    "example": "I'll follow up with the client on Monday.",
+    "translation": "Pazartesi müşteriyle tekrar iletişime geçeceğim."
+  },
+  {
+    "front": "raise a concern",
+    "meaning": "bir endişeyi dile getirmek",
+    "example": "Tom raised a concern about the new hours.",
+    "translation": "Tom yeni çalışma saatleriyle ilgili bir endişesini dile getirdi."
+  },
+  {
+    "front": "take responsibility",
+    "meaning": "sorumluluk almak",
+    "example": "I can take responsibility for next week's orders.",
+    "translation": "Gelecek haftanın siparişlerinin sorumluluğunu alabilirim."
+  },
+  {
+    "front": "in charge of",
+    "meaning": "-den sorumlu",
+    "example": "Jules is in charge of booking the rooms.",
+    "translation": "Odaları ayırtmaktan Jules sorumlu."
+  },
+  {
+    "front": "take part in",
+    "meaning": "-e katılmak",
+    "example": "Everyone can take part in Friday's discussion.",
+    "translation": "Cuma günkü tartışmaya herkes katılabilir."
+  },
+  {
+    "front": "reach an agreement",
+    "meaning": "anlaşmaya varmak",
+    "example": "We reached an agreement after a short break.",
+    "translation": "Kısa bir aradan sonra anlaşmaya vardık."
+  },
+  {
+    "front": "chair a meeting",
+    "meaning": "toplantıyı yönetmek",
+    "example": "I chaired my first team meeting last week.",
+    "translation": "İlk ekip toplantımı geçen hafta yönettim."
+  },
+  {
+    "front": "ahead of schedule",
+    "meaning": "planlanandan erken",
+    "example": "The builders finished two days ahead of schedule.",
+    "translation": "Ustalar işi planlanandan iki gün önce bitirdi."
+  },
+  {
+    "front": "behind schedule",
+    "meaning": "planın gerisinde",
+    "example": "We're behind schedule because one delivery arrived late.",
+    "translation": "Teslimatlardan biri geç geldiği için planın gerisindeyiz."
+  },
+  {
+    "front": "colleague from another team",
+    "meaning": "başka ekipten iş arkadaşı",
+    "example": "A colleague from another team helped me test the form.",
+    "translation": "Başka ekipten bir iş arkadaşım formu denememe yardım etti."
+  },
+  {
+    "front": "supplier",
+    "meaning": "tedarikçi",
+    "example": "We found a local supplier for the new shop.",
+    "translation": "Yeni dükkân için yerel bir tedarikçi bulduk."
+  },
+  {
+    "front": "invoice",
+    "meaning": "fatura",
+    "example": "The invoice includes the cost of delivery.",
+    "translation": "Teslimat ücreti faturaya dâhil."
+  },
+  {
+    "front": "submit",
+    "meaning": "resmî olarak göndermek",
+    "example": "Please submit your application by Wednesday.",
+    "translation": "Başvurunuzu en geç çarşamba günü gönderin."
+  },
+  {
+    "front": "take ownership",
+    "meaning": "bir işi sahiplenmek",
+    "example": "Ali took ownership of the problem and kept us informed.",
+    "translation": "Ali sorunu üstlendi ve bizi gelişmelerden haberdar etti."
+  }
+]

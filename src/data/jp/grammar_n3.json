@@ -1,0 +1,1364 @@
+[
+  {
+    "id": "jp/n3-decisions",
+    "title": "〜ことにする / 〜ことになる · Kararı kim verdi?",
+    "formula": "Fiilin düz biçimi + ことにする / ことになる",
+    "explanation": "Kendi kararını anlatırken ことにする kullan. Mesela “yarından sonra yürüyerek gideceğim” kararını kendin aldıysan 歩いて行くことにした de. Bir toplantıda alınan karar ya da sana çıkan görev için ことになる daha doğal.",
+    "examples": [
+      {
+        "text": "来月から自転車で通うことにした。",
+        "furigana": "らいげつからじてんしゃでかようことにした。",
+        "romaji": "raigetsu kara jitensha de kayou koto ni shita.",
+        "translation": "Gelecek aydan itibaren bisikletle gidip gelmeye karar verdim."
+      },
+      {
+        "text": "会議は金曜日に行うことになった。",
+        "furigana": "かいぎはきんようびにおこなうことになった。",
+        "romaji": "kaigi wa kin'youbi ni okonau koto ni natta.",
+        "translation": "Toplantının cuma günü yapılması kararlaştırıldı."
+      },
+      {
+        "text": "疲れていたので、外出しないことにした。",
+        "furigana": "つかれていたので、がいしゅつしないことにした。",
+        "romaji": "tsukarete ita node, gaishutsu shinai koto ni shita.",
+        "translation": "Yorgun olduğum için dışarı çıkmamaya karar verdim."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n3-decisions/1",
+        "type": "fill",
+        "prompt": "“Kendi kararımla kahveyi azaltacağım.”",
+        "sentence": {
+          "text": "自分で考えて、コーヒーを減らす___。",
+          "furigana": "じぶんでかんがえて、コーヒーをへらす___。",
+          "romaji": "jibun de kangaete, koohii o herasu ___."
+        },
+        "options": [
+          {
+            "text": "ことになった",
+            "furigana": "ことになった",
+            "romaji": "koto ni natta"
+          },
+          {
+            "text": "ことにした",
+            "furigana": "ことにした",
+            "romaji": "koto ni shita"
+          },
+          {
+            "text": "はずだった",
+            "furigana": "はずだった",
+            "romaji": "hazu datta"
+          },
+          {
+            "text": "せいだった",
+            "furigana": "せいだった",
+            "romaji": "sei datta"
+          }
+        ],
+        "answer": 1,
+        "feedback": "自分で考えて ipucuna bak. Kahveyi azaltmayı anlatan kişi seçmiş, o yüzden ことにした."
+      },
+      {
+        "id": "jp/n3-decisions/2",
+        "type": "fill",
+        "prompt": "“Herkesin görüşmesi sonucunda pikniğin ertelenmesine karar verildi.”",
+        "sentence": {
+          "text": "話し合いの結果、遠足を延期する___。",
+          "furigana": "はなしあいのけっか、えんそくをえんきする___。",
+          "romaji": "hanashiai no kekka, ensoku o enki suru ___."
+        },
+        "options": [
+          {
+            "text": "ついでだった",
+            "furigana": "ついでだった",
+            "romaji": "tsuide datta"
+          },
+          {
+            "text": "ばかりだった",
+            "furigana": "ばかりだった",
+            "romaji": "bakari datta"
+          },
+          {
+            "text": "ことになった",
+            "furigana": "ことになった",
+            "romaji": "koto ni natta"
+          },
+          {
+            "text": "うちだった",
+            "furigana": "うちだった",
+            "romaji": "uchi datta"
+          }
+        ],
+        "answer": 2,
+        "feedback": "話し合いの結果 sayesinde bunun görüşmeden çıkan bir karar olduğunu biliyoruz. Sonucu ことになった ile bağla."
+      },
+      {
+        "id": "jp/n3-decisions/3",
+        "type": "build",
+        "prompt": "“Tek başıma gitmemeye karar verdim.”",
+        "chips": [
+          {
+            "text": "ことにした。",
+            "furigana": "ことにした。",
+            "romaji": "koto ni shita."
+          },
+          {
+            "text": "行かない",
+            "furigana": "いかない",
+            "romaji": "ikanai"
+          },
+          {
+            "text": "一人では",
+            "furigana": "ひとりでは",
+            "romaji": "hitori de wa"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "feedback": "Önce olumsuz fiili, 行かない biçimini kur. Sonra kendi kararını ことにした ile bitir."
+      },
+      {
+        "id": "jp/n3-decisions/4",
+        "type": "type",
+        "prompt": "“Gelecek ay Osaka’ya gideceğim belli oldu.” 来月、大阪に行く ile başla ve kurumsal kararı ことになった ile tamamla.",
+        "answer": {
+          "text": "来月、大阪に行くことになった。",
+          "furigana": "らいげつ、おおさかにいくことになった。",
+          "romaji": "raigetsu, oosaka ni iku koto ni natta."
+        },
+        "acceptedAnswers": [],
+        "feedback": "Burada sana çıkan bir görevi duyuruyorsun. 行くことになった tam bu havayı verir."
+      }
+    ]
+  },
+  {
+    "id": "jp/n3-habits",
+    "title": "〜ようにする / 〜ようになる · Çaba ve değişim",
+    "formula": "Fiilin sözlük veya olumsuz biçimi + ようにする / ようになる",
+    "explanation": "Her gün yaptığın bir şeye dikkat ediyorsan ようにする kullan. Mesela geç yatmamaya çalışmak 遅く寝ないようにする. Önceden yapamadığın bir şeyi artık yapabiliyorsan ようになる değişimi anlatır.",
+    "examples": [
+      {
+        "text": "毎晩、寝る前に水を飲むようにしている。",
+        "furigana": "まいばん、ねるまえにみずをのむようにしている。",
+        "romaji": "maiban, neru mae ni mizu o nomu you ni shite iru.",
+        "translation": "Her akşam yatmadan önce su içmeye çalışıyorum."
+      },
+      {
+        "text": "練習して、魚がきれいに切れるようになった。",
+        "furigana": "れんしゅうして、さかながきれいにきれるようになった。",
+        "romaji": "renshuu shite, sakana ga kirei ni kireru you ni natta.",
+        "translation": "Pratik yapınca balığı düzgün kesebilir oldum."
+      },
+      {
+        "text": "夜は大きな音を出さないようにしている。",
+        "furigana": "よるはおおきなおとをださないようにしている。",
+        "romaji": "yoru wa ookina oto o dasanai you ni shite iru.",
+        "translation": "Geceleri yüksek ses çıkarmamaya dikkat ediyorum."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n3-habits/1",
+        "type": "fill",
+        "prompt": "“Hafta içi öğle yemeğini atlamamaya özen gösteriyorum.”",
+        "sentence": {
+          "text": "平日は昼ご飯を抜かない___。",
+          "furigana": "へいじつはひるごはんをぬかない___。",
+          "romaji": "heijitsu wa hirugohan o nukanai ___."
+        },
+        "options": [
+          {
+            "text": "ばかりだ",
+            "furigana": "ばかりだ",
+            "romaji": "bakari da"
+          },
+          {
+            "text": "ついでだ",
+            "furigana": "ついでだ",
+            "romaji": "tsuide da"
+          },
+          {
+            "text": "ようにしている",
+            "furigana": "ようにしている",
+            "romaji": "you ni shite iru"
+          },
+          {
+            "text": "せいだ",
+            "furigana": "せいだ",
+            "romaji": "sei da"
+          }
+        ],
+        "answer": 2,
+        "feedback": "抜かない “atlamamak”. Buna ようにしている ekleyince düzenli gösterdiğin çabayı anlatıyorsun."
+      },
+      {
+        "id": "jp/n3-habits/2",
+        "type": "fill",
+        "prompt": "“Artık sözlük kullanmadan okuyabiliyorum.”",
+        "sentence": {
+          "text": "辞書なしで読める___。",
+          "furigana": "じしょなしでよめる___。",
+          "romaji": "jisho nashi de yomeru ___."
+        },
+        "options": [
+          {
+            "text": "うちだった",
+            "furigana": "うちだった",
+            "romaji": "uchi datta"
+          },
+          {
+            "text": "ようにしたかった",
+            "furigana": "ようにしたかった",
+            "romaji": "you ni shitakatta"
+          },
+          {
+            "text": "はずだった",
+            "furigana": "はずだった",
+            "romaji": "hazu datta"
+          },
+          {
+            "text": "ようになった",
+            "furigana": "ようになった",
+            "romaji": "you ni natta"
+          }
+        ],
+        "answer": 3,
+        "feedback": "読める “okuyabilmek”. ようになった, bu becerinin zamanla kazanıldığını söyler."
+      },
+      {
+        "id": "jp/n3-habits/3",
+        "type": "build",
+        "prompt": "“Artık Japonca haberleri anlayabiliyorum.”",
+        "chips": [
+          {
+            "text": "ようになった。",
+            "furigana": "ようになった。",
+            "romaji": "you ni natta."
+          },
+          {
+            "text": "分かる",
+            "furigana": "わかる",
+            "romaji": "wakaru"
+          },
+          {
+            "text": "日本語のニュースが",
+            "furigana": "にほんごのニュースが",
+            "romaji": "nihongo no nyuusu ga"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "feedback": "Haberleri anlama becerisi sonradan gelişmiş. 分かるようになった diye bir bütün olarak düşün."
+      },
+      {
+        "id": "jp/n3-habits/4",
+        "type": "type",
+        "prompt": "“Her gün erken kalkmaya çalışıyorum.” 毎日早く起きる ile başla, ようにしている ile bitir.",
+        "answer": {
+          "text": "毎日早く起きるようにしている。",
+          "furigana": "まいにちはやくおきるようにしている。",
+          "romaji": "mainichi hayaku okiru you ni shite iru."
+        },
+        "acceptedAnswers": [],
+        "feedback": "起きるようにしている devam eden bir çabayı anlatıyor. Bugün kaçta kalktığın ayrı konu."
+      }
+    ]
+  },
+  {
+    "id": "jp/n3-causes",
+    "title": "〜おかげで / 〜せいで · Sayesinde mi, yüzünden mi?",
+    "formula": "Düz cümle + おかげで / せいで · ad + の + おかげで / せいで",
+    "explanation": "Yardım aldın ve işin yolunda gitti diyelim. 手伝ってくれたおかげで “yardımın sayesinde” demenin doğal bir yolu. Yağmur yüzünden plan bozulduysa 雨のせいで de. おかげで alaylı da söylenebilir, ama burada gerçek minneti çalışacağız.",
+    "examples": [
+      {
+        "text": "友達のおかげで、道に迷わなかった。",
+        "furigana": "ともだちのおかげで、みちにまよわなかった。",
+        "romaji": "tomodachi no okage de, michi ni mayowanakatta.",
+        "translation": "Arkadaşım sayesinde yolu kaybetmedim."
+      },
+      {
+        "text": "工事のせいで、バスが二十分遅れた。",
+        "furigana": "こうじのせいで、バスがにじゅっぷんおくれた。",
+        "romaji": "kouji no sei de, basu ga nijuppun okureta.",
+        "translation": "Yol çalışması yüzünden otobüs yirmi dakika gecikti."
+      },
+      {
+        "text": "駅員が説明してくれたおかげで、切符が買えた。",
+        "furigana": "えきいんがせつめいしてくれたおかげで、きっぷがかえた。",
+        "romaji": "ekiin ga setsumei shite kureta okage de, kippu ga kaeta.",
+        "translation": "Görevli açıklayınca bilet alabildim."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n3-causes/1",
+        "type": "fill",
+        "prompt": "“Komşum sayesinde kayıp anahtar bulundu.”",
+        "sentence": {
+          "text": "隣の人の___、なくした鍵が見つかった。",
+          "furigana": "となりのひとの___、なくしたかぎがみつかった。",
+          "romaji": "tonari no hito no ___, nakushita kagi ga mitsukatta."
+        },
+        "options": [
+          {
+            "text": "せいで",
+            "furigana": "せいで",
+            "romaji": "sei de"
+          },
+          {
+            "text": "ついでに",
+            "furigana": "ついでに",
+            "romaji": "tsuide ni"
+          },
+          {
+            "text": "うちに",
+            "furigana": "うちに",
+            "romaji": "uchi ni"
+          },
+          {
+            "text": "おかげで",
+            "furigana": "おかげで",
+            "romaji": "okage de"
+          }
+        ],
+        "answer": 3,
+        "feedback": "Anahtarın bulunması sevindirici. Komşunun katkısını おかげで ile göster."
+      },
+      {
+        "id": "jp/n3-causes/2",
+        "type": "fill",
+        "prompt": "“Gürültü yüzünden uyuyamadım.”",
+        "sentence": {
+          "text": "騒音の___、眠れなかった。",
+          "furigana": "そうおんの___、ねむれなかった。",
+          "romaji": "souon no ___, nemurenakatta."
+        },
+        "options": [
+          {
+            "text": "せいで",
+            "furigana": "せいで",
+            "romaji": "sei de"
+          },
+          {
+            "text": "おかげで",
+            "furigana": "おかげで",
+            "romaji": "okage de"
+          },
+          {
+            "text": "ついでに",
+            "furigana": "ついでに",
+            "romaji": "tsuide ni"
+          },
+          {
+            "text": "わけで",
+            "furigana": "わけで",
+            "romaji": "wake de"
+          }
+        ],
+        "answer": 0,
+        "feedback": "Uyuyamamana neden olan gürültüden yakınıyorsun. 騒音 isim olduğu için 騒音のせいで diyorsun."
+      },
+      {
+        "id": "jp/n3-causes/3",
+        "type": "build",
+        "prompt": "“Rüzgâr yüzünden şemsiyem kırıldı.”",
+        "chips": [
+          {
+            "text": "傘が壊れた。",
+            "furigana": "かさがこわれた。",
+            "romaji": "kasa ga kowareta."
+          },
+          {
+            "text": "せいで",
+            "furigana": "せいで",
+            "romaji": "sei de"
+          },
+          {
+            "text": "風の",
+            "furigana": "かぜの",
+            "romaji": "kaze no"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "feedback": "風のせいで ile aksiliğin nedenini, 傘が壊れた ile sonucunu söylüyorsun."
+      },
+      {
+        "id": "jp/n3-causes/4",
+        "type": "type",
+        "prompt": "“Harita sayesinde vardım.” 地図の ile başla ve 着いた ile bitir. Olumlu nedeni göster.",
+        "answer": {
+          "text": "地図のおかげで着いた。",
+          "furigana": "ちずのおかげでついた。",
+          "romaji": "chizu no okage de tsuita."
+        },
+        "acceptedAnswers": [],
+        "feedback": "Harita bu kez işine yaramış. 地図の ardından おかげで gelince minnet duyduğun kaynak belli oluyor."
+      }
+    ]
+  },
+  {
+    "id": "jp/n3-while",
+    "title": "〜うちに · Fırsat varken",
+    "formula": "Düz fiil veya い sıfatı + うちに · な sıfatı + なうちに · ad + のうちに",
+    "explanation": "Çorba soğumadan içmek istiyorsan 温かいうちに de. Kalıp, durum hâlâ geçerliyken harekete geçmeyi anlatır. Bazen bir şey yaparken farkına varmadan gelişen bir değişimi de gösterir.",
+    "examples": [
+      {
+        "text": "明るいうちに山を下りよう。",
+        "furigana": "あかるいうちにやまをおりよう。",
+        "romaji": "akarui uchi ni yama o oriyou.",
+        "translation": "Hava aydınlıkken dağdan inelim."
+      },
+      {
+        "text": "若いうちにいろいろな仕事を経験したい。",
+        "furigana": "わかいうちにいろいろなしごとをけいけんしたい。",
+        "romaji": "wakai uchi ni iroirona shigoto o keiken shitai.",
+        "translation": "Gençken farklı işlerde deneyim kazanmak istiyorum."
+      },
+      {
+        "text": "話を聞いているうちに、少し気が楽になった。",
+        "furigana": "はなしをきいているうちに、すこしきがらくになった。",
+        "romaji": "hanashi o kiite iru uchi ni, sukoshi ki ga raku ni natta.",
+        "translation": "Anlattıklarını dinlerken içim yavaş yavaş rahatladı."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n3-while/1",
+        "type": "fill",
+        "prompt": "“Unutmadan not alayım.”",
+        "sentence": {
+          "text": "忘れない___メモしておこう。",
+          "furigana": "わすれない___メモしておこう。",
+          "romaji": "wasurenai ___ memo shite okou."
+        },
+        "options": [
+          {
+            "text": "うちに",
+            "furigana": "うちに",
+            "romaji": "uchi ni"
+          },
+          {
+            "text": "おかげで",
+            "furigana": "おかげで",
+            "romaji": "okage de"
+          },
+          {
+            "text": "わけだ",
+            "furigana": "わけだ",
+            "romaji": "wake da"
+          },
+          {
+            "text": "はずだ",
+            "furigana": "はずだ",
+            "romaji": "hazu da"
+          }
+        ],
+        "answer": 0,
+        "feedback": "忘れないうちに derken belleğin henüz tazeyken not almayı kastediyorsun."
+      },
+      {
+        "id": "jp/n3-while/2",
+        "type": "fill",
+        "prompt": "“Fırsat bu fırsat, çocuklar uyurken odayı toplayalım.”",
+        "sentence": {
+          "text": "子供が寝ている___部屋を片付けよう。",
+          "furigana": "こどもがねている___へやをかたづけよう。",
+          "romaji": "kodomo ga nete iru ___ heya o katazukeyou."
+        },
+        "options": [
+          {
+            "text": "らしい",
+            "furigana": "らしい",
+            "romaji": "rashii"
+          },
+          {
+            "text": "うちに",
+            "furigana": "うちに",
+            "romaji": "uchi ni"
+          },
+          {
+            "text": "はずだ",
+            "furigana": "はずだ",
+            "romaji": "hazu da"
+          },
+          {
+            "text": "ばかり",
+            "furigana": "ばかり",
+            "romaji": "bakari"
+          }
+        ],
+        "answer": 1,
+        "feedback": "Çocukların uyuduğu süreyi küçük bir fırsat olarak görüyorsun. 寝ているうちに o süreyi işaret ediyor."
+      },
+      {
+        "id": "jp/n3-while/3",
+        "type": "build",
+        "prompt": "“Fazla kalabalıklaşmadan girelim.”",
+        "chips": [
+          {
+            "text": "入ろう。",
+            "furigana": "はいろう。",
+            "romaji": "hairou."
+          },
+          {
+            "text": "うちに",
+            "furigana": "うちに",
+            "romaji": "uchi ni"
+          },
+          {
+            "text": "混まない",
+            "furigana": "こまない",
+            "romaji": "komanai"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "feedback": "混まない ile kalabalığın henüz oluşmadığı aralığı anlat, うちに ile içeri girmeyi o aralığa yerleştir."
+      },
+      {
+        "id": "jp/n3-while/4",
+        "type": "type",
+        "prompt": "“Çay sıcakken iç.” お茶は ile başla. 温かい ve 飲んで sözcüklerini kullanıp fırsat aralığını うちに ile belirt.",
+        "answer": {
+          "text": "お茶は温かいうちに飲んで。",
+          "furigana": "おちゃはあたたかいうちにのんで。",
+          "romaji": "ocha wa atatakai uchi ni nonde."
+        },
+        "acceptedAnswers": [],
+        "feedback": "温かい doğrudan うちに alır. Çayın soğumasını beklemeden içmesini istiyorsun."
+      }
+    ]
+  },
+  {
+    "id": "jp/n3-inference",
+    "title": "〜はずだ / 〜わけだ · Beklenti ve açıklama",
+    "formula": "Düz fiil + はずだ / わけだ · ad + のはずだ · な sıfatı + なわけだ",
+    "explanation": "Tren çizelgesine güvenip “şimdiye varmış olmalı” diyorsan はずだ kullan. Sonra trenin hiç kalkmadığını öğrenip “demek bu yüzden bekliyoruz” diyorsan わけだ ile yeni bilgiyi bir sonuca bağlıyorsun.",
+    "examples": [
+      {
+        "text": "予定どおりなら、荷物は今日届くはずだ。",
+        "furigana": "よていどおりなら、にもつはきょうとどくはずだ。",
+        "romaji": "yoteidoori nara, nimotsu wa kyou todoku hazu da.",
+        "translation": "Her şey plana uygunsa paket bugün gelmeli."
+      },
+      {
+        "text": "今日は祝日か。店が閉まっているわけだ。",
+        "furigana": "きょうはしゅくじつか。みせがしまっているわけだ。",
+        "romaji": "kyou wa shukujitsu ka. mise ga shimatte iru wake da.",
+        "translation": "Bugün tatilmiş. Demek dükkân o yüzden kapalı."
+      },
+      {
+        "text": "地図を見ると、入口は向こう側にあるはずだ。",
+        "furigana": "ちずをみると、いりぐちはむこうがわにあるはずだ。",
+        "romaji": "chizu o miru to, iriguchi wa mukougawa ni aru hazu da.",
+        "translation": "Haritaya bakılırsa giriş karşı tarafta olmalı."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n3-inference/1",
+        "type": "fill",
+        "prompt": "“Bilete göre konser yedide başlayacak olmalı.”",
+        "sentence": {
+          "text": "切符によると、演奏会は七時に始まる___。",
+          "furigana": "きっぷによると、えんそうかいはしちじにはじまる___。",
+          "romaji": "kippu ni yoru to, ensoukai wa shichiji ni hajimaru ___."
+        },
+        "options": [
+          {
+            "text": "せいだ",
+            "furigana": "せいだ",
+            "romaji": "sei da"
+          },
+          {
+            "text": "はずだ",
+            "furigana": "はずだ",
+            "romaji": "hazu da"
+          },
+          {
+            "text": "ばかりだ",
+            "furigana": "ばかりだ",
+            "romaji": "bakari da"
+          },
+          {
+            "text": "ついでだ",
+            "furigana": "ついでだ",
+            "romaji": "tsuide da"
+          }
+        ],
+        "answer": 1,
+        "feedback": "Saat için dayanağın bilet. Oradaki bilgiye göre beklediğin şeyi はずだ ile söyle."
+      },
+      {
+        "id": "jp/n3-inference/2",
+        "type": "fill",
+        "prompt": "“Telefonu evde bırakmışsın. Demek bu yüzden ulaşamadım.”",
+        "sentence": {
+          "text": "携帯を家に置いてきたのか。連絡が取れない___。",
+          "furigana": "けいたいをいえにおいてきたのか。れんらくがとれない___。",
+          "romaji": "keitai o ie ni oite kita no ka. renraku ga torenai ___."
+        },
+        "options": [
+          {
+            "text": "ようにする",
+            "furigana": "ようにする",
+            "romaji": "you ni suru"
+          },
+          {
+            "text": "ついでだ",
+            "furigana": "ついでだ",
+            "romaji": "tsuide da"
+          },
+          {
+            "text": "わけだ",
+            "furigana": "わけだ",
+            "romaji": "wake da"
+          },
+          {
+            "text": "ことにする",
+            "furigana": "ことにする",
+            "romaji": "koto ni suru"
+          }
+        ],
+        "answer": 2,
+        "feedback": "Telefonun nerede olduğunu öğrenince ulaşamamanın nedeni açıklığa kavuşuyor. わけだ tam o “demek o yüzden” anı."
+      },
+      {
+        "id": "jp/n3-inference/3",
+        "type": "build",
+        "prompt": "“Takvime göre yarın tatil olmalı.”",
+        "chips": [
+          {
+            "text": "はずだ。",
+            "furigana": "はずだ。",
+            "romaji": "hazu da."
+          },
+          {
+            "text": "明日は休みの",
+            "furigana": "あしたはやすみの",
+            "romaji": "ashita wa yasumi no"
+          },
+          {
+            "text": "予定表によると",
+            "furigana": "よていひょうによると",
+            "romaji": "yoteihyou ni yoru to"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "feedback": "休み burada ad. Beklentiyi kurarken 休みのはずだ diye araya の koy."
+      },
+      {
+        "id": "jp/n3-inference/4",
+        "type": "type",
+        "prompt": "“Demek karanlık olmasının sebebi bu.” 暗い ile başla, öğrendiğin bir nedenin sonucu olarak わけだ ile bitir.",
+        "answer": {
+          "text": "暗いわけだ。",
+          "furigana": "くらいわけだ。",
+          "romaji": "kurai wake da."
+        },
+        "acceptedAnswers": [],
+        "feedback": "暗い bir い sıfatı, わけだ doğrudan arkasına gelir. Sorunun sebebini duyunca böyle tepki verebilirsin."
+      }
+    ]
+  },
+  {
+    "id": "jp/n3-seems",
+    "title": "〜っぽい / 〜らしい / 〜みたい · Neye dayanıyorsun?",
+    "formula": "Ad veya fiil kökü + っぽい · düz ifadeler/adlar + らしい / みたい",
+    "explanation": "子供っぽい, birinin çocukça davrandığını söylüyor. 明日は雨らしい dersen yağmur haberini birinden duymuş olabilirsin. Gökyüzüne bakıp “yağacak gibi” dediğinde ise günlük konuşmada 雨が降るみたい çok doğal.",
+    "examples": [
+      {
+        "text": "このスープは少し水っぽい。",
+        "furigana": "このスープはすこしみずっぽい。",
+        "romaji": "kono suupu wa sukoshi mizuppoi.",
+        "translation": "Bu çorba biraz sulu kalmış."
+      },
+      {
+        "text": "駅前に新しい本屋ができたらしい。",
+        "furigana": "えきまえにあたらしいほんやができたらしい。",
+        "romaji": "ekimae ni atarashii hon'ya ga dekita rashii.",
+        "translation": "İstasyonun önüne yeni bir kitapçı açılmış galiba."
+      },
+      {
+        "text": "足音がする。誰か来たみたい。",
+        "furigana": "あしおとがする。だれかきたみたい。",
+        "romaji": "ashioto ga suru. dareka kita mitai.",
+        "translation": "Ayak sesi var. Biri gelmiş gibi."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n3-seems/1",
+        "type": "fill",
+        "prompt": "“Bu boya biraz mavimsi.”",
+        "sentence": {
+          "text": "この色は少し青___。",
+          "furigana": "このいろはすこしあお___。",
+          "romaji": "kono iro wa sukoshi ao ___."
+        },
+        "options": [
+          {
+            "text": "おかげだ",
+            "furigana": "おかげだ",
+            "romaji": "okage da"
+          },
+          {
+            "text": "ついでに",
+            "furigana": "ついでに",
+            "romaji": "tsuide ni"
+          },
+          {
+            "text": "っぽい",
+            "furigana": "っぽい",
+            "romaji": "ppoi"
+          },
+          {
+            "text": "ばかり",
+            "furigana": "ばかり",
+            "romaji": "bakari"
+          }
+        ],
+        "answer": 2,
+        "feedback": "Tam mavi olmayıp maviye çalan bir renk için 青っぽい iyi oturuyor."
+      },
+      {
+        "id": "jp/n3-seems/2",
+        "type": "fill",
+        "prompt": "“Radyodan duydum, akşam yağmur yağacakmış.”",
+        "sentence": {
+          "text": "ラジオによると、夕方から雨が降る___。",
+          "furigana": "ラジオによると、ゆうがたからあめがふる___。",
+          "romaji": "rajio ni yoru to, yuugata kara ame ga furu ___."
+        },
+        "options": [
+          {
+            "text": "ようにした",
+            "furigana": "ようにした",
+            "romaji": "you ni shita"
+          },
+          {
+            "text": "ついでだ",
+            "furigana": "ついでだ",
+            "romaji": "tsuide da"
+          },
+          {
+            "text": "っぽい",
+            "furigana": "っぽい",
+            "romaji": "ppoi"
+          },
+          {
+            "text": "らしい",
+            "furigana": "らしい",
+            "romaji": "rashii"
+          }
+        ],
+        "answer": 3,
+        "feedback": "Radyodan gelen bir bilgiyi aktarıyorsun. 降るらしい Türkçedeki “yağacakmış” gibi duyulur."
+      },
+      {
+        "id": "jp/n3-seems/3",
+        "type": "build",
+        "prompt": "“Işık yanıyor. İçeride biri var gibi.”",
+        "chips": [
+          {
+            "text": "いるみたい。",
+            "furigana": "いるみたい。",
+            "romaji": "iru mitai."
+          },
+          {
+            "text": "中に誰か",
+            "furigana": "なかにだれか",
+            "romaji": "naka ni dareka"
+          },
+          {
+            "text": "電気がついている。",
+            "furigana": "でんきがついている。",
+            "romaji": "denki ga tsuite iru."
+          }
+        ],
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "feedback": "Işığa bakıp kendi çıkarımını yapıyorsun. İkinci cümleyi いるみたい ile bitir."
+      },
+      {
+        "id": "jp/n3-seems/4",
+        "type": "type",
+        "prompt": "“Bu mont çocuksu duruyor.” このコートは ile başla ve 子供っぽい ile bitir.",
+        "answer": {
+          "text": "このコートは子供っぽい。",
+          "furigana": "このコートはこどもっぽい。",
+          "romaji": "kono kooto wa kodomoppoi."
+        },
+        "acceptedAnswers": [],
+        "feedback": "子供っぽい, montun verdiği izlenimi söylüyor. 子供 ile っぽい bitişik yazılır."
+      }
+    ]
+  },
+  {
+    "id": "jp/n3-topics",
+    "title": "〜に対して / 〜について · Kime yönelik, ne hakkında?",
+    "formula": "Ad + に対して / について",
+    "explanation": "Bir müşteriye verilen tepkiyi anlatırken 客に対して kullanabilirsin. O müşteriyle ilgili konuşmanın konusu başka bir şey: 客について. に対して iki grubun tutumunu karşılaştırırken de karşına çıkar.",
+    "examples": [
+      {
+        "text": "会社は客に対してすぐに謝った。",
+        "furigana": "かいしゃはきゃくにたいしてすぐにあやまった。",
+        "romaji": "kaisha wa kyaku ni taishite sugu ni ayamatta.",
+        "translation": "Şirket hemen müşteriden özür diledi."
+      },
+      {
+        "text": "次の会議では料金について話し合う。",
+        "furigana": "つぎのかいぎではりょうきんについてはなしあう。",
+        "romaji": "tsugi no kaigi de wa ryoukin ni tsuite hanashiau.",
+        "translation": "Bir sonraki toplantıda ücretleri görüşeceğiz."
+      },
+      {
+        "text": "兄は朝に強いのに対して、私は夜のほうが元気だ。",
+        "furigana": "あにはあさにつよいのにたいして、わたしはよるのほうがげんきだ。",
+        "romaji": "ani wa asa ni tsuyoi no ni taishite, watashi wa yoru no hou ga genki da.",
+        "translation": "Ağabeyim sabahları dinç olur, ben ise geceleri daha enerjik olurum."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n3-topics/1",
+        "type": "fill",
+        "prompt": "“Yeni kurallar hakkında bir açıklama dinledik.”",
+        "sentence": {
+          "text": "新しい規則___説明を聞いた。",
+          "furigana": "あたらしいきそく___せつめいをきいた。",
+          "romaji": "atarashii kisoku ___ setsumei o kiita."
+        },
+        "options": [
+          {
+            "text": "に応じた",
+            "furigana": "におうじた",
+            "romaji": "ni oujita"
+          },
+          {
+            "text": "のうちの",
+            "furigana": "のうちの",
+            "romaji": "no uchi no"
+          },
+          {
+            "text": "のせいの",
+            "furigana": "のせいの",
+            "romaji": "no sei no"
+          },
+          {
+            "text": "についての",
+            "furigana": "についての",
+            "romaji": "ni tsuite no"
+          }
+        ],
+        "answer": 3,
+        "feedback": "Açıklamanın konusu kurallar. Arkasından 説明 geldiği için についての biçimini kullan."
+      },
+      {
+        "id": "jp/n3-topics/2",
+        "type": "fill",
+        "prompt": "“Personel müşterilere gösterdiği tavır için özür diledi.”",
+        "sentence": {
+          "text": "客___取った態度について、職員は謝った。",
+          "furigana": "きゃく___とったたいどについて、しょくいんはあやまった。",
+          "romaji": "kyaku ___ totta taido ni tsuite, shokuin wa ayamatta."
+        },
+        "options": [
+          {
+            "text": "に対して",
+            "furigana": "にたいして",
+            "romaji": "ni taishite"
+          },
+          {
+            "text": "について",
+            "furigana": "について",
+            "romaji": "ni tsuite"
+          },
+          {
+            "text": "のせいで",
+            "furigana": "のせいで",
+            "romaji": "no sei de"
+          },
+          {
+            "text": "のついでに",
+            "furigana": "のついでに",
+            "romaji": "no tsuide ni"
+          }
+        ],
+        "answer": 0,
+        "feedback": "Tavrın yöneldiği kişi müşteri. Özrün konusu tavrın kendisi ve o kısımda zaten について var."
+      },
+      {
+        "id": "jp/n3-topics/3",
+        "type": "build",
+        "prompt": "“Yarınki etkinlik hakkında sorum var.”",
+        "chips": [
+          {
+            "text": "質問があります。",
+            "furigana": "しつもんがあります。",
+            "romaji": "shitsumon ga arimasu."
+          },
+          {
+            "text": "について",
+            "furigana": "について",
+            "romaji": "ni tsuite"
+          },
+          {
+            "text": "明日の行事",
+            "furigana": "あしたのぎょうじ",
+            "romaji": "ashita no gyouji"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "feedback": "Sorun ne hakkında? 明日の行事について söz öbeği bu konuyu başta belirtiyor."
+      },
+      {
+        "id": "jp/n3-topics/4",
+        "type": "type",
+        "prompt": "“Bu plana karşı görüşler bölündü.” この計画 ile başla, 意見が分かれた ile bitir. Tepkinin yöneldiği şeyi に対して ile bağla.",
+        "answer": {
+          "text": "この計画に対して意見が分かれた。",
+          "furigana": "このけいかくにたいしていけんがわかれた。",
+          "romaji": "kono keikaku ni taishite iken ga wakareta."
+        },
+        "acceptedAnswers": [],
+        "feedback": "この計画に対して, görüşlerin hangi plana tepki olarak ortaya çıktığını söylüyor."
+      }
+    ]
+  },
+  {
+    "id": "jp/n3-errand",
+    "title": "〜ついでに · Hazır oradayken",
+    "formula": "Düz fiil + ついでに · ad + のついでに",
+    "explanation": "Postaneye zaten gideceksen dönüşte süt almak küçük bir ek iş olur. 郵便局に行くついでに ile önceden planlanan işi söyle, sonra ona eklediğin işi getir.",
+    "examples": [
+      {
+        "text": "駅まで行くついでに、切符を買っておく。",
+        "furigana": "えきまでいくついでに、きっぷをかっておく。",
+        "romaji": "eki made iku tsuide ni, kippu o katte oku.",
+        "translation": "Hazır istasyona gidiyorken bileti de alayım."
+      },
+      {
+        "text": "買い物のついでに、手紙を出した。",
+        "furigana": "かいもののついでに、てがみをだした。",
+        "romaji": "kaimono no tsuide ni, tegami o dashita.",
+        "translation": "Alışverişe gitmişken mektubu da postaladım."
+      },
+      {
+        "text": "書類を送ったついでに、日程も知らせた。",
+        "furigana": "しょるいをおくったついでに、にっていもしらせた。",
+        "romaji": "shorui o okutta tsuide ni, nittei mo shiraseta.",
+        "translation": "Belgeleri gönderirken hazır fırsat bulmuşken tarihleri de bildirdim."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n3-errand/1",
+        "type": "fill",
+        "prompt": "“Köpeği gezdirmişken ekmek de aldım.”",
+        "sentence": {
+          "text": "犬の散歩の___パンも買った。",
+          "furigana": "いぬのさんぽの___パンもかった。",
+          "romaji": "inu no sanpo no ___ pan mo katta."
+        },
+        "options": [
+          {
+            "text": "ついでに",
+            "furigana": "ついでに",
+            "romaji": "tsuide ni"
+          },
+          {
+            "text": "せいで",
+            "furigana": "せいで",
+            "romaji": "sei de"
+          },
+          {
+            "text": "おかげで",
+            "furigana": "おかげで",
+            "romaji": "okage de"
+          },
+          {
+            "text": "はずで",
+            "furigana": "はずで",
+            "romaji": "hazu de"
+          }
+        ],
+        "answer": 0,
+        "feedback": "Ana iş köpeği gezdirmek. Yola çıkmışken yaptığın küçük ek işi ついでに ile bağla."
+      },
+      {
+        "id": "jp/n3-errand/2",
+        "type": "fill",
+        "prompt": "“Markete gitmişken pili de alır mısın?”",
+        "sentence": {
+          "text": "スーパーに行く___、電池も買ってくれる？",
+          "furigana": "スーパーにいく___、でんちもかってくれる？",
+          "romaji": "suupaa ni iku ___, denchi mo katte kureru?"
+        },
+        "options": [
+          {
+            "text": "わけで",
+            "furigana": "わけで",
+            "romaji": "wake de"
+          },
+          {
+            "text": "ついでに",
+            "furigana": "ついでに",
+            "romaji": "tsuide ni"
+          },
+          {
+            "text": "ばかりで",
+            "furigana": "ばかりで",
+            "romaji": "bakari de"
+          },
+          {
+            "text": "らしく",
+            "furigana": "らしく",
+            "romaji": "rashiku"
+          }
+        ],
+        "answer": 1,
+        "feedback": "Markete gidiş zaten planlı. Pili özellikle bunun için yeni bir gezi yapmadan almasını istiyorsun."
+      },
+      {
+        "id": "jp/n3-errand/3",
+        "type": "build",
+        "prompt": "“Hazır kitapçıya uğramışken defter de aldım.”",
+        "chips": [
+          {
+            "text": "ノートも買った。",
+            "furigana": "ノートもかった。",
+            "romaji": "nooto mo katta."
+          },
+          {
+            "text": "ついでに",
+            "furigana": "ついでに",
+            "romaji": "tsuide ni"
+          },
+          {
+            "text": "本屋に寄った",
+            "furigana": "ほんやによった",
+            "romaji": "hon'ya ni yotta"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "feedback": "寄った ana işi gösteriyor. ノートも içindeki も, defterin de aradan çıktığını hissettiriyor."
+      },
+      {
+        "id": "jp/n3-errand/4",
+        "type": "type",
+        "prompt": "“Temizlik yapmışken pencereyi de sildim.” 掃除の ile başla, 窓も拭いた ile bitir. Ek işi ついでに ile bağla.",
+        "answer": {
+          "text": "掃除のついでに窓も拭いた。",
+          "furigana": "そうじのついでにまどもふいた。",
+          "romaji": "souji no tsuide ni mado mo fuita."
+        },
+        "acceptedAnswers": [],
+        "feedback": "掃除 burada ad olarak kullanılıyor. Bu yüzden ついでに gelmeden önce の koyuyorsun."
+      }
+    ]
+  },
+  {
+    "id": "jp/n3-bakari",
+    "title": "〜ばかり · Hep aynı şey veya daha yeni",
+    "formula": "Ad + ばかり · fiil + てばかりいる · fiilin た biçimi + ばかり",
+    "explanation": "甘い物ばかり食べる dersen hep tatlı yemekten söz ediyorsun. 食べたばかり ise “daha yeni yedim” demek. Aynı ses, ama た biçimi zamanın ne kadar yakın hissedildiğini değiştiriyor.",
+    "examples": [
+      {
+        "text": "弟は休みの日にゲームばかりしている。",
+        "furigana": "おとうとはやすみのひにゲームばかりしている。",
+        "romaji": "otouto wa yasumi no hi ni geemu bakari shite iru.",
+        "translation": "Erkek kardeşim tatil günlerinde hep oyun oynuyor."
+      },
+      {
+        "text": "お茶を入れたばかりだから、まだ熱いよ。",
+        "furigana": "おちゃをいれたばかりだから、まだあついよ。",
+        "romaji": "ocha o ireta bakari da kara, mada atsui yo.",
+        "translation": "Çayı daha yeni koydum, hâlâ sıcak."
+      },
+      {
+        "text": "文句を言ってばかりいないで、手伝ってよ。",
+        "furigana": "もんくをいってばかりいないで、てつだってよ。",
+        "romaji": "monku o itte bakari inai de, tetsudatte yo.",
+        "translation": "Söylenip duracağına yardım et."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n3-bakari/1",
+        "type": "fill",
+        "prompt": "“Daha yeni eve geldim, tekrar çıkamam.”",
+        "sentence": {
+          "text": "帰った___だから、また出かけられない。",
+          "furigana": "かえった___だから、またでかけられない。",
+          "romaji": "kaetta ___ da kara, mata dekakerarenai."
+        },
+        "options": [
+          {
+            "text": "おかげ",
+            "furigana": "おかげ",
+            "romaji": "okage"
+          },
+          {
+            "text": "ばかり",
+            "furigana": "ばかり",
+            "romaji": "bakari"
+          },
+          {
+            "text": "うち",
+            "furigana": "うち",
+            "romaji": "uchi"
+          },
+          {
+            "text": "はず",
+            "furigana": "はず",
+            "romaji": "hazu"
+          }
+        ],
+        "answer": 1,
+        "feedback": "帰ったばかり, dönüşün konuşana göre çok yakın zamanda olduğunu anlatıyor."
+      },
+      {
+        "id": "jp/n3-bakari/2",
+        "type": "fill",
+        "prompt": "“Hep tatlı yiyip duruyorsun.”",
+        "sentence": {
+          "text": "お菓子___食べているね。",
+          "furigana": "おかし___たべているね。",
+          "romaji": "okashi ___ tabete iru ne."
+        },
+        "options": [
+          {
+            "text": "らしい",
+            "furigana": "らしい",
+            "romaji": "rashii"
+          },
+          {
+            "text": "のうちに",
+            "furigana": "のうちに",
+            "romaji": "no uchi ni"
+          },
+          {
+            "text": "ばかり",
+            "furigana": "ばかり",
+            "romaji": "bakari"
+          },
+          {
+            "text": "について",
+            "furigana": "について",
+            "romaji": "ni tsuite"
+          }
+        ],
+        "answer": 2,
+        "feedback": "ばかり doğrudan お菓子’ya geliyor. Vurgu, başka şeylerden çok tatlı yemende."
+      },
+      {
+        "id": "jp/n3-bakari/3",
+        "type": "build",
+        "prompt": "“Daha yeni işe başladım.”",
+        "chips": [
+          {
+            "text": "ばかりだ。",
+            "furigana": "ばかりだ。",
+            "romaji": "bakari da."
+          },
+          {
+            "text": "始めた",
+            "furigana": "はじめた",
+            "romaji": "hajimeta"
+          },
+          {
+            "text": "仕事を",
+            "furigana": "しごとを",
+            "romaji": "shigoto o"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "feedback": "始めた ile başlayan iş zaten olmuş. ばかりだ üzerinden pek zaman geçmediğini ekliyor."
+      },
+      {
+        "id": "jp/n3-bakari/4",
+        "type": "type",
+        "prompt": "“Hep telefonuna bakıp duruyor.” 携帯を見て ile başla. Sürekli tekrarı ばかりいる ile söyle.",
+        "answer": {
+          "text": "携帯を見てばかりいる。",
+          "furigana": "けいたいをみてばかりいる。",
+          "romaji": "keitai o mite bakari iru."
+        },
+        "acceptedAnswers": [],
+        "feedback": "見てばかりいる, birinin davranışını izleyip “sürekli aynı şeyi yapıyor” dediğinde işe yarar."
+      }
+    ]
+  },
+  {
+    "id": "jp/n3-prepare",
+    "title": "〜ておく · Şimdiden yapmak",
+    "formula": "Fiilin て biçimi + おく · günlük konuşmada 〜とく / 〜どく",
+    "explanation": "Ertesi gün lazım olacak bir şeyi bu akşam hazırladığında ておく tam yerini bulur. ドアを開けておく örneğindeki gibi var olan durumu bilerek sürdürmek için de kullanılır.",
+    "examples": [
+      {
+        "text": "朝慌てないように、今夜かばんを用意しておく。",
+        "furigana": "あさあわてないように、こんやかばんをよういしておく。",
+        "romaji": "asa awatenai you ni, kon'ya kaban o youi shite oku.",
+        "translation": "Sabah telaşlanmamak için çantayı bu akşam hazırlayacağım."
+      },
+      {
+        "text": "空気を入れ替えるから、窓は開けておいて。",
+        "furigana": "くうきをいれかえるから、まどはあけておいて。",
+        "romaji": "kuuki o irekaeru kara, mado wa akete oite.",
+        "translation": "Havalandırıyorum, pencereyi açık bırak."
+      },
+      {
+        "text": "駅に着いたら先に切符を買っとくね。",
+        "furigana": "えきについたらさきにきっぷをかっとくね。",
+        "romaji": "eki ni tsuitara saki ni kippu o kattoku ne.",
+        "translation": "İstasyona varınca bileti önden alırım."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n3-prepare/1",
+        "type": "fill",
+        "prompt": "“Misafirler için yerleri önceden ayırtıyorum.”",
+        "sentence": {
+          "text": "お客さんのために席を予約して___。",
+          "furigana": "おきゃくさんのためにせきをよやくして___。",
+          "romaji": "okyakusan no tame ni seki o yoyaku shite ___."
+        },
+        "options": [
+          {
+            "text": "ある",
+            "furigana": "ある",
+            "romaji": "aru"
+          },
+          {
+            "text": "みる",
+            "furigana": "みる",
+            "romaji": "miru"
+          },
+          {
+            "text": "おく",
+            "furigana": "おく",
+            "romaji": "oku"
+          },
+          {
+            "text": "しまう",
+            "furigana": "しまう",
+            "romaji": "shimau"
+          }
+        ],
+        "answer": 2,
+        "feedback": "予約しておく ile rezervasyonu ileride lazım olacağı için şimdiden yaptığını söylüyorsun."
+      },
+      {
+        "id": "jp/n3-prepare/2",
+        "type": "fill",
+        "prompt": "“Ortam havalansın diye kapıyı açık bırak.”",
+        "sentence": {
+          "text": "風を通したいから、ドアを開けて___。",
+          "furigana": "かぜをとおしたいから、ドアをあけて___。",
+          "romaji": "kaze o tooshitai kara, doa o akete ___."
+        },
+        "options": [
+          {
+            "text": "しまって",
+            "furigana": "しまって",
+            "romaji": "shimatte"
+          },
+          {
+            "text": "きて",
+            "furigana": "きて",
+            "romaji": "kite"
+          },
+          {
+            "text": "あって",
+            "furigana": "あって",
+            "romaji": "atte"
+          },
+          {
+            "text": "おいて",
+            "furigana": "おいて",
+            "romaji": "oite"
+          }
+        ],
+        "answer": 3,
+        "feedback": "Kapıyı açmak kadar o durumda bırakmak önemli. Rica etmek için おく, おいて olur."
+      },
+      {
+        "id": "jp/n3-prepare/3",
+        "type": "build",
+        "prompt": "“Yarın için sebzeleri önceden keseceğim.”",
+        "chips": [
+          {
+            "text": "おく。",
+            "furigana": "おく。",
+            "romaji": "oku."
+          },
+          {
+            "text": "野菜を切って",
+            "furigana": "やさいをきって",
+            "romaji": "yasai o kitte"
+          },
+          {
+            "text": "明日のために",
+            "furigana": "あしたのために",
+            "romaji": "ashita no tame ni"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "feedback": "切る fiilini 切って yapıp おく ekleyince, kesmenin yarına hazırlık olduğunu anlatmış oluyorsun."
+      },
+      {
+        "id": "jp/n3-prepare/4",
+        "type": "type",
+        "prompt": "“Adresini önceden yazacağım.” 住所を書いて ile başla ve hazırlık kalıbıyla bitir.",
+        "answer": {
+          "text": "住所を書いておく。",
+          "furigana": "じゅうしょをかいておく。",
+          "romaji": "juusho o kaite oku."
+        },
+        "acceptedAnswers": [
+          "住所を書いとく。"
+        ],
+        "feedback": "Adres ileride elinin altında olsun diye yazıyorsun. Günlük konuşmada 書いとく da aynı anlama gelir."
+      }
+    ]
+  }
+]

@@ -1,0 +1,1291 @@
+[
+  {
+    "id": "en/perfect-vs-past",
+    "title": "Present Perfect ve Past Simple",
+    "explanation": "Anahtarın ortada yoksa “I've lost my keys” diyebilirsin. Önemli olan şu an anahtarlarının sende olmaması. Ne zaman olduğunu belirtirsen “I lost them yesterday” de. Yesterday gibi kapanmış zamanlar genellikle Past Simple ister. Henüz bitmemiş bir dönemde “I've called her twice today” doğal durur.",
+    "formula": "Sonuç veya deneyim: have/has + V3 · bitmiş zaman: V2 / did + yalın fiil",
+    "examples": [
+      {
+        "text": "I've already sent the file.",
+        "translation": "Dosyayı çoktan gönderdim."
+      },
+      {
+        "text": "I sent it at nine this morning.",
+        "translation": "Dosyayı bu sabah saat dokuzda gönderdim."
+      },
+      {
+        "text": "Have you ever worked from home?",
+        "translation": "Hiç evden çalıştın mı?"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/perfect-vs-past/1",
+        "prompt": "Aramanın hangi gün yapıldığını söylüyorsun.",
+        "feedback": "Last Friday bitmiş bir zamanı gösteriyor, o yüzden called kullan. Have called deseydin zamanı açık bırakırdın.",
+        "type": "fill",
+        "sentence": {
+          "text": "I ___ Rosa last Friday."
+        },
+        "options": [
+          {
+            "text": "have called"
+          },
+          {
+            "text": "call"
+          },
+          {
+            "text": "called"
+          },
+          {
+            "text": "has called"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "en/perfect-vs-past/2",
+        "prompt": "Odanın şu anda hazır olduğunu bildir.",
+        "feedback": "Oda şimdi hazır, yani temizliğin bugünkü sonucunu söylüyorsun. Have just cleaned buna uyuyor.",
+        "type": "fill",
+        "sentence": {
+          "text": "The room is ready. We ___ it."
+        },
+        "options": [
+          {
+            "text": "are just cleaning"
+          },
+          {
+            "text": "have just cleaned"
+          },
+          {
+            "text": "clean it yesterday"
+          },
+          {
+            "text": "has just cleaned"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "en/perfect-vs-past/3",
+        "prompt": "“Hiç bu yazıcıyı kullandın mı?” sorusunu kur.",
+        "feedback": "Bir deneyimin olup olmadığını sorarken Have you ever used…? diyebilirsin. Belli bir gün sormuyorsun.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "this printer?"
+          },
+          {
+            "text": "ever"
+          },
+          {
+            "text": "Have you"
+          },
+          {
+            "text": "used"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          3,
+          0
+        ]
+      },
+      {
+        "id": "en/perfect-vs-past/4",
+        "prompt": "“Dün faturayı göndermedim.” yaz. “Invoice” kelimesini kullan.",
+        "feedback": "Yesterday yüzünden Past Simple seç. Didn't zaten geçmiş zamanı taşıyor, send yalın kalıyor.",
+        "type": "type",
+        "answer": {
+          "text": "I didn't send the invoice yesterday."
+        },
+        "acceptedAnswers": [
+          "I did not send the invoice yesterday."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "en/past-continuous-vs-past",
+    "title": "Past Continuous ve Past Simple",
+    "explanation": "Telefon çaldığında sen kahve yapıyordun. “I was making coffee when the phone rang.” Kahve yapmak devam eden iş, telefonun çalması araya giren olay. İki iş aynı anda sürüyorsa “While I was cooking, Jo was setting the table” diyebilirsin.",
+    "formula": "Arka plan: was/were + fiil-ing · araya giren olay: Past Simple",
+    "examples": [
+      {
+        "text": "I was walking home when it started to rain.",
+        "translation": "Eve yürürken yağmur başladı."
+      },
+      {
+        "text": "We were talking when the lights went out.",
+        "translation": "Konuşurken ışıklar söndü."
+      },
+      {
+        "text": "While I was reading, my brother was cooking.",
+        "translation": "Ben kitap okurken erkek kardeşim yemek yapıyordu."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/past-continuous-vs-past/1",
+        "prompt": "Sen gelmeden önce de bahçede çalıştıklarını anlat.",
+        "feedback": "Sen geldiğinde bahçedeki iş sürüyordu. They ile were working kullan.",
+        "type": "fill",
+        "sentence": {
+          "text": "They ___ in the garden when I arrived."
+        },
+        "options": [
+          {
+            "text": "works"
+          },
+          {
+            "text": "was working"
+          },
+          {
+            "text": "are working"
+          },
+          {
+            "text": "were working"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": "en/past-continuous-vs-past/2",
+        "prompt": "Kısa olay için doğru biçimi seç.",
+        "feedback": "Yemek yiyordunuz, sonra alarm çaldı. O kısa olay için rang kullan.",
+        "type": "fill",
+        "sentence": {
+          "text": "We were eating when the fire alarm ___."
+        },
+        "options": [
+          {
+            "text": "ring"
+          },
+          {
+            "text": "rang"
+          },
+          {
+            "text": "was ring"
+          },
+          {
+            "text": "has rang"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "en/past-continuous-vs-past/3",
+        "prompt": "“Ben araba kullanırken Maya aradı.” cümlesini kur.",
+        "feedback": "Was driving sürmekte olan işi, called da tek seferlik aramayı anlatıyor.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "Maya called."
+          },
+          {
+            "text": "driving"
+          },
+          {
+            "text": "I was"
+          },
+          {
+            "text": "when"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          3,
+          0
+        ]
+      },
+      {
+        "id": "en/past-continuous-vs-past/4",
+        "prompt": "“Telefon çaldığında biz uyuyorduk.” yaz. “We” ile başla.",
+        "feedback": "We ile were kullan, uyku zaten sürüyordu. Telefonun çalması için rang yeterli.",
+        "type": "type",
+        "answer": {
+          "text": "We were sleeping when the phone rang."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "en/used-to-would",
+    "title": "Used to ve Would · Eski alışkanlıklar",
+    "explanation": "Artık küçük bir evde oturmuyorsan “I used to live in a small house” diyebilirsin. Eski alışkanlıkları anlatırken would da işe yarar. “Every evening, we'd play outside.” Tekrar eden eylem için would olur, ama eskiden sahip olduğun bir şeyi anlatırken “I used to have a bike” de.",
+    "formula": "Eski alışkanlık veya durum: used to + yalın fiil · anlatıda alışkanlık: would + yalın fiil",
+    "examples": [
+      {
+        "text": "I used to live near the sea.",
+        "translation": "Eskiden denize yakın otururdum."
+      },
+      {
+        "text": "As kids, we'd play outside after dinner.",
+        "translation": "Çocukken yemekten sonra dışarıda oynardık."
+      },
+      {
+        "text": "Did you use to walk to school?",
+        "translation": "Eskiden okula yürür müydün?"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/used-to-would/1",
+        "prompt": "Eskiden komşunun bir köpeği vardı. Geçmişteki bir durum için uygun biçimi seç.",
+        "feedback": "Sahip olmak burada bir durum. Eskiden böyle olduğunu used to have ile anlatabilirsin.",
+        "type": "fill",
+        "sentence": {
+          "text": "Our neighbor ___ have a dog."
+        },
+        "options": [
+          {
+            "text": "would to"
+          },
+          {
+            "text": "use to"
+          },
+          {
+            "text": "was use to"
+          },
+          {
+            "text": "used to"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": "en/used-to-would/2",
+        "prompt": "Çocukluğundan kalma tekrarlanan bir alışkanlığı tamamla.",
+        "feedback": "Would'dan sonra take yalın kalır. Every Saturday bu yolculuğun alışkanlık olduğunu söylüyor.",
+        "type": "fill",
+        "sentence": {
+          "text": "When we were kids, we would ___ the bus to the beach every Saturday."
+        },
+        "options": [
+          {
+            "text": "took"
+          },
+          {
+            "text": "taking"
+          },
+          {
+            "text": "take"
+          },
+          {
+            "text": "to take"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "en/used-to-would/3",
+        "prompt": "“Eskiden burada bir fırın vardı.” cümlesini kur.",
+        "feedback": "Eskiden var olan bir şey için there used to be çok işe yarar. A bakery bir fırın demek.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "a bakery"
+          },
+          {
+            "text": "used to"
+          },
+          {
+            "text": "There"
+          },
+          {
+            "text": "be"
+          },
+          {
+            "text": "here."
+          }
+        ],
+        "order": [
+          2,
+          1,
+          3,
+          0,
+          4
+        ]
+      },
+      {
+        "id": "en/used-to-would/4",
+        "prompt": "“Eskiden kahve içmezdim.” yaz. “Didn't” ile olumsuz yap.",
+        "feedback": "Didn't geçmiş zamanı zaten taşıyor. Bu yüzden used yerine use to yazıyoruz.",
+        "type": "type",
+        "answer": {
+          "text": "I didn't use to drink coffee."
+        },
+        "acceptedAnswers": [
+          "I did not use to drink coffee."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "en/conditionals",
+    "title": "First ve Second Conditionals · Olasılık ve hayal",
+    "explanation": "Yağmur ihtimali varsa “If it rains, we'll stay home” de. Yağmur gerçekten yağabilir. “If I had more time, I'd cook every day” derken ise şu an daha çok zamanın yok, bir ihtimali hayal ediyorsun. Had burada geçmişteki bir olayın tarihi değil, hayal edilen koşulun işareti.",
+    "formula": "Gerçekleşebilir: if + Present Simple, will + fiil · varsayım: if + Past Simple, would + fiil",
+    "examples": [
+      {
+        "text": "If it rains, we'll stay home.",
+        "translation": "Yağmur yağarsa evde kalırız."
+      },
+      {
+        "text": "If I had more time, I'd cook every day.",
+        "translation": "Daha çok vaktim olsa her gün yemek yapardım."
+      },
+      {
+        "text": "If I were you, I'd ask for help.",
+        "translation": "Senin yerinde olsam yardım isterdim."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/conditionals/1",
+        "prompt": "Bu akşamki gerçek bir olasılığı anlat.",
+        "feedback": "Otobüsün gecikme ihtimali var. If kısmında is, sonuçta will take kullanıyoruz.",
+        "type": "fill",
+        "sentence": {
+          "text": "If the bus is late, we ___ a taxi."
+        },
+        "options": [
+          {
+            "text": "will take"
+          },
+          {
+            "text": "would take"
+          },
+          {
+            "text": "had taken"
+          },
+          {
+            "text": "taking"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "id": "en/conditionals/2",
+        "prompt": "Şu an evin uzak. Yakında yaşadığın bir durumu hayal et.",
+        "feedback": "If I lived closer ile bir varsayım kurdun. Sonucu would walk ile bağla.",
+        "type": "fill",
+        "sentence": {
+          "text": "If I lived closer, I ___ to work."
+        },
+        "options": [
+          {
+            "text": "will walk"
+          },
+          {
+            "text": "would walk"
+          },
+          {
+            "text": "have walked"
+          },
+          {
+            "text": "am walking"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "en/conditionals/3",
+        "prompt": "“Beni ararsan sana adresi veririm.” cümlesini kur.",
+        "feedback": "Arama ihtimali var. If you call me dedikten sonra sonucu I'll ile söyleyebilirsin.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "I'll give you"
+          },
+          {
+            "text": "If you call me,"
+          },
+          {
+            "text": "the address."
+          }
+        ],
+        "order": [
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "id": "en/conditionals/4",
+        "prompt": "“Daha çok param olsa bir bisiklet alırdım.” yaz. “If I had” ile başla.",
+        "feedback": "Had koşulu kuruyor, I'd buy hayalindeki sonucu veriyor. I'd burada I would demek.",
+        "type": "type",
+        "answer": {
+          "text": "If I had more money, I'd buy a bike."
+        },
+        "acceptedAnswers": [
+          "If I had more money I would buy a bike."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "en/passive-basics",
+    "title": "Passive Voice · İşin kendisine odaklanmak",
+    "explanation": "Kütüphanede “The books are delivered on Fridays” yazıyor. Kitapları kimin getirdiğinden çok hangi gün geldikleri önemli. Bu yüzden cümle kitaplarla başlıyor. Geçmişte “The library was built in 1990” derken was kullanılır, built aynı biçimde kalır.",
+    "formula": "Özne + am/is/are/was/were + V3 · yapan kişi gerekirse by ile eklenir",
+    "examples": [
+      {
+        "text": "The rooms are cleaned every morning.",
+        "translation": "Odalar her sabah temizleniyor."
+      },
+      {
+        "text": "The bridge was built in 1990.",
+        "translation": "Köprü 1990'da yapıldı."
+      },
+      {
+        "text": "The form was signed by the manager.",
+        "translation": "Formu yönetici imzaladı."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/passive-basics/1",
+        "prompt": "Düzenli yapılan bir işi anlat.",
+        "feedback": "Keys çoğul ve bu her akşam olan bir iş. Are collected kullanabilirsin.",
+        "type": "fill",
+        "sentence": {
+          "text": "The keys ___ at reception every evening."
+        },
+        "options": [
+          {
+            "text": "is collected"
+          },
+          {
+            "text": "was collected"
+          },
+          {
+            "text": "are collected"
+          },
+          {
+            "text": "are collecting"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "en/passive-basics/2",
+        "prompt": "Dosyanın dün gönderildiğini söyle.",
+        "feedback": "Was geçmiş zamanı veriyor. Edilgen yapı için send'in üçüncü hâli sent geliyor.",
+        "type": "fill",
+        "sentence": {
+          "text": "The file was ___ yesterday."
+        },
+        "options": [
+          {
+            "text": "send"
+          },
+          {
+            "text": "sending"
+          },
+          {
+            "text": "sent"
+          },
+          {
+            "text": "sends"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "en/passive-basics/3",
+        "prompt": "“Bu odalar her gün temizlenir.” cümlesini kur.",
+        "feedback": "Odalar işi yapan değil, temizlenen şeyler. Bu yüzden are cleaned yerinde.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "every day."
+          },
+          {
+            "text": "are"
+          },
+          {
+            "text": "These rooms"
+          },
+          {
+            "text": "cleaned"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          3,
+          0
+        ]
+      },
+      {
+        "id": "en/passive-basics/4",
+        "prompt": "“Köprü 1990'da yapıldı.” yaz. “The bridge” ile başla.",
+        "feedback": "Bridge tekil ve yapım geçmişte. Was'tan sonra build'in üçüncü hâli built geliyor.",
+        "type": "type",
+        "answer": {
+          "text": "The bridge was built in 1990."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "en/relative-clauses",
+    "title": "Relative Clauses · Who, which, that, where",
+    "explanation": "Hangi kişiyi kastettiğini “the woman who fixed my bike” ile anlatabilirsin. Eşya için which, yerin içinde yapılan bir iş için where seç. Who veya which yerine temel tanımlayıcı cümlelerde that da olur. “This is the printer that keeps breaking” gibi.",
+    "formula": "Kişi + who/that · şey + which/that · yer + where + özne + fiil",
+    "examples": [
+      {
+        "text": "That's the chef who taught me to bake.",
+        "translation": "Bana ekmek yapmayı öğreten şef o."
+      },
+      {
+        "text": "This is the printer that keeps breaking.",
+        "translation": "Sürekli bozulan yazıcı bu."
+      },
+      {
+        "text": "That's the café where we first met.",
+        "translation": "İlk kez buluştuğumuz kafe orası."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/relative-clauses/1",
+        "prompt": "Hangi komşudan söz ettiğini belirt.",
+        "feedback": "Buradaki neighbor bir kişi. Anahtarını bulan kişiyi who ile tarif edebilirsin.",
+        "type": "fill",
+        "sentence": {
+          "text": "I thanked the neighbor ___ found my keys."
+        },
+        "options": [
+          {
+            "text": "where"
+          },
+          {
+            "text": "when"
+          },
+          {
+            "text": "who"
+          },
+          {
+            "text": "which"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "en/relative-clauses/2",
+        "prompt": "İlk kez tanıştığınız yeri tarif et.",
+        "feedback": "Tanışma parkta oldu. Where we first met, “ilk tanıştığımız yer” demeni sağlıyor.",
+        "type": "fill",
+        "sentence": {
+          "text": "This is the park ___ we first met."
+        },
+        "options": [
+          {
+            "text": "who"
+          },
+          {
+            "text": "where"
+          },
+          {
+            "text": "which"
+          },
+          {
+            "text": "whose"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "en/relative-clauses/3",
+        "prompt": "“Bu, çarşamba günleri kapanan dükkân.” cümlesini kur.",
+        "feedback": "That closes on Wednesdays kısmı hangi dükkânı gösterdiğini netleştiriyor.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "closes"
+          },
+          {
+            "text": "the shop"
+          },
+          {
+            "text": "This is"
+          },
+          {
+            "text": "that"
+          },
+          {
+            "text": "on Wednesdays."
+          }
+        ],
+        "order": [
+          2,
+          1,
+          3,
+          0,
+          4
+        ]
+      },
+      {
+        "id": "en/relative-clauses/4",
+        "prompt": "“Bisikletimi tamir eden kadın o.” yaz. “That's” ve “who” kullan.",
+        "feedback": "Who fixed my bike kısmıyla kadını yaptığı işten tanıttın.",
+        "type": "type",
+        "answer": {
+          "text": "That's the woman who fixed my bike."
+        },
+        "acceptedAnswers": [
+          "That is the woman who fixed my bike."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "en/reported-speech",
+    "title": "Reported Speech · Birinin dediğini aktarmak",
+    "explanation": "Mina “I'm tired” dedi. Sonra bunu “Mina said she was tired” diye aktarabilirsin. I artık Mina'yı gösterdiği için she oluyor. Geçmişte söylenen sözleri aktarırken am genelde was olur. Told kullanacaksan kime söylediğini ekle. “She told me she was tired.”",
+    "formula": "said (that) + cümle · told + kişi + cümle · sık değişimler: am → was, can → could",
+    "examples": [
+      {
+        "text": "He said he was hungry.",
+        "translation": "Aç olduğunu söyledi."
+      },
+      {
+        "text": "She told me she could help.",
+        "translation": "Bana yardım edebileceğini söyledi."
+      },
+      {
+        "text": "Leo said that he didn't know the address.",
+        "translation": "Leo adresi bilmediğini söyledi."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/reported-speech/1",
+        "prompt": "Nina'nın “I can help” sözünü geçmiş zamanla aktar.",
+        "feedback": "Geçmişteki bir konuşmayı aktarırken can çoğu zaman could olur. She burada Nina.",
+        "type": "fill",
+        "sentence": {
+          "text": "Nina said she ___ help."
+        },
+        "options": [
+          {
+            "text": "can to"
+          },
+          {
+            "text": "could"
+          },
+          {
+            "text": "will to"
+          },
+          {
+            "text": "could to"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "en/reported-speech/2",
+        "prompt": "Lena cümleyi doğrudan sana söyledi. Fiili seç.",
+        "feedback": "Told me, “bana söyledi” demek. Said kullanırsan said to me gerekir.",
+        "type": "fill",
+        "sentence": {
+          "text": "Lena ___ me she was busy."
+        },
+        "options": [
+          {
+            "text": "said"
+          },
+          {
+            "text": "told"
+          },
+          {
+            "text": "asked to"
+          },
+          {
+            "text": "tell"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "en/reported-speech/3",
+        "prompt": "“Leo yorgun olduğunu söyledi.” cümlesini kur.",
+        "feedback": "He, Leo'yu gösteriyor. Was tired ile konuşmadaki “I'm tired” sözünü aktarabiliyorsun.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "tired."
+          },
+          {
+            "text": "that"
+          },
+          {
+            "text": "Leo said"
+          },
+          {
+            "text": "he was"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          3,
+          0
+        ]
+      },
+      {
+        "id": "en/reported-speech/4",
+        "prompt": "“Maya bana gelebileceğini söyledi.” yaz. “Told me” ile aktar.",
+        "feedback": "Told me kime söylediğini gösteriyor, she could come da Maya'nın sözünü aktarıyor.",
+        "type": "type",
+        "answer": {
+          "text": "Maya told me she could come."
+        },
+        "acceptedAnswers": [
+          "Maya told me that she could come."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "en/deduction",
+    "title": "Modals of Deduction · Must, might, can't be",
+    "explanation": "Ece'nin çantası burada, o yüzden “She must be nearby” diye güçlü bir tahminde bulunabilirsin. Nerede olduğundan emin değilsen “She might be at lunch” de. Bir şeyin mümkün görünmediğini “She can't be at the office. I just saw her on the bus” ile söyleyebilirsin.",
+    "formula": "must be: güçlü tahmin · might be: ihtimal · can't be: mümkün görünmüyor",
+    "examples": [
+      {
+        "text": "He must be home. His bike is outside.",
+        "translation": "Evde olmalı. Bisikleti dışarıda."
+      },
+      {
+        "text": "They might be on the train now.",
+        "translation": "Şu an trende olabilirler."
+      },
+      {
+        "text": "That can't be our bus. It says 12, not 22.",
+        "translation": "O bizim otobüs olamaz. Üstünde 22 değil, 12 yazıyor."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/deduction/1",
+        "prompt": "Evin anahtarı içeride ve içeriden müzik geliyor. Güçlü bir tahmin yap.",
+        "feedback": "Ayakkabıları ve müzik onun evde olduğuna işaret ediyor. Güçlü tahmin için must be kullan.",
+        "type": "fill",
+        "sentence": {
+          "text": "With the music on and her shoes by the door, she ___ be home."
+        },
+        "options": [
+          {
+            "text": "must"
+          },
+          {
+            "text": "should to"
+          },
+          {
+            "text": "is"
+          },
+          {
+            "text": "must to"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "id": "en/deduction/2",
+        "prompt": "Otobüsün numarası yanlış. Bunun sizin otobüs olamayacağını söyle.",
+        "feedback": "Numara farklıysa güçlü bir olumsuz tahmin yapıyorsun. Can't be tam buna uygun.",
+        "type": "fill",
+        "sentence": {
+          "text": "That ___ be our bus. We need number 22, and that's number 12."
+        },
+        "options": [
+          {
+            "text": "can't to"
+          },
+          {
+            "text": "might to"
+          },
+          {
+            "text": "can't"
+          },
+          {
+            "text": "isn't to"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "en/deduction/3",
+        "prompt": "“Şu anda toplantıda olabilirler.” cümlesini kur.",
+        "feedback": "Might be, ihtimal olduğunu söylüyor. In a meeting toplantıda oldukları yer, right now da zaman.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "right now."
+          },
+          {
+            "text": "might be"
+          },
+          {
+            "text": "They"
+          },
+          {
+            "text": "in a meeting"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          3,
+          0
+        ]
+      },
+      {
+        "id": "en/deduction/4",
+        "prompt": "“O (he) yorgun olmalı.” yaz. Uyuyakaldığını gördüğün için güçlü bir tahmin yap.",
+        "feedback": "Uyuyakaldığını gördün, o yüzden must be ile güçlü bir tahmin yürütüyorsun.",
+        "type": "type",
+        "answer": {
+          "text": "He must be tired."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "en/gerunds-infinitives",
+    "title": "Gerund ve Infinitive · Enjoy doing / Plan to do",
+    "explanation": "Yüzmek hoşuna gidiyorsa “I enjoy swimming” de. Yarın yüzmeyi planlıyorsan “I plan to swim tomorrow.” İlk eylem kalıbı belirliyor. Enjoy ve avoid'dan sonra -ing, plan ve decide'dan sonra to gelir. Bu eşleşmeleri küçük cümlelerle öğrenmek daha kolay.",
+    "formula": "enjoy / avoid / finish + fiil-ing · plan / decide / hope + to + yalın fiil",
+    "examples": [
+      {
+        "text": "I enjoy cooking with friends.",
+        "translation": "Arkadaşlarla yemek yapmayı severim."
+      },
+      {
+        "text": "We decided to take a taxi.",
+        "translation": "Taksiye binmeye karar verdik."
+      },
+      {
+        "text": "She avoids driving at night.",
+        "translation": "Gece araba kullanmaktan kaçınıyor."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/gerunds-infinitives/1",
+        "prompt": "Akşam ne yapacağınızı kararlaştırdınız.",
+        "feedback": "Decide'dan sonra to cook de. Kararınız evde yemek yapmak.",
+        "type": "fill",
+        "sentence": {
+          "text": "We decided ___ dinner at home."
+        },
+        "options": [
+          {
+            "text": "cooking"
+          },
+          {
+            "text": "to cook"
+          },
+          {
+            "text": "cook"
+          },
+          {
+            "text": "cooked"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "en/gerunds-infinitives/2",
+        "prompt": "Uzun kuyruklarda beklemekten kaçındığını söyle.",
+        "feedback": "Avoid'dan sonra waiting geliyor. Kaçındığın iş uzun kuyrukta beklemek.",
+        "type": "fill",
+        "sentence": {
+          "text": "I avoid ___ in long lines."
+        },
+        "options": [
+          {
+            "text": "wait"
+          },
+          {
+            "text": "to wait"
+          },
+          {
+            "text": "waiting"
+          },
+          {
+            "text": "waited"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "en/gerunds-infinitives/3",
+        "prompt": "“Hafta sonu bisiklete binmeyi severim.” cümlesini kur.",
+        "feedback": "Enjoy'dan sonra cycling gelir. At the weekend de ne zaman bisiklete bindiğini söylüyor.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "cycling"
+          },
+          {
+            "text": "I enjoy"
+          },
+          {
+            "text": "at the weekend."
+          }
+        ],
+        "order": [
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "id": "en/gerunds-infinitives/4",
+        "prompt": "“Yarın erken ayrılmayı planlıyoruz.” yaz. “Plan” fiilini kullan.",
+        "feedback": "Plan'dan sonra to leave geliyor. Early tomorrow ile zamanı tamamladın.",
+        "type": "type",
+        "answer": {
+          "text": "We plan to leave early tomorrow."
+        },
+        "acceptedAnswers": [
+          "We're planning to leave early tomorrow.",
+          "We are planning to leave early tomorrow."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "en/comparison-degree",
+    "title": "Karşılaştırma · Much, far ve as…as",
+    "explanation": "İki yol arasında büyük fark varsa “The train is much faster” diyebilirsin. Far faster da büyük farkı anlatır. İki şey eşitse “This room is as quiet as the other one” de. As…as arasına quiet gibi yalın sıfat gider. Quieter zaten karşılaştırma biçimi.",
+    "formula": "much/far + karşılaştırma biçimi · as + yalın sıfat + as · not as + yalın sıfat + as",
+    "examples": [
+      {
+        "text": "The new room is much brighter.",
+        "translation": "Yeni oda çok daha aydınlık."
+      },
+      {
+        "text": "This chair is far more comfortable.",
+        "translation": "Bu sandalye çok daha rahat."
+      },
+      {
+        "text": "My bike isn't as fast as yours.",
+        "translation": "Bisikletim seninki kadar hızlı değil."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/comparison-degree/1",
+        "prompt": "Trenle yolculuğun büyük ölçüde daha hızlı olduğunu söyle.",
+        "feedback": "Faster zaten “daha hızlı”. Farkı büyütmek için önüne much koy.",
+        "type": "fill",
+        "sentence": {
+          "text": "The train is ___ faster than the bus."
+        },
+        "options": [
+          {
+            "text": "very"
+          },
+          {
+            "text": "much"
+          },
+          {
+            "text": "more"
+          },
+          {
+            "text": "many"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "en/comparison-degree/2",
+        "prompt": "İki mutfağın aynı büyüklükte olduğunu söyle.",
+        "feedback": "As ile as arasına big gelir. Bigger dersen eşitlik kalıbını bozarsın.",
+        "type": "fill",
+        "sentence": {
+          "text": "Our kitchen is as ___ as theirs."
+        },
+        "options": [
+          {
+            "text": "bigger"
+          },
+          {
+            "text": "biggest"
+          },
+          {
+            "text": "more big"
+          },
+          {
+            "text": "big"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": "en/comparison-degree/3",
+        "prompt": "“Bu sandalye çok daha rahat.” cümlesini kur.",
+        "feedback": "Far more comfortable, “çok daha rahat” demek. Far burada fiziksel mesafe anlatmıyor.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "comfortable."
+          },
+          {
+            "text": "is"
+          },
+          {
+            "text": "This chair"
+          },
+          {
+            "text": "far more"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          3,
+          0
+        ]
+      },
+      {
+        "id": "en/comparison-degree/4",
+        "prompt": "“Bu çanta benimki kadar ağır değil.” yaz. “As…as” kalıbını kullan.",
+        "feedback": "As heavy as eşit ağırlığı anlatır. Isn't ekleyince çantanın seninkinden daha hafif olduğunu söylüyorsun.",
+        "type": "type",
+        "answer": {
+          "text": "This bag isn't as heavy as mine."
+        },
+        "acceptedAnswers": [
+          "This bag is not as heavy as mine."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "en/linking-contrast",
+    "title": "Bağlaçlar · Although, despite, however",
+    "explanation": "“Although it was raining, we went out” cümlesinde although'dan sonra bir cümle geliyor. Aynı fikri “Despite the rain, we went out” diye söyleyebilirsin. Despite'tan sonra the rain gibi bir isim öbeği var. “It was raining. However, we went out” dersen iki ayrı cümle kurmuş olursun.",
+    "formula": "although + cümle · despite + isim veya -ing · cümle. However, + cümle",
+    "examples": [
+      {
+        "text": "Although it was late, we kept working.",
+        "translation": "Geç olmuştu ama çalışmayı sürdürdük."
+      },
+      {
+        "text": "Despite the noise, I slept well.",
+        "translation": "Gürültüye rağmen iyi uyudum."
+      },
+      {
+        "text": "The train was full. However, we found two seats.",
+        "translation": "Tren doluydu. Yine de iki yer bulduk."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/linking-contrast/1",
+        "prompt": "“Gürültüye rağmen” demek için boşluğu doldur.",
+        "feedback": "The noise tek başına bir isim öbeği. “Gürültüye rağmen” için despite uygun.",
+        "type": "fill",
+        "sentence": {
+          "text": "___ the noise, I slept well."
+        },
+        "options": [
+          {
+            "text": "Although"
+          },
+          {
+            "text": "However"
+          },
+          {
+            "text": "Despite"
+          },
+          {
+            "text": "But"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "en/linking-contrast/2",
+        "prompt": "“Tren geç kalsa da” demek için boşluğu doldur.",
+        "feedback": "The train was late içinde özne ve fiil var. Bu yüzden although ile bağla.",
+        "type": "fill",
+        "sentence": {
+          "text": "___ the train was late, we arrived on time."
+        },
+        "options": [
+          {
+            "text": "Despite"
+          },
+          {
+            "text": "Although"
+          },
+          {
+            "text": "However"
+          },
+          {
+            "text": "Because of"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "en/linking-contrast/3",
+        "prompt": "“Pahalıydı. Yine de aldık.” cümlelerini kur.",
+        "feedback": "However yeni cümleye geçiş yapıyor. Pahalı olmasına rağmen aldığınızı anlatıyor.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "we bought it."
+          },
+          {
+            "text": "expensive."
+          },
+          {
+            "text": "It was"
+          },
+          {
+            "text": "However,"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          3,
+          0
+        ]
+      },
+      {
+        "id": "en/linking-contrast/4",
+        "prompt": "“Yağmura rağmen sahile gittik.” yaz. Cümleye “Despite” ile başla ve “the beach” kullan.",
+        "feedback": "Despite the rain kısa ve doğal. Arkasından ne yaptığınızı tam bir cümleyle söyle.",
+        "type": "type",
+        "answer": {
+          "text": "Despite the rain, we went to the beach."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "en/phrasal-separability",
+    "title": "Phrasal Verbs · Ne zaman ayırabilirsin?",
+    "explanation": "“I turned off the light” ve “I turned the light off” aynı işi anlatır. Light yerine it gelirse “I turned it off” de. It mutlaka ortada. Look after gibi bazı kalıplar ise ayrılmaz. “Can you look after him?” dersen, him sonda kalır.",
+    "formula": "Ayrılabilen: turn off the light / turn the light off / turn it off · ayrılmayan: look after him",
+    "examples": [
+      {
+        "text": "Please turn the music down.",
+        "translation": "Müziğin sesini kısar mısın?"
+      },
+      {
+        "text": "I picked it up after work.",
+        "translation": "Onu işten sonra gidip aldım."
+      },
+      {
+        "text": "Can you look after them today?",
+        "translation": "Bugün onlara göz kulak olabilir misin?"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "en/phrasal-separability/1",
+        "prompt": "“Onu kapat” derken it'in yerini seç.",
+        "feedback": "Turn off ayrılabilir. Nesne it olunca turn ile off arasına girer.",
+        "type": "fill",
+        "sentence": {
+          "text": "Please ___ before you leave."
+        },
+        "options": [
+          {
+            "text": "turn off it"
+          },
+          {
+            "text": "turn it off"
+          },
+          {
+            "text": "turn it of"
+          },
+          {
+            "text": "it turn off"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "en/phrasal-separability/2",
+        "prompt": "Kedilere kimin bakacağını sor. Look after kullan.",
+        "feedback": "Look after ayrılmaz. Them, look ile after arasına girmez.",
+        "type": "fill",
+        "sentence": {
+          "text": "Who will ___ while we're away?"
+        },
+        "options": [
+          {
+            "text": "look them after"
+          },
+          {
+            "text": "after look them"
+          },
+          {
+            "text": "look after them"
+          },
+          {
+            "text": "look to after them"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "en/phrasal-separability/3",
+        "prompt": "“Onu işten sonra gidip aldım.” cümlesini kur. “It” nesnesini kullan.",
+        "feedback": "Pick up ayrılabilir ama it gelince ayırmak gerekiyor. Picked it up doğru diziliş.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "after work."
+          },
+          {
+            "text": "it"
+          },
+          {
+            "text": "I picked"
+          },
+          {
+            "text": "up"
+          }
+        ],
+        "order": [
+          2,
+          1,
+          3,
+          0
+        ]
+      },
+      {
+        "id": "en/phrasal-separability/4",
+        "prompt": "“Onlara bugün göz kulak olabilir misin?” yaz. “Look after” kullan.",
+        "feedback": "Look after iki parça hâlinde birlikte kalır. Them'i sonrasına koyabilirsin.",
+        "type": "type",
+        "answer": {
+          "text": "Can you look after them today?"
+        },
+        "acceptedAnswers": [
+          "Could you look after them today?"
+        ]
+      }
+    ]
+  }
+]

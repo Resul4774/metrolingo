@@ -1,0 +1,152 @@
+[
+  {
+    "front": "take it with a pinch of salt",
+    "meaning": "bir söze temkinli yaklaşmak",
+    "example": "I'd take that five-star review with a pinch of salt because the owner wrote it.",
+    "translation": "O beş yıldızlı yoruma temkinli yaklaşırdım, çünkü dükkân sahibi yazmış."
+  },
+  {
+    "front": "get the hang of something",
+    "meaning": "pratikle bir işi kavramak",
+    "example": "I got the hang of changing gears after a few rides around the park.",
+    "translation": "Parkın çevresinde birkaç tur atınca vites değiştirmeyi kavradım."
+  },
+  {
+    "front": "bite off more than you can chew",
+    "meaning": "kaldırabileceğinden fazla iş üstlenmek",
+    "example": "I bit off more than I could chew when I offered to cook for thirty people.",
+    "translation": "Otuz kişiye yemek yapmayı teklif ederek boyumu aşan bir işe giriştim."
+  },
+  {
+    "front": "take a rain check",
+    "meaning": "bir daveti başka zamana ertelemek",
+    "example": "Can I take a rain check on dinner? My train has been cancelled.",
+    "translation": "Yemeği başka bir güne bıraksak olur mu? Trenim iptal edilmiş."
+  },
+  {
+    "front": "go the extra mile",
+    "meaning": "beklenenden fazlasını yapmak",
+    "example": "The host went the extra mile and left breakfast for our early departure.",
+    "translation": "Ev sahibi, erken çıkacağımızı düşünüp bize kahvaltı bile bıraktı."
+  },
+  {
+    "front": "cut corners",
+    "meaning": "zaman veya para kazanmak için kaliteden kısmak",
+    "example": "If we cut corners on the paint, we'll be back here next summer doing it again.",
+    "translation": "Boyadan kısmaya kalkarsak gelecek yaz aynı işi yeniden yaparız."
+  },
+  {
+    "front": "call someone's bluff",
+    "meaning": "birinin blöfünü ortaya çıkarmak",
+    "example": "The buyer called their bluff by asking to see the supposed second offer.",
+    "translation": "Alıcı, var olduğu söylenen ikinci teklifi görmek isteyerek blöflerini açığa çıkardı."
+  },
+  {
+    "front": "get cold feet",
+    "meaning": "son anda çekinip geri adım atmak",
+    "example": "I got cold feet about moving until I visited the neighbourhood at night.",
+    "translation": "Mahalleye gece gidip bakana kadar taşınma fikrinden vazgeçecek gibi oldum."
+  },
+  {
+    "front": "have a change of heart",
+    "meaning": "bir konuda fikri veya gönlü değişmek",
+    "example": "My dad had a change of heart once he met the dog.",
+    "translation": "Babam köpekle tanışınca fikri değişti."
+  },
+  {
+    "front": "be out of the woods",
+    "meaning": "zor kısmı geride bırakmış olmak",
+    "example": "The leak has stopped, but we won't be out of the woods until the ceiling dries.",
+    "translation": "Sızıntı durdu, ama tavan kurumadan tehlikeyi atlatmış sayılmayız."
+  },
+  {
+    "front": "hold your horses",
+    "meaning": "acele etmemek, biraz beklemek",
+    "example": "Hold your horses; we still need to check whether breakfast is included.",
+    "translation": "Bir dur, kahvaltı fiyata dâhil mi daha kontrol etmedik."
+  },
+  {
+    "front": "a blessing in disguise",
+    "meaning": "başta kötü görünüp sonradan iyiye dönen şey",
+    "example": "Missing that bus was a blessing in disguise because I bumped into an old friend.",
+    "translation": "O otobüsü kaçırmam iyi olmuş, sayesinde eski bir arkadaşıma rastladım."
+  },
+  {
+    "front": "put your foot in it",
+    "meaning": "pot kırmak",
+    "example": "I put my foot in it when I asked how their holiday went before hearing it was cancelled.",
+    "translation": "Tatilin iptal olduğunu bilmeden nasıl geçtiğini sorunca pot kırdım."
+  },
+  {
+    "front": "get off on the wrong foot",
+    "meaning": "ilişkiye kötü başlamak",
+    "example": "We got off on the wrong foot because I mistook her for a customer.",
+    "translation": "Onu müşteri sanınca aramız biraz tatsız başladı."
+  },
+  {
+    "front": "keep a straight face",
+    "meaning": "gülmemek için ciddi durmak",
+    "example": "I couldn't keep a straight face when he read the complaint in his radio voice.",
+    "translation": "Şikâyeti radyo sunucusu sesiyle okuyunca ciddi duramadım."
+  },
+  {
+    "front": "a narrow escape",
+    "meaning": "tehlikeyi kıl payı atlatma",
+    "example": "It was a narrow escape: the shelf fell just after she moved her chair.",
+    "translation": "Raf tam sandalyesini çektikten sonra düştü, kıl payı kurtuldu."
+  },
+  {
+    "front": "the last straw",
+    "meaning": "sabrı taşıran son olay",
+    "example": "The third cancelled appointment was the last straw.",
+    "translation": "Üçüncü randevu da iptal edilince sabrım taştı."
+  },
+  {
+    "front": "a weight off your shoulders",
+    "meaning": "üzerinden büyük bir yükün kalkması",
+    "example": "Getting the keys back was a weight off my shoulders.",
+    "translation": "Anahtarları geri almak içimi öyle rahatlattı ki."
+  },
+  {
+    "front": "spill the beans",
+    "meaning": "bir sırrı ağzından kaçırmak",
+    "example": "Don't spill the beans about the surprise visit when you call her.",
+    "translation": "Onu aradığında sürpriz ziyareti ağzından kaçırma."
+  },
+  {
+    "front": "a shot in the dark",
+    "meaning": "pek bilgiye dayanmayan tahmin veya deneme",
+    "example": "Calling the old number was a shot in the dark, but someone answered.",
+    "translation": "Eski numarayı biraz şansa aradım ama telefonu açan oldu."
+  },
+  {
+    "front": "jump the gun",
+    "meaning": "olması gerekenden önce harekete geçmek",
+    "example": "I jumped the gun and sent the invitation before the date was confirmed.",
+    "translation": "Acele edip tarih kesinleşmeden davetiyeyi gönderdim."
+  },
+  {
+    "front": "keep an ear to the ground",
+    "meaning": "gelişmeleri kulağı açık takip etmek",
+    "example": "Keep an ear to the ground in case any flats come up in your building.",
+    "translation": "Binanda boş daire çıkarsa diye kulağın açık olsun."
+  },
+  {
+    "front": "on a shoestring",
+    "meaning": "çok kısıtlı bir bütçeyle",
+    "example": "We ran the festival on a shoestring and borrowed most of the equipment.",
+    "translation": "Festivali çok kısıtlı bir bütçeyle yaptık, ekipmanın çoğunu ödünç aldık."
+  },
+  {
+    "front": "in the same boat",
+    "meaning": "aynı güç durumun içinde olmak",
+    "example": "We're all in the same boat when the last train leaves early.",
+    "translation": "Son tren erken kalkınca hepimiz aynı sıkıntıyı yaşıyoruz."
+  },
+  {
+    "front": "walk on eggshells",
+    "meaning": "birini kızdırmamak için her sözüne dikkat etmek",
+    "example": "After the argument, we felt like we were walking on eggshells around each other.",
+    "translation": "Tartışmadan sonra birbirimizi kızdırmamak için ağzımızdan çıkan her söze dikkat eder olduk."
+  }
+]

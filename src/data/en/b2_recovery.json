@@ -1,0 +1,152 @@
+[
+  {
+    "front": "patch up",
+    "meaning": "geçici olarak onarmak",
+    "example": "We patched up the tent with tape until we could buy a new one.",
+    "translation": "Yenisini alana kadar çadırı bantla geçici olarak onardık."
+  },
+  {
+    "front": "ride out",
+    "meaning": "zor bir dönemi sonuna kadar atlatmak",
+    "example": "We rode out the storm in a café and caught the next bus.",
+    "translation": "Fırtına geçene kadar kafede bekleyip bir sonraki otobüse bindik."
+  },
+  {
+    "front": "come up against",
+    "meaning": "bir engelle karşılaşmak",
+    "example": "We came up against a rule that no one had mentioned at the start.",
+    "translation": "En başta kimsenin bahsetmediği bir kural karşımıza çıktı."
+  },
+  {
+    "front": "fall back on",
+    "meaning": "zor durumda bir yedek seçeneğe başvurmak",
+    "example": "If the venue loses power, we can fall back on the battery speaker.",
+    "translation": "Mekânda elektrik kesilirse pilli hoparlörü kullanabiliriz."
+  },
+  {
+    "front": "pick up the slack",
+    "meaning": "başkalarından kalan işi üstlenmek",
+    "example": "The afternoon crew picked up the slack when two people called in sick.",
+    "translation": "İki kişi hasta olduğunu bildirince kalan işleri öğleden sonraki ekip üstlendi."
+  },
+  {
+    "front": "iron out",
+    "meaning": "küçük pürüzleri gidermek",
+    "example": "We need another rehearsal to iron out the changes between scenes.",
+    "translation": "Sahneler arasındaki geçişlerdeki pürüzleri gidermek için bir prova daha gerek."
+  },
+  {
+    "front": "get bogged down in",
+    "meaning": "ayrıntılara takılıp ilerleyememek",
+    "example": "We got bogged down in font choices and forgot to check the address.",
+    "translation": "Yazı tipi seçimine takılıp adresi kontrol etmeyi unuttuk."
+  },
+  {
+    "front": "wear off",
+    "meaning": "etkisi yavaş yavaş geçmek",
+    "example": "The excitement wore off once the rain started coming through the roof.",
+    "translation": "Yağmur çatıdan sızmaya başlayınca heyecan da yavaş yavaş söndü."
+  },
+  {
+    "front": "clear up",
+    "meaning": "bir yanlış anlaşılmayı gidermek",
+    "example": "Her email cleared up the confusion about who had paid.",
+    "translation": "E-postası parayı kimin ödediğine dair karışıklığı giderdi."
+  },
+  {
+    "front": "smooth over",
+    "meaning": "gerginliği yatıştırmak",
+    "example": "A quick apology smoothed over the disagreement at the front desk.",
+    "translation": "Kısa bir özür, danışmadaki tartışmayı yatıştırdı."
+  },
+  {
+    "front": "come apart",
+    "meaning": "parçaları ayrılmak",
+    "example": "The handle came apart when I lifted the bag onto the train.",
+    "translation": "Çantayı trene kaldırırken sapı dağıldı."
+  },
+  {
+    "front": "wipe out",
+    "meaning": "birikmiş bir şeyi tamamen silip götürmek",
+    "example": "One repair bill wiped out the savings we had made all summer.",
+    "translation": "Tek bir onarım faturası bütün yaz yaptığımız birikimi silip süpürdü."
+  },
+  {
+    "front": "bounce back",
+    "meaning": "aksilikten sonra toparlanmak",
+    "example": "The café bounced back once the road reopened.",
+    "translation": "Yol yeniden açılınca kafe toparlandı."
+  },
+  {
+    "front": "own up to",
+    "meaning": "yaptığı bir hatayı kabul etmek",
+    "example": "Ali owned up to deleting the old timetable by mistake.",
+    "translation": "Ali, eski tarifeyi yanlışlıkla sildiğini kabul etti."
+  },
+  {
+    "front": "brush off",
+    "meaning": "bir söz veya uyarıyı önemsemeyip geçiştirmek",
+    "example": "Don't brush off the warning just because the printer still works.",
+    "translation": "Yazıcı hâlâ çalışıyor diye uyarıyı geçiştirme."
+  },
+  {
+    "front": "put something down to",
+    "meaning": "bir durumu belli bir nedene bağlamak",
+    "example": "I put the delay down to traffic until I saw the flooded underpass.",
+    "translation": "Su basan altgeçidi görene kadar gecikmeyi trafiğe bağlamıştım."
+  },
+  {
+    "front": "pull through",
+    "meaning": "zor durumu atlatıp ayakta kalmak",
+    "example": "The bookshop pulled through thanks to its regular customers.",
+    "translation": "Kitapçı müdavimleri sayesinde o zor dönemi atlattı."
+  },
+  {
+    "front": "step in",
+    "meaning": "bir sorunu çözmek için devreye girmek",
+    "example": "The station manager stepped in when the queue started blocking the stairs.",
+    "translation": "Kuyruk merdivenleri kapatmaya başlayınca istasyon sorumlusu devreye girdi."
+  },
+  {
+    "front": "step down",
+    "meaning": "bir görevden çekilmek",
+    "example": "She stepped down as chair after handing over the accounts.",
+    "translation": "Hesapları devrettikten sonra başkanlıktan çekildi."
+  },
+  {
+    "front": "set aside",
+    "meaning": "bir amaç için ayırıp saklamak",
+    "example": "We've set aside enough money to replace one more screen.",
+    "translation": "Bir ekranı daha değiştirecek kadar para ayırdık."
+  },
+  {
+    "front": "shore up",
+    "meaning": "zayıflayan bir şeyi destekleyip güçlendirmek",
+    "example": "The donation helped shore up the club's finances for another month.",
+    "translation": "Bağış, kulübün mali durumunu bir ay daha ayakta tutmaya yardımcı oldu."
+  },
+  {
+    "front": "live with",
+    "meaning": "değiştiremeyeceği bir duruma katlanmak",
+    "example": "I can live with a shorter opening window if the library stays open on Saturday.",
+    "translation": "Kütüphane cumartesi açık kalsın da çalışma saatleri daha kısa olabilir."
+  },
+  {
+    "front": "hit back",
+    "meaning": "eleştiriye sert karşılık vermek",
+    "example": "The organiser hit back at claims that the tickets were overpriced.",
+    "translation": "Organizatör, biletlerin fazla pahalı olduğu iddiasına sert karşılık verdi."
+  },
+  {
+    "front": "get around to",
+    "meaning": "fırsat bulup sonunda bir işi yapmak",
+    "example": "I finally got around to fixing the lamp we'd left in the cupboard.",
+    "translation": "Dolaba koyup unuttuğumuz lambayı sonunda fırsat bulup tamir ettim."
+  },
+  {
+    "front": "scrape by",
+    "meaning": "kıt kaynakla zar zor idare etmek",
+    "example": "We scraped by on one working heater until the boiler was fixed.",
+    "translation": "Kombi onarılana kadar çalışan tek ısıtıcıyla zar zor idare ettik."
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "front": "a robust inference",
+    "meaning": "sağlam dayanaklı çıkarım",
+    "example": "A robust inference would require evidence from districts where the fares stayed the same.",
+    "translation": "Sağlam bir çıkarım için ücretlerin değişmediği bölgelerden de kanıt gerekir."
+  },
+  {
+    "front": "an implicit premise",
+    "meaning": "açıkça söylenmeyen öncül",
+    "example": "The implicit premise of the proposal is that every resident has reliable internet access.",
+    "translation": "Öneri, açıkça söylemese de her mahalle sakininin güvenilir internet erişimi olduğunu varsayıyor."
+  },
+  {
+    "front": "an inherent tension",
+    "meaning": "işin doğasından kaynaklanan gerilim",
+    "example": "There's an inherent tension between answering quickly and giving each complaint a fair hearing.",
+    "translation": "Şikâyetlere çabuk cevap verme isteğiyle her şikâyeti hakkıyla dinleme gereği doğal olarak çatışıyor."
+  },
+  {
+    "front": "mitigating circumstances",
+    "meaning": "kusuru hafifleten koşullar",
+    "example": "The panel acknowledged mitigating circumstances when it reviewed the missed deadline.",
+    "translation": "Kurul, kaçırılan son tarihi incelerken durumu hafifleten koşulları da hesaba kattı."
+  },
+  {
+    "front": "a rebuttable presumption",
+    "meaning": "aksine kanıtla çürütülebilen varsayım",
+    "example": "A signed receipt creates a rebuttable presumption that the parcel was delivered as recorded.",
+    "translation": "İmzalı fiş, paketin kayıttaki gibi teslim edildiği yönünde aksi kanıtlanabilir bir varsayım doğurur."
+  },
+  {
+    "front": "a countervailing influence",
+    "meaning": "ters yönde etki edip dengeleyen unsur",
+    "example": "Rising rents drove shops away, but a surge in weekend visitors exerted a countervailing influence.",
+    "translation": "Artan kiralar dükkânları bölgeden uzaklaştırsa da hafta sonu ziyaretçilerinin çoğalması bu etkiyi bir ölçüde dengeledi."
+  },
+  {
+    "front": "exercise restraint",
+    "meaning": "ölçülü davranmak",
+    "example": "The reviewers exercised restraint when describing an incident they hadn't witnessed.",
+    "translation": "Değerlendirmeyi yapanlar, görmedikleri bir olayı anlatırken ölçülü davrandı."
+  },
+  {
+    "front": "undermine credibility",
+    "meaning": "inandırıcılığı zayıflatmak",
+    "example": "Quoting the results selectively undermined the credibility of an otherwise careful report.",
+    "translation": "Sonuçları işine geldiği gibi seçip aktarmak, özenle hazırlanmış raporun inandırıcılığını zayıflattı."
+  },
+  {
+    "front": "sustain scrutiny",
+    "meaning": "ayrıntılı inceleme karşısında geçerli kalmak",
+    "example": "The distinction sounds plausible but won't sustain scrutiny unless it predicts different outcomes.",
+    "translation": "Ayrım kulağa makul geliyor, ama farklı sonuçları öngörmüyorsa ayrıntılı incelemeye dayanamaz."
+  },
+  {
+    "front": "warrant further investigation",
+    "meaning": "daha ayrıntılı incelemeyi gerektirmek",
+    "example": "The pattern warrants further investigation because the anomalies all appeared on the same shift.",
+    "translation": "Olağan dışı kayıtların hepsi aynı vardiyada çıktığı için örüntüyü daha ayrıntılı incelemek gerek."
+  },
+  {
+    "front": "a compelling rationale",
+    "meaning": "ikna edici dayanak",
+    "example": "The architects gave a compelling rationale for preserving the stairs as well as adding a ramp.",
+    "translation": "Mimarlar rampa eklerken merdivenleri de korumak için ikna edici bir gerekçe sundu."
+  },
+  {
+    "front": "a vested interest",
+    "meaning": "kişinin doğrudan çıkarı",
+    "example": "The venue owner has a vested interest in keeping the event near her café.",
+    "translation": "Etkinliğin kafesine yakın kalması mekân sahibinin doğrudan işine geliyor."
+  },
+  {
+    "front": "a disproportionate burden",
+    "meaning": "orantısız yük",
+    "example": "A flat fee places a disproportionate burden on stalls that open only one day a week.",
+    "translation": "Herkesten aynı ücreti almak, haftada bir gün açılan tezgâhlara orantısız bir yük bindiriyor."
+  },
+  {
+    "front": "an adverse outcome",
+    "meaning": "istenmeyen olumsuz sonuç",
+    "example": "The review asks whether the new rule led to adverse outcomes for people on night shifts.",
+    "translation": "İnceleme, yeni kuralın gece vardiyasında çalışanlar için olumsuz sonuç doğurup doğurmadığını sorguluyor."
+  },
+  {
+    "front": "a rigorous assessment",
+    "meaning": "titiz ve sistemli değerlendirme",
+    "example": "A rigorous assessment would compare the number of people served before and after the change.",
+    "translation": "Titiz bir değerlendirme, değişiklikten önce ve sonra kaç kişiye hizmet verildiğini karşılaştırır."
+  },
+  {
+    "front": "a cumulative effect",
+    "meaning": "zamanla birikerek oluşan etki",
+    "example": "The cumulative effect of small price increases became obvious when families stopped renewing their passes.",
+    "translation": "Aileler kartlarını yenilemeyi bırakınca küçük zamların birikmiş etkisi ortaya çıktı."
+  },
+  {
+    "front": "a marginal gain",
+    "meaning": "çok küçük bir kazanım",
+    "example": "The team decided a marginal gain in speed didn't justify replacing the entire system.",
+    "translation": "Ekip, hızdaki ufacık artışın bütün sistemi değiştirmeye değmeyeceğine karar verdi."
+  },
+  {
+    "front": "a plausible account",
+    "meaning": "akla yatkın açıklama",
+    "example": "The engineer offered a plausible account of why only the older doors had stuck.",
+    "translation": "Mühendis neden yalnızca eski kapıların sıkıştığına dair akla yatkın bir açıklama sundu."
+  },
+  {
+    "front": "a structural constraint",
+    "meaning": "sistemden kaynaklanan kısıt",
+    "example": "Rooms with fixed seating impose a structural constraint on how classes can be organised.",
+    "translation": "Koltukların yerinden oynatılamadığı odalar, derslerin nasıl düzenlenebileceğini baştan sınırlıyor."
+  },
+  {
+    "front": "redress an imbalance",
+    "meaning": "bir dengesizliği gidermek",
+    "example": "Reserved morning slots were introduced to redress an imbalance in access to the clinic.",
+    "translation": "Kliniğe erişimdeki dengesizliği gidermek için bazı sabah saatleri ayrıldı."
+  },
+  {
+    "front": "a tacit agreement",
+    "meaning": "dile getirilmeyen ortak kabul",
+    "example": "There was a tacit agreement that nobody would book the room during the volunteers' lunch break.",
+    "translation": "Gönüllüler öğle arasındayken kimsenin odayı ayırtmayacağı konuşulmadan kabul edilmişti."
+  },
+  {
+    "front": "a decisive factor",
+    "meaning": "sonucu belirleyen etken",
+    "example": "The decisive factor was that one team could repair the screens without closing the station.",
+    "translation": "Belirleyici olan, ekiplerden birinin istasyonu kapatmadan ekranları onarabilmesiydi."
+  },
+  {
+    "front": "a contentious issue",
+    "meaning": "görüş ayrılığı yaratan konu",
+    "example": "Who should pay for the shared garden remains a contentious issue among the tenants.",
+    "translation": "Ortak bahçenin masrafını kimin karşılayacağı kiracılar arasında hâlâ tartışmalı."
+  },
+  {
+    "front": "recast the debate",
+    "meaning": "tartışmanın çerçevesini yeniden kurmak",
+    "example": "Asking who couldn't reach the clinic recast the debate from cost to access.",
+    "translation": "Kliniğe kimlerin ulaşamadığını sormak tartışmanın odağını maliyetten erişime çevirdi."
+  },
+  {
+    "front": "a viable alternative",
+    "meaning": "uygulanabilir başka bir seçenek",
+    "example": "The night bus became a viable alternative once it started accepting the same tickets.",
+    "translation": "Gece otobüsü aynı biletleri kabul etmeye başlayınca kullanılabilir bir seçenek hâline geldi."
+  },
+  {
+    "front": "a compelling precedent",
+    "meaning": "benzer kararlar için güçlü bir örnek",
+    "example": "The old ferry scheme offers a compelling precedent for charging residents a lower fare.",
+    "translation": "Eski vapur uygulaması, mahalle sakinlerine daha düşük ücret alınması için güçlü bir örnek sunuyor."
+  },
+  {
+    "front": "a negligible difference",
+    "meaning": "önemsenmeyecek kadar küçük fark",
+    "example": "The extra filter made a negligible difference to water quality in the trial.",
+    "translation": "Denemede ek filtrenin su kalitesine etkisi göz ardı edilecek kadar küçüktü."
+  },
+  {
+    "front": "broaden participation",
+    "meaning": "katılımı daha geniş bir kesime yaymak",
+    "example": "A telephone option might broaden participation among residents with poor internet access.",
+    "translation": "Telefonla katılım seçeneği, internet bağlantısı zayıf olan daha fazla mahalle sakinine ulaşabilir."
+  },
+  {
+    "front": "a legitimate grievance",
+    "meaning": "haklı bir şikâyet",
+    "example": "People whose passes were cancelled without warning had a legitimate grievance.",
+    "translation": "Kartı haber verilmeden iptal edilenlerin şikâyeti haklıydı."
+  },
+  {
+    "front": "an unintended consequence",
+    "meaning": "hesaba katılmamış sonuç",
+    "example": "An unintended consequence of the early opening was that drivers arrived before their rest period had ended.",
+    "translation": "Erken açılışın beklenmedik sonucu, sürücülerin dinlenme süreleri bitmeden gelmesiydi."
+  }
+]

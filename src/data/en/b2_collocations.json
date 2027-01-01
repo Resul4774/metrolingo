@@ -1,0 +1,152 @@
+[
+  {
+    "front": "meet a requirement",
+    "meaning": "bir gerekliliği karşılamak",
+    "example": "The new entrance meets the requirement for step-free access.",
+    "translation": "Yeni giriş basamaksız erişim şartını karşılıyor."
+  },
+  {
+    "front": "pose a risk",
+    "meaning": "risk oluşturmak",
+    "example": "An unlocked side door poses a risk when the hall is crowded.",
+    "translation": "Salon kalabalıkken yan kapının kilitsiz kalması risk oluşturuyor."
+  },
+  {
+    "front": "ease the pressure",
+    "meaning": "yükü hafifletmek",
+    "example": "Adding a second desk would ease the pressure on the morning shift.",
+    "translation": "İkinci bir gişe açmak sabah vardiyasının yükünü hafifletir."
+  },
+  {
+    "front": "raise awareness",
+    "meaning": "farkındalığı artırmak",
+    "example": "The exhibition raises awareness of how much food cafés throw away.",
+    "translation": "Sergi, kafelerin ne kadar yiyecek çöpe attığını görünür kılıyor."
+  },
+  {
+    "front": "tighten security",
+    "meaning": "güvenlik önlemlerini sıkılaştırmak",
+    "example": "The library tightened security after a string of laptop thefts.",
+    "translation": "Peş peşe dizüstü bilgisayar çalınınca kütüphane güvenlik önlemlerini sıkılaştırdı."
+  },
+  {
+    "front": "gather evidence",
+    "meaning": "kanıt toplamak",
+    "example": "Residents gathered evidence by noting when the streetlights went out.",
+    "translation": "Mahalle sakinleri sokak lambalarının ne zaman söndüğünü not ederek kanıt topladı."
+  },
+  {
+    "front": "deliver results",
+    "meaning": "elle tutulur sonuç almak",
+    "example": "The first round delivered results in shops with enough staff to test it properly.",
+    "translation": "İlk tur, düzgün bir deneme yapacak kadar çalışanı olan dükkânlarda sonuç verdi."
+  },
+  {
+    "front": "draw a conclusion",
+    "meaning": "bir sonuca varmak",
+    "example": "It's too early to draw a conclusion from three replies.",
+    "translation": "Üç yanıttan bir sonuca varmak için çok erken."
+  },
+  {
+    "front": "take something into account",
+    "meaning": "bir şeyi göz önünde bulundurmak",
+    "example": "The design takes into account how people hold a phone on a moving train.",
+    "translation": "Tasarım, insanların hareket eden trende telefonu nasıl tuttuğunu da hesaba katıyor."
+  },
+  {
+    "front": "measure the impact",
+    "meaning": "etkiyi ölçmek",
+    "example": "We measured the impact of the signs by counting missed turns.",
+    "translation": "İnsanların yol ayrımlarını kaç kez kaçırdığına bakarak tabelaların etkisini ölçtük."
+  },
+  {
+    "front": "make steady progress",
+    "meaning": "düzenli ilerleme kaydetmek",
+    "example": "We're making steady progress now that the files are in one place.",
+    "translation": "Dosyalar artık tek yerde olduğu için düzenli ilerliyoruz."
+  },
+  {
+    "front": "a noticeable improvement",
+    "meaning": "fark edilir bir iyileşme",
+    "example": "There was a noticeable improvement in call quality after the update.",
+    "translation": "Güncellemeden sonra görüşme kalitesinde fark edilir bir iyileşme oldu."
+  },
+  {
+    "front": "gain momentum",
+    "meaning": "ivme kazanmak",
+    "example": "The campaign gained momentum when local shops put up the posters.",
+    "translation": "Mahalledeki dükkânlar afişleri asınca kampanya hız kazandı."
+  },
+  {
+    "front": "maintain standards",
+    "meaning": "kalite düzeyini korumak",
+    "example": "It's harder to maintain standards when half the kitchen is closed.",
+    "translation": "Mutfağın yarısı kapalıyken kaliteyi korumak daha zor."
+  },
+  {
+    "front": "reach a compromise",
+    "meaning": "uzlaşmaya varmak",
+    "example": "We reached a compromise by moving the lessons to alternate Fridays.",
+    "translation": "Dersleri iki haftada bir cumaya alarak uzlaştık."
+  },
+  {
+    "front": "break a habit",
+    "meaning": "bir alışkanlığı bırakmak",
+    "example": "Turning off notifications helped me break the habit of checking my phone at dinner.",
+    "translation": "Bildirimleri kapatmak, yemekte telefona bakma alışkanlığımı bırakmama yardımcı oldu."
+  },
+  {
+    "front": "place a burden on",
+    "meaning": "birinin üstüne yük bindirmek",
+    "example": "The new rule places a burden on residents who don't own a smartphone.",
+    "translation": "Yeni kural akıllı telefonu olmayan mahalle sakinlerine ek yük getiriyor."
+  },
+  {
+    "front": "strongly recommend",
+    "meaning": "ısrarla tavsiye etmek",
+    "example": "I strongly recommend saving a copy before the system restarts.",
+    "translation": "Sistem yeniden başlamadan önce bir kopya kaydetmeni özellikle tavsiye ederim."
+  },
+  {
+    "front": "a slight delay",
+    "meaning": "ufak bir gecikme",
+    "example": "There's a slight delay while the driver waits for a signal.",
+    "translation": "Sürücü sinyal beklediği için ufak bir gecikme var."
+  },
+  {
+    "front": "a growing demand",
+    "meaning": "giderek artan talep",
+    "example": "There's a growing demand for quiet workspaces near the station.",
+    "translation": "İstasyon yakınlarında sessiz çalışma alanlarına talep giderek artıyor."
+  },
+  {
+    "front": "a major setback",
+    "meaning": "işi ciddi biçimde geriye götüren aksilik",
+    "example": "Losing the storage space was a major setback for the food bank.",
+    "translation": "Depoyu kaybetmek gıda bankasının işlerini ciddi biçimde aksattı."
+  },
+  {
+    "front": "a lasting impression",
+    "meaning": "kalıcı bir izlenim",
+    "example": "The guide's story left a lasting impression on the visitors.",
+    "translation": "Rehberin anlattığı hikâye ziyaretçilerde kalıcı bir iz bıraktı."
+  },
+  {
+    "front": "narrow the gap",
+    "meaning": "aradaki farkı azaltmak",
+    "example": "Evening classes helped narrow the gap between new staff and experienced staff.",
+    "translation": "Akşam dersleri yeni çalışanlarla deneyimliler arasındaki farkı azalttı."
+  },
+  {
+    "front": "gain insight into",
+    "meaning": "bir şeyi daha yakından anlama fırsatı bulmak",
+    "example": "Shadowing a technician gave us insight into why repairs take so long.",
+    "translation": "Bir teknisyenin yanında çalışınca onarımların neden bu kadar uzun sürdüğünü daha iyi anladık."
+  },
+  {
+    "front": "a clear distinction",
+    "meaning": "belirgin bir ayrım",
+    "example": "The app makes a clear distinction between a cancelled train and a delayed one.",
+    "translation": "Uygulamada iptal edilen trenle geciken tren açıkça ayırt ediliyor."
+  }
+]

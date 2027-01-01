@@ -1,0 +1,1040 @@
+[
+  {
+    "id": "en/b2-handover",
+    "title": "The Handover Notebook",
+    "titleTr": "Devir Teslim Defteri",
+    "level": "B2",
+    "readTime": "4 dk",
+    "contextTr": "Sude, akşam vardiyasından sabah ekibine kalan işlerin neden unutulduğunu araştırıyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "When Sude took over the evening shift,",
+            "meaningTr": "Sude akşam vardiyasını devralınca",
+            "note": "Take over burada bir işi başka birinden devralmak. Took geçmişe götürüyor."
+          },
+          {
+            "surface": "she found three customer orders waiting for a reply",
+            "meaningTr": "yanıt bekleyen üç müşteri siparişi buldu",
+            "note": "Waiting for a reply siparişlere henüz cevap verilmediğini söylüyor. Waiting burada siparişlerin durumunu tarif ediyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Sude akşam vardiyasını devraldığında yanıt bekleyen üç müşteri siparişi buldu."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The previous team had promised to call back,",
+            "meaningTr": "Önceki ekip geri arama sözü vermişti",
+            "note": "Had promised, sözün Sude işe başlamadan önce verildiğini anlatıyor."
+          },
+          {
+            "surface": "but no one had written down the numbers",
+            "meaningTr": "ama kimse numaraları not etmemişti",
+            "note": "Write down, akılda tutmak yerine bir yere yazmak demek. Burada eksik kalan şey telefon numaraları."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Önceki ekip müşterileri geri arayacağını söylemişti ama numaralarını kimse not etmemişti."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "At first, she blamed the new booking system,",
+            "meaningTr": "İlk başta yeni rezervasyon sistemini suçladı",
+            "note": "At first, Sude'nin ilk izlenimini anlatıyor. Birazdan fikrinin değişebileceğini sezdiriyor."
+          },
+          {
+            "surface": "which had been installed two days earlier",
+            "meaningTr": "ki iki gün önce kurulmuştu",
+            "note": "Which, zaten adı geçen sistem hakkında ek bilgi veriyor. Kurulumu kimin yaptığı söylenmiyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "İlk başta suçu iki gün önce kurulan yeni rezervasyon sistemine attı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "After listening to both shifts,",
+            "meaningTr": "İki vardiyayı da dinledikten sonra",
+            "note": "Both shifts burada iki çalışma saatini değil, o saatlerde çalışan insanları anlatıyor."
+          },
+          {
+            "surface": "she realised that the problem was the handover itself",
+            "meaningTr": "sorunun devir teslimin kendisi olduğunu fark etti",
+            "note": "Itself, dikkati sistemden asıl iş devrine çeviriyor. Sude artık sorunun yerini daha iyi biliyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "İki vardiyadaki çalışanları da dinleyince asıl sorunun devir teslimde olduğunu fark etti."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Rather than adding another screen,",
+            "meaningTr": "Bir ekran daha eklemek yerine",
+            "note": "Rather than iki seçenekten vazgeçtiğin seçeneği gösteriyor: Sude yeni bir ekran eklemiyor."
+          },
+          {
+            "surface": "she left a notebook next to the phone",
+            "meaningTr": "telefonun yanına bir defter bıraktı",
+            "note": "Next to the phone deyince defterin neden orada olduğunu anlayabiliyoruz: Arama biter bitmez elinin altında."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Bir ekran daha eklemek yerine telefonun yanına bir defter bıraktı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Each entry had to name a customer",
+            "meaningTr": "Her kayıtta bir müşterinin adı olmalıydı",
+            "note": "Name burada “adını belirtmek” demek. Deftere kimin için işlem yapılacağını yazıyorlar."
+          },
+          {
+            "surface": "and say who would make the next call",
+            "meaningTr": "ve sıradaki aramayı kimin yapacağını söylemeliydi",
+            "note": "Would make geçmişten bakınca henüz yapılmamış aramayı anlatıyor. Böylece sorumlusu baştan belli."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Her kayıtta müşterinin adı ve bir sonraki aramayı kimin yapacağı yazmalıydı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Within a week,",
+            "meaningTr": "Bir hafta dolmadan",
+            "note": "Within sadece bir süre vermiyor, son sınırı da çiziyor: En geç bir hafta içinde."
+          },
+          {
+            "surface": "the morning team was returning calls before opening the shop",
+            "meaningTr": "sabah ekibi dükkânı açmadan müşterileri geri arar olmuştu",
+            "note": "Return a call, gelen bir aramaya geri dönmek demek. Dükkânı açmadan bu işi bitirmeyi alışkanlık yapmışlar."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Daha bir hafta dolmadan sabah ekibi dükkânı açmadan önce müşterileri geri aramaya başladı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The notebook didn't replace the booking system;",
+            "meaningTr": "Defter rezervasyon sisteminin yerini almadı",
+            "note": "Replace burada bir aracın yerine başka bir araç koymak demek. Sistem hâlâ kullanılıyor."
+          },
+          {
+            "surface": "it made the next step impossible to overlook",
+            "meaningTr": "sonraki adımın gözden kaçmasını engelledi",
+            "note": "Overlook burada “fark etmeden atlamak” demek. Aramayı kimin yapacağı artık görünür."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Defter rezervasyon sisteminin yerini almadı, ama sıradaki işin gözden kaçmasını önledi."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Önceki ekip müşterileri neden kolayca geri arayamıyordu?",
+        "optionsTr": [
+          "Numaralar not edilmemişti.",
+          "Telefonun hattı kesilmişti.",
+          "Müşteriler aranmalarını istememişti."
+        ],
+        "answer": 0,
+        "feedbackTr": "Arama sözü vardı ama numaralar hiçbir yere yazılmamıştı.",
+        "evidence": 2
+      },
+      {
+        "promptTr": "Sude sonunda asıl sorunu nerede buldu?",
+        "optionsTr": [
+          "Telefonun yerinde",
+          "Vardiyalar arasındaki devir teslimde",
+          "Dükkânın açılış saatinde"
+        ],
+        "answer": 1,
+        "feedbackTr": "İki ekibi dinleyince işin vardiyalar arasında nasıl devredildiğine baktı.",
+        "evidence": 4
+      },
+      {
+        "promptTr": "Bir hafta dolmadan sabah ekibi ne yapmaya başladı?",
+        "optionsTr": [
+          "Rezervasyon sistemini kapatmaya",
+          "Telefon siparişlerini akşama bırakmaya",
+          "Dükkân açılmadan müşterileri geri aramaya"
+        ],
+        "answer": 2,
+        "feedbackTr": "Defter işi görünür kıldı. Sabah ekibi artık dükkânı açmadan aramalara dönüyordu.",
+        "evidence": 7
+      }
+    ]
+  },
+  {
+    "id": "en/b2-queue-app",
+    "title": "A Queue Without a Signal",
+    "titleTr": "Sinyal Yok, Kuyruk Var",
+    "level": "B2",
+    "readTime": "4 dk",
+    "contextTr": "Bir sergide sıra beklemeyi azaltmak için yapılan uygulama, bodrum katta beklenmedik bir sorun çıkarıyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "The gallery had spent months building an app",
+            "meaningTr": "Galeri bir uygulama geliştirmekle aylar geçirmişti",
+            "note": "Had spent months, kurulumdan önce uzun bir geliştirme süresi olduğunu gösteriyor."
+          },
+          {
+            "surface": "to spread visitors out across the day",
+            "meaningTr": "ziyaretçileri günün farklı saatlerine yaymak için",
+            "note": "Spread out, ziyaretçilerin aynı anda gelmemesini sağlamak demek. Amaç kuyrukları gün içine dağıtmak."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Galeri, ziyaretçileri günün farklı saatlerine yaymak için aylarca bir uygulama geliştirmişti."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "On opening day, visitors reached the basement",
+            "meaningTr": "Açılış günü ziyaretçiler bodrum kata indi",
+            "note": "Opening day burada serginin ziyaretçilere ilk açıldığı gün. Reach bir yere varmak demek."
+          },
+          {
+            "surface": "and found they couldn't load their passes",
+            "meaningTr": "ve giriş kartlarının yüklenmediğini fark etti",
+            "note": "Load a pass, kartı ekranda açıp gösterebilmek demek. Sorun kartı satın alamamaları değildi."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Açılış günü ziyaretçiler bodrum kata inince giriş kartlarını açamadıklarını fark etti."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The signal was too weak",
+            "meaningTr": "Sinyal çok zayıftı",
+            "note": "Too weak yalnızca “zayıf” değil, bir işi yapmaya yetmeyecek kadar zayıf demek."
+          },
+          {
+            "surface": "for their phones to download the codes",
+            "meaningTr": "telefonların kodları indirmesine yetmiyordu",
+            "note": "For their phones to download, zayıflığın hangi işi engellediğini açıklıyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Sinyal, telefonların kodları indiremeyeceği kadar zayıftı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Nuri, who was checking tickets,",
+            "meaningTr": "Biletleri kontrol eden Nuri",
+            "note": "Who was checking tickets, Nuri'nin o sıradaki görevini araya sıkıştırıyor."
+          },
+          {
+            "surface": "asked people to take screenshots upstairs",
+            "meaningTr": "insanlardan üst katta ekran görüntüsü almalarını istedi",
+            "note": "Take a screenshot, ekrandakini fotoğraf gibi kaydetmek demek. Böylece bodrumda bağlantı gerekmez."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Biletleri kontrol eden Nuri, ziyaretçilerden üst katta ekran görüntüsü almalarını istedi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The workaround helped for an hour,",
+            "meaningTr": "Geçici çözüm bir saat işe yaradı",
+            "note": "Workaround bir engeli dolanarak bulunan geçici yol. Asıl bağlantı sorunu duruyor."
+          },
+          {
+            "surface": "until the staircase filled up with people",
+            "meaningTr": "merdiven insanlarla dolana kadar",
+            "note": "Fill up with, boş alanın dolduğunu anlatıyor. Merdiven sıranın yeni yeri oldu."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Geçici çözüm, merdiven insanlarla dolana kadar yaklaşık bir saat işe yaradı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "By the next morning,",
+            "meaningTr": "Ertesi sabaha kadar",
+            "note": "By bize son sınırı veriyor: Değişiklik ertesi sabaha gelinmeden yapılmıştı."
+          },
+          {
+            "surface": "the team had moved the ticket check to the ground floor",
+            "meaningTr": "ekip bilet kontrolünü zemin kata taşımıştı",
+            "note": "Ground floor, binaya sokaktan girdiğin kat. Kontrolü bodrumdan yukarı almışlar."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Ertesi sabaha kadar ekip bilet kontrolünü zemin kata almıştı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "They also added a button",
+            "meaningTr": "Ayrıca bir düğme eklediler",
+            "note": "Also, ilk önlemden sonra ikinci bir değişiklik geldiğini gösteriyor."
+          },
+          {
+            "surface": "so visitors could save a pass before leaving home",
+            "meaningTr": "ziyaretçiler evden çıkmadan giriş kartını kaydedebilsin diye",
+            "note": "So burada amaç bildiriyor. Evdeyken kaydedince girişte sinyale ihtiyaç kalmıyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Ziyaretçiler evden çıkmadan giriş kartını kaydedebilsin diye bir de düğme eklediler."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The team kept the app,",
+            "meaningTr": "Ekip uygulamayı kullanmaya devam etti",
+            "note": "Kept burada uygulamadan vazgeçmediklerini anlatıyor."
+          },
+          {
+            "surface": "but stopped treating an internet connection as a given",
+            "meaningTr": "ama internetin her zaman var olduğunu varsaymayı bıraktı",
+            "note": "As a given, sorgulamadan var saydığın bir şey. Bundan sonra ekip bağlantının olmayabileceğini hesaba katıyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Ekip uygulamayı kullanmayı sürdürdü ama internet bağlantısını garanti saymaktan vazgeçti."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Giriş kartları neden açılamadı?",
+        "optionsTr": [
+          "Kartların süresi dolmuştu.",
+          "Sinyal kodu indirmeye yetmiyordu.",
+          "Telefonların kamerası bozuktu."
+        ],
+        "answer": 1,
+        "feedbackTr": "Kodun inmesi için bağlantı gerekiyordu ve bodrumdaki sinyal yetmiyordu.",
+        "evidence": 3
+      },
+      {
+        "promptTr": "Ekran görüntüsü çözümü neden uzun süre yetmedi?",
+        "optionsTr": [
+          "Herkes telefonunu evde unutmuştu.",
+          "Ekran görüntüleri yanlış günü gösteriyordu.",
+          "Merdiven ziyaretçilerle doldu."
+        ],
+        "answer": 2,
+        "feedbackTr": "İnsanlar kodu kaydetmek için merdivende birikmeye başladı.",
+        "evidence": 5
+      },
+      {
+        "promptTr": "Yeni düğme hangi işi sağladı?",
+        "optionsTr": [
+          "Evden çıkmadan giriş kartını kaydetmeyi",
+          "Uygulamayı başka dile çevirmeyi",
+          "Rezervasyon saatini değiştirmeyi"
+        ],
+        "answer": 0,
+        "feedbackTr": "Kart evde kaydedilince ziyaretçi kapıya geldiğinde tekrar indirmek zorunda kalmıyor.",
+        "evidence": 7
+      }
+    ]
+  },
+  {
+    "id": "en/b2-night-bus-test",
+    "title": "One More Night Bus",
+    "titleTr": "Bir Gece Otobüsü Daha",
+    "level": "B2",
+    "readTime": "4 dk",
+    "contextTr": "Hastane vardiyasından çıkan yolcuların dönüş yolunu kolaylaştırmak için gece hattı deneniyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "The last train left shortly before midnight,",
+            "meaningTr": "Son tren gece yarısından hemen önce kalkıyordu",
+            "note": "Shortly before, daha önce ama arada uzun bir süre olmadan demek. Burada birkaç dakika fark önemli."
+          },
+          {
+            "surface": "whereas the hospital's late shift ended at twelve",
+            "meaningTr": "hastanenin geç vardiyasıysa on ikide bitiyordu",
+            "note": "Whereas saatleri karşılaştırıyor. Aradaki küçük fark çalışanların treni kaçırmasına yetiyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Son tren gece yarısından hemen önce kalkıyor, hastanenin geç vardiyası ise on ikide bitiyordu."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Several nurses had been sharing taxis",
+            "meaningTr": "Birkaç hemşire birlikte taksiye biniyordu",
+            "note": "Had been sharing o ana kadar süren bir alışkanlığı gösteriyor. Taksi ücretini de aralarında bölüşüyorlar."
+          },
+          {
+            "surface": "because there was no direct bus home",
+            "meaningTr": "çünkü eve doğrudan giden otobüs yoktu",
+            "note": "Direct bus aktarma gerektirmeyen otobüs. Hemşireler hastaneden tek otobüsle eve gidemiyordu."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Eve doğrudan otobüs olmadığı için birkaç hemşire taksiyi ortak kullanıyordu."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "A local councillor proposed a trial",
+            "meaningTr": "Bir belediye meclis üyesi bir deneme önerdi",
+            "note": "Proposed a trial, hattı hemen kalıcı yapmayı değil, önce deneyip görmeyi teklif etmek demek."
+          },
+          {
+            "surface": "with one extra bus on Friday nights",
+            "meaningTr": "cuma geceleri ek bir otobüsle",
+            "note": "One extra bus yeni bir filo değil, mevcut saatlere eklenen tek sefer."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Bir belediye meclis üyesi cuma geceleri tek bir ek seferle deneme yapılmasını önerdi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Before the first run,",
+            "meaningTr": "İlk seferden önce",
+            "note": "Run burada koşu değil, otobüsün tarifedeki tek bir seferi."
+          },
+          {
+            "surface": "the drivers had the stop signs replaced to make the route easier to spot",
+            "meaningTr": "sürücüler güzergâh daha kolay fark edilsin diye durak tabelalarını değiştirtti",
+            "note": "Had the signs replaced, tabelaları bizzat sürücülerin asmadığını, değiştirilmesini sağladıklarını anlatıyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "İlk seferden önce sürücüler, güzergâh kolayca fark edilsin diye durak tabelalarını değiştirtti."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The first bus carried only seven people,",
+            "meaningTr": "İlk otobüs yalnızca yedi kişi taşıdı",
+            "note": "Only seven, sayının beklenenden az olduğunu sezdiriyor."
+          },
+          {
+            "surface": "yet the organiser kept the trial going",
+            "meaningTr": "yine de organizatör denemeyi sürdürdü",
+            "note": "Kept the trial going, ilk sonuç zayıf olmasına rağmen denemeyi durdurmamak demek."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "İlk otobüste yalnızca yedi yolcu vardı ama organizatör denemeyi sürdürdü."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "It was the small shops near the hospital",
+            "meaningTr": "Asıl hastanenin yakınındaki küçük dükkânlardı",
+            "note": "It was ile dikkati dükkânlara veriyoruz. İlk bakışta önemli rol oynayacakları düşünülmemiş olabilir."
+          },
+          {
+            "surface": "that got the word out by putting timetables in their windows",
+            "meaningTr": "tarifeyi vitrinlerine asarak haberi yayan",
+            "note": "Get the word out, insanların yeni bir şeyden haberdar olmasını sağlamak demek."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Tarifeyi vitrinlerine asıp seferi duyuranlar hastanenin yakınındaki küçük dükkânlar oldu."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Soon the bus was carrying cleaners and shop staff",
+            "meaningTr": "Kısa süre sonra otobüs temizlik ve dükkân çalışanlarını da taşıyordu",
+            "note": "Was carrying ile artık gözlenen yeni durumu anlatıyoruz. İlk seferdeki sayıdan söz etmiyoruz."
+          },
+          {
+            "surface": "as well as hospital workers",
+            "meaningTr": "hastane çalışanlarının yanı sıra",
+            "note": "As well as bir grubu diğerine ekliyor. Yolcular yalnızca hemşireler değilmiş."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Kısa sürede otobüse hastane çalışanlarının yanı sıra temizlik görevlileri ve dükkân çalışanları da binmeye başladı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "By the end of the trial,",
+            "meaningTr": "Denemenin sonuna gelindiğinde",
+            "note": "By the end, denemenin bitişini bir ölçüm noktası yapıyor."
+          },
+          {
+            "surface": "ridership was high enough to keep the service",
+            "meaningTr": "yolcu sayısı seferi sürdürmeye yetecek düzeydeydi",
+            "note": "High enough “yeterince yüksek” demek. Buradaki ölçüt, seferi açık tutmaya yetecek kadar yolcu olması."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Deneme bittiğinde yolcu sayısı seferi sürdürmek için yeterliydi."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Hemşireler neden taksiyi paylaşıyordu?",
+        "optionsTr": [
+          "Hastane taksi ücreti ödüyordu.",
+          "Otobüste yer ayırtamamışlardı.",
+          "Eve doğrudan otobüs yoktu."
+        ],
+        "answer": 2,
+        "feedbackTr": "Eve giden doğrudan bir otobüs olmayınca taksiyi ortak kullanıyorlardı.",
+        "evidence": 2
+      },
+      {
+        "promptTr": "Yeni seferden daha çok kişinin haberi nasıl oldu?",
+        "optionsTr": [
+          "Dükkânlar tarifeyi vitrinlerine astı.",
+          "Sürücüler her eve mektup gönderdi.",
+          "Hastane ilk seferde ücretsiz bilet dağıttı."
+        ],
+        "answer": 0,
+        "feedbackTr": "Mahalle dükkânları tarifeyi vitrine koyunca insanlar geçerken gördü.",
+        "evidence": 6
+      },
+      {
+        "promptTr": "Denemenin sonunda ek sefer için hangi sonuç çıktı?",
+        "optionsTr": [
+          "Sefer sadece hastane çalışanlarına ayrıldı.",
+          "Yolcu sayısı seferi sürdürmeye yetti.",
+          "Bütün cuma seferleri iptal edildi."
+        ],
+        "answer": 1,
+        "feedbackTr": "Yeterli yolcu vardı, bu da seferin devam edebilmesini sağladı.",
+        "evidence": 8
+      }
+    ]
+  },
+  {
+    "id": "en/b2-borrowed-stage",
+    "title": "A Stage on Loan",
+    "titleTr": "Ödünç Sahne",
+    "level": "B2",
+    "readTime": "4 dk",
+    "contextTr": "Mahalle tiyatrosu, sahne su alınca oyunu başka bir yerde oynamanın yolunu buluyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "Two days before the show,",
+            "meaningTr": "Gösteriden iki gün önce",
+            "note": "Before the show tarihi gösteriye göre anlatıyor. Oyunun başlamasına daha iki gün var."
+          },
+          {
+            "surface": "a leak forced the theatre to close its stage",
+            "meaningTr": "bir sızıntı tiyatroyu sahnesini kapatmak zorunda bıraktı",
+            "note": "Forced the theatre to close, ekibin bunu isteyerek yapmadığını söylüyor. Sızıntı yüzünden başka çareleri yok."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Gösteriden iki gün önce su sızıntısı yüzünden tiyatronun sahnesi kapandı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "If the school hadn't offered its hall,",
+            "meaningTr": "Okul salonunu önermeseydi",
+            "note": "Hadn't offered gerçekleşenin tersini hayal ediyor. Gerçekte okul salonunu önerdi."
+          },
+          {
+            "surface": "the group would have cancelled the performance",
+            "meaningTr": "ekip gösteriyi iptal edecekti",
+            "note": "Would have cancelled geçmişteki gerçekleşmemiş sonucu anlatıyor. Okulun teklifi bunu önlemiş."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Okul salonunu vermeyi teklif etmeseydi ekip gösteriyi iptal edecekti."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The school hall had a wider stage,",
+            "meaningTr": "Okul salonunun sahnesi daha genişti",
+            "note": "Wider, sahnenin iki yanı arasındaki mesafeyi karşılaştırıyor. Daha uzun demiyoruz."
+          },
+          {
+            "surface": "but the actors had never rehearsed there",
+            "meaningTr": "ama oyuncular orada hiç prova yapmamıştı",
+            "note": "Had never rehearsed, taşınma anına kadar hiç prova olmadığını belirtiyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Okul salonundaki sahne daha genişti ama oyuncular orada hiç prova yapmamıştı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Having measured the space,",
+            "meaningTr": "Alanı ölçtükten sonra",
+            "note": "Having measured, önce ölçümün bittiğini, ardından başka bir iş yapıldığını anlatıyor."
+          },
+          {
+            "surface": "Mina marked new positions with blue tape",
+            "meaningTr": "Mina yeni yerleri mavi bantla işaretledi",
+            "note": "Marked new positions ile oyuncuların duracağı yerleri görünür yapıyor. Burada bant hızlı bir çözüm."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Mina alanı ölçtükten sonra oyuncuların yeni yerlerini mavi bantla işaretledi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "One actor suggested cutting a scene,",
+            "meaningTr": "Oyunculardan biri bir sahneyi çıkarmayı önerdi",
+            "note": "Cutting a scene, bir bölümü oyundan tümüyle çıkarmak demek."
+          },
+          {
+            "surface": "yet the group chose to change where it started instead",
+            "meaningTr": "ama ekip bunun yerine sahnenin başlangıç yerini değiştirmeyi seçti",
+            "note": "Where it started, ne zaman değil nerede başladığını söylüyor. Böylece bölüm oyunda kalıyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Bir oyuncu bir sahneyi çıkarmayı önerdi ama ekip bunun yerine sahnenin başladığı yeri değiştirdi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Only after the dress rehearsal",
+            "meaningTr": "Ancak kostümlü provadan sonra",
+            "note": "Dress rehearsal oyunun kostümlü son provası. Only after ile farkına vardıkları anı öne çıkarıyoruz."
+          },
+          {
+            "surface": "did they discover how well the audience could see from the back",
+            "meaningTr": "seyircilerin arka sıralardan sahneyi ne kadar iyi gördüğünü keşfettiler",
+            "note": "Did they discover sırası, Only after başta olduğu için devrik. Anlamı soru değil, geç fark etme vurgusu."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Seyircilerin arkadan sahneyi ne kadar iyi gördüğünü ancak kostümlü provadan sonra fark ettiler."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "On the night,",
+            "meaningTr": "Gösteri gecesi",
+            "note": "On the night dendiğinde hangi gecenin konuşulduğu zaten belli. Burada oyunun oynandığı gece."
+          },
+          {
+            "surface": "the caretaker quietly opened a side door for late arrivals",
+            "meaningTr": "görevli geç gelenler için yan kapıyı sessizce açtı",
+            "note": "Late arrivals burada geç varan kişiler. Yan kapı sayesinde oyunu bölmeden içeri girebildiler."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Gösteri gecesi görevli, geç gelenler için yan kapıyı sessizce açtı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "What the group kept from the experience",
+            "meaningTr": "Ekibin bu deneyimden aklında tuttuğu şey",
+            "note": "What the group kept, hatıra olarak hangi fikrin kaldığını merak ettiriyor."
+          },
+          {
+            "surface": "was a plan for putting on shows beyond its usual stage",
+            "meaningTr": "her zamanki sahnesinin dışında da gösteri düzenleme planıydı",
+            "note": "Put on shows, gösteri düzenleyip seyirciyle buluşturmak demek. Beyond burada başka mekânlara açılmayı anlatıyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Bu deneyimden sonra ekip, her zamanki sahnesinin dışında da oyun oynama planını benimsedi."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Tiyatronun kendi sahnesi neden kapandı?",
+        "optionsTr": [
+          "Su sızıntısı yüzünden",
+          "Biletler tükenmediği için",
+          "Oyuncular prova yapmak istemediği için"
+        ],
+        "answer": 0,
+        "feedbackTr": "Sahneyi su basmasa bile sızıntı oyunu orada güvenle sürdürmelerine engel oldu.",
+        "evidence": 1
+      },
+      {
+        "promptTr": "Ekip bir sahneyi çıkarmak yerine ne yaptı?",
+        "optionsTr": [
+          "Kostümleri değiştirdi.",
+          "Sahnenin başladığı yeri değiştirdi.",
+          "Gösteriyi ertesi haftaya erteledi."
+        ],
+        "answer": 1,
+        "feedbackTr": "Bölümü oyunda tuttular, yalnızca oyuncuların başladığı yeri değiştirdiler.",
+        "evidence": 5
+      },
+      {
+        "promptTr": "Ekip deneyimden sonra nasıl bir plan benimsedi?",
+        "optionsTr": [
+          "Sadece okul sahnesini kullanmayı",
+          "Bütün oyunları kısaltmayı",
+          "Her zamanki sahnenin dışında da oyun oynamayı"
+        ],
+        "answer": 2,
+        "feedbackTr": "Okul salonundaki oyun, farklı mekânlarda da gösteri yapabileceklerini gösterdi.",
+        "evidence": 8
+      }
+    ]
+  },
+  {
+    "id": "en/b2-meeting-without-slides",
+    "title": "The Screen Goes Blank",
+    "titleTr": "Ekran Kararınca",
+    "level": "B2",
+    "readTime": "4 dk",
+    "contextTr": "Arda, mahallede bisiklet park yeri açılması için hazırladığı sunumu ekran bozulunca farklı bir şekilde yapıyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "Arda had planned to show a map",
+            "meaningTr": "Arda bir harita göstermeyi planlamıştı",
+            "note": "Had planned, daha önce hazırlanan planı anlatıyor. Bakalım toplantı başlayınca plan işleyecek mi."
+          },
+          {
+            "surface": "that compared theft reports with existing bike racks",
+            "meaningTr": "hırsızlık ihbarlarını mevcut bisiklet park yerleriyle karşılaştıran",
+            "note": "Compared with burada iki bilgiyi yan yana koymak. Böylece ihbarlar hangi park yerlerine yakın görünebilecekti."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Arda, hırsızlık ihbarlarıyla mevcut bisiklet park yerlerini karşılaştıran bir harita göstermeyi planlamıştı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The projector had been tested,",
+            "meaningTr": "Projektör denenmişti",
+            "note": "Had been tested, birinin cihazı toplantı öncesinde denediğini söylüyor. Kimin denediği önemli değil."
+          },
+          {
+            "surface": "yet it went blank as soon as the meeting started",
+            "meaningTr": "ama toplantı başlar başlamaz ekran karardı",
+            "note": "Went blank ekranda görüntü kalmadığını anlatıyor. As soon as ise neredeyse hiç ara olmadığını gösteriyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Projektör denenmişti ama toplantı başlar başlamaz ekran karardı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Rather than asking everyone to wait,",
+            "meaningTr": "Herkesi bekletmek yerine",
+            "note": "Rather than burada Arda'nın vazgeçtiği seçeneği gösteriyor: Sorun çözülene kadar beklemek."
+          },
+          {
+            "surface": "he handed round a few paper maps",
+            "meaningTr": "birkaç kâğıt haritayı elden ele dolaştırdı",
+            "note": "Hand round, bir şeyi grupta kişiden kişiye vermek demek. Harita sayısı herkese ayrı düşecek kadar çok değildi."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Arda herkesi bekletmek yerine birkaç kâğıt haritayı katılımcılara dağıttı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "He asked people to mark the places",
+            "meaningTr": "İnsanlardan yerleri işaretlemelerini istedi",
+            "note": "Mark burada kalemle belli etmek demek. Katılımcılar yalnızca bakmakla kalmıyor."
+          },
+          {
+            "surface": "where they'd actually leave a bicycle",
+            "meaningTr": "gerçekten bisiklet bırakacakları",
+            "note": "Actually, uygun görünen bir yerle gerçekte kullanacakları yer arasındaki farkı vurguluyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Katılımcılardan gerçekten bisiklet bırakacakları yerleri işaretlemelerini istedi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Several chose a side street",
+            "meaningTr": "Birkaç kişi bir yan sokağı seçti",
+            "note": "Several burada birkaç katılımcının yerine geçiyor. Hepsinin seçimi aynı değildi."
+          },
+          {
+            "surface": "that hadn't even appeared on Arda's shortlist",
+            "meaningTr": "Arda'nın kısa listesine bile girmemiş olan",
+            "note": "Shortlist, seçenekler elendikten sonra kalan liste. Even, sokağın ilk elemeden bile geçmediğini vurguluyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Birkaç kişi Arda'nın kısa listesine bile girmemiş bir yan sokağı seçti."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "It turned out that the side street had better lighting",
+            "meaningTr": "Yan sokağın daha iyi aydınlatıldığı anlaşıldı",
+            "note": "It turned out, konuşma ilerlerken yeni bir şey ortaya çıktığını söylüyor. Arda bunu başta bilmiyordu."
+          },
+          {
+            "surface": "than the two locations he'd favoured",
+            "meaningTr": "Arda'nın öne çıkardığı iki yere göre",
+            "note": "He'd favoured burada he had favoured. Arda o iki yeri görüşmeden önce tercih etmişti."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Yan sokağın, Arda'nın tercih ettiği iki yerden daha iyi aydınlatıldığı ortaya çıktı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "By the time the screen came back on,",
+            "meaningTr": "Ekran geri geldiğinde",
+            "note": "By the time, ekranın açıldığı anı sınır alıyor. Bir sonraki iş o ana kadar olmuş bile."
+          },
+          {
+            "surface": "his original proposal had already changed",
+            "meaningTr": "ilk önerisi çoktan değişmişti",
+            "note": "Had already changed, haritalı tartışmanın ekran açılmadan önce sonucu değiştirdiğini gösteriyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Ekran geri geldiğinde Arda'nın ilk önerisi çoktan değişmişti."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The broken projector had slowed the presentation,",
+            "meaningTr": "Bozulan projektör sunumu yavaşlatmıştı",
+            "note": "Had slowed toplantıdaki aksiliği sonradan değerlendiriyor. Planlanan akış yavaşladı."
+          },
+          {
+            "surface": "but it had also changed who got to shape it",
+            "meaningTr": "ama sunuma kimin yön vereceğini de değiştirmişti",
+            "note": "Got to shape, yön verme fırsatı bulmak demek. Toplantıda katılımcıların etkisi arttı."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Bozulan projektör sunumu yavaşlattı ama sunuma kimin yön vereceğini de değiştirdi."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Arda ekran kararınca ne yaptı?",
+        "optionsTr": [
+          "Toplantıyı hemen bitirdi.",
+          "Kâğıt haritaları katılımcılara dağıttı.",
+          "Yeni bir projektör satın aldı."
+        ],
+        "answer": 1,
+        "feedbackTr": "Cihazı beklemek yerine hazırdaki kâğıt haritaları paylaştırdı.",
+        "evidence": 3
+      },
+      {
+        "promptTr": "Yan sokak Arda'nın ilk seçeneklerinden hangi yönden üstündü?",
+        "optionsTr": [
+          "Daha çok yer kaplıyordu.",
+          "Hırsızlık ihbarları daha fazlaydı.",
+          "Aydınlatması daha iyiydi."
+        ],
+        "answer": 2,
+        "feedbackTr": "Görüşmede yan sokağın diğer iki yerden daha iyi aydınlatıldığı ortaya çıktı.",
+        "evidence": 6
+      },
+      {
+        "promptTr": "Ekran yeniden açıldığında öneriye ne olmuştu?",
+        "optionsTr": [
+          "İlk öneri çoktan değişmişti.",
+          "Öneri henüz anlatılmamıştı.",
+          "Öneri katılımcılardan saklandı."
+        ],
+        "answer": 0,
+        "feedbackTr": "Ekran geri gelene kadar katılımcılar ilk önerinin değişmesini sağlamıştı.",
+        "evidence": 7
+      }
+    ]
+  },
+  {
+    "id": "en/b2-spare-parts",
+    "title": "A Drawer Full of Spares",
+    "titleTr": "Yedek Parça Çekmecesi",
+    "level": "B2",
+    "readTime": "4 dk",
+    "contextTr": "Bir tamir kafesinde gönüllüler, eksik parçalar yüzünden alınamayan tamirler için küçük bir değişiklik yapıyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "Even though the repair café opened every Saturday,",
+            "meaningTr": "Tamir kafesi her cumartesi açılmasına rağmen",
+            "note": "Even though bir çelişki kuruyor. Düzenli açık olmak her sorunu çözmeye yetmemiş."
+          },
+          {
+            "surface": "people sometimes went home with things still broken",
+            "meaningTr": "insanlar bazen hâlâ bozuk eşyalarla eve dönüyordu",
+            "note": "Still broken eşyanın durumunun değişmediğini söylüyor. Cafede yardım edilmiş olsa bile tamir bitmemiş."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Tamir kafesi her cumartesi açık olsa da insanlar bazen eşyaları hâlâ bozuk olarak eve dönüyordu."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "It wasn't a lack of skill",
+            "meaningTr": "Sorun beceri eksikliği değildi",
+            "note": "A lack of skill, tamir için gereken becerinin olmayışı demek. Burada bu açıklama eleniyor."
+          },
+          {
+            "surface": "that held the volunteers back",
+            "meaningTr": "gönüllülerin işini engelleyen",
+            "note": "Hold someone back, birinin yapabileceği işi yapmasına engel olmak demek."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Gönüllülerin elini kolunu bağlayan şey beceri eksikliği değildi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "They could fix most lamps and radios,",
+            "meaningTr": "Çoğu lamba ve radyoyu tamir edebiliyorlardı",
+            "note": "Could fix yetenek anlatıyor. Ellerinde gerekli malzeme olsa işi yapabiliyorlardı."
+          },
+          {
+            "surface": "but often ran out of tiny screws and springs",
+            "meaningTr": "ama küçük vida ve yayları sık sık bitiyordu",
+            "note": "Run out of, elindeki belli bir şeyin tükenmesi demek. Sorun küçük parçaların yokluğu."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Çoğu lamba ve radyoyu tamir edebiliyorlardı ama küçük vida ve yaylar sık sık tükeniyordu."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Başak suggested setting aside a drawer",
+            "meaningTr": "Başak bir çekmece ayırmayı önerdi",
+            "note": "Set aside, bir şeyi belli bir iş için ayırmak. Çekmece artık yalnızca parçalar için kullanılacak."
+          },
+          {
+            "surface": "for parts from devices that couldn't be saved",
+            "meaningTr": "kurtarılamayan cihazlardan çıkan parçalar için",
+            "note": "Couldn't be saved cihazın onarılamadığını söylüyor. İçindeki sağlam parçalar ise alınabiliyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Başak, kurtarılamayan cihazlardan çıkan parçalar için bir çekmece ayırmayı önerdi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The team labelled each compartment",
+            "meaningTr": "Ekip çekmecenin her bölmesine etiket koydu",
+            "note": "Compartment, çekmecenin ayrı küçük gözü. Parçalar böylece birbirine karışmıyor."
+          },
+          {
+            "surface": "so new volunteers could find what they needed without asking",
+            "meaningTr": "yeni gönüllüler sormadan aradığını bulabilsin diye",
+            "note": "Without asking, işin birine soru sorma adımı olmadan yapılabildiğini söylüyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Ekip, yeni gönüllüler aradığını sormadan bulabilsin diye çekmecenin her gözüne etiket yapıştırdı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Within three weeks,",
+            "meaningTr": "Üç hafta içinde",
+            "note": "Within three weeks, en geç üç hafta geçene kadar demek. Değişim uzun sürmemiş."
+          },
+          {
+            "surface": "fewer visitors were being turned away for lack of parts",
+            "meaningTr": "parça yok diye geri çevrilen ziyaretçi sayısı azaldı",
+            "note": "Were being turned away geri gönderilen kişileri öne alıyor. For lack of parts bunun nedenini veriyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Üç hafta içinde parça yok diye geri çevrilen ziyaretçilerin sayısı azaldı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "One volunteer warned that the drawer",
+            "meaningTr": "Bir gönüllü çekmecenin bir gün",
+            "note": "Warned bir tehlikeyi veya sakıncayı önceden dile getirmek demek. Burada ekip küçük bir düzen sorunu görüyor."
+          },
+          {
+            "surface": "might fill up with things nobody could identify",
+            "meaningTr": "kimsenin tanıyamadığı parçalarla dolabileceğini söyledi",
+            "note": "Might kesinlik değil ihtimal. Parçalar karışırsa işe yarayanı ayırt etmek zorlaşacak."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Bir gönüllü çekmecenin kimsenin ne olduğunu bilmediği parçalarla dolabileceğini söyledi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "So they kept a photo of each donated device",
+            "meaningTr": "Bunun üzerine bağışlanan her cihazın fotoğrafını sakladılar",
+            "note": "So burada sonuca bağlıyor. Fotoğraf fikri çekmecedeki belirsizliği azaltmak için geldi."
+          },
+          {
+            "surface": "alongside a note about where its spare parts had gone",
+            "meaningTr": "yedek parçalarının nereye konduğunu gösteren notla birlikte",
+            "note": "Where its spare parts had gone burada parçaların hangi göze ayrıldığı demek. Gone kaybolduklarını söylemiyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Bunun üzerine bağışlanan her cihazın fotoğrafıyla parçalarının hangi göze konduğunu gösteren bir not sakladılar."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Gönüllülerin elinde sık sık hangi malzeme bitiyordu?",
+        "optionsTr": [
+          "Piller ve kablolar",
+          "Büyük ekran ve hoparlörler",
+          "Küçük vida ve yaylar"
+        ],
+        "answer": 2,
+        "feedbackTr": "Lamba ve radyoyu tamir etmeyi biliyorlardı ama küçük parçalar tükeniyordu.",
+        "evidence": 3
+      },
+      {
+        "promptTr": "Ekibin her göze etiket koymasının amacı neydi?",
+        "optionsTr": [
+          "Yeni gönüllülerin parçaları sormadan bulabilmesi",
+          "Çekmecenin satılabilmesi",
+          "Parçaların sayısını müşterilerden saklamak"
+        ],
+        "answer": 0,
+        "feedbackTr": "Etiketler sayesinde yeni biri de hangi parçayı nerede bulacağını kendi başına anlayabiliyor.",
+        "evidence": 5
+      },
+      {
+        "promptTr": "Ekip parçaların izini nasıl tuttu?",
+        "optionsTr": [
+          "Her parçayı sahibine geri vererek",
+          "Cihazın fotoğrafını ve parçaların yerini belirten notu saklayarak",
+          "Çekmeceyi her cumartesi boşaltarak"
+        ],
+        "answer": 1,
+        "feedbackTr": "Fotoğraf cihazı tanıtıyor, not ise parçaların hangi göze gittiğini gösteriyor.",
+        "evidence": 8
+      }
+    ]
+  }
+]

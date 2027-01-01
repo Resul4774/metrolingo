@@ -1,0 +1,2301 @@
+[
+  {
+    "id": "jp/train",
+    "title": "朝の電車",
+    "titleTr": "Sabah Treni",
+    "level": "N5",
+    "readTime": "2 dk",
+    "contextTr": "Yui işe giderken sabah trenine biniyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "毎朝",
+            "reading": "まいあさ",
+            "romaji": "maiasa",
+            "meaningTr": "her sabah",
+            "note": "毎朝, bir defalık bir sabah değil “her sabah” demek. Yui’nin evden çıkış saati düzenli."
+          },
+          {
+            "surface": "七時",
+            "reading": "しちじ",
+            "romaji": "shichiji",
+            "meaningTr": "saat yedi",
+            "note": "七時 saat yedi. Yui evden çıkış saatini söylemek için 七時に diyor."
+          },
+          {
+            "surface": "に",
+            "romaji": "ni",
+            "meaningTr": "saatinde",
+            "note": "七時に “saat yedide” demek. Burada に saati gösteriyor.",
+            "reading": "に",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "家",
+            "reading": "いえ",
+            "romaji": "ie",
+            "meaningTr": "ev",
+            "note": "家を出ます evden çıkarım demek. 家 burada ayrıldığın yer."
+          },
+          {
+            "surface": "を",
+            "romaji": "o",
+            "meaningTr": "-den",
+            "note": "家を出ます “evden çıkarım” demek. を burada ayrıldığın yeri gösteriyor.",
+            "reading": "を",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "出ます",
+            "reading": "でます",
+            "romaji": "demasu",
+            "meaningTr": "çıkarım",
+            "note": "家を出ます evden çıkmak demek. Buradaki 家, içinde yaşadığın ve birazdan ayrıldığın yer."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Her sabah saat yedide evden çıkarım."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "駅",
+            "reading": "えき",
+            "romaji": "eki",
+            "meaningTr": "istasyon",
+            "note": "駅まで istasyona kadar demek. Yürüyüşün nerede bittiğini gösteriyor."
+          },
+          {
+            "surface": "まで",
+            "romaji": "made",
+            "meaningTr": "-e/-a kadar",
+            "note": "駅まで “istasyona kadar” demek. Yürüyüşün bittiği yer istasyon.",
+            "reading": "まで",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "歩きます",
+            "reading": "あるきます",
+            "romaji": "arukimasu",
+            "meaningTr": "yürürüm",
+            "note": "駅まで歩きます, trene binmeden önce istasyona yürüdüğünü anlatıyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "İstasyona kadar yürürüm."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "駅",
+            "reading": "えき",
+            "romaji": "eki",
+            "meaningTr": "istasyon",
+            "note": "駅で istasyonda demek. Trene bindiğin yeri söylüyorsun."
+          },
+          {
+            "surface": "で",
+            "romaji": "de",
+            "meaningTr": "-de/-da, ile",
+            "note": "駅で電車 derken で ile kurulan bağlantıya bak. İşin yapıldığı yeri gösteriyor. Bu örnekte hareketin olduğu nokta 駅.",
+            "reading": "で",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "電車",
+            "reading": "でんしゃ",
+            "romaji": "densha",
+            "meaningTr": "tren",
+            "note": "電車に乗ります trene binerim demek. Otobüs için バスに乗ります de."
+          },
+          {
+            "surface": "に",
+            "romaji": "ni",
+            "meaningTr": "-de/-da, -e/-a",
+            "note": "電車に乗ります derken に ile kurulan bağlantıya bak. Binilecek aracı gösteriyor. Otobüse binmek için バスに乗ります de.",
+            "reading": "に",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "乗ります",
+            "reading": "のります",
+            "romaji": "norimasu",
+            "meaningTr": "binerim",
+            "note": "Trene binmek için 電車に乗ります de. Otobüse geçersen 電車 yerine バス koy."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "İstasyonda trene binerim."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "朝",
+            "reading": "あさ",
+            "romaji": "asa",
+            "meaningTr": "sabah",
+            "note": "朝の電車 sabah treni demek. の iki sözcüğü bağlıyor."
+          },
+          {
+            "surface": "の",
+            "romaji": "no",
+            "meaningTr": "-ın/-in, -daki/-deki",
+            "note": "朝の電車 derken の ile kurulan bağlantıya bak. 朝 ile 電車 sözcüğünü bağlıyor. 電車 derken hangi yeri, zamanı ya da şeyi kastettiğini ilk parçadan anlıyorsun.",
+            "reading": "の",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "電車",
+            "reading": "でんしゃ",
+            "romaji": "densha",
+            "meaningTr": "tren",
+            "note": "朝の電車 derken treni günün saatiyle tarif ediyoruz."
+          },
+          {
+            "surface": "は",
+            "romaji": "wa",
+            "meaningTr": "konuyu belirtir",
+            "note": "は burada wa diye okunur. 駅は ile istasyonu konu edip ardından yerini sorabilirsin.",
+            "reading": "は",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "人",
+            "reading": "ひと",
+            "romaji": "hito",
+            "meaningTr": "insan, kişi",
+            "note": "人が多いです kelimesi kelimesine “insan çok” demek. Türkçede “kalabalık” diyoruz."
+          },
+          {
+            "surface": "が",
+            "romaji": "ga",
+            "meaningTr": "özneyi belirtir",
+            "note": "人が多いです derken kalabalık olan şeyin insan sayısı olduğunu 人が gösteriyor.",
+            "reading": "が",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "多い",
+            "reading": "おおい",
+            "romaji": "ōi",
+            "meaningTr": "çok, fazla",
+            "note": "人が多いです dersen orada çok insan olduğunu söylersin. Sabah trenindeki kalabalığı böyle tarif edebilirsin."
+          },
+          {
+            "surface": "です",
+            "romaji": "desu",
+            "meaningTr": "…dır, …dir",
+            "note": "アキです derken Aki adını kibarca söylüyor. Kendi adını başa koyup sen de deneyebilirsin.",
+            "reading": "です",
+            "legacyUnannotated": true
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Sabah treninde çok insan olur."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "電車",
+            "reading": "でんしゃ",
+            "romaji": "densha",
+            "meaningTr": "tren",
+            "note": "電車の中 trenin içi demek. の sonrasında iç kısmı söylüyoruz."
+          },
+          {
+            "surface": "の",
+            "romaji": "no",
+            "meaningTr": "-ın/-in, -daki/-deki",
+            "note": "電車の中 derken の ile kurulan bağlantıya bak. 電車 ile 中 sözcüğünü bağlıyor. 中 derken hangi yeri, zamanı ya da şeyi kastettiğini ilk parçadan anlıyorsun.",
+            "reading": "の",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "中",
+            "reading": "なか",
+            "romaji": "naka",
+            "meaningTr": "iç, içi",
+            "note": "中 “iç” demek. 電車の中で trende yapılan bir işi anlatır."
+          },
+          {
+            "surface": "で",
+            "romaji": "de",
+            "meaningTr": "-de/-da, ile",
+            "note": "中で本 derken で ile kurulan bağlantıya bak. İşin yapıldığı yeri gösteriyor. Bu örnekte hareketin olduğu nokta 中.",
+            "reading": "で",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "本",
+            "reading": "ほん",
+            "romaji": "hon",
+            "meaningTr": "kitap",
+            "note": "本を読みます kitap okurum demek. を ne okuduğunu gösteriyor."
+          },
+          {
+            "surface": "を",
+            "romaji": "o",
+            "meaningTr": "nesneyi veya geçilen yeri belirtir",
+            "note": "本を読みます derken を ile kurulan bağlantıya bak. Yapılan işten etkilenen şeyi gösteriyor. Bu cümlede 読みます fiilini 本 sözcüğüne bağlıyor.",
+            "reading": "を",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "読みます",
+            "reading": "よみます",
+            "romaji": "yomimasu",
+            "meaningTr": "okurum",
+            "note": "本を読みます kitap okumak demek. E-postaya geçince メールを読みます de."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Trende kitap okurum."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "八時",
+            "reading": "はちじ",
+            "romaji": "hachiji",
+            "meaningTr": "saat sekiz",
+            "note": "八時 saat sekiz. 八時に会社に着きます ile işe varış saatini söylüyorsun."
+          },
+          {
+            "surface": "に",
+            "romaji": "ni",
+            "meaningTr": "-de/-da, -e/-a",
+            "note": "八時に会社 derken に ile kurulan bağlantıya bak. “Ne zaman?” sorusunun cevabını veriyor. Bu cümlede olayın zamanını 八時 ile öğreniyoruz.",
+            "reading": "に",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "会社",
+            "reading": "かいしゃ",
+            "romaji": "kaisha",
+            "meaningTr": "şirket, iş yeri",
+            "note": "会社に着きます iş yerine varırım demek. に varış yerini gösteriyor."
+          },
+          {
+            "surface": "に",
+            "romaji": "ni",
+            "meaningTr": "-de/-da, -e/-a",
+            "note": "会社に着きます derken に ile kurulan bağlantıya bak. Gidilen yeri gösteriyor. Bu cümlede hedef 会社.",
+            "reading": "に",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "着きます",
+            "reading": "つきます",
+            "romaji": "tsukimasu",
+            "meaningTr": "varırım",
+            "note": "会社に着きます iş yerine varmak demek. Evden çıkış değil, yolculuğun sonu burada."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Saat sekizde şirkete varırım."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Yui evden saat kaçta çıkar?",
+        "optionsTr": [
+          "Sekizde",
+          "Yedide",
+          "Altıda"
+        ],
+        "answer": 1,
+        "feedbackTr": "七時に kısmında 七 yedi, 時 saat demek. Yui evden saat yedide çıkıyor.",
+        "evidence": 1
+      },
+      {
+        "promptTr": "Yui istasyona nasıl gider?",
+        "optionsTr": [
+          "Yürüyerek",
+          "Otobüsle",
+          "Bisikletle"
+        ],
+        "answer": 0,
+        "feedbackTr": "駅まで yürüyüşün son noktasını, 歩きます ise nasıl gittiğini söylüyor. Yui istasyona kadar yürüyor.",
+        "evidence": 2
+      },
+      {
+        "promptTr": "Yui trende ne yapar?",
+        "optionsTr": [
+          "Uyur.",
+          "Su içer.",
+          "Kitap okur."
+        ],
+        "answer": 2,
+        "feedbackTr": "本 kitap, 読みます okurum demek. İkisini 本を読みます diye birleştirince trende ne yaptığını bulabilirsin.",
+        "evidence": 5
+      }
+    ]
+  },
+  {
+    "id": "jp/convenience",
+    "title": "コンビニで",
+    "titleTr": "Markette",
+    "level": "N5",
+    "readTime": "2 dk",
+    "contextTr": "Ren yolda bir markete uğrayıp öğle yemeği alıyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "昼",
+            "reading": "ひる",
+            "romaji": "hiru",
+            "meaningTr": "öğle",
+            "note": "昼に öğle vakti demek. Sabah için 朝 kullanabilirsin."
+          },
+          {
+            "surface": "に",
+            "romaji": "ni",
+            "meaningTr": "-de/-da, -e/-a",
+            "note": "昼にコンビニ derken に ile kurulan bağlantıya bak. “Ne zaman?” sorusunun cevabını veriyor. Bu cümlede olayın zamanını 昼 ile öğreniyoruz.",
+            "reading": "に",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "コンビニ",
+            "romaji": "konbini",
+            "meaningTr": "küçük market",
+            "note": "コンビニ Japonya’da günlük ihtiyaçlarını alabileceğin küçük bir market.",
+            "reading": "コンビニ",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "へ",
+            "romaji": "e",
+            "meaningTr": "-e/-a doğru",
+            "note": "コンビニへ ile küçük markete doğru gittiğini söylüyorsun. Bu görevde へ harfi e diye okunur.",
+            "reading": "へ",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "行きます",
+            "reading": "いきます",
+            "romaji": "ikimasu",
+            "meaningTr": "giderim",
+            "note": "コンビニへ行きます, küçük markete gidiyorum demek. Aynı yapıda park için 公園へ行きます de."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Öğlen markete giderim."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "おにぎり",
+            "romaji": "onigiri",
+            "meaningTr": "pirinç topu",
+            "note": "おにぎり elde şekillendirilen bir pirinç topu. 二つ ile iki tane istiyorsun.",
+            "reading": "おにぎり",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "を",
+            "romaji": "o",
+            "meaningTr": "nesneyi veya geçilen yeri belirtir",
+            "note": "おにぎりを二つ derken を ile kurulan bağlantıya bak. Yapılan işten etkilenen şeyi gösteriyor. Bu cümlede 二つ fiilini おにぎり sözcüğüne bağlıyor.",
+            "reading": "を",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "二つ",
+            "reading": "ふたつ",
+            "romaji": "futatsu",
+            "meaningTr": "iki adet",
+            "note": "おにぎりを二つ derken iki pirinç topu alıyorsun. Tek bir tane alırsan 一つ de."
+          },
+          {
+            "surface": "買います",
+            "reading": "かいます",
+            "romaji": "kaimasu",
+            "meaningTr": "satın alırım",
+            "note": "おにぎりを買います, pirinç topunu satın aldığını anlatır. Neyi alacağını を öncesine koy."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "İki pirinç topu alırım."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "水",
+            "reading": "みず",
+            "romaji": "mizu",
+            "meaningTr": "su",
+            "note": "水も “su da” demek. も alışveriş listene bir şey daha ekliyor."
+          },
+          {
+            "surface": "も",
+            "romaji": "mo",
+            "meaningTr": "de/da, ayrıca",
+            "note": "水も買います derken suyu da alışveriş listene ekliyorsun. Aynı も, siparişte ケーキもください içinde duyulur.",
+            "reading": "も",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "買います",
+            "reading": "かいます",
+            "romaji": "kaimasu",
+            "meaningTr": "satın alırım",
+            "note": "おにぎりを買います, pirinç topunu satın aldığını anlatır. Neyi alacağını を öncesine koy."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Su da alırım."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "レジ",
+            "romaji": "reji",
+            "meaningTr": "kasa",
+            "note": "レジで kasada demek. Ödemeyi nerede yaptığını anlatıyor.",
+            "reading": "レジ",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "で",
+            "romaji": "de",
+            "meaningTr": "-de/-da, ile",
+            "note": "レジでお金 derken で ile kurulan bağlantıya bak. İşin yapıldığı yeri gösteriyor. Bu örnekte hareketin olduğu nokta レジ.",
+            "reading": "で",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "お金",
+            "reading": "おかね",
+            "romaji": "okane",
+            "meaningTr": "para",
+            "note": "お金を払います para öderim demek. お金 burada ödediğin şey."
+          },
+          {
+            "surface": "を",
+            "romaji": "o",
+            "meaningTr": "nesneyi veya geçilen yeri belirtir",
+            "note": "お金を払います derken を ile kurulan bağlantıya bak. Yapılan işten etkilenen şeyi gösteriyor. Bu cümlede 払います fiilini お金 sözcüğüne bağlıyor.",
+            "reading": "を",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "払います",
+            "reading": "はらいます",
+            "romaji": "haraimasu",
+            "meaningTr": "öderim",
+            "note": "レジでお金を払います, kasada ödeme yaptığını söylüyor. Ne ödendiğini お金を ile duyarız."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Kasada parayı öderim."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "近く",
+            "reading": "ちかく",
+            "romaji": "chikaku",
+            "meaningTr": "yakın, yakın çevre",
+            "note": "近くの公園 yakındaki park demek. 近く yakın çevreyi anlatıyor."
+          },
+          {
+            "surface": "の",
+            "romaji": "no",
+            "meaningTr": "-ın/-in, -daki/-deki",
+            "note": "近くの公園 derken の ile kurulan bağlantıya bak. 近く ile 公園 sözcüğünü bağlıyor. 公園 derken hangi yeri, zamanı ya da şeyi kastettiğini ilk parçadan anlıyorsun.",
+            "reading": "の",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "公園",
+            "reading": "こうえん",
+            "romaji": "kōen",
+            "meaningTr": "park",
+            "note": "公園へ parka doğru demek. へ giderken yönünü gösteriyor."
+          },
+          {
+            "surface": "へ",
+            "romaji": "e",
+            "meaningTr": "-e/-a doğru",
+            "note": "コンビニへ ile küçük markete doğru gittiğini söylüyorsun. Bu görevde へ harfi e diye okunur.",
+            "reading": "へ",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "行きます",
+            "reading": "いきます",
+            "romaji": "ikimasu",
+            "meaningTr": "giderim",
+            "note": "コンビニへ行きます, küçük markete gidiyorum demek. Aynı yapıda park için 公園へ行きます de."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Yakındaki parka giderim."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "公園",
+            "reading": "こうえん",
+            "romaji": "kōen",
+            "meaningTr": "park",
+            "note": "公園で parkta demek. Bu kez nereye gittiğini değil, nerede yediğini anlatıyorsun."
+          },
+          {
+            "surface": "で",
+            "romaji": "de",
+            "meaningTr": "-de/-da, ile",
+            "note": "公園でおにぎり derken で ile kurulan bağlantıya bak. İşin yapıldığı yeri gösteriyor. Bu örnekte hareketin olduğu nokta 公園.",
+            "reading": "で",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "おにぎり",
+            "romaji": "onigiri",
+            "meaningTr": "pirinç topu",
+            "note": "おにぎりを食べます pirinç topu yerim demek. を ne yediğini gösteriyor.",
+            "reading": "おにぎり",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "を",
+            "romaji": "o",
+            "meaningTr": "nesneyi veya geçilen yeri belirtir",
+            "note": "おにぎりを食べます derken を ile kurulan bağlantıya bak. Yapılan işten etkilenen şeyi gösteriyor. Bu cümlede 食べます fiilini おにぎり sözcüğüne bağlıyor.",
+            "reading": "を",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "食べます",
+            "reading": "たべます",
+            "romaji": "tabemasu",
+            "meaningTr": "yerim",
+            "note": "おにぎりを食べます derken ne yediğini başta söylüyorsun. Yerini eklemek için 公園で de."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Parkta pirinç toplarını yerim."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Ren kaç pirinç topu alır?",
+        "optionsTr": [
+          "Bir",
+          "Üç",
+          "İki"
+        ],
+        "answer": 2,
+        "feedbackTr": "おにぎり sonrasındaki 二つ iki tane demek. Sayıyı yiyeceğin adından sonra ara.",
+        "evidence": 2
+      },
+      {
+        "promptTr": "Ren başka ne alır?",
+        "optionsTr": [
+          "Su",
+          "Çay",
+          "Meyve suyu"
+        ],
+        "answer": 0,
+        "feedbackTr": "水も買います derken も “da” anlamı katıyor. Pirinç toplarının yanında su da alıyor.",
+        "evidence": 3
+      },
+      {
+        "promptTr": "Ren yemeğini nerede yer?",
+        "optionsTr": [
+          "Markette",
+          "Parkta",
+          "Ofiste"
+        ],
+        "answer": 1,
+        "feedbackTr": "公園で parkta demek. で sana yemeğin nerede yendiğini gösteriyor.",
+        "evidence": 6
+      }
+    ]
+  },
+  {
+    "id": "jp/cafe",
+    "title": "カフェの注文",
+    "titleTr": "Kafede Sipariş",
+    "level": "N5",
+    "readTime": "2 dk",
+    "contextTr": "Miki bir kafede içecek ve tatlı sipariş ediyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "駅",
+            "reading": "えき",
+            "romaji": "eki",
+            "meaningTr": "istasyon",
+            "note": "駅の前 istasyonun önü demek. Kafeyi bulmak için bu ipucunu kullan."
+          },
+          {
+            "surface": "の",
+            "romaji": "no",
+            "meaningTr": "-ın/-in, -daki/-deki",
+            "note": "駅の前 derken の ile kurulan bağlantıya bak. 駅 ile 前 sözcüğünü bağlıyor. 前 derken hangi yeri, zamanı ya da şeyi kastettiğini ilk parçadan anlıyorsun.",
+            "reading": "の",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "前",
+            "reading": "まえ",
+            "romaji": "mae",
+            "meaningTr": "ön",
+            "note": "駅の前 istasyonun önü demek. Örneğin 駅の前で会います dersen orada buluşursunuz."
+          },
+          {
+            "surface": "の",
+            "romaji": "no",
+            "meaningTr": "-ın/-in, -daki/-deki",
+            "note": "前のカフェ derken の ile kurulan bağlantıya bak. 前 ile カフェ sözcüğünü bağlıyor. カフェ derken hangi yeri, zamanı ya da şeyi kastettiğini ilk parçadan anlıyorsun.",
+            "reading": "の",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "カフェ",
+            "romaji": "kafe",
+            "meaningTr": "kafe",
+            "note": "カフェに入ります kafeye girerim demek. に içeri girdiğin yeri gösteriyor.",
+            "reading": "カフェ",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "に",
+            "romaji": "ni",
+            "meaningTr": "-de/-da, -e/-a",
+            "note": "カフェに入ります derken に ile kurulan bağlantıya bak. Gidilen yeri gösteriyor. Bu cümlede hedef カフェ.",
+            "reading": "に",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "入ります",
+            "reading": "はいります",
+            "romaji": "hairimasu",
+            "meaningTr": "girerim",
+            "note": "カフェに入ります, kapıdan girip artık kafenin içinde olduğunu anlatır."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "İstasyonun önündeki kafeye girerim."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "温かい",
+            "reading": "あたたかい",
+            "romaji": "atatakai",
+            "meaningTr": "sıcak",
+            "note": "温かいコーヒー sıcak kahve demek. Soğuk kahve isteyeceksen 冷たいコーヒー de."
+          },
+          {
+            "surface": "コーヒー",
+            "romaji": "kōhī",
+            "meaningTr": "kahve",
+            "note": "温かいコーヒー sıcak kahve demek. Sipariş verirken sonuna をください ekle.",
+            "reading": "コーヒー",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "を",
+            "romaji": "o",
+            "meaningTr": "nesneyi veya geçilen yeri belirtir",
+            "note": "コーヒーをください derken を ile kurulan bağlantıya bak. Yapılan işten etkilenen şeyi gösteriyor. Bu cümlede ください fiilini コーヒー sözcüğüne bağlıyor.",
+            "reading": "を",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "ください",
+            "romaji": "kudasai",
+            "meaningTr": "verin lütfen",
+            "note": "Bir şey sipariş ederken kahvenin arkasından をください de: コーヒーをください.",
+            "reading": "ください",
+            "legacyUnannotated": true
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Sıcak bir kahve lütfen."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "ケーキ",
+            "romaji": "kēki",
+            "meaningTr": "kek, pasta",
+            "note": "ケーキも pasta da demek. も kahveye bir sipariş daha ekliyor.",
+            "reading": "ケーキ",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "も",
+            "romaji": "mo",
+            "meaningTr": "de/da, ayrıca",
+            "note": "水も買います derken suyu da alışveriş listene ekliyorsun. Aynı も, siparişte ケーキもください içinde duyulur.",
+            "reading": "も",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "一つ",
+            "reading": "ひとつ",
+            "romaji": "hitotsu",
+            "meaningTr": "bir adet",
+            "note": "Bir tane isterken 一つ işine yarar. Kek siparişinde ケーキを一つください diyebilirsin."
+          },
+          {
+            "surface": "ください",
+            "romaji": "kudasai",
+            "meaningTr": "verin lütfen",
+            "note": "Bir şey sipariş ederken kahvenin arkasından をください de: コーヒーをください.",
+            "reading": "ください",
+            "legacyUnannotated": true
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Bir dilim kek de lütfen."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "ケーキ",
+            "romaji": "kēki",
+            "meaningTr": "kek, pasta",
+            "note": "ケーキは derken fiyatını söyleyeceğin şeyi öne çıkarıyorsun.",
+            "reading": "ケーキ",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "は",
+            "romaji": "wa",
+            "meaningTr": "konuyu belirtir",
+            "note": "は burada wa diye okunur. 駅は ile istasyonu konu edip ardından yerini sorabilirsin.",
+            "reading": "は",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "三百",
+            "reading": "さんびゃく",
+            "romaji": "sanbyaku",
+            "meaningTr": "üç yüz",
+            "note": "百 burada “byaku” diye okunur."
+          },
+          {
+            "surface": "円",
+            "reading": "えん",
+            "romaji": "en",
+            "meaningTr": "yen",
+            "note": "円 Japonya’nın para birimi. 三百円 görürsen fiyat üç yüz yen."
+          },
+          {
+            "surface": "です",
+            "romaji": "desu",
+            "meaningTr": "…dır, …dir",
+            "note": "アキです derken Aki adını kibarca söylüyor. Kendi adını başa koyup sen de deneyebilirsin.",
+            "reading": "です",
+            "legacyUnannotated": true
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Kek üç yüz yen."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "窓",
+            "reading": "まど",
+            "romaji": "mado",
+            "meaningTr": "pencere",
+            "note": "窓の近く pencerenin yakını demek. 窓 pencereyi gösteriyor."
+          },
+          {
+            "surface": "の",
+            "romaji": "no",
+            "meaningTr": "-ın/-in, -daki/-deki",
+            "note": "窓の近く derken の ile kurulan bağlantıya bak. 窓 ile 近く sözcüğünü bağlıyor. 近く derken hangi yeri, zamanı ya da şeyi kastettiğini ilk parçadan anlıyorsun.",
+            "reading": "の",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "近く",
+            "reading": "ちかく",
+            "romaji": "chikaku",
+            "meaningTr": "yakın, yakın çevre",
+            "note": "近くに座ります yakınına otururum demek. Neyin yakını? Burada pencerenin."
+          },
+          {
+            "surface": "に",
+            "romaji": "ni",
+            "meaningTr": "-de/-da, -e/-a",
+            "note": "近くに座ります derken に ile kurulan bağlantıya bak. Bir yer ya da konum gösteriyor. Burada 近く sözü nerede olduğunu anlatıyor.",
+            "reading": "に",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "座ります",
+            "reading": "すわります",
+            "romaji": "suwarimasu",
+            "meaningTr": "otururum",
+            "note": "窓の近くに座ります, pencereye yakın bir yere oturduğunu söylüyor. Bir sandalyeyi göstermek istersen ここに座ります de."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Pencerenin yakınına otururum."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "コーヒー",
+            "romaji": "kōhī",
+            "meaningTr": "kahve",
+            "note": "コーヒーを飲みます kahve içerim demek. Çay için お茶を飲みます de.",
+            "reading": "コーヒー",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "を",
+            "romaji": "o",
+            "meaningTr": "nesneyi veya geçilen yeri belirtir",
+            "note": "コーヒーを飲みます derken を ile kurulan bağlantıya bak. Yapılan işten etkilenen şeyi gösteriyor. Bu cümlede 飲みます fiilini コーヒー sözcüğüne bağlıyor.",
+            "reading": "を",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "飲みます",
+            "reading": "のみます",
+            "romaji": "nomimasu",
+            "meaningTr": "içerim",
+            "note": "コーヒーを飲みます kahve içtiğini anlatıyor. Çayı seçersen コーヒー yerine お茶 koy."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Kahvemi içerim."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Kafe nerede?",
+        "optionsTr": [
+          "İstasyonun önünde",
+          "Parkın içinde",
+          "Okulun arkasında"
+        ],
+        "answer": 0,
+        "feedbackTr": "駅 istasyon, 前 ön demek. 駅の前 ikisini birleştiriyor. Kafe istasyonun önünde.",
+        "evidence": 1
+      },
+      {
+        "promptTr": "Miki nasıl bir kahve ister?",
+        "optionsTr": [
+          "Soğuk",
+          "Sütlü",
+          "Sıcak"
+        ],
+        "answer": 2,
+        "feedbackTr": "コーヒー öncesindeki 温かい sözcüğüne bak. Kahvenin sıcak olduğunu oradan anlıyoruz.",
+        "evidence": 2
+      },
+      {
+        "promptTr": "Kek kaç yen tutar?",
+        "optionsTr": [
+          "Yüz",
+          "Üç yüz",
+          "Beş yüz"
+        ],
+        "answer": 1,
+        "feedbackTr": "三百円 içindeki 三 üç, 百 yüz, 円 ise yen demek. Pasta üç yüz yen.",
+        "evidence": 4
+      }
+    ]
+  },
+  {
+    "id": "jp/introductions",
+    "title": "はじめまして",
+    "titleTr": "Tanıştığımıza Memnun Oldum",
+    "level": "N5",
+    "readTime": "2 dk",
+    "contextTr": "Emre bir Japonca dersinde Aki ile tanışıyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "はじめまして",
+            "romaji": "hajimemashite",
+            "meaningTr": "tanıştığımıza memnun oldum",
+            "note": "Birini ilk kez gördüğünde はじめまして ile başlayabilirsin. Sonra 私は…です diyerek adını söyle.",
+            "reading": "はじめまして",
+            "legacyUnannotated": true
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Tanıştığımıza memnun oldum."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "私",
+            "reading": "わたし",
+            "romaji": "watashi",
+            "meaningTr": "ben",
+            "note": "私, kendinden söz ederken “ben” demek. Adını tanıtırken 私は…です diye başlayabilirsin."
+          },
+          {
+            "surface": "は",
+            "romaji": "wa",
+            "meaningTr": "konuyu belirtir",
+            "note": "は burada wa diye okunur. 駅は ile istasyonu konu edip ardından yerini sorabilirsin.",
+            "reading": "は",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "エムレ",
+            "romaji": "Emure",
+            "meaningTr": "Emre",
+            "note": "Emre’nin adı Japoncada エムレ diye yazılıyor. Kendi adını söylerken de 私は ile başlayabilirsin.",
+            "reading": "エムレ",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "です",
+            "romaji": "desu",
+            "meaningTr": "…dır, …dir",
+            "note": "アキです derken Aki adını kibarca söylüyor. Kendi adını başa koyup sen de deneyebilirsin.",
+            "reading": "です",
+            "legacyUnannotated": true
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Ben Emre."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "トルコ",
+            "romaji": "Toruko",
+            "meaningTr": "Türkiye",
+            "note": "トルコ, Türkiye’nin Japonca adı. Nereden geldiğini anlatırken トルコから来ました de.",
+            "reading": "トルコ",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "から",
+            "romaji": "kara",
+            "meaningTr": "-den/-dan",
+            "note": "トルコから “Türkiye’den” demek. Emre’nin nereden geldiğini から sayesinde öğreniyoruz.",
+            "reading": "から",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "来ました",
+            "reading": "きました",
+            "romaji": "kimashita",
+            "meaningTr": "geldim",
+            "note": "トルコから来ました derken Türkiye’den geldiğini söylüyorsun. 来ました geçmişteki gelişi anlatır."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Türkiye’den geldim."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "私",
+            "reading": "わたし",
+            "romaji": "watashi",
+            "meaningTr": "ben",
+            "note": "私, kendinden söz ederken “ben” demek. Adını tanıtırken 私は…です diye başlayabilirsin."
+          },
+          {
+            "surface": "は",
+            "romaji": "wa",
+            "meaningTr": "konuyu belirtir",
+            "note": "は burada wa diye okunur. 駅は ile istasyonu konu edip ardından yerini sorabilirsin.",
+            "reading": "は",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "アキ",
+            "romaji": "Aki",
+            "meaningTr": "Aki",
+            "note": "Aki kendi adını söylüyor. Yerine kendi adını koyup 私は…です ile tanışabilirsin.",
+            "reading": "アキ",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "です",
+            "romaji": "desu",
+            "meaningTr": "…dır, …dir",
+            "note": "アキです derken Aki adını kibarca söylüyor. Kendi adını başa koyup sen de deneyebilirsin.",
+            "reading": "です",
+            "legacyUnannotated": true
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Ben Aki."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "東京",
+            "reading": "とうきょう",
+            "romaji": "Tōkyō",
+            "meaningTr": "Tokyo",
+            "note": "東京, Aki’nin yaşadığı şehir. Sen de şehir adından sonra に住んでいます getirip nerede yaşadığını söyleyebilirsin."
+          },
+          {
+            "surface": "に",
+            "romaji": "ni",
+            "meaningTr": "-de/-da, -e/-a",
+            "note": "東京に住んでいます derken に ile kurulan bağlantıya bak. Bir yer ya da konum gösteriyor. Burada 東京 sözü nerede olduğunu anlatıyor.",
+            "reading": "に",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "住んでいます",
+            "reading": "すんでいます",
+            "romaji": "sunde imasu",
+            "meaningTr": "yaşıyorum, oturuyorum",
+            "note": "東京に住んでいます, şu anda Tokyo’da yaşadığını söylüyor. Şehir değişirse 東京 yerine yeni yeri koy."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Tokyo’da yaşıyorum."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "よろしく",
+            "romaji": "yoroshiku",
+            "meaningTr": "iyi ilişkiler dileyen söz",
+            "note": "Tanışmanın sonunda よろしくお願いします dersin. Türkçede vedalaşmadan önce sıcakça “Tanıştığımıza sevindim” demeye benzer.",
+            "reading": "よろしく",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "お願いします",
+            "reading": "おねがいします",
+            "romaji": "onegaishimasu",
+            "meaningTr": "rica ederim, lütfen",
+            "note": "よろしくお願いします ifadesiyle tanışma cümlesini sıcak ve kibar bir şekilde kapatabilirsin."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Tanıştığımıza memnun oldum."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Emre nereden geliyor?",
+        "optionsTr": [
+          "Japonya’dan",
+          "Türkiye’den",
+          "İngiltere’den"
+        ],
+        "answer": 1,
+        "feedbackTr": "トルコから derken から nereden geldiğini anlatıyor. Emre Türkiye’den geliyor.",
+        "evidence": 3
+      },
+      {
+        "promptTr": "Tokyo’da kim yaşıyor?",
+        "optionsTr": [
+          "Aki",
+          "Emre",
+          "Miki"
+        ],
+        "answer": 0,
+        "feedbackTr": "東京に住んでいます içindeki 住んでいます yaşadığı yeri anlatıyor. Aki’nin şehri Tokyo.",
+        "evidence": 5
+      },
+      {
+        "promptTr": "Bu konuşma hangi durumda geçiyor?",
+        "optionsTr": [
+          "Hesap öderken",
+          "Yol sorarken",
+          "İlk kez tanışırken"
+        ],
+        "answer": 2,
+        "feedbackTr": "はじめまして ilk kez tanışırken söylenir. Konuşmayı よろしくお願いします ile kibarca tamamlayabilirsin.",
+        "evidence": 1
+      }
+    ]
+  },
+  {
+    "id": "jp/directions",
+    "title": "道を聞く",
+    "titleTr": "Yol Sormak",
+    "level": "N5",
+    "readTime": "2 dk",
+    "contextTr": "Hana istasyonu bulmak için birine yol soruyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "すみません",
+            "romaji": "sumimasen",
+            "meaningTr": "affedersiniz",
+            "note": "Birine yol sorarken önce すみません diyebilirsin. Türkçedeki “Affedersiniz, bir şey sorabilir miyim?” gibi.",
+            "reading": "すみません",
+            "legacyUnannotated": true
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Affedersiniz."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "駅",
+            "reading": "えき",
+            "romaji": "eki",
+            "meaningTr": "istasyon",
+            "note": "駅はどこですか istasyon nerede demek. 駅 yerine ホテル koyup oteli sorabilirsin."
+          },
+          {
+            "surface": "は",
+            "romaji": "wa",
+            "meaningTr": "konuyu belirtir",
+            "note": "は burada wa diye okunur. 駅は ile istasyonu konu edip ardından yerini sorabilirsin.",
+            "reading": "は",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "どこ",
+            "romaji": "doko",
+            "meaningTr": "nerede, nereye",
+            "note": "駅はどこですか derken istasyonun yerini soruyorsun. Aradığın yer otelse ホテルはどこですか de.",
+            "reading": "どこ",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "です",
+            "romaji": "desu",
+            "meaningTr": "…dır, …dir",
+            "note": "アキです derken Aki adını kibarca söylüyor. Kendi adını başa koyup sen de deneyebilirsin.",
+            "reading": "です",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "か",
+            "romaji": "ka",
+            "meaningTr": "soru eki",
+            "note": "駅はどこですか sorusunda en sondaki か, cümleyi bir soruya çeviriyor.",
+            "reading": "か",
+            "legacyUnannotated": true
+          }
+        ],
+        "ending": "。",
+        "translationTr": "İstasyon nerede?"
+      },
+      {
+        "tokens": [
+          {
+            "surface": "この",
+            "romaji": "kono",
+            "meaningTr": "bu",
+            "note": "この道 “bu yol” demek. この derken ardından gösterdiğin şeyi de söyle.",
+            "reading": "この",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "道",
+            "reading": "みち",
+            "romaji": "michi",
+            "meaningTr": "yol",
+            "note": "この道を bu yolu izleyerek demek. を burada ilerlediğin güzergâhı gösteriyor."
+          },
+          {
+            "surface": "を",
+            "romaji": "o",
+            "meaningTr": "nesneyi veya geçilen yeri belirtir",
+            "note": "道をまっすぐ derken を ile kurulan bağlantıya bak. Burada takip edilen yolu gösteriyor. この道をまっすぐ行ってください, bu yolda dümdüz ilerlemeni istiyor.",
+            "reading": "を",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "まっすぐ",
+            "romaji": "massugu",
+            "meaningTr": "dümdüz",
+            "note": "まっすぐ行ってください “dümdüz gidin” demek. Karşındaki kişiye dönmeden ilerlemesini söylüyorsun.",
+            "reading": "まっすぐ",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "行ってください",
+            "reading": "いってください",
+            "romaji": "itte kudasai",
+            "meaningTr": "gidin lütfen",
+            "note": "まっすぐ行ってください derken karşıdakinden düz devam etmesini istiyorsun."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Bu yolda dümdüz gidin lütfen."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "銀行",
+            "reading": "ぎんこう",
+            "romaji": "ginkō",
+            "meaningTr": "banka",
+            "note": "銀行の前 bankanın önü demek. Döneceğin noktayı tarif ediyor."
+          },
+          {
+            "surface": "の",
+            "romaji": "no",
+            "meaningTr": "-ın/-in, -daki/-deki",
+            "note": "銀行の前 derken の ile kurulan bağlantıya bak. 銀行 ile 前 sözcüğünü bağlıyor. 前 derken hangi yeri, zamanı ya da şeyi kastettiğini ilk parçadan anlıyorsun.",
+            "reading": "の",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "前",
+            "reading": "まえ",
+            "romaji": "mae",
+            "meaningTr": "ön",
+            "note": "駅の前 istasyonun önü demek. Örneğin 駅の前で会います dersen orada buluşursunuz."
+          },
+          {
+            "surface": "で",
+            "romaji": "de",
+            "meaningTr": "-de/-da, ile",
+            "note": "前で右 derken で ile kurulan bağlantıya bak. İşin yapıldığı yeri gösteriyor. Bu örnekte hareketin olduğu nokta 前.",
+            "reading": "で",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "右",
+            "reading": "みぎ",
+            "romaji": "migi",
+            "meaningTr": "sağ",
+            "note": "右に曲がります sağa dönerim demek. Sol için 左 de."
+          },
+          {
+            "surface": "に",
+            "romaji": "ni",
+            "meaningTr": "-de/-da, -e/-a",
+            "note": "右に曲がってください derken に ile kurulan bağlantıya bak. Dönüş yönü 右. Sola dönmen gerekirse 左に曲がってください de.",
+            "reading": "に",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "曲がってください",
+            "reading": "まがってください",
+            "romaji": "magatte kudasai",
+            "meaningTr": "dönün lütfen",
+            "note": "右に曲がってください “sağa dönün lütfen”. Sola yönlendirmek istiyorsan 右 yerine 左 koy."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Bankanın önünden sağa dönün lütfen."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "駅",
+            "reading": "えき",
+            "romaji": "eki",
+            "meaningTr": "istasyon",
+            "note": "駅は ile konuya dönüyoruz. Şimdi istasyonun yerini öğreneceğiz."
+          },
+          {
+            "surface": "は",
+            "romaji": "wa",
+            "meaningTr": "konuyu belirtir",
+            "note": "は burada wa diye okunur. 駅は ile istasyonu konu edip ardından yerini sorabilirsin.",
+            "reading": "は",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "右",
+            "reading": "みぎ",
+            "romaji": "migi",
+            "meaningTr": "sağ",
+            "note": "右にあります sağda bulunuyor demek. Burada 右 yön yerine konumu gösteriyor."
+          },
+          {
+            "surface": "に",
+            "romaji": "ni",
+            "meaningTr": "-de/-da, -e/-a",
+            "note": "右にあります derken に ile kurulan bağlantıya bak. Bir yer ya da konum gösteriyor. Burada 右 sözü nerede olduğunu anlatıyor.",
+            "reading": "に",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "あります",
+            "romaji": "arimasu",
+            "meaningTr": "var, bulunur",
+            "note": "駅は右にあります dediğinde istasyonun nerede olduğunu tarif ediyorsun. Bir bina için あります doğal.",
+            "reading": "あります",
+            "legacyUnannotated": true
+          }
+        ],
+        "ending": "。",
+        "translationTr": "İstasyon sağda."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "ありがとう",
+            "romaji": "arigatō",
+            "meaningTr": "teşekkür ederim",
+            "note": "Yardım aldığında yakın birine ありがとう, daha kibar bir ortamda ありがとうございます de.",
+            "reading": "ありがとう",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "ございます",
+            "romaji": "gozaimasu",
+            "meaningTr": "kibarlık katan kalıp",
+            "note": "ありがとう tek başına samimi. Bir yabancıya teşekkür ederken ございます ekleyip ありがとうございます de.",
+            "reading": "ございます",
+            "legacyUnannotated": true
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Çok teşekkür ederim."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Hana nereyi arıyor?",
+        "optionsTr": [
+          "Bankayı",
+          "İstasyonu",
+          "Kafeyi"
+        ],
+        "answer": 1,
+        "feedbackTr": "どこ nerede demek. 駅は hangi yerin sorulduğunu gösteriyor. Aranan yer istasyon.",
+        "evidence": 2
+      },
+      {
+        "promptTr": "Hana bankanın önünde hangi yöne döner?",
+        "optionsTr": [
+          "Sola",
+          "Geriye",
+          "Sağa"
+        ],
+        "answer": 2,
+        "feedbackTr": "右 sağ demek. 右に曲がってください duyarsan sağa dön. Sola dönmek için 左 kullanılır.",
+        "evidence": 4
+      },
+      {
+        "promptTr": "Hana konuşmanın sonunda ne yapar?",
+        "optionsTr": [
+          "Teşekkür eder.",
+          "Saati sorar.",
+          "Özür diler."
+        ],
+        "answer": 0,
+        "feedbackTr": "ありがとうございます yardım aldıktan sonra söyleyebileceğin kibar bir teşekkür.",
+        "evidence": 6
+      }
+    ]
+  },
+  {
+    "id": "jp/weekend",
+    "title": "週末の予定",
+    "titleTr": "Hafta Sonu Planı",
+    "level": "N5",
+    "readTime": "2 dk",
+    "contextTr": "Sora hafta sonu planlarını anlatıyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "土曜日",
+            "reading": "どようび",
+            "romaji": "doyōbi",
+            "meaningTr": "cumartesi",
+            "note": "土曜日 cumartesi. 土曜日に友達と会います diye hafta sonu planından söz edebilirsin."
+          },
+          {
+            "surface": "に",
+            "romaji": "ni",
+            "meaningTr": "-de/-da, -e/-a",
+            "note": "土曜日に友達 derken に ile kurulan bağlantıya bak. “Ne zaman?” sorusunun cevabını veriyor. Bu cümlede olayın zamanını 土曜日 ile öğreniyoruz.",
+            "reading": "に",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "友達",
+            "reading": "ともだち",
+            "romaji": "tomodachi",
+            "meaningTr": "arkadaş",
+            "note": "友達と arkadaşımla demek. と kiminle buluştuğunu gösteriyor."
+          },
+          {
+            "surface": "と",
+            "romaji": "to",
+            "meaningTr": "ile",
+            "note": "友達と会います derken 友達と kiminle buluştuğunu söylüyor. Kardeşinle buluşursan 妹と会います de.",
+            "reading": "と",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "会います",
+            "reading": "あいます",
+            "romaji": "aimasu",
+            "meaningTr": "buluşurum, görüşürüm",
+            "note": "友達と会います “arkadaşımla buluşurum” demek. Buluşma noktasını 駅の前で ile ekleyebilirsin."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Cumartesi bir arkadaşımla buluşurum."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "十時",
+            "reading": "じゅうじ",
+            "romaji": "jūji",
+            "meaningTr": "saat on",
+            "note": "十時 saat on. Arkadaşla yapılan buluşma 十時に, yani saat onda."
+          },
+          {
+            "surface": "に",
+            "romaji": "ni",
+            "meaningTr": "-de/-da, -e/-a",
+            "note": "十時に駅 derken に ile kurulan bağlantıya bak. “Ne zaman?” sorusunun cevabını veriyor. Bu cümlede olayın zamanını 十時 ile öğreniyoruz.",
+            "reading": "に",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "駅",
+            "reading": "えき",
+            "romaji": "eki",
+            "meaningTr": "istasyon",
+            "note": "駅の前で istasyonun önünde demek. Buluşma noktasını böyle tarif edebilirsin."
+          },
+          {
+            "surface": "の",
+            "romaji": "no",
+            "meaningTr": "-ın/-in, -daki/-deki",
+            "note": "駅の前 derken の ile kurulan bağlantıya bak. 駅 ile 前 sözcüğünü bağlıyor. 前 derken hangi yeri, zamanı ya da şeyi kastettiğini ilk parçadan anlıyorsun.",
+            "reading": "の",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "前",
+            "reading": "まえ",
+            "romaji": "mae",
+            "meaningTr": "ön",
+            "note": "駅の前 istasyonun önü demek. Örneğin 駅の前で会います dersen orada buluşursunuz."
+          },
+          {
+            "surface": "で",
+            "romaji": "de",
+            "meaningTr": "-de/-da, ile",
+            "note": "前で会います derken で ile kurulan bağlantıya bak. İşin yapıldığı yeri gösteriyor. Bu örnekte hareketin olduğu nokta 前.",
+            "reading": "で",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "会います",
+            "reading": "あいます",
+            "romaji": "aimasu",
+            "meaningTr": "buluşurum, görüşürüm",
+            "note": "友達と会います “arkadaşımla buluşurum” demek. Buluşma noktasını 駅の前で ile ekleyebilirsin."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Saat onda istasyonun önünde buluşuruz."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "いっしょに",
+            "romaji": "issho ni",
+            "meaningTr": "birlikte",
+            "note": "いっしょに映画を見ます, tek başına değil arkadaşınla film izlediğini söylüyor.",
+            "reading": "いっしょに",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "映画",
+            "reading": "えいが",
+            "romaji": "eiga",
+            "meaningTr": "film",
+            "note": "映画を見ます film izlerim demek. 映画 gördüğün şeyin bir film olduğunu söylüyor."
+          },
+          {
+            "surface": "を",
+            "romaji": "o",
+            "meaningTr": "nesneyi veya geçilen yeri belirtir",
+            "note": "映画を見ます derken を ile kurulan bağlantıya bak. Yapılan işten etkilenen şeyi gösteriyor. Bu cümlede 見ます fiilini 映画 sözcüğüne bağlıyor.",
+            "reading": "を",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "見ます",
+            "reading": "みます",
+            "romaji": "mimasu",
+            "meaningTr": "bakarım, izlerim",
+            "note": "メニューを見ます menüye bakmak. 映画を見ます dersen bu kez bir filmi izliyorsun."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Birlikte film izleriz."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "それから",
+            "romaji": "sorekara",
+            "meaningTr": "ondan sonra",
+            "note": "Filmden sonra ramen yediklerini それから ile öğreniyoruz. Bu söz bizi sıradaki işe götürüyor.",
+            "reading": "それから",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "ラーメン",
+            "romaji": "rāmen",
+            "meaningTr": "ramen",
+            "note": "ラーメン sıcak et suyu veya sebze suyuyla sunulan bir erişte yemeği.",
+            "reading": "ラーメン",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "を",
+            "romaji": "o",
+            "meaningTr": "nesneyi veya geçilen yeri belirtir",
+            "note": "ラーメンを食べます derken を ile kurulan bağlantıya bak. Yapılan işten etkilenen şeyi gösteriyor. Bu cümlede 食べます fiilini ラーメン sözcüğüne bağlıyor.",
+            "reading": "を",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "食べます",
+            "reading": "たべます",
+            "romaji": "tabemasu",
+            "meaningTr": "yerim",
+            "note": "おにぎりを食べます derken ne yediğini başta söylüyorsun. Yerini eklemek için 公園で de."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Ondan sonra ramen yeriz."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "日曜日",
+            "reading": "にちようび",
+            "romaji": "nichiyōbi",
+            "meaningTr": "pazar",
+            "note": "日曜日 pazar. Burada dinlenme günü; 日曜日は家で休みます derken pazarın planını söylüyorsun."
+          },
+          {
+            "surface": "は",
+            "romaji": "wa",
+            "meaningTr": "konuyu belirtir",
+            "note": "は burada wa diye okunur. 駅は ile istasyonu konu edip ardından yerini sorabilirsin.",
+            "reading": "は",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "家",
+            "reading": "いえ",
+            "romaji": "ie",
+            "meaningTr": "ev",
+            "note": "家で evde demek. Dinlendiğin yeri söylüyorsun."
+          },
+          {
+            "surface": "で",
+            "romaji": "de",
+            "meaningTr": "-de/-da, ile",
+            "note": "家で休みます derken で ile kurulan bağlantıya bak. İşin yapıldığı yeri gösteriyor. Bu örnekte hareketin olduğu nokta 家.",
+            "reading": "で",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "休みます",
+            "reading": "やすみます",
+            "romaji": "yasumimasu",
+            "meaningTr": "dinlenirim",
+            "note": "家で休みます, evde dinlendiğini söylüyor. Pazar planını anlatırken çok doğal."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Pazar günü evde dinlenirim."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "夜",
+            "reading": "よる",
+            "romaji": "yoru",
+            "meaningTr": "akşam, gece",
+            "note": "夜に gece vakti demek. Gece yaptığın bir işi böyle anlatabilirsin."
+          },
+          {
+            "surface": "に",
+            "romaji": "ni",
+            "meaningTr": "-de/-da, -e/-a",
+            "note": "夜に日本語 derken に ile kurulan bağlantıya bak. “Ne zaman?” sorusunun cevabını veriyor. Bu cümlede olayın zamanını 夜 ile öğreniyoruz.",
+            "reading": "に",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "日本語",
+            "reading": "にほんご",
+            "romaji": "nihongo",
+            "meaningTr": "Japonca",
+            "note": "日本語 Japonca demek. Burada çalıştığın dil; Japonca anlamak için 日本語が分かります de."
+          },
+          {
+            "surface": "を",
+            "romaji": "o",
+            "meaningTr": "nesneyi veya geçilen yeri belirtir",
+            "note": "日本語を勉強します derken を ile kurulan bağlantıya bak. Yapılan işten etkilenen şeyi gösteriyor. Bu cümlede 勉強します fiilini 日本語 sözcüğüne bağlıyor.",
+            "reading": "を",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "勉強します",
+            "reading": "べんきょうします",
+            "romaji": "benkyō shimasu",
+            "meaningTr": "ders çalışırım",
+            "note": "日本語を勉強します dersen Japonca çalıştığını söylersin. Türkçe çalışmak için トルコ語を勉強します de."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Akşam Japonca çalışırım."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Sora ve arkadaşı saat kaçta buluşur?",
+        "optionsTr": [
+          "Onda",
+          "Dokuzda",
+          "On birde"
+        ],
+        "answer": 0,
+        "feedbackTr": "十時に ifadesinde 十 on, 時 saat demek. Buluşma saat onda.",
+        "evidence": 2
+      },
+      {
+        "promptTr": "Filmden sonra ne yerler?",
+        "optionsTr": [
+          "Pilav",
+          "Ramen",
+          "Kek"
+        ],
+        "answer": 1,
+        "feedbackTr": "それから “ondan sonra” demek. Filmin ardından ne yaptıklarını ラーメンを食べます kısmında görebilirsin.",
+        "evidence": 4
+      },
+      {
+        "promptTr": "Sora pazar günü nerede dinlenir?",
+        "optionsTr": [
+          "İstasyonda",
+          "Sinemada",
+          "Evde"
+        ],
+        "answer": 2,
+        "feedbackTr": "家で dinlendiği yeri, 休みます ise yaptığı işi anlatıyor. Pazar günü evde dinleniyor.",
+        "evidence": 5
+      }
+    ]
+  },
+  {
+    "id": "jp/restaurant",
+    "title": "レストランで",
+    "titleTr": "Restoranda",
+    "level": "N5",
+    "readTime": "2 dk",
+    "contextTr": "Nao ve arkadaşı bir restoranda öğle yemeği yiyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "友達",
+            "reading": "ともだち",
+            "romaji": "tomodachi",
+            "meaningTr": "arkadaş",
+            "note": "友達と arkadaşımla demek. Tek başına gidersen 一人で diyebilirsin."
+          },
+          {
+            "surface": "と",
+            "romaji": "to",
+            "meaningTr": "ile",
+            "note": "友達と会います derken 友達と kiminle buluştuğunu söylüyor. Kardeşinle buluşursan 妹と会います de.",
+            "reading": "と",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "レストラン",
+            "romaji": "resutoran",
+            "meaningTr": "restoran",
+            "note": "レストランへ restorana doğru demek. へ gideceğin yeri gösteriyor.",
+            "reading": "レストラン",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "へ",
+            "romaji": "e",
+            "meaningTr": "-e/-a doğru",
+            "note": "コンビニへ ile küçük markete doğru gittiğini söylüyorsun. Bu görevde へ harfi e diye okunur.",
+            "reading": "へ",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "行きます",
+            "reading": "いきます",
+            "romaji": "ikimasu",
+            "meaningTr": "giderim",
+            "note": "コンビニへ行きます, küçük markete gidiyorum demek. Aynı yapıda park için 公園へ行きます de."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Arkadaşımla restorana giderim."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "メニュー",
+            "romaji": "menyū",
+            "meaningTr": "menü",
+            "note": "メニューを見ます menüye bakarım demek. Sipariş vermeden önce kullanabilirsin.",
+            "reading": "メニュー",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "を",
+            "romaji": "o",
+            "meaningTr": "nesneyi veya geçilen yeri belirtir",
+            "note": "メニューを見ます derken を ile kurulan bağlantıya bak. Yapılan işten etkilenen şeyi gösteriyor. Bu cümlede 見ます fiilini メニュー sözcüğüne bağlıyor.",
+            "reading": "を",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "見ます",
+            "reading": "みます",
+            "romaji": "mimasu",
+            "meaningTr": "bakarım, izlerim",
+            "note": "メニューを見ます menüye bakmak. 映画を見ます dersen bu kez bir filmi izliyorsun."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Menüye bakarım."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "私",
+            "reading": "わたし",
+            "romaji": "watashi",
+            "meaningTr": "ben",
+            "note": "私, kendinden söz ederken “ben” demek. Adını tanıtırken 私は…です diye başlayabilirsin."
+          },
+          {
+            "surface": "は",
+            "romaji": "wa",
+            "meaningTr": "konuyu belirtir",
+            "note": "は burada wa diye okunur. 駅は ile istasyonu konu edip ardından yerini sorabilirsin.",
+            "reading": "は",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "カレー",
+            "romaji": "karē",
+            "meaningTr": "köri",
+            "note": "カレーを注文します köri sipariş ederim demek. Sevdiğin yemeği カレー yerine koyabilirsin.",
+            "reading": "カレー",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "を",
+            "romaji": "o",
+            "meaningTr": "nesneyi veya geçilen yeri belirtir",
+            "note": "カレーを注文します derken を ile kurulan bağlantıya bak. Yapılan işten etkilenen şeyi gösteriyor. Bu cümlede 注文します fiilini カレー sözcüğüne bağlıyor.",
+            "reading": "を",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "注文します",
+            "reading": "ちゅうもんします",
+            "romaji": "chūmon shimasu",
+            "meaningTr": "sipariş ederim",
+            "note": "カレーを注文します diyerek köri sipariş ettiğini söylüyorsun. Udon için カレー yerine うどん koy."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Ben köri sipariş ederim."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "友達",
+            "reading": "ともだち",
+            "romaji": "tomodachi",
+            "meaningTr": "arkadaş",
+            "note": "友達は derken sözü arkadaşına getiriyorsun. Sırada onun siparişi var."
+          },
+          {
+            "surface": "は",
+            "romaji": "wa",
+            "meaningTr": "konuyu belirtir",
+            "note": "は burada wa diye okunur. 駅は ile istasyonu konu edip ardından yerini sorabilirsin.",
+            "reading": "は",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "うどん",
+            "romaji": "udon",
+            "meaningTr": "udon, kalın erişte",
+            "note": "うどん kalın buğday eriştesi. Siparişte うどんをください diyebilirsin.",
+            "reading": "うどん",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "を",
+            "romaji": "o",
+            "meaningTr": "nesneyi veya geçilen yeri belirtir",
+            "note": "うどんを注文します derken を ile kurulan bağlantıya bak. Yapılan işten etkilenen şeyi gösteriyor. Bu cümlede 注文します fiilini うどん sözcüğüne bağlıyor.",
+            "reading": "を",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "注文します",
+            "reading": "ちゅうもんします",
+            "romaji": "chūmon shimasu",
+            "meaningTr": "sipariş ederim",
+            "note": "カレーを注文します diyerek köri sipariş ettiğini söylüyorsun. Udon için カレー yerine うどん koy."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Arkadaşım udon sipariş eder."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "二人",
+            "reading": "ふたり",
+            "romaji": "futari",
+            "meaningTr": "iki kişi",
+            "note": "二人 özel olarak ふたり okunur. 二人でお茶を飲みます “ikimiz çay içeriz” demek."
+          },
+          {
+            "surface": "で",
+            "romaji": "de",
+            "meaningTr": "-de/-da, ile",
+            "note": "二人でお茶 derken で ile kurulan bağlantıya bak. “İki kişi birlikte” demek. Tek başına olsaydın 一人で derdin.",
+            "reading": "で",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "お茶",
+            "reading": "おちゃ",
+            "romaji": "ocha",
+            "meaningTr": "çay",
+            "note": "お茶を飲みます çay içerim demek. お茶 genellikle yeşil çayı anlatır."
+          },
+          {
+            "surface": "を",
+            "romaji": "o",
+            "meaningTr": "nesneyi veya geçilen yeri belirtir",
+            "note": "お茶を飲みます derken を ile kurulan bağlantıya bak. Yapılan işten etkilenen şeyi gösteriyor. Bu cümlede 飲みます fiilini お茶 sözcüğüne bağlıyor.",
+            "reading": "を",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "飲みます",
+            "reading": "のみます",
+            "romaji": "nomimasu",
+            "meaningTr": "içerim",
+            "note": "コーヒーを飲みます kahve içtiğini anlatıyor. Çayı seçersen コーヒー yerine お茶 koy."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "İkimiz çay içeriz."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "カレー",
+            "romaji": "karē",
+            "meaningTr": "köri",
+            "note": "カレーは ile yemeğe dönüyoruz. Şimdi tadının nasıl olduğunu öğreniyoruz.",
+            "reading": "カレー",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "は",
+            "romaji": "wa",
+            "meaningTr": "konuyu belirtir",
+            "note": "は burada wa diye okunur. 駅は ile istasyonu konu edip ardından yerini sorabilirsin.",
+            "reading": "は",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "とても",
+            "romaji": "totemo",
+            "meaningTr": "çok",
+            "note": "とてもおいしいです derken sıradan bir beğeniden daha fazlasını, “çok lezzetli” olduğunu söylüyorsun.",
+            "reading": "とても",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "おいしい",
+            "romaji": "oishii",
+            "meaningTr": "lezzetli",
+            "note": "カレーはおいしいです, tattığın körinin lezzetli olduğunu söylüyor. Çorba için スープはおいしいです de.",
+            "reading": "おいしい",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "です",
+            "romaji": "desu",
+            "meaningTr": "…dır, …dir",
+            "note": "アキです derken Aki adını kibarca söylüyor. Kendi adını başa koyup sen de deneyebilirsin.",
+            "reading": "です",
+            "legacyUnannotated": true
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Köri çok lezzetli."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Nao ne sipariş eder?",
+        "optionsTr": [
+          "Udon",
+          "Ramen",
+          "Köri"
+        ],
+        "answer": 2,
+        "feedbackTr": "私は ile başlayan cümlede Nao kendi siparişini söylüyor. カレー köri demek. Udon ise arkadaşının seçimi.",
+        "evidence": 3
+      },
+      {
+        "promptTr": "İkisi ne içer?",
+        "optionsTr": [
+          "Çay",
+          "Su",
+          "Kahve"
+        ],
+        "answer": 0,
+        "feedbackTr": "二人で ikisinin birlikte olduğunu gösteriyor. İçtikleri şey お茶, yani çay.",
+        "evidence": 5
+      },
+      {
+        "promptTr": "Nao köriyi nasıl bulur?",
+        "optionsTr": [
+          "Soğuk",
+          "Çok lezzetli",
+          "Çok pahalı"
+        ],
+        "answer": 1,
+        "feedbackTr": "おいしい lezzetli demek. Önündeki とても bunu güçlendiriyor. Köri çok lezzetli.",
+        "evidence": 6
+      }
+    ]
+  },
+  {
+    "id": "jp/workday",
+    "title": "会社の一日",
+    "titleTr": "Ofiste Bir Gün",
+    "level": "N5",
+    "readTime": "2 dk",
+    "contextTr": "Kei iş gününde neler yaptığını anlatıyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "九時",
+            "reading": "くじ",
+            "romaji": "kuji",
+            "meaningTr": "saat dokuz",
+            "note": "九時 saat dokuz. 九時に仕事を始めます ile işin başlama zamanını duyuyorsun."
+          },
+          {
+            "surface": "に",
+            "romaji": "ni",
+            "meaningTr": "-de/-da, -e/-a",
+            "note": "九時に仕事 derken に ile kurulan bağlantıya bak. “Ne zaman?” sorusunun cevabını veriyor. Bu cümlede olayın zamanını 九時 ile öğreniyoruz.",
+            "reading": "に",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "仕事",
+            "reading": "しごと",
+            "romaji": "shigoto",
+            "meaningTr": "iş",
+            "note": "仕事を始めます işe başlarım demek. を başladığın işi gösterir."
+          },
+          {
+            "surface": "を",
+            "romaji": "o",
+            "meaningTr": "nesneyi veya geçilen yeri belirtir",
+            "note": "仕事を始めます derken を ile kurulan bağlantıya bak. Yapılan işten etkilenen şeyi gösteriyor. Bu cümlede 始めます fiilini 仕事 sözcüğüne bağlıyor.",
+            "reading": "を",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "始めます",
+            "reading": "はじめます",
+            "romaji": "hajimemasu",
+            "meaningTr": "başlarım",
+            "note": "仕事を始めます, kişinin işe başladığını anlatır. Bir toplantı kendi kendine başlayınca 会議が始まります de."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Saat dokuzda işe başlarım."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "朝",
+            "reading": "あさ",
+            "romaji": "asa",
+            "meaningTr": "sabah",
+            "note": "朝は sabahları demek. Günün sabah bölümünü konu ediyorsun."
+          },
+          {
+            "surface": "は",
+            "romaji": "wa",
+            "meaningTr": "konuyu belirtir",
+            "note": "は burada wa diye okunur. 駅は ile istasyonu konu edip ardından yerini sorabilirsin.",
+            "reading": "は",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "メール",
+            "romaji": "mēru",
+            "meaningTr": "e-posta",
+            "note": "メールを読みます e-postaları okurum demek. Yazmak için 書きます kullan.",
+            "reading": "メール",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "を",
+            "romaji": "o",
+            "meaningTr": "nesneyi veya geçilen yeri belirtir",
+            "note": "メールを読みます derken を ile kurulan bağlantıya bak. Yapılan işten etkilenen şeyi gösteriyor. Bu cümlede 読みます fiilini メール sözcüğüne bağlıyor.",
+            "reading": "を",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "読みます",
+            "reading": "よみます",
+            "romaji": "yomimasu",
+            "meaningTr": "okurum",
+            "note": "本を読みます kitap okumak demek. E-postaya geçince メールを読みます de."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Sabah e-postalarımı okurum."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "十二時",
+            "reading": "じゅうにじ",
+            "romaji": "jūniji",
+            "meaningTr": "saat on iki",
+            "note": "十二時 saat on iki. Öğle yemeğinin zamanı 十二時に ile geliyor."
+          },
+          {
+            "surface": "に",
+            "romaji": "ni",
+            "meaningTr": "-de/-da, -e/-a",
+            "note": "十二時に昼ご飯 derken に ile kurulan bağlantıya bak. “Ne zaman?” sorusunun cevabını veriyor. Bu cümlede olayın zamanını 十二時 ile öğreniyoruz.",
+            "reading": "に",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "昼ご飯",
+            "reading": "ひるごはん",
+            "romaji": "hirugohan",
+            "meaningTr": "öğle yemeği",
+            "note": "昼ご飯 öğle yemeği demek. 朝ご飯 ise kahvaltı."
+          },
+          {
+            "surface": "を",
+            "romaji": "o",
+            "meaningTr": "nesneyi veya geçilen yeri belirtir",
+            "note": "昼ご飯を食べます derken を ile kurulan bağlantıya bak. Yapılan işten etkilenen şeyi gösteriyor. Bu cümlede 食べます fiilini 昼ご飯 sözcüğüne bağlıyor.",
+            "reading": "を",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "食べます",
+            "reading": "たべます",
+            "romaji": "tabemasu",
+            "meaningTr": "yerim",
+            "note": "おにぎりを食べます derken ne yediğini başta söylüyorsun. Yerini eklemek için 公園で de."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Saat on ikide öğle yemeği yerim."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "午後",
+            "reading": "ごご",
+            "romaji": "gogo",
+            "meaningTr": "öğleden sonra",
+            "note": "午後に電話をかけます ile öğleden sonra arayacağını söylüyorsun. Sabah için 午前 kullan."
+          },
+          {
+            "surface": "に",
+            "romaji": "ni",
+            "meaningTr": "-de/-da, -e/-a",
+            "note": "午後に電話 derken に ile kurulan bağlantıya bak. “Ne zaman?” sorusunun cevabını veriyor. Bu cümlede olayın zamanını 午後 ile öğreniyoruz.",
+            "reading": "に",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "電話",
+            "reading": "でんわ",
+            "romaji": "denwa",
+            "meaningTr": "telefon",
+            "note": "電話をかけます telefon ederim demek. Bu ikisini birlikte hatırla."
+          },
+          {
+            "surface": "を",
+            "romaji": "o",
+            "meaningTr": "nesneyi veya geçilen yeri belirtir",
+            "note": "電話をかけます derken を ile kurulan bağlantıya bak. Yapılan işten etkilenen şeyi gösteriyor. Bu cümlede かけます fiilini 電話 sözcüğüne bağlıyor.",
+            "reading": "を",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "かけます",
+            "romaji": "kakemasu",
+            "meaningTr": "telefon ederim",
+            "note": "Telefon açmak için 電話をかけます de. Arayacağın kişiyi söylemek istersen 父に電話をかけます diyebilirsin.",
+            "reading": "かけます",
+            "legacyUnannotated": true
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Öğleden sonra telefon ederim."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "六時",
+            "reading": "ろくじ",
+            "romaji": "rokuji",
+            "meaningTr": "saat altı",
+            "note": "六時 saat altı. Burada altıda biten şey iş günü."
+          },
+          {
+            "surface": "に",
+            "romaji": "ni",
+            "meaningTr": "-de/-da, -e/-a",
+            "note": "六時に仕事 derken に ile kurulan bağlantıya bak. “Ne zaman?” sorusunun cevabını veriyor. Bu cümlede olayın zamanını 六時 ile öğreniyoruz.",
+            "reading": "に",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "仕事",
+            "reading": "しごと",
+            "romaji": "shigoto",
+            "meaningTr": "iş",
+            "note": "仕事が終わります iş biter demek. が neyin bittiğini gösteriyor."
+          },
+          {
+            "surface": "が",
+            "romaji": "ga",
+            "meaningTr": "özneyi belirtir",
+            "note": "人が多いです derken kalabalık olan şeyin insan sayısı olduğunu 人が gösteriyor.",
+            "reading": "が",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "終わります",
+            "reading": "おわります",
+            "romaji": "owarimasu",
+            "meaningTr": "biter",
+            "note": "仕事が終わります, işin bittiğini söylüyor. Bu cümlede biten şey 仕事."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Saat altıda işim biter."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "電車",
+            "reading": "でんしゃ",
+            "romaji": "densha",
+            "meaningTr": "tren",
+            "note": "電車で trenle demek. Burada で hangi araçla döndüğünü anlatıyor."
+          },
+          {
+            "surface": "で",
+            "romaji": "de",
+            "meaningTr": "-de/-da, ile",
+            "note": "電車で家 derken で ile kurulan bağlantıya bak. Burada konumu değil, kullanılan aracı gösteriyor. 電車で “trenle” demek.",
+            "reading": "で",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "家",
+            "reading": "いえ",
+            "romaji": "ie",
+            "meaningTr": "ev",
+            "note": "家に帰ります eve dönerim demek. に döndüğün yeri gösteriyor."
+          },
+          {
+            "surface": "に",
+            "romaji": "ni",
+            "meaningTr": "-de/-da, -e/-a",
+            "note": "家に帰ります derken に ile kurulan bağlantıya bak. Gidilen yeri gösteriyor. Bu cümlede hedef 家.",
+            "reading": "に",
+            "legacyUnannotated": true
+          },
+          {
+            "surface": "帰ります",
+            "reading": "かえります",
+            "romaji": "kaerimasu",
+            "meaningTr": "dönerim",
+            "note": "家に帰ります eve dönmek demek. Trenle dönüyorsan başına 電車で ekle."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Trenle eve dönerim."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Kei saat kaçta işe başlar?",
+        "optionsTr": [
+          "Altıda",
+          "Dokuzda",
+          "On ikide"
+        ],
+        "answer": 1,
+        "feedbackTr": "九時に saat dokuzda demek. İşin başladığını 始めます fiilinden anlayabilirsin.",
+        "evidence": 1
+      },
+      {
+        "promptTr": "Kei öğleden sonra ne yapar?",
+        "optionsTr": [
+          "Telefon eder.",
+          "Kitap okur.",
+          "Öğle yemeği yer."
+        ],
+        "answer": 0,
+        "feedbackTr": "午後 öğleden sonra demek. Bu zaman ipucunun ardından 電話をかけます geliyor, yani telefon ediyor.",
+        "evidence": 4
+      },
+      {
+        "promptTr": "Kei eve nasıl döner?",
+        "optionsTr": [
+          "Otobüsle",
+          "Yürüyerek",
+          "Trenle"
+        ],
+        "answer": 2,
+        "feedbackTr": "電車で trenle demek. Burada で eve hangi araçla döndüğünü gösteriyor.",
+        "evidence": 6
+      }
+    ]
+  }
+]

@@ -1,0 +1,1330 @@
+[
+  {
+    "id": "jp/n4-lost-wallet",
+    "title": "財布を落とした朝",
+    "titleTr": "Cüzdanın kaybolduğu sabah",
+    "level": "N4",
+    "readTime": "3 dk",
+    "contextTr": "Yui aktarma yaparken cüzdanını kaybediyor. Cüzdanın nasıl geri döndüğünü takip et.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "今朝、新宿で",
+            "reading": "けさ、しんじゅくで",
+            "romaji": "kesa, shinjuku de",
+            "meaningTr": "bu sabah Şincuku’da",
+            "note": "新宿, Tokyo’da aktarma yapılan büyük bir istasyon. で aktarmanın olduğu yeri gösteriyor."
+          },
+          {
+            "surface": "地下鉄に乗り換えました",
+            "reading": "ちかてつにのりかえました",
+            "romaji": "chikatetsu ni norikaemashita",
+            "meaningTr": "metroya aktarma yaptım",
+            "note": "乗り換える araç değiştirmek demek. Yeni aracı 地下鉄に ile söylüyorsun."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Bu sabah Şincuku’da metroya aktarma yaptım."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "改札を出るとき",
+            "reading": "かいさつをでるとき",
+            "romaji": "kaisatsu o deru toki",
+            "meaningTr": "turnikeden çıkarken",
+            "note": "改札 biletin kontrol edildiği geçit. 出るとき, henüz geçitten çıkarken demek."
+          },
+          {
+            "surface": "かばんの中を見ました",
+            "reading": "かばんのなかをみました",
+            "romaji": "kaban no naka o mimashita",
+            "meaningTr": "çantama baktım",
+            "note": "かばんの中 çantanın içi. Yui çantayı dışarıdan incelemiyor, içine bakıyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Turnikeden çıkarken çantama baktım."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "財布を",
+            "reading": "さいふを",
+            "romaji": "saifu o",
+            "meaningTr": "cüzdanımı",
+            "note": "財布 para ve kartlarını taşıdığın cüzdan. を ile düşürdüğün şeyi söylüyorsun."
+          },
+          {
+            "surface": "落としてしまいました",
+            "reading": "おとしてしまいました",
+            "romaji": "otoshite shimaimashita",
+            "meaningTr": "düşürmüşüm",
+            "note": "落とす “düşürmek”. てしまいました, Yui’nin bu duruma üzüldüğünü hissettiriyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Meğer cüzdanımı düşürmüşüm."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "駅員に",
+            "reading": "えきいんに",
+            "romaji": "ekiin ni",
+            "meaningTr": "istasyon görevlisine",
+            "note": "駅員 ile istasyonda çalışan kişiyi kastediyorsun. に soruyu kime yönelttiğini gösteriyor."
+          },
+          {
+            "surface": "聞いてみました",
+            "reading": "きいてみました",
+            "romaji": "kiite mimashita",
+            "meaningTr": "sormayı denedim",
+            "note": "Kimin yardımcı olacağını bilmesen de birine sormayı denediğinde 聞いてみました de."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "İstasyon görevlisine sormayı denedim."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "駅員が",
+            "reading": "えきいんが",
+            "romaji": "ekiin ga",
+            "meaningTr": "görevli",
+            "note": "Şimdi konuşan kişi görevli. 駅員が ile sözün kimden geldiğini öğreniyoruz."
+          },
+          {
+            "surface": "茶色い財布ですか",
+            "reading": "ちゃいろいさいふですか",
+            "romaji": "chairoi saifu desu ka",
+            "meaningTr": "kahverengi cüzdan mı",
+            "note": "茶色い, cüzdanın rengini tarif ediyor. Görevli doğru cüzdanı bulduğundan emin olmak istiyor."
+          },
+          {
+            "surface": "と言いました",
+            "reading": "といいました",
+            "romaji": "to iimashita",
+            "meaningTr": "dedi",
+            "note": "と, görevlinin sözlerini 言いました fiiline bağlıyor. Soruyu soran kişi Yui değil, görevli."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Görevli “Kahverengi cüzdan mı?” dedi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "お客さんが拾って",
+            "reading": "おきゃくさんがひろって",
+            "romaji": "okyakusan ga hirotte",
+            "meaningTr": "bir yolcu yerden alıp",
+            "note": "お客さん burada dükkân müşterisi değil, treni kullanan bir yolcu. 拾って yerden bulup aldığını söylüyor."
+          },
+          {
+            "surface": "届けてくれたそうです",
+            "reading": "とどけてくれたそうです",
+            "romaji": "todokete kureta sou desu",
+            "meaningTr": "getirdiğini söyledi",
+            "note": "届けてくれた yapılan iyiliği anlatıyor. そうです, haberi Yui’nin başkasından duyduğunu gösteriyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Bir yolcunun cüzdanı bulup getirdiğini söyledi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "駅員にお礼を言って",
+            "reading": "えきいんにおれいをいって",
+            "romaji": "ekiin ni orei o itte",
+            "meaningTr": "görevliye teşekkür edip",
+            "note": "お礼を言う birine teşekkürlerini iletmek demek. Burada teşekkür edilen kişi 駅員."
+          },
+          {
+            "surface": "財布を返してもらいました",
+            "reading": "さいふをかえしてもらいました",
+            "romaji": "saifu o kaeshite moraimashita",
+            "meaningTr": "cüzdanı geri aldım",
+            "note": "返してもらいました ile geri verme işini başkasının yaptığını, bundan Yui’nin yararlandığını anlıyoruz."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Görevliye teşekkür edip cüzdanı geri aldım."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "また落とさないように",
+            "reading": "またおとさないように",
+            "romaji": "mata otosanai you ni",
+            "meaningTr": "bir daha düşürmemek için",
+            "note": "ように ile bir amacı söylüyorsun. Burada amaç, aynı aksiliği yeniden yaşamamak."
+          },
+          {
+            "surface": "内側のポケットに入れました",
+            "reading": "うちがわのポケットにいれました",
+            "romaji": "uchigawa no poketto ni iremashita",
+            "meaningTr": "iç cebe koydum",
+            "note": "内側のポケット çantanın iç tarafındaki cep. に cüzdanı nereye koyduğunu söylüyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Bir daha düşürmemek için cüzdanı iç cebe koydum."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Yui aktarmayı nerede yaptı?",
+        "optionsTr": [
+          "Şincuku’da",
+          "Tokyo Kulesi’nde",
+          "Kyoto’da"
+        ],
+        "answer": 0,
+        "feedbackTr": "新宿で aktarmanın gerçekleştiği istasyonu işaret ediyor.",
+        "evidence": 1
+      },
+      {
+        "promptTr": "Cüzdanı istasyona kim teslim etti?",
+        "optionsTr": [
+          "Yui’nin iş arkadaşı",
+          "Bir yolcu",
+          "Bir öğretmen"
+        ],
+        "answer": 1,
+        "feedbackTr": "Yui, お客さんが拾って届けてくれた sözünden cüzdanı bir yolcunun bulup getirdiğini öğreniyor.",
+        "evidence": 6
+      },
+      {
+        "promptTr": "Yui cüzdanı sonra nereye koydu?",
+        "optionsTr": [
+          "Dış cebe",
+          "Bilet gişesine",
+          "İç cebe"
+        ],
+        "answer": 2,
+        "feedbackTr": "内側のポケットに çantanın iç cebini gösteriyor.",
+        "evidence": 8
+      }
+    ]
+  },
+  {
+    "id": "jp/n4-presentation",
+    "title": "初めての発表",
+    "titleTr": "İlk sunum",
+    "level": "N4",
+    "readTime": "3 dk",
+    "contextTr": "Emre iş yerinde ilk kez sunum yapacak. Sunuma hazırlanırken kimden nasıl yardım aldığını oku.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "月曜日に会社で",
+            "reading": "げつようびにかいしゃで",
+            "romaji": "getsuyoubi ni kaisha de",
+            "meaningTr": "pazartesi iş yerinde",
+            "note": "月曜日に sunumun zamanını, 会社で ise yerini veriyor."
+          },
+          {
+            "surface": "発表しなければ",
+            "reading": "はっぴょうしなければ",
+            "romaji": "happyou shinakereba",
+            "meaningTr": "sunum yapmazsa",
+            "note": "発表する sunum yapmak demek. Burada しない yerine しなければ kullanılıyor; anlam tamamlanmak için sonraki parçayı bekliyor."
+          },
+          {
+            "surface": "なりませんでした",
+            "reading": "なりませんでした",
+            "romaji": "narimasen deshita",
+            "meaningTr": "gerekiyordu",
+            "note": "Önceki しなければ ile birlikte geçmişte zorunlu olan bir işi söylüyor: sunum yapması gerekiyordu."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Pazartesi iş yerinde sunum yapmam gerekiyordu."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "初めてだったので",
+            "reading": "はじめてだったので",
+            "romaji": "hajimete datta node",
+            "meaningTr": "ilk kez olduğu için",
+            "note": "初めてだった ile geçmişte ilk deneyimin olduğunu, ので ile bunun neden olduğunu söylüyorsun."
+          },
+          {
+            "surface": "少し心配でした",
+            "reading": "すこししんぱいでした",
+            "romaji": "sukoshi shinpai deshita",
+            "meaningTr": "biraz kaygılıydım",
+            "note": "心配でした derken henüz sunumun nasıl gideceğini bilmiyorsun. 少し kaygıyı hafifletiyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "İlk kez olduğu için biraz endişeliydim."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "金曜日に同僚に",
+            "reading": "きんようびにどうりょうに",
+            "romaji": "kin'youbi ni douryou ni",
+            "meaningTr": "cuma iş arkadaşımdan",
+            "note": "İlk に günü, ikinci に yardım eden kişiyi söylüyor."
+          },
+          {
+            "surface": "資料を見てもらいました",
+            "reading": "しりょうをみてもらいました",
+            "romaji": "shiryou o mite moraimashita",
+            "meaningTr": "belgelerime baktırdım",
+            "note": "資料 sunum için hazırladığın belgeler. 見てもらいました ile birinin senin için bunlara göz attığını anlatıyorsun."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Cuma günü bir iş arkadaşımdan belgelerime bakmasını rica ettim."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "同僚は",
+            "reading": "どうりょうは",
+            "romaji": "douryou wa",
+            "meaningTr": "iş arkadaşım",
+            "note": "Burada söz iş arkadaşına geçiyor. Birazdan onun önerisini okuyacaksın."
+          },
+          {
+            "surface": "グラフを大きくした",
+            "reading": "グラフをおおきくした",
+            "romaji": "gurafu o ookiku shita",
+            "meaningTr": "grafiği büyütmek",
+            "note": "大きくする, bir şeyi büyütmek demek. Burada büyütülecek şey grafik."
+          },
+          {
+            "surface": "ほうがいいと言いました",
+            "reading": "ほうがいいといいました",
+            "romaji": "hou ga ii to iimashita",
+            "meaningTr": "daha iyi olacağını söyledi",
+            "note": "したほうがいい ile bir öneri yapılıyor. と言いました ise öneriyi iş arkadaşının verdiğini gösteriyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Arkadaşım grafiği daha büyük yapmamı önerdi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "それで",
+            "reading": "それで",
+            "romaji": "sorede",
+            "meaningTr": "bunun üzerine",
+            "note": "それで ile arkadaşının önerisinden sonra attığın adımı bağlıyorsun."
+          },
+          {
+            "surface": "グラフを作り直しました",
+            "reading": "グラフをつくりなおしました",
+            "romaji": "gurafu o tsukurinaoshimashita",
+            "meaningTr": "grafiği yeniden yaptım",
+            "note": "作る “yapmak”, 作り直す “baştan yapmak”. Tek bir grafiği yeniliyorsun."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Bunun üzerine grafiği yeniden yaptım."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "発表の前に",
+            "reading": "はっぴょうのまえに",
+            "romaji": "happyou no mae ni",
+            "meaningTr": "sunumdan önce",
+            "note": "の前に, burada fiilden sonra değil bir etkinlik adının ardından geliyor."
+          },
+          {
+            "surface": "一人で二回練習しました",
+            "reading": "ひとりでにかいれんしゅうしました",
+            "romaji": "hitori de nikai renshuu shimashita",
+            "meaningTr": "tek başıma iki kez prova yaptım",
+            "note": "一人で eşlik eden kimse olmadığını söylüyor. 二回 ise provanın kaç kez yapıldığını."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Sunumdan önce kendi kendime iki kez prova yaptım."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "発表が終わったら",
+            "reading": "はっぴょうがおわったら",
+            "romaji": "happyou ga owattara",
+            "meaningTr": "sunum bitince",
+            "note": "〜たら, övgünün sunum tamamlandıktan sonra geldiğini gösteriyor."
+          },
+          {
+            "surface": "部長にほめられました",
+            "reading": "ぶちょうにほめられました",
+            "romaji": "buchou ni homeraremashita",
+            "meaningTr": "müdür beni övdü",
+            "note": "部長に öven kişiyi veriyor. ほめられました ile sunumu yapan kişi övgü alan tarafta."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Sunum bitince müdür beni övdü."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "次も",
+            "reading": "つぎも",
+            "romaji": "tsugi mo",
+            "meaningTr": "bir dahaki sefere de",
+            "note": "も, bu deneyime bir yenisini eklemek istediğini hissettiriyor."
+          },
+          {
+            "surface": "発表しようと思います",
+            "reading": "はっぴょうしようとおもいます",
+            "romaji": "happyou shiyou to omoimasu",
+            "meaningTr": "sunum yapmayı düşünüyorum",
+            "note": "しようと思います kişisel niyetini anlatır. İlk sunumdan sonra yenisine artık daha sıcak bakıyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Bir dahaki sefere de sunum yapmayı düşünüyorum."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Emre neden kaygılıydı?",
+        "optionsTr": [
+          "İş arkadaşı gelmediği için",
+          "İlk sunumu olduğu için",
+          "Grafiği kaybolduğu için"
+        ],
+        "answer": 1,
+        "feedbackTr": "初めてだったので, kaygısının ilk kez sunum yapacak olmasından geldiğini söylüyor.",
+        "evidence": 2
+      },
+      {
+        "promptTr": "İş arkadaşı ne önerdi?",
+        "optionsTr": [
+          "Toplantıyı iptal etmesini",
+          "Belgeleri yazdırmasını",
+          "Grafiği büyütmesini"
+        ],
+        "answer": 2,
+        "feedbackTr": "グラフを大きくしたほうがいい diyerek grafiğin daha büyük olmasını önerdi.",
+        "evidence": 4
+      },
+      {
+        "promptTr": "Sunum bitince ne oldu?",
+        "optionsTr": [
+          "Müdür Emre’yi övdü.",
+          "Emre grafiği yeniden yaptı.",
+          "Arkadaşı sunum yapmaya başladı."
+        ],
+        "answer": 0,
+        "feedbackTr": "部長にほめられました, müdürün sunumu yapan kişiyi övdüğünü anlatıyor.",
+        "evidence": 7
+      }
+    ]
+  },
+  {
+    "id": "jp/n4-rainy-trip",
+    "title": "雨の日の京都",
+    "titleTr": "Yağmurlu Kyoto gezisi",
+    "level": "N4",
+    "readTime": "3 dk",
+    "contextTr": "Aki ve arkadaşı Kyoto’ya varıyor. Yağmur gezi planlarını değiştiriyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "土曜日に京都に着いたら",
+            "reading": "どようびにきょうとについたら",
+            "romaji": "doyoubi ni kyouto ni tsuitara",
+            "meaningTr": "cumartesi Kyoto’ya vardığımızda",
+            "note": "着いたら, hikâyedeki bir şeyin fark edildiği anı belirliyor."
+          },
+          {
+            "surface": "雨が降っていました",
+            "reading": "あめがふっていました",
+            "romaji": "ame ga futte imashita",
+            "meaningTr": "yağmur yağıyordu",
+            "note": "〜ていました ile yağmurun onlar vardığında zaten sürmekte olduğunu anlat."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Cumartesi Kyoto’ya vardığımızda yağmur yağıyordu."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "お寺に行くつもりだったのに",
+            "reading": "おてらにいくつもりだったのに",
+            "romaji": "otera ni iku tsumori datta noni",
+            "meaningTr": "tapınağa gitmeyi düşünüyorduk ama",
+            "note": "つもり planı, のに planla gerçek arasındaki tersliği anlatıyor."
+          },
+          {
+            "surface": "傘がありませんでした",
+            "reading": "かさがありませんでした",
+            "romaji": "kasa ga arimasendeshita",
+            "meaningTr": "şemsiyemiz yoktu",
+            "note": "ありませんでした geçmişte bir şeyin olmadığını söyler. Burada geziyi değiştiren şey şemsiyesizlik."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Tapınağa gitmeyi düşünüyorduk ama şemsiyemiz yoktu."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "駅の近くで",
+            "reading": "えきのちかくで",
+            "romaji": "eki no chikaku de",
+            "meaningTr": "istasyonun yakınında",
+            "note": "の近く yakın çevreyi, で kafeyi bulduğun bölgeyi söylüyor."
+          },
+          {
+            "surface": "喫茶店を見つけました",
+            "reading": "きっさてんをみつけました",
+            "romaji": "kissaten o mitsukemashita",
+            "meaningTr": "bir kafe bulduk",
+            "note": "見つけました aradığın işe yarar yeri nihayet fark ettiğini anlatabilir."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "İstasyonun yakınında bir kafe bulduk."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "コーヒーを飲みながら",
+            "reading": "コーヒーをのみながら",
+            "romaji": "koohii o nominagara",
+            "meaningTr": "kahve içerken",
+            "note": "飲みながら ile iki işin aynı anda olduğunu duyuyorsun."
+          },
+          {
+            "surface": "地図を見ました",
+            "reading": "ちずをみました",
+            "romaji": "chizu o mimashita",
+            "meaningTr": "haritaya baktık",
+            "note": "Haritaya bakmak burada asıl iş. Bu yüzden cümleyi 地図を見ました ile bitir."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Kahve içerken haritaya baktık."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "友達は",
+            "reading": "ともだちは",
+            "romaji": "tomodachi wa",
+            "meaningTr": "arkadaşım",
+            "note": "Şimdi arkadaşın fikri geliyor. Bu sözün kime ait olduğunu 友達は ile takip et."
+          },
+          {
+            "surface": "雨がやめば",
+            "reading": "あめがやめば",
+            "romaji": "ame ga yameba",
+            "meaningTr": "yağmur durursa",
+            "note": "やめば ile yürüyüşün koşulunu söylüyorsun. Önce yağmurun durması gerekiyor."
+          },
+          {
+            "surface": "歩いて行けると言いました",
+            "reading": "あるいていけるといいました",
+            "romaji": "aruite ikeru to iimashita",
+            "meaningTr": "yürüyerek gidebiliriz dedi",
+            "note": "行ける, 行く fiilinin “gidebilmek” biçimi. Arkadaşı yürüyerek gitmenin mümkün olduğunu söylüyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Arkadaşım “Yağmur durursa yürüyerek gidebiliriz” dedi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "そのとき、店員が",
+            "reading": "そのとき、てんいんが",
+            "romaji": "sono toki, ten'in ga",
+            "meaningTr": "o sırada kafe çalışanı",
+            "note": "そのとき bizi tam plan yapıldığı ana götürüyor. Yardım eden kişi 店員."
+          },
+          {
+            "surface": "傘を二本貸してくれました",
+            "reading": "かさをにほんかしてくれました",
+            "romaji": "kasa o nihon kashite kuremashita",
+            "meaningTr": "iki şemsiye ödünç verdi",
+            "note": "Şemsiyeler ince uzun olduğu için 二本 ile sayılıyor. 貸してくれました ile birinin bize iyilik yaptığını anlıyoruz."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "O sırada kafe çalışanı bize iki şemsiye ödünç verdi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "雨がやむ前に",
+            "reading": "あめがやむまえに",
+            "romaji": "ame ga yamu mae ni",
+            "meaningTr": "yağmur durmadan önce",
+            "note": "Artık şemsiyeleri var. やむ前に, yağmurun durmasını beklemediklerini söylüyor."
+          },
+          {
+            "surface": "お寺に行きました",
+            "reading": "おてらにいきました",
+            "romaji": "otera ni ikimashita",
+            "meaningTr": "tapınağa gittik",
+            "note": "İlk plandaki yer yine お寺. Şemsiyeler sayesinde bu kez plan gerçekleşiyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Yağmur durmadan tapınağa gittik."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "帰りに傘を返して",
+            "reading": "かえりにかさをかえして",
+            "romaji": "kaeri ni kasa o kaeshite",
+            "meaningTr": "dönüşte şemsiyeleri geri verip",
+            "note": "帰りに “dönüş yolunda”. 返して, ödünç alınanı geri verme işini anlatıyor."
+          },
+          {
+            "surface": "お礼を言いました",
+            "reading": "おれいをいいました",
+            "romaji": "orei o iimashita",
+            "meaningTr": "teşekkür ettik",
+            "note": "お礼を言う, gösterilen iyiliğe sözle teşekkür etmek demek."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Dönüşte şemsiyeleri geri verdik ve teşekkür ettik."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Yağmur başlayınca tapınağa hemen gidememelerinin nedeni neydi?",
+        "optionsTr": [
+          "Tapınak kapalıydı.",
+          "Harita kaybolmuştu.",
+          "Şemsiyeleri yoktu."
+        ],
+        "answer": 2,
+        "feedbackTr": "傘がありませんでした derken geziyi aksatan eksik şeyin şemsiye olduğunu öğreniyoruz.",
+        "evidence": 2
+      },
+      {
+        "promptTr": "Arkadaşa göre hangi durumda yürüyerek gidebilirlerdi?",
+        "optionsTr": [
+          "Yağmur durursa",
+          "Tren gecikirse",
+          "Kafe kapanırsa"
+        ],
+        "answer": 0,
+        "feedbackTr": "雨がやめば “yağmur durursa”. Arkadaşı, yürümeyi bu koşula bağlıyor.",
+        "evidence": 5
+      },
+      {
+        "promptTr": "Kafe çalışanı ne yaptı?",
+        "optionsTr": [
+          "İki kahve ikram etti.",
+          "İki şemsiye ödünç verdi.",
+          "Tapınağa otobüsle götürdü."
+        ],
+        "answer": 1,
+        "feedbackTr": "傘を二本貸してくれました iki şemsiyeyi ödünç verdiğini söylüyor.",
+        "evidence": 6
+      }
+    ]
+  },
+  {
+    "id": "jp/n4-cooking",
+    "title": "みんなのカレー",
+    "titleTr": "Hep birlikte köri",
+    "level": "N4",
+    "readTime": "3 dk",
+    "contextTr": "Evdeki yemek planında görevler bölüşülüyor ama alışverişte ufak bir aksilik çıkıyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "日曜日に友達と",
+            "reading": "にちようびにともだちと",
+            "romaji": "nichiyoubi ni tomodachi to",
+            "meaningTr": "pazar günü arkadaşlarımla",
+            "note": "友達と, yemeği tek başına yapmayacağını söylüyor. Birlikte yapılacak iş cümlenin sonunda."
+          },
+          {
+            "surface": "カレーを作ることにしました",
+            "reading": "カレーをつくることにしました",
+            "romaji": "karee o tsukuru koto ni shimashita",
+            "meaningTr": "köri yapmaya karar verdik",
+            "note": "作ることにしました, seçtiğin planı anlatır. Başka bir yemek seçsen sadece カレー değişir."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Pazar günü arkadaşlarla köri yapmaya karar verdik."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "家を出る前に",
+            "reading": "いえをでるまえに",
+            "romaji": "ie o deru mae ni",
+            "meaningTr": "evden çıkmadan önce",
+            "note": "Alışverişe çıkmadan önce elinde ne olduğunu kontrol ediyorsun. Çıkış henüz gerçekleşmedi."
+          },
+          {
+            "surface": "冷蔵庫の中を見ました",
+            "reading": "れいぞうこのなかをみました",
+            "romaji": "reizouko no naka o mimashita",
+            "meaningTr": "buzdolabının içine baktım",
+            "note": "冷蔵庫の中 dolabın içi. Eksik malzemeleri görmek için iyi bir ilk adım."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Evden çıkmadan önce buzdolabına baktım."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "玉ねぎはありましたが",
+            "reading": "たまねぎはありましたが",
+            "romaji": "tamanegi wa arimashita ga",
+            "meaningTr": "soğan vardı ama",
+            "note": "Sondaki が iki durumu karşı karşıya getiriyor. Soğanın durumu iyi, şimdi eksiği öğreneceğiz."
+          },
+          {
+            "surface": "じゃがいもは",
+            "reading": "じゃがいもは",
+            "romaji": "jagaimo wa",
+            "meaningTr": "patates ise",
+            "note": "İlk önce soğandan söz ediliyor. は ile konu patatese geçiyor ve ikisini karşılaştırabiliyorsun."
+          },
+          {
+            "surface": "ありませんでした",
+            "reading": "ありませんでした",
+            "romaji": "arimasen deshita",
+            "meaningTr": "yoktu",
+            "note": "ありませんでした geçmişte bir şeyin bulunmadığını anlatır. Burada evde patates kalmamış."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Soğan vardı ama patates yoktu."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "じゃがいもを",
+            "reading": "じゃがいもを",
+            "romaji": "jagaimo o",
+            "meaningTr": "patates",
+            "note": "を, alışverişte alınacak malzemenin じゃがいも olduğunu söylüyor."
+          },
+          {
+            "surface": "買いに行きましたが",
+            "reading": "かいにいきましたが",
+            "romaji": "kai ni ikimashita ga",
+            "meaningTr": "almaya gittim ama",
+            "note": "買いに行く, gitme amacının alışveriş olduğunu söylüyor. が sonrasında bir aksilik geliyor."
+          },
+          {
+            "surface": "財布を忘れてしまいました",
+            "reading": "さいふをわすれてしまいました",
+            "romaji": "saifu o wasurete shimaimashita",
+            "meaningTr": "cüzdanımı unutmuşum",
+            "note": "しまいました burada aksiliğin can sıktığını hissettiriyor. Cüzdan evde kalmış."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Patates almak için dükkâna gittim ama cüzdanımı unutmuşum."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "友達が",
+            "reading": "ともだちが",
+            "romaji": "tomodachi ga",
+            "meaningTr": "bir arkadaşım",
+            "note": "Kimin yardım ettiğini söyleyen parça burası. Alışverişi arkadaş üstleniyor."
+          },
+          {
+            "surface": "じゃがいもを",
+            "reading": "じゃがいもを",
+            "romaji": "jagaimo o",
+            "meaningTr": "patates",
+            "note": "Yemek için eksik olan tek malzemeyi yine じゃがいもを ile duyuyoruz."
+          },
+          {
+            "surface": "買ってくれました",
+            "reading": "かってくれました",
+            "romaji": "katte kuremashita",
+            "meaningTr": "benim için aldı",
+            "note": "くれました, arkadaşın bu alışverişi sana yardım olsun diye yaptığını söylüyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Bir arkadaşım benim için patates aldı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "友達が野菜を切っている間に",
+            "reading": "ともだちがやさいをきっているあいだに",
+            "romaji": "tomodachi ga yasai o kitte iru aida ni",
+            "meaningTr": "arkadaşlarım sebzeleri doğrarken",
+            "note": "間に, bir grubun süren işi sırasında başkasının ne yaptığını anlatabiliyor."
+          },
+          {
+            "surface": "私はご飯を炊きました",
+            "reading": "わたしはごはんをたきました",
+            "romaji": "watashi wa gohan o takimashita",
+            "meaningTr": "ben pirinci pişirdim",
+            "note": "炊く, pirinci suyla pişirmek için kullanılan sözcük. Burada pirinç köriye eşlik edecek."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Arkadaşlarım sebzeleri doğrarken ben pirinci pişirdim."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "できたら",
+            "reading": "できたら",
+            "romaji": "dekitara",
+            "meaningTr": "hazır olunca",
+            "note": "できたら yemeğin hazır olduğu anı söylüyor. Burada “yapabilirsek” anlamında değil."
+          },
+          {
+            "surface": "味を見てみました",
+            "reading": "あじをみてみました",
+            "romaji": "aji o mite mimashita",
+            "meaningTr": "tadına baktık",
+            "note": "味を見る tadına bakmak demek. Sonundaki てみました, nasıl olmuş diye denediğini hissettiriyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Pişince biraz tadına baktık."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "少し辛かったけれども",
+            "reading": "すこしからかったけれども",
+            "romaji": "sukoshi karakatta keredomo",
+            "meaningTr": "biraz acıydı ama",
+            "note": "辛い geçmişte 辛かった olur. けれども acı tada rağmen ne yaptığınızı bağlar."
+          },
+          {
+            "surface": "みんなで全部食べました",
+            "reading": "みんなでぜんぶたべました",
+            "romaji": "minna de zenbu tabemashita",
+            "meaningTr": "hep birlikte hepsini yedik",
+            "note": "みんなで herkesin katıldığını, 全部 da yemekten hiç kalmadığını söylüyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Biraz acıydı ama hepimiz bitirdik."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Buzdolabında hangi malzeme eksikti?",
+        "optionsTr": [
+          "Patates",
+          "Soğan",
+          "Havuç"
+        ],
+        "answer": 0,
+        "feedbackTr": "じゃがいもはありませんでした cümlesinden elde hiç patates olmadığını anlıyoruz.",
+        "evidence": 3
+      },
+      {
+        "promptTr": "Alışverişe giden kişi neyi unuttu?",
+        "optionsTr": [
+          "Alışveriş listesini",
+          "Cüzdanını",
+          "Şemsiyesini"
+        ],
+        "answer": 1,
+        "feedbackTr": "財布を忘れてしまいました, evde kalan eşyanın cüzdan olduğunu anlatıyor.",
+        "evidence": 4
+      },
+      {
+        "promptTr": "Arkadaşlar sebzeleri doğrarken anlatıcı ne yaptı?",
+        "optionsTr": [
+          "Sepeti taşıdı.",
+          "Sebzeleri yıkadı.",
+          "Pirinci pişirdi."
+        ],
+        "answer": 2,
+        "feedbackTr": "ご飯を炊きました ifadesi pirinci pişirdiğini söylüyor.",
+        "evidence": 6
+      }
+    ]
+  },
+  {
+    "id": "jp/n4-classroom",
+    "title": "最後の授業",
+    "titleTr": "Son ders",
+    "level": "N4",
+    "readTime": "3 dk",
+    "contextTr": "Japonca kursunun son gününde öğrenciler, sevdikleri bir günü anlatıyor ve vedalaşıyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "今日は",
+            "reading": "きょうは",
+            "romaji": "kyou wa",
+            "meaningTr": "bugün",
+            "note": "Hikâyenin hangi güne odaklandığını 今日は ile öğreniyoruz."
+          },
+          {
+            "surface": "日本語の最後の授業でした",
+            "reading": "にほんごのさいごのじゅぎょうでした",
+            "romaji": "nihongo no saigo no jugyou deshita",
+            "meaningTr": "son Japonca dersiydi",
+            "note": "最後の授業 kursun son dersi. でした ile ders bittiğinde geriye bakıyoruz."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Bugün Japonca kursunun son dersiydi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "先生は学生に",
+            "reading": "せんせいはがくせいに",
+            "romaji": "sensei wa gakusei ni",
+            "meaningTr": "öğretmen öğrencilere",
+            "note": "Öğretmen işi veriyor, öğrenciler konuşuyor. 学生に konuşacak grubu söylüyor."
+          },
+          {
+            "surface": "休みの日のことを",
+            "reading": "やすみのひのことを",
+            "romaji": "yasumi no hi no koto o",
+            "meaningTr": "tatil günü hakkında",
+            "note": "休みの日 tatil günü. のこと ile öğrencilerin bu günle ilgili bir şey anlatacağını duyuyoruz."
+          },
+          {
+            "surface": "話させました",
+            "reading": "はなさせました",
+            "romaji": "hanasasemashita",
+            "meaningTr": "anlattırdı",
+            "note": "話す → 話させる. Konuşmayı yapan öğretmen değil, öğrenciler."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Öğretmen bize tatilden söz ettirdi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "公園を散歩したり",
+            "reading": "こうえんをさんぽしたり",
+            "romaji": "kouen o sanpo shitari",
+            "meaningTr": "parkta yürümek gibi",
+            "note": "たり, yaptığın şeylerin tamamını saymadan ilk örneği verir."
+          },
+          {
+            "surface": "映画を見たり",
+            "reading": "えいがをみたり",
+            "romaji": "eiga o mitari",
+            "meaningTr": "film izlemek gibi",
+            "note": "Film izlemek, parkta yürüyüşün yanında söylediği ikinci örnek. たり, bunları hangi sırada yaptığını söylemez."
+          },
+          {
+            "surface": "したことを話しました",
+            "reading": "したことをはなしました",
+            "romaji": "shita koto o hanashimashita",
+            "meaningTr": "yaptıklarımı anlattım",
+            "note": "したこと, yaptığın işleri bir araya topluyor. 話しました ile bunları sınıfa anlattığını söylüyorsun."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Parkta yürümek ve film izlemek gibi şeyler yaptığımı anlattım."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "言葉を一つ間違えましたが",
+            "reading": "ことばをひとつまちがえましたが",
+            "romaji": "kotoba o hitotsu machigaemashita ga",
+            "meaningTr": "bir sözcüğü yanlış söyledim ama",
+            "note": "一つ ile yanlış söylediğin sözcük sayısını veriyorsun. が sonrasında arkadaşın ne yaptığını öğreniyoruz."
+          },
+          {
+            "surface": "クラスメートが",
+            "reading": "クラスメートが",
+            "romaji": "kurasumeeto ga",
+            "meaningTr": "sınıf arkadaşım",
+            "note": "が, yardım eden kişiyi söylüyor. Yanlışı fark eden kişi bir sınıf arkadaşı."
+          },
+          {
+            "surface": "教えてくれました",
+            "reading": "おしえてくれました",
+            "romaji": "oshiete kuremashita",
+            "meaningTr": "bana doğrusunu söyledi",
+            "note": "教えてくれました derken birinin sana bir şey öğrettiğini ya da senin için bilgi verdiğini anlatıyorsun."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Bir sözcüğü yanlış söyledim ama sınıf arkadaşım bana doğrusunu söyledi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "先生は",
+            "reading": "せんせいは",
+            "romaji": "sensei wa",
+            "meaningTr": "öğretmen",
+            "note": "Önerinin kimden geldiğini burada öğreniyorsun."
+          },
+          {
+            "surface": "ゆっくり話せば",
+            "reading": "ゆっくりはなせば",
+            "romaji": "yukkuri hanaseba",
+            "meaningTr": "yavaş konuşursan",
+            "note": "話せば ile yavaş konuşmayı bir koşul yapıyorsun. Şimdi öğretmenin ne gibi bir sonuç beklediğine bak."
+          },
+          {
+            "surface": "もっとよく伝わる",
+            "reading": "もっとよくつたわる",
+            "romaji": "motto yoku tsutawaru",
+            "meaningTr": "daha iyi anlaşılır",
+            "note": "伝わる, söylediğin şeyin karşı tarafa ulaşması demek. もっとよく, bunun daha iyi olacağını söylüyor."
+          },
+          {
+            "surface": "と言いました",
+            "reading": "といいました",
+            "romaji": "to iimashita",
+            "meaningTr": "dedi",
+            "note": "と, öğretmenin söylediklerini 言いました fiiline bağlıyor. Böylece tavsiyenin ona ait olduğunu biliyoruz."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Öğretmen “Yavaş konuşursan daha anlaşılır olur” dedi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "最後に",
+            "reading": "さいごに",
+            "romaji": "saigo ni",
+            "meaningTr": "son olarak",
+            "note": "最後に dersin kapanışında yapılan işe geçiyor."
+          },
+          {
+            "surface": "お互いにカードをあげました",
+            "reading": "おたがいにカードをあげました",
+            "romaji": "otagai ni kaado o agemashita",
+            "meaningTr": "birbirimize kart verdik",
+            "note": "お互いに, hediyenin tek yönlü olmadığını söylüyor. Herkes hem verdi hem aldı."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Sonunda birbirimize kart verdik."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "カードには",
+            "reading": "カードには",
+            "romaji": "kaado ni wa",
+            "meaningTr": "kartın üzerinde",
+            "note": "には, mesajın yazıldığı yeri öne çıkarıyor."
+          },
+          {
+            "surface": "また会おう",
+            "reading": "またあおう",
+            "romaji": "mata aou",
+            "meaningTr": "yine görüşelim",
+            "note": "会おう, birlikte buluşmayı öneren samimi bir kullanım. Kibar bir davette 会いましょう de."
+          },
+          {
+            "surface": "と書いてありました",
+            "reading": "とかいてありました",
+            "romaji": "to kaite arimashita",
+            "meaningTr": "diye yazıyordu",
+            "note": "と ile kartın sözlerini aktarıyoruz. 書いてありました mesajın daha önce yazılıp orada durduğunu anlatıyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Kartın üzerinde “Yine görüşelim” yazıyordu."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "夏に",
+            "reading": "なつに",
+            "romaji": "natsu ni",
+            "meaningTr": "yazın",
+            "note": "に, yeniden buluşmak istediğin mevsimi belirtiyor."
+          },
+          {
+            "surface": "また会おうと思います",
+            "reading": "またあおうとおもいます",
+            "romaji": "mata aou to omoimasu",
+            "meaningTr": "yine görüşmeyi düşünüyorum",
+            "note": "会おうと思います ile karttaki öneriyi kendi niyetine dönüştürüyorsun."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Yazın tekrar görüşmeyi düşünüyorum."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Öğretmen öğrencilere ne yaptırdı?",
+        "optionsTr": [
+          "Bir sınav yazdırdı.",
+          "Tatil günlerini anlattırdı.",
+          "Sınıfı temizletti."
+        ],
+        "answer": 1,
+        "feedbackTr": "休みの日のことを話させました, konuşma görevini öğrencilerin yaptığını gösteriyor.",
+        "evidence": 2
+      },
+      {
+        "promptTr": "Öğretmenin konuşma önerisi neydi?",
+        "optionsTr": [
+          "Daha yüksek sesle konuşmak",
+          "Daha çok sözcük kullanmak",
+          "Daha yavaş konuşmak"
+        ],
+        "answer": 2,
+        "feedbackTr": "ゆっくり話せば, önerilen değişikliğin konuşma hızıyla ilgili olduğunu gösteriyor.",
+        "evidence": 5
+      },
+      {
+        "promptTr": "Kartta ne yazıyordu?",
+        "optionsTr": [
+          "Yine görüşelim.",
+          "İyi yolculuklar.",
+          "Yarın ders var."
+        ],
+        "answer": 0,
+        "feedbackTr": "また会おう, yakınlarına “Yine görüşelim” demenin samimi bir yolu.",
+        "evidence": 7
+      }
+    ]
+  },
+  {
+    "id": "jp/n4-community",
+    "title": "新しい自転車",
+    "titleTr": "Yeni bisiklet",
+    "level": "N4",
+    "readTime": "3 dk",
+    "contextTr": "Yui bir komşusuna bisikletini gösteriyor. Küçük bir sorun, planlarını birlikte değiştirmelerine yol açıyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "昨日、近所の人から",
+            "reading": "きのう、きんじょのひとから",
+            "romaji": "kinou, kinjo no hito kara",
+            "meaningTr": "dün komşumdan",
+            "note": "近所の人 mahallede yaşayan biri. から bisikletin kimden geldiğini söylüyor."
+          },
+          {
+            "surface": "自転車をもらいました",
+            "reading": "じてんしゃをもらいました",
+            "romaji": "jitensha o moraimashita",
+            "meaningTr": "bir bisiklet aldım",
+            "note": "もらいました, bisikletin satın alınmadığını, hediye olarak geldiğini söylüyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Dün komşumdan bir bisiklet aldım."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "家に帰ったら",
+            "reading": "いえにかえったら",
+            "romaji": "ie ni kaettara",
+            "meaningTr": "eve dönünce",
+            "note": "帰ったら denemenin hemen eve dönüşten sonra başladığını gösteriyor."
+          },
+          {
+            "surface": "乗ってみました",
+            "reading": "のってみました",
+            "romaji": "notte mimashita",
+            "meaningTr": "binmeyi denedim",
+            "note": "乗ってみました ile bisikletin nasıl gittiğini denemek için üstüne bindiğini anlatıyorsun."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Eve dönünce bisiklete binmeyi denedim."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "ペダルを踏むと",
+            "reading": "ペダルをふむと",
+            "romaji": "pedaru o fumu to",
+            "meaningTr": "pedala basınca",
+            "note": "踏む ayağınla basmak demek. と, basınca kendiliğinden gelen sonucu bağlıyor."
+          },
+          {
+            "surface": "変な音がしました",
+            "reading": "へんなおとがしました",
+            "romaji": "henna oto ga shimashita",
+            "meaningTr": "tuhaf bir ses çıktı",
+            "note": "音がする, bir ses duyulduğunu söyler. 変な sesin beklediğin gibi olmadığını anlatıyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Pedala basınca tuhaf bir ses çıktı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "直し方が分からなかったので",
+            "reading": "なおしかたがわからなかったので",
+            "romaji": "naoshikata ga wakaranakatta node",
+            "meaningTr": "nasıl tamir edeceğimi bilmediğim için",
+            "note": "直し方 “tamir etme yolu”. ので, yardım istemenin sebebini veriyor."
+          },
+          {
+            "surface": "友達に電話しました",
+            "reading": "ともだちにでんわしました",
+            "romaji": "tomodachi ni denwa shimashita",
+            "meaningTr": "bir arkadaşımı aradım",
+            "note": "友達に ile telefon açtığın kişiyi söylüyorsun."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Nasıl tamir edileceğini bilmediğim için bir arkadaşıma telefon ettim."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "友達が来て",
+            "reading": "ともだちがきて",
+            "romaji": "tomodachi ga kite",
+            "meaningTr": "arkadaşım gelip",
+            "note": "来て, arkadaşın önce yanına geldiğini söylüyor. Sonraki iş aynı cümlede geliyor."
+          },
+          {
+            "surface": "チェーンを見てくれました",
+            "reading": "チェーンをみてくれました",
+            "romaji": "cheen o mite kuremashita",
+            "meaningTr": "zincire baktı",
+            "note": "見てくれました, arkadaşın bunu sana yardımcı olmak için yaptığını hissettiriyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Arkadaşım geldi ve zincire baktı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "チェーンを掃除したら",
+            "reading": "チェーンをそうじしたら",
+            "romaji": "cheen o souji shitara",
+            "meaningTr": "zinciri temizleyince",
+            "note": "掃除したら, temizlik tamamlanınca fark edilen sonucu bağlıyor."
+          },
+          {
+            "surface": "音がしなくなりました",
+            "reading": "おとがしなくなりました",
+            "romaji": "oto ga shinaku narimashita",
+            "meaningTr": "ses kesildi",
+            "note": "しなくなりました “artık olmuyor” demek. Bu kez artık duyulmayan şey o tuhaf ses."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Zinciri temizlediğimizde ses kesildi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "近くの公園まで",
+            "reading": "ちかくのこうえんまで",
+            "romaji": "chikaku no kouen made",
+            "meaningTr": "yakındaki parka kadar",
+            "note": "公園まで, deneme gezisinin bittiği yeri söylüyor."
+          },
+          {
+            "surface": "自転車で行きました",
+            "reading": "じてんしゃでいきました",
+            "romaji": "jitensha de ikimashita",
+            "meaningTr": "bisikletle gittik",
+            "note": "自転車で, tamirden sonra kullandığınız ulaşım aracını gösteriyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Yakındaki parka bisikletle gittik."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "手伝ってくれたお礼に",
+            "reading": "てつだってくれたおれいに",
+            "romaji": "tetsudatte kureta orei ni",
+            "meaningTr": "yardımı için teşekkür olarak",
+            "note": "お礼に ile yaptığın karşılığın bir teşekkür olduğunu söylüyorsun."
+          },
+          {
+            "surface": "友達に",
+            "reading": "ともだちに",
+            "romaji": "tomodachi ni",
+            "meaningTr": "arkadaşıma",
+            "note": "Kahvenin hesabını kimin için ödediğini 友達に ile söylüyorsun."
+          },
+          {
+            "surface": "コーヒーをごちそうしました",
+            "reading": "コーヒーをごちそうしました",
+            "romaji": "koohii o gochisou shimashita",
+            "meaningTr": "kahve ısmarladım",
+            "note": "ごちそうする, bir yiyecek veya içeceğin hesabını başkası için ödemek demek."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Yardım ettiği için arkadaşıma bir kahve ısmarladım."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Yui bisikleti kimden aldı?",
+        "optionsTr": [
+          "İş arkadaşından",
+          "Bisikletçiden",
+          "Bir komşudan"
+        ],
+        "answer": 2,
+        "feedbackTr": "近所の人から “mahalleden birinden”. Bisiklet ona hediye olarak geldi.",
+        "evidence": 1
+      },
+      {
+        "promptTr": "Hangi işten sonra ses kesildi?",
+        "optionsTr": [
+          "Zinciri temizledikten sonra",
+          "Lastiği şişirdikten sonra",
+          "Pedalı değiştirdikten sonra"
+        ],
+        "answer": 0,
+        "feedbackTr": "チェーンを掃除したら ile zincir temizlendi. Ardından sesin kesildiğini öğreniyoruz.",
+        "evidence": 6
+      },
+      {
+        "promptTr": "Yui arkadaşına nasıl teşekkür etti?",
+        "optionsTr": [
+          "Bisikleti hediye etti.",
+          "Kahve ısmarladı.",
+          "Yeni bir zincir aldı."
+        ],
+        "answer": 1,
+        "feedbackTr": "コーヒーをごちそうしました, hesabı Yui’nin ödediğini anlatıyor.",
+        "evidence": 8
+      }
+    ]
+  }
+]

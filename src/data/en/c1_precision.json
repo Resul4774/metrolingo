@@ -1,0 +1,182 @@
+[
+  {
+    "front": "substantiate",
+    "meaning": "iddianın doğruluğunu kanıtla desteklemek",
+    "example": "The editor asked the reporter to substantiate the allegation with records that readers could inspect.",
+    "translation": "Editör, muhabirden iddiayı okurların inceleyebileceği belgelerle desteklemesini istedi."
+  },
+  {
+    "front": "corroborate",
+    "meaning": "bir anlatıyı bağımsız kanıtla doğrulamak",
+    "example": "Two separate logs corroborated the driver's account of the delay.",
+    "translation": "Birbirinden bağımsız iki kayıt, sürücünün gecikmeyle ilgili anlattıklarını doğruladı."
+  },
+  {
+    "front": "qualify a statement",
+    "meaning": "bir ifadeyi sınırlandırıp geçerli olduğu koşulları belirtmek",
+    "example": "She qualified her endorsement by pointing out that the trial had excluded remote branches.",
+    "translation": "Denemeye uzaktaki şubelerin alınmadığını belirterek desteğinin sınırını çizdi."
+  },
+  {
+    "front": "conflate",
+    "meaning": "ayrı kavramları birbirine karıştırmak",
+    "example": "The report conflates requests for information with formal complaints.",
+    "translation": "Rapor bilgi talepleriyle resmî şikâyetleri birbirine karıştırıyor."
+  },
+  {
+    "front": "misconstrue",
+    "meaning": "bir sözü veya davranışı yanlış yorumlamak",
+    "example": "His silence was misconstrued as approval, although he had never seen the final draft.",
+    "translation": "Son taslağı hiç görmemiş olmasına rağmen sessizliği onay olarak yorumlandı."
+  },
+  {
+    "front": "preclude",
+    "meaning": "bir ihtimali ortadan kaldırmak",
+    "example": "The lease doesn't preclude changes to the entrance, provided the owner approves them in writing.",
+    "translation": "Mal sahibi yazılı onay verdiği sürece kira sözleşmesi girişte değişiklik yapılmasına engel olmuyor."
+  },
+  {
+    "front": "forestall",
+    "meaning": "önceden harekete geçip bir şeyi engellemek",
+    "example": "Publishing the criteria in advance helped forestall disputes over who qualified.",
+    "translation": "Ölçütleri önceden yayımlamak, kimlerin şartları karşıladığına dair tartışmaların önüne geçti."
+  },
+  {
+    "front": "delineate",
+    "meaning": "bir şeyin sınırlarını açıkça çizmek",
+    "example": "The agreement delineates where the contractor's responsibilities end and ours begin.",
+    "translation": "Anlaşma, yüklenicinin sorumluluğunun nerede bitip bizimkinin nerede başladığını açıkça belirtiyor."
+  },
+  {
+    "front": "distil",
+    "meaning": "özüne indirip anlatmak",
+    "example": "The team distilled months of interviews into three questions the board could act on.",
+    "translation": "Ekip aylar süren görüşmelerin özünü, yönetim kurulunun adım atabileceği üç soruda topladı."
+  },
+  {
+    "front": "temper",
+    "meaning": "bir tutumun şiddetini azaltıp dengelemek",
+    "example": "The latest figures tempered our optimism about opening a second site.",
+    "translation": "Son rakamlar ikinci bir yer açma konusundaki iyimserliğimizi biraz dizginledi."
+  },
+  {
+    "front": "obfuscate",
+    "meaning": "bir konuyu anlaşılması zor hâle getirmek",
+    "example": "A page of acronyms only obfuscated the reason for the price increase.",
+    "translation": "Bir sayfa dolusu kısaltma, fiyat artışının nedenini daha da anlaşılmaz kıldı."
+  },
+  {
+    "front": "reconcile",
+    "meaning": "çelişen bilgi veya ihtiyaçları uzlaştırmak",
+    "example": "We couldn't reconcile the supplier's invoice with the dates on the delivery notes.",
+    "translation": "Tedarikçinin faturasıyla teslim belgelerindeki tarihleri bir türlü birbirine uyduramadık."
+  },
+  {
+    "front": "extrapolate",
+    "meaning": "eldeki veriden kapsamı aşan tahmin yürütmek",
+    "example": "It would be risky to extrapolate annual demand from a single summer festival.",
+    "translation": "Tek bir yaz festivaline bakıp yıllık talebi tahmin etmek riskli olur."
+  },
+  {
+    "front": "attribute",
+    "meaning": "bir sonucu bir nedene bağlamak",
+    "example": "It's difficult to attribute the decline to higher fares alone.",
+    "translation": "Düşüşü yalnızca ücret artışına bağlamak zor."
+  },
+  {
+    "front": "discern",
+    "meaning": "kolay fark edilmeyen bir şeyi ayırt etmek",
+    "example": "With so few responses, we couldn't discern a consistent pattern.",
+    "translation": "Bu kadar az yanıtla düzenli bir örüntü seçemedik."
+  },
+  {
+    "front": "elicit",
+    "meaning": "soru veya davranışla bir yanıtı ortaya çıkarmak",
+    "example": "Asking what happened next elicited more detail than the standard yes-or-no questions.",
+    "translation": "Sonra ne olduğunu sormak, sıradan evet-hayır sorularından daha ayrıntılı yanıtlar getirdi."
+  },
+  {
+    "front": "emulate",
+    "meaning": "başarılı bir örneği kendine model almak",
+    "example": "Several branches tried to emulate the original shop's repair service.",
+    "translation": "Birkaç şube, ilk dükkânın tamir hizmetini kendine örnek almaya çalıştı."
+  },
+  {
+    "front": "relinquish",
+    "meaning": "bir yetkiyi ya da hakkı bırakmak",
+    "example": "The founders relinquished control of the budget when the cooperative elected a board.",
+    "translation": "Kooperatif bir yönetim kurulu seçince kurucular bütçe üzerindeki yetkilerini bıraktı."
+  },
+  {
+    "front": "contingent on",
+    "meaning": "gerçekleşmesi bir koşula bağlı",
+    "example": "The opening date is contingent on an inspection that has yet to be scheduled.",
+    "translation": "Açılış tarihi, henüz günü belirlenmemiş bir denetime bağlı."
+  },
+  {
+    "front": "tenuous",
+    "meaning": "dayanağı zayıf",
+    "example": "The link between the new signs and increased sales is tenuous at best.",
+    "translation": "Yeni tabelalarla satış artışı arasındaki bağlantı olsa olsa zayıf bir ihtimal."
+  },
+  {
+    "front": "equivocal",
+    "meaning": "birden çok yoruma açık, netlikten uzak",
+    "example": "The landlord's reply was equivocal enough to leave both sides claiming agreement.",
+    "translation": "Ev sahibinin cevabı o kadar muğlaktı ki iki taraf da kendi dediğine onay verildiğini düşündü."
+  },
+  {
+    "front": "inadvertent",
+    "meaning": "kasıtsız, farkında olmadan yapılan",
+    "example": "The duplicate entry appears to have been an inadvertent result of merging the two lists.",
+    "translation": "Çift kaydın iki liste birleştirilirken farkında olmadan oluştuğu anlaşılıyor."
+  },
+  {
+    "front": "ostensibly",
+    "meaning": "görünüşte, öne sürülen amaca göre",
+    "example": "The fee was ostensibly introduced to reduce waste, yet the revenue went toward advertising.",
+    "translation": "Ücret görünüşte atığı azaltmak için getirildi, ama geliri reklama harcandı."
+  },
+  {
+    "front": "prescient",
+    "meaning": "ileride olacakları isabetle öngören",
+    "example": "Her warning about weekend crowding proved prescient once the new line opened.",
+    "translation": "Yeni hat açılınca hafta sonu kalabalığına dair uyarısının ne kadar isabetli olduğu ortaya çıktı."
+  },
+  {
+    "front": "salient",
+    "meaning": "konu açısından en çok öne çıkan",
+    "example": "The most salient difference was that one survey included people who rarely used the service.",
+    "translation": "En belirgin fark, anketlerden birine hizmeti seyrek kullananların da katılmış olmasıydı."
+  },
+  {
+    "front": "intractable",
+    "meaning": "çözümü çok güç",
+    "example": "The two sides treated the dispute as intractable until they agreed on what to measure.",
+    "translation": "İki taraf neyi ölçeceğinde anlaşana kadar sorunu çözülmez görüyordu."
+  },
+  {
+    "front": "intelligible",
+    "meaning": "anlaşılır hâle getirilmiş",
+    "example": "The leaflet made an otherwise dense set of instructions intelligible to first-time users.",
+    "translation": "Broşür, normalde yoğun ve karmaşık olan talimatları ilk kez gelenlerin anlayabileceği hâle getirdi."
+  },
+  {
+    "front": "cursory",
+    "meaning": "şöyle bir bakılıp geçilen, yüzeysel",
+    "example": "A cursory reading of the contract would miss the renewal clause.",
+    "translation": "Sözleşmeyi şöyle bir okuyup geçersen yenileme maddesini gözden kaçırırsın."
+  },
+  {
+    "front": "impartial",
+    "meaning": "taraf tutmayan",
+    "example": "Both parties agreed to bring in an impartial adviser with no ties to the venue.",
+    "translation": "İki taraf da mekânla bağı olmayan, tarafsız bir danışmana başvurmaya razı oldu."
+  },
+  {
+    "front": "self-defeating",
+    "meaning": "kendi amacına zarar veren",
+    "example": "Cutting the last bus to save money may be self-defeating if fewer people then buy monthly passes.",
+    "translation": "Tasarruf için son otobüsü kaldırmak, aylık kart alanları azaltırsa ters tepebilir."
+  }
+]

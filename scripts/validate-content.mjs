@@ -1,0 +1,285 @@
+import assert from "node:assert/strict";
+import { readFileSync, readdirSync } from "node:fs";
+
+const lists = {
+  N5: {
+    cards: ["n5", "n5_expansion"],
+    kanji: ["kanji_writing", "kanji_writing_n5"],
+    grammar: ["grammar", "grammar_n5"],
+    stories: ["stories", "stories_n5"],
+    totals: { cards: 250, kanji: 80, grammar: 18, stories: 12 },
+    lengths: [6, 8],
+  },
+  N4: {
+    cards: ["n4"],
+    kanji: ["kanji_writing_n4"],
+    grammar: ["grammar_n4"],
+    stories: ["stories_n4"],
+    totals: { cards: 180, kanji: 60, grammar: 14, stories: 6 },
+    lengths: [8, 10],
+  },
+  N3: advancedLevel("n3", 120, 40, 10, 5),
+  N2: advancedLevel("n2", 100, 35, 8, 4),
+  N1: advancedLevel("n1", 80, 30, 8, 4),
+};
+
+function advancedLevel(suffix, cards, kanji, grammar, stories) {
+  return {
+    cards: [suffix],
+    kanji: [`kanji_writing_${suffix}`],
+    grammar: [`grammar_${suffix}`],
+    stories: [`stories_${suffix}`],
+    totals: { cards, kanji, grammar, stories },
+    lengths: [8, 10],
+    themes: stories,
+  };
+}
+
+const ids = new Set();
+const words = new Set();
+const kanjiWords = new Set();
+const sourcePacks = new Map();
+const normalize = (text) =>
+  text.normalize("NFKC").trim().toLocaleLowerCase("tr");
+const kanaPattern =
+  /^[\p{Script=Hiragana}\p{Script=Katakana}ー〜、。！？「」・___\s]+$/u;
+const romajiPattern = /^[\p{Script=Latin}\s0-9'’….,?!_–-]+$/u;
+const generic =
+  /^(?:(?:özel )?isim|fiil|zarf|zamir|sıfat|(?:zaman|saat|gün|yer|kişi|sayı) (?:adı|zarfı|ifadesi)|(?:özne|yön|bitiş noktası|başlangıç noktası|ek bilgi) parçacığı|kibar ?(?:biçim|rica)(?: kalıbı)?)[.!]?$/iu;
+
+function unique(set, key, label) {
+  assert(!set.has(key), `${label}: ${key}`);
+  set.add(key);
+}
+
+function required(text, label) {
+  assert(typeof text === "string" && text.trim(), label);
+}
+
+function explanation(text, label) {
+  required(text, label);
+  assert(
+    text.trim().split(/\s+/).length >= 5 && !generic.test(text.trim()),
+    label,
+  );
+}
+
+function annotated(reading, romaji, label) {
+  required(reading, `${label}: reading`);
+  required(romaji, `${label}: romaji`);
+  assert(kanaPattern.test(reading), `${label}: invalid reading ${reading}`);
+  assert(romajiPattern.test(romaji), `${label}: invalid romaji ${romaji}`);
+}
+
+function pack(names) {
+  return names.flatMap((name) => {
+    const content = readFileSync(
+      new URL(`../src/data/jp/${name}.json`, import.meta.url),
+      "utf8",
+    );
+    sourcePacks.set(name, content);
+    return JSON.parse(content).map((row) => ({ ...row, pack: name }));
+  });
+}
+
+function checkGrammarText(line, label) {
+  required(line?.text, label);
+  annotated(line.furigana, line.romaji, label);
+}
+
+const legacyPairs = new Set();
+const newWordPairs = new Set();
+
+function checkPair(isNew, word, meaning, label) {
+  const pair = JSON.stringify([normalize(word), normalize(meaning)]);
+  if (isNew) {
+    assert(
+      !legacyPairs.has(pair),
+      `Duplicate legacy word and meaning in ${label}: ${pair}`,
+    );
+    unique(newWordPairs, pair, `Duplicate new word and meaning in ${label}`);
+  } else {
+    // Earlier packs reuse some words across flashcards, drawing and reading.
+    legacyPairs.add(pair);
+  }
+}
+let tokenCount = 0;
+for (const [level, config] of Object.entries(lists)) {
+  const cards = pack(config.cards);
+  const kanji = pack(config.kanji);
+  const grammar = pack(config.grammar);
+  const stories = pack(config.stories);
+  for (const [kind, rows] of Object.entries({
+    cards,
+    kanji,
+    grammar,
+    stories,
+  })) {
+    assert.equal(rows.length, config.totals[kind], `${level} ${kind}`);
+  }
+
+  assert.equal(
+    new Set(cards.map(({ theme }) => theme)).size,
+    config.themes ?? 6,
+  );
+  for (const card of cards) {
+    const label = `${card.pack}/${card.front}`;
+    unique(ids, label, "Duplicate ID");
+    for (const field of [
+      "front",
+      "theme",
+      "meaning",
+      "example",
+      "translation",
+    ]) {
+      required(card[field], `${label}: ${field}`);
+    }
+    const pair = JSON.stringify([
+      normalize(card.front),
+      normalize(card.meaning),
+    ]);
+    unique(words, pair, "Duplicate flashcard word and meaning");
+    checkPair(config.themes, card.front, card.meaning, label);
+    annotated(card.reading, card.romaji, label);
+    assert.equal(card.reading, card.furigana, label);
+    annotated(card.exampleKana, card.exampleRomaji, `${label} example`);
+  }
+
+  for (const entry of kanji) {
+    const label = `${entry.pack}/${entry.character}`;
+    unique(ids, entry.character, "Duplicate kanji");
+    assert(/^\p{Unified_Ideograph}$/u.test(entry.character), label);
+    assert(Number.isInteger(entry.strokes) && entry.strokes > 0, label);
+    for (const field of ["meaning", "on", "kun"])
+      required(entry[field], `${label}: ${field}`);
+    const { example } = entry;
+    assert(example.text?.includes(entry.character), label);
+    required(example.translation, label);
+    const pair = JSON.stringify([
+      normalize(example.text),
+      normalize(example.translation),
+    ]);
+    unique(kanjiWords, pair, "Duplicate kanji word and meaning");
+    checkPair(config.themes, example.text, example.translation, label);
+    annotated(example.reading, example.romaji, label);
+    assert.equal(example.reading, example.furigana, label);
+    if (example.note !== undefined) explanation(example.note, label);
+  }
+
+  for (const lesson of grammar) {
+    unique(ids, lesson.id, "Duplicate ID");
+    required(lesson.title, lesson.id);
+    required(lesson.formula, lesson.id);
+    explanation(lesson.explanation, lesson.id);
+    assert.equal(lesson.examples.length, 3, lesson.id);
+    for (const example of lesson.examples) {
+      checkGrammarText(example, lesson.id);
+      required(example.translation, lesson.id);
+    }
+
+    assert.equal(lesson.exercises.length, 4, lesson.id);
+    assert.deepEqual(
+      new Set(lesson.exercises.map(({ type }) => type)),
+      new Set(["fill", "build", "type"]),
+      lesson.id,
+    );
+    for (const ex of lesson.exercises) {
+      unique(ids, ex.id, "Duplicate ID");
+      required(ex.prompt, ex.id);
+      explanation(ex.feedback, ex.id);
+      if (ex.type === "fill") {
+        checkGrammarText(ex.sentence, ex.id);
+        assert(ex.sentence.text.includes("___"), ex.id);
+        assert.equal(
+          new Set(ex.options.map(({ text }) => text)).size,
+          4,
+          ex.id,
+        );
+        assert(ex.options[ex.answer], ex.id);
+        for (const option of ex.options) checkGrammarText(option, ex.id);
+      } else if (ex.type === "build") {
+        assert.deepEqual(
+          [...ex.order].sort((a, b) => a - b),
+          ex.chips.map((_, i) => i),
+          ex.id,
+        );
+        for (const chip of ex.chips) checkGrammarText(chip, ex.id);
+      } else {
+        checkGrammarText(ex.answer, ex.id);
+      }
+    }
+  }
+
+  for (const story of stories) {
+    unique(ids, story.id, "Duplicate ID");
+    assert.equal(story.level, level, story.id);
+    const [min, max] = config.lengths;
+    assert(
+      story.sentences.length >= min && story.sentences.length <= max,
+      story.id,
+    );
+    for (const sentence of story.sentences) {
+      required(sentence.ending, story.id);
+      required(sentence.translationTr, story.id);
+      assert(sentence.tokens.length > 0, story.id);
+      for (const token of sentence.tokens) {
+        const label = `${story.id} / ${token.surface}`;
+        required(token.surface, label);
+        required(token.meaningTr, label);
+        explanation(token.note, label);
+        annotated(token.reading, token.romaji, label);
+        checkPair(config.themes, token.surface, token.meaningTr, label);
+        tokenCount++;
+      }
+    }
+    assert.equal(story.questions.length, 3, story.id);
+    for (const question of story.questions) {
+      required(question.promptTr, story.id);
+      assert.equal(new Set(question.optionsTr).size, 3, story.id);
+      assert(
+        question.optionsTr[question.answer] &&
+          story.sentences[question.evidence - 1],
+        story.id,
+      );
+      explanation(question.feedbackTr, story.id);
+    }
+  }
+  console.log(
+    `${level}: ${cards.length} cards, ${kanji.length} kanji, ${grammar.length} lessons / ${grammar.flatMap((l) => l.exercises).length} exercises, ${stories.length} stories / ${stories.flatMap((s) => s.questions).length} questions.`,
+  );
+}
+
+console.log(
+  `Validated ${tokenCount} story tokens. Zero duplicate IDs, duplicate word-and-meaning pairs, generic or empty notes, or missing reading and romaji fields.`,
+);
+
+if (process.argv.includes("--precache")) {
+  const dist = new URL("../dist/", import.meta.url);
+  const assets = new URL("assets/", dist);
+  const names = readdirSync(assets);
+  const worker = readFileSync(new URL("sw.js", dist), "utf8");
+  for (const [packName, content] of sourcePacks) {
+    const file = names.find(
+      (name) =>
+        name.startsWith(packName + "-") &&
+        name.endsWith(".json") &&
+        readFileSync(new URL(name, assets), "utf8") === content,
+    );
+    assert(
+      file && worker.includes(`url:"assets/${file}"`),
+      `Missing precache entry: ${packName}`,
+    );
+  }
+  for (const level of Object.keys(lists)) {
+    const module = names.find(
+      (name) => name.startsWith(level + "-") && name.endsWith(".js"),
+    );
+    assert(
+      module && worker.includes(`url:"assets/${module}"`),
+      `Missing curriculum module: ${level}`,
+    );
+  }
+  console.log(
+    `Workbox precaches all ${sourcePacks.size} N5–N1 JSON packs and ${Object.keys(lists).length} curriculum modules.`,
+  );
+}

@@ -1,0 +1,282 @@
+[
+  {
+    "front": "happy",
+    "hint": "hepi",
+    "meaning": "mutlu",
+    "example": "I'm happy to see you.",
+    "translation": "Seni gördüğüme sevindim."
+  },
+  {
+    "front": "sad",
+    "hint": "sed",
+    "meaning": "üzgün",
+    "example": "She looked sad after the call.",
+    "translation": "Telefon görüşmesinden sonra üzgün görünüyordu."
+  },
+  {
+    "front": "angry",
+    "hint": "engri",
+    "meaning": "kızgın",
+    "example": "Are you angry with me?",
+    "translation": "Bana kızgın mısın?"
+  },
+  {
+    "front": "worried",
+    "hint": "vörid",
+    "meaning": "endişeli",
+    "example": "I'm worried about my dog.",
+    "translation": "Köpeğim için endişeleniyorum."
+  },
+  {
+    "front": "excited",
+    "hint": "iksaytıd",
+    "meaning": "heyecanlı",
+    "example": "The kids are excited about the trip.",
+    "translation": "Çocuklar gezi için heyecanlı."
+  },
+  {
+    "front": "scared",
+    "hint": "skerd",
+    "meaning": "korkmuş",
+    "example": "He was scared of the big dog.",
+    "translation": "Büyük köpekten korktu."
+  },
+  {
+    "front": "bored",
+    "hint": "bord",
+    "meaning": "canı sıkılmış",
+    "example": "I get bored on long flights.",
+    "translation": "Uzun uçuşlarda canım sıkılıyor."
+  },
+  {
+    "front": "shy",
+    "hint": "şay",
+    "meaning": "utangaç",
+    "example": "She's shy around new people.",
+    "translation": "Yeni insanların yanında çekingen davranır."
+  },
+  {
+    "front": "proud",
+    "hint": "praud",
+    "meaning": "gururlu",
+    "example": "We're proud of our daughter.",
+    "translation": "Kızımızla gurur duyuyoruz."
+  },
+  {
+    "front": "calm",
+    "hint": "kaam",
+    "meaning": "sakin",
+    "example": "Try to stay calm and breathe slowly.",
+    "translation": "Sakin kalmaya çalış ve yavaşça nefes al."
+  },
+  {
+    "front": "fine",
+    "hint": "fayn",
+    "meaning": "iyi",
+    "example": "I feel fine now.",
+    "translation": "Şimdi kendimi iyi hissediyorum."
+  },
+  {
+    "front": "lonely",
+    "hint": "lounli",
+    "meaning": "yalnız hisseden",
+    "example": "I felt lonely when I first moved here.",
+    "translation": "Buraya ilk taşındığımda kendimi yalnız hissettim."
+  },
+  {
+    "front": "upset",
+    "hint": "apset",
+    "meaning": "keyfi kaçmış, üzgün",
+    "example": "He was upset when he lost his phone.",
+    "translation": "Telefonunu kaybedince canı sıkıldı."
+  },
+  {
+    "front": "feel better",
+    "hint": "fiil betır",
+    "meaning": "daha iyi hissetmek",
+    "example": "Do you feel better after a rest?",
+    "translation": "Dinlenince kendini daha iyi hissediyor musun?"
+  },
+  {
+    "front": "Good luck!",
+    "hint": "gud lak",
+    "meaning": "Bol şans!",
+    "example": "Good luck with your first lesson!",
+    "translation": "İlk dersinde bol şans!"
+  },
+  {
+    "front": "Well done!",
+    "hint": "vel dan",
+    "meaning": "Aferin!",
+    "example": "Well done! Your English is getting better.",
+    "translation": "Aferin! İngilizcen gelişiyor."
+  },
+  {
+    "front": "Don't worry.",
+    "hint": "dount vöri",
+    "meaning": "Merak etme.",
+    "example": "Don't worry, we can wait for you.",
+    "translation": "Merak etme, seni bekleyebiliriz."
+  },
+  {
+    "front": "No problem.",
+    "hint": "nou problım",
+    "meaning": "Sorun değil.",
+    "example": "No problem, I have another pen.",
+    "translation": "Sorun değil, bir kalemim daha var."
+  },
+  {
+    "front": "help",
+    "hint": "help",
+    "meaning": "yardım etmek",
+    "example": "I'll help you carry those bags.",
+    "translation": "O poşetleri taşımana yardım ederim."
+  },
+  {
+    "front": "listen",
+    "hint": "lisın",
+    "meaning": "dinlemek",
+    "example": "Please listen to the whole story first.",
+    "translation": "Önce hikâyenin tamamını dinler misin?"
+  },
+  {
+    "front": "explain",
+    "hint": "ikspleyn",
+    "meaning": "açıklamak",
+    "example": "Can you explain the rules again?",
+    "translation": "Kuralları bir daha anlatabilir misin?"
+  },
+  {
+    "front": "ask",
+    "hint": "ask",
+    "meaning": "sormak",
+    "example": "I'll ask Nina where the station is.",
+    "translation": "Nina'ya istasyonun yerini sorarım."
+  },
+  {
+    "front": "answer",
+    "hint": "ansır",
+    "meaning": "cevap vermek",
+    "example": "Who wants to answer the next question?",
+    "translation": "Sıradaki soruyu kim cevaplamak ister?"
+  },
+  {
+    "front": "mean",
+    "hint": "miin",
+    "meaning": "anlamına gelmek",
+    "example": "What does this word mean?",
+    "translation": "Bu kelime ne demek?"
+  },
+  {
+    "front": "repeat",
+    "hint": "ripiit",
+    "meaning": "tekrarlamak",
+    "example": "Could you repeat the address?",
+    "translation": "Adresi tekrar eder misiniz?"
+  },
+  {
+    "front": "speak slowly",
+    "hint": "spiik slouli",
+    "meaning": "yavaş konuşmak",
+    "example": "Could you speak slowly, please?",
+    "translation": "Biraz yavaş konuşabilir misiniz?"
+  },
+  {
+    "front": "hear",
+    "hint": "hiır",
+    "meaning": "duymak",
+    "example": "I can't hear you over the music.",
+    "translation": "Müzikten seni duyamıyorum."
+  },
+  {
+    "front": "understand",
+    "hint": "andırstend",
+    "meaning": "anlamak",
+    "example": "I understand the question now.",
+    "translation": "Şimdi soruyu anladım."
+  },
+  {
+    "front": "remember",
+    "hint": "rimembır",
+    "meaning": "hatırlamak",
+    "example": "I can't remember her name.",
+    "translation": "Adını hatırlayamıyorum."
+  },
+  {
+    "front": "forget",
+    "hint": "fırget",
+    "meaning": "unutmak",
+    "example": "Don't forget to call your sister.",
+    "translation": "Kız kardeşini aramayı unutma."
+  },
+  {
+    "front": "disagree",
+    "hint": "disıgrii",
+    "meaning": "aynı fikirde olmamak",
+    "example": "I disagree, but I see your point.",
+    "translation": "Aynı fikirde değilim ama ne demek istediğini anlıyorum."
+  },
+  {
+    "front": "prefer",
+    "hint": "priför",
+    "meaning": "tercih etmek",
+    "example": "I prefer tea without sugar.",
+    "translation": "Çayı şekersiz tercih ederim."
+  },
+  {
+    "front": "feel like",
+    "hint": "fiil layk",
+    "meaning": "canı istemek",
+    "example": "I feel like going for a walk.",
+    "translation": "Canım yürüyüşe çıkmak istiyor."
+  },
+  {
+    "front": "be afraid of",
+    "hint": "bii ıfreyd ıv",
+    "meaning": "-den korkmak",
+    "example": "My brother is afraid of spiders.",
+    "translation": "Erkek kardeşim örümceklerden korkar."
+  },
+  {
+    "front": "be interested in",
+    "hint": "bii intrıstıd in",
+    "meaning": "-e ilgi duymak",
+    "example": "I'm interested in photography.",
+    "translation": "Fotoğrafçılığa ilgi duyuyorum."
+  },
+  {
+    "front": "suggest",
+    "hint": "sıcest",
+    "meaning": "önermek",
+    "example": "Can you suggest a good café nearby?",
+    "translation": "Yakınlarda güzel bir kafe önerebilir misin?"
+  },
+  {
+    "front": "promise",
+    "hint": "promıs",
+    "meaning": "söz vermek",
+    "example": "I promise I'll call when I get home.",
+    "translation": "Eve varınca arayacağıma söz veriyorum."
+  },
+  {
+    "front": "apologize",
+    "hint": "ıpolıcayz",
+    "meaning": "özür dilemek",
+    "example": "I called to apologize for being late.",
+    "translation": "Geç kaldığım için özür dilemek üzere aradım."
+  },
+  {
+    "front": "make a mistake",
+    "hint": "meyk ı misteyk",
+    "meaning": "hata yapmak",
+    "example": "I made a mistake in the last sentence.",
+    "translation": "Son cümlede hata yaptım."
+  },
+  {
+    "front": "get in touch",
+    "hint": "get in taç",
+    "meaning": "iletişime geçmek",
+    "example": "Get in touch if you need any help.",
+    "translation": "Yardıma ihtiyacın olursa bana ulaş."
+  }
+]

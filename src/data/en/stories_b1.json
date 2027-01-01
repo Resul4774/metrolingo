@@ -1,0 +1,1040 @@
+[
+  {
+    "id": "en/quiet-desk",
+    "title": "A Quieter Desk",
+    "titleTr": "Daha Sakin Bir Masa",
+    "level": "B1",
+    "readTime": "4 dk",
+    "contextTr": "Rana'nın görüntülü görüşmelerinde arka plan sesi sorun olmaya başlıyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "Rana joined the support team",
+            "meaningTr": "Rana destek ekibine katıldı",
+            "note": "Join a team, bir ekibin parçası olmak demek. Joined, işe girişin geçmişte olduğunu gösteriyor."
+          },
+          {
+            "surface": "last month",
+            "meaningTr": "geçen ay",
+            "note": "Last month bitmiş bir zaman dilimi. Bu yüzden Rana'nın ne zaman başladığı net."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Rana geçen ay müşteri destek ekibinde işe başladı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "For a week,",
+            "meaningTr": "Bir hafta boyunca",
+            "note": "For'dan sonra süre gelince işin kaç gün sürdüğünü söylersin. For two days gibi."
+          },
+          {
+            "surface": "she worked near the entrance",
+            "meaningTr": "girişin yanında çalıştı",
+            "note": "Near the entrance masanın girişe yakın olduğunu, ama tam kapıda durmadığını anlatıyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Bir hafta boyunca girişin yanında çalıştı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Whenever someone came in,",
+            "meaningTr": "Biri her içeri girdiğinde",
+            "note": "Whenever tek bir gelişi değil, o işin gerçekleştiği her seferi kapsıyor."
+          },
+          {
+            "surface": "customers could hear the door",
+            "meaningTr": "müşteriler kapının sesini duyabiliyordu",
+            "note": "Hear the door ile kapının açılıp kapanırken çıkardığı sesi kastediyoruz."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Ne zaman biri içeri girse müşteriler kapının sesini duyabiliyordu."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Yesterday, Rana asked her manager",
+            "meaningTr": "Dün Rana müdürüne sordu",
+            "note": "Asked her manager soruyu kime yönelttiğini anlatıyor. Ask'ten sonra bu kişiye to eklemiyoruz."
+          },
+          {
+            "surface": "if she could move to a quieter desk",
+            "meaningTr": "daha sessiz bir masaya geçip geçemeyeceğini",
+            "note": "Could burada nazik bir izin isteğini aktarıyor. Quieter iki çalışma yerini ses açısından karşılaştırıyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Rana dün müdürüne daha sessiz bir masaya geçip geçemeyeceğini sordu."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Her manager suggested a desk",
+            "meaningTr": "Müdürü bir masa önerdi",
+            "note": "Suggest, bulunabilecek bir çözümü öne sürmek demek. Burada önerilen şey bir masa."
+          },
+          {
+            "surface": "that another team had used before",
+            "meaningTr": "başka bir ekibin daha önce kullandığı",
+            "note": "That hangi masadan söz edildiğini açıklıyor. Had used, o kullanımın öneriden önce olduğunu gösteriyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Müdürü daha önce başka bir ekibin kullandığı bir masa önerdi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Before moving,",
+            "meaningTr": "Taşınmadan önce",
+            "note": "Before'dan sonra moving, asıl işten önce ne olduğunu bağlayan kısa bir yol."
+          },
+          {
+            "surface": "Rana tried taking a call there",
+            "meaningTr": "Rana orada bir görüşme yapmayı denedi",
+            "note": "Try taking, yeni masanın işe yarayıp yaramadığını bir denemeyle görmek demek."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Rana taşınmadan önce orada bir müşteri görüşmesi yapmayı denedi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "During the call,",
+            "meaningTr": "Görüşme sırasında",
+            "note": "During'den sonra the call diyerek olayın hangi sürede gerçekleştiğini belirtiyorsun."
+          },
+          {
+            "surface": "nobody mentioned the background noise",
+            "meaningTr": "kimse arka plan gürültüsünden söz etmedi",
+            "note": "Background noise, konuşmanın arkasından duyulan kapı veya ayak sesi gibi gürültüler."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Görüşme sırasında kimse arka plan gürültüsünden söz etmedi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Since then,",
+            "meaningTr": "O zamandan beri",
+            "note": "Since then deneme görüşmesini başlangıç noktası yapıp bugüne kadar gelen süreyi anlatıyor."
+          },
+          {
+            "surface": "Rana has taken her calls at the new desk",
+            "meaningTr": "Rana görüşmelerini yeni masada yaptı ve yapıyor",
+            "note": "Has taken geçmişte başladı ve durum bugün de sürüyor. Eski masaya geri dönmüş olsaydı anlatım değişirdi."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "O zamandan beri Rana görüşmelerini yeni masadan yapıyor."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Müşteriler hangi sesi duyabiliyordu?",
+        "optionsTr": [
+          "Yazıcı sesini",
+          "Giriş kapısının sesini",
+          "Telefon zilini"
+        ],
+        "answer": 1,
+        "feedbackTr": "“Could hear the door” kapının sesinin görüşmeye karıştığını söylüyor.",
+        "evidence": 3
+      },
+      {
+        "promptTr": "Rana masaya taşınmadan önce neyi denedi?",
+        "optionsTr": [
+          "Kapıyı tamir etmeyi",
+          "Başka bir ekiple yer değiştirmeyi",
+          "Orada bir görüşme yapmayı"
+        ],
+        "answer": 2,
+        "feedbackTr": "“Tried taking a call there” yeni masayı bir görüşmeyle denediğini anlatıyor.",
+        "evidence": 6
+      },
+      {
+        "promptTr": "Denemeden sonra Rana ne yaptı?",
+        "optionsTr": [
+          "Görüşmelerini yeni masadan yapmaya başladı",
+          "Müşterilerini başka bir ekibe devretti",
+          "Bir hafta daha girişte çalıştı"
+        ],
+        "answer": 0,
+        "feedbackTr": "“Since then” ile denemeden bugüne uzanan yeni düzeni görüyoruz.",
+        "evidence": 8
+      }
+    ]
+  },
+  {
+    "id": "en/bike-library",
+    "title": "The Saturday Repair Table",
+    "titleTr": "Cumartesi Tamir Masası",
+    "level": "B1",
+    "readTime": "4 dk",
+    "contextTr": "Evin iş yerine uzaklığı Can'ı yeniden bisiklete binmeyi düşünmeye itiyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "Can used to cycle to school",
+            "meaningTr": "Can eskiden okula bisikletle giderdi",
+            "note": "Used to, bugün aynı şekilde sürmeyen eski bir alışkanlığı tanıtıyor."
+          },
+          {
+            "surface": "every day as a child",
+            "meaningTr": "çocukken her gün",
+            "note": "As a child o sırada yaşının küçük olduğunu anlatıyor. Every day ise sıklığı veriyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Can çocukken her gün okula bisikletle giderdi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Now he usually takes the bus",
+            "meaningTr": "Şimdi genellikle otobüse biniyor",
+            "note": "Usually, bunun günlük düzeni olduğunu söylüyor. Takes the bus, otobüse biner demenin doğal yolu."
+          },
+          {
+            "surface": "because his bike has a broken brake",
+            "meaningTr": "çünkü bisikletinin freni bozuk",
+            "note": "Because burada neden artık bisiklete binmediğini açıklıyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Şimdi genellikle otobüse biniyor çünkü bisikletinin freni bozuk."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "He found out",
+            "meaningTr": "Öğrendi",
+            "note": "Find out, daha önce bilmediğin bir bilgiyi edinmek demek. Burada Can bir tamir fırsatından haberdar oldu."
+          },
+          {
+            "surface": "that volunteers fix bikes at the library on Saturdays",
+            "meaningTr": "gönüllülerin kütüphanede cumartesileri bisiklet onardığını",
+            "note": "At the library yer, on Saturdays tekrar eden gün. Volunteers da işi gönüllü yapan kişiler."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Mahalle kütüphanesinde gönüllülerin cumartesi günleri bisiklet onardığını öğrendi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "On Saturday morning,",
+            "meaningTr": "Cumartesi sabahı",
+            "note": "On Saturday morning bu kez her hafta değil, hikâyedeki o cumartesiyi gösteriyor."
+          },
+          {
+            "surface": "he walked his bike there",
+            "meaningTr": "bisikletini sürmeden yürüyerek götürdü",
+            "note": "Walk your bike, bisikleti yanında iterek yürümek demek. Fren arızalı olduğu için binmek istemiyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Cumartesi sabahı bisikletini oraya yürüyerek götürdü."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "A volunteer checked the cable",
+            "meaningTr": "Bir gönüllü kabloyu kontrol etti",
+            "note": "Checked the cable, kabloya sorunun kaynağı olabilir mi diye bakmak demek."
+          },
+          {
+            "surface": "and said it needed to be tighter",
+            "meaningTr": "ve daha gergin olması gerektiğini söyledi",
+            "note": "Tighter fren kablosunun daha sıkı ayarlanmasını anlatıyor. It burada kabloya dönüyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Bir gönüllü kabloyu kontrol etti ve daha gergin olması gerektiğini söyledi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Can watched closely",
+            "meaningTr": "Can dikkatle izledi",
+            "note": "Closely burada fiziksel yakınlıktan çok dikkatini vererek izlediğini anlatıyor."
+          },
+          {
+            "surface": "as the volunteer adjusted the cable",
+            "meaningTr": "gönüllü kabloyu ayarlarken",
+            "note": "As iki işi aynı ana bağlıyor. Gönüllü ayar yaparken Can da onu izliyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Can, gönüllünün kabloyu nasıl ayarladığını dikkatle izledi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Can thinks he'll be able to check the brake",
+            "meaningTr": "Can freni kontrol edebileceğini düşünüyor",
+            "note": "Will be able to gelecekte kazanılmış bir beceriyi anlatmaya yarar. Can artık nasıl kontrol edeceğini gördü."
+          },
+          {
+            "surface": "himself next time",
+            "meaningTr": "bir dahaki sefere kendi başına",
+            "note": "Himself burada Can'ın başkasından yardım beklemeden yapacağını vurguluyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Can bir dahaki sefere freni kendisinin kontrol edebileceğini düşünüyor."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "If the weather is nice,",
+            "meaningTr": "Hava güzel olursa",
+            "note": "If bir koşul koyuyor. Havanın güzel olma ihtimali gerçekten var."
+          },
+          {
+            "surface": "he'll ride to work on Monday",
+            "meaningTr": "pazartesi işe bisikletle gidecek",
+            "note": "He'll ride koşul gerçekleşirse ne yapacağını söylüyor. On Monday hangi gün olduğunu ekliyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Hava güzel olursa pazartesi işe bisikletle gidecek."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Can neden genellikle otobüse biniyor?",
+        "optionsTr": [
+          "Kütüphane kapalı olduğu için",
+          "Yağmur sürekli yağdığı için",
+          "Bisikletinin freni bozuk olduğu için"
+        ],
+        "answer": 2,
+        "feedbackTr": "“Because his bike has a broken brake” otobüsü seçmesinin nedenini açıklıyor.",
+        "evidence": 2
+      },
+      {
+        "promptTr": "Can bisikletini kütüphaneye nasıl götürdü?",
+        "optionsTr": [
+          "Yanında iterek yürüdü",
+          "Otobüse bindirdi",
+          "Arkadaşının arabasına koydu"
+        ],
+        "answer": 0,
+        "feedbackTr": "“Walked his bike there” bisiklete binmediğini, onu yanında yürüttüğünü anlatıyor.",
+        "evidence": 4
+      },
+      {
+        "promptTr": "Can hangi koşulda pazartesi işe bisikletle gidecek?",
+        "optionsTr": [
+          "Hava güzel olursa",
+          "Otobüs seferi kalkarsa",
+          "Gönüllü onunla gelirse"
+        ],
+        "answer": 0,
+        "feedbackTr": "“If the weather is nice” planın gerçekleşmesi için gereken koşulu veriyor.",
+        "evidence": 8
+      }
+    ]
+  },
+  {
+    "id": "en/shared-kitchen",
+    "title": "Signs in the Kitchen",
+    "titleTr": "Mutfaktaki Etiketler",
+    "level": "B1",
+    "readTime": "4 dk",
+    "contextTr": "Ortak mutfakta neyin kime ait olduğu karışınca ekip küçük bir değişiklik yapıyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "On Monday, Mia couldn't find",
+            "meaningTr": "Pazartesi Mia bulamadı",
+            "note": "Couldn't find, arayıp bulamadığını söylüyor. O sırada kutunun nerede olduğu bilinmiyor."
+          },
+          {
+            "surface": "her lunch box at work",
+            "meaningTr": "iş yerindeki yemek kutusunu",
+            "note": "Lunch box öğle yemeğini taşıdığın kutu. At work aradığı yeri iş yeriyle sınırlıyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Pazartesi günü Mia iş yerinde yemek kutusunu bulamadı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "All the containers in the fridge",
+            "meaningTr": "Buzdolabındaki bütün kutular",
+            "note": "Containers, yemek kutuları gibi içine bir şey koyduğun kapları kapsıyor."
+          },
+          {
+            "surface": "were kept on the same shelf",
+            "meaningTr": "aynı rafta saklanıyordu",
+            "note": "Were kept cümleyi kutulara odaklıyor. Kutuları kimin koyduğunu bilmemiz gerekmiyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Buzdolabındaki bütün kutular aynı rafta saklanıyordu."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "A colleague said",
+            "meaningTr": "Bir iş arkadaşı söyledi",
+            "note": "Colleague birlikte çalıştığınız kişi. Burada hatayı söyleyerek durumu açıklamaya çalışıyor."
+          },
+          {
+            "surface": "he might have taken the wrong box",
+            "meaningTr": "yanlış kutuyu almış olabileceğini",
+            "note": "Might have taken geçmişte ne olmuş olabileceğini anlatan bir tahmin. Arkadaşı emin değil."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Bir iş arkadaşı yanlış kutuyu almış olabileceğini söyledi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "When he looked inside,",
+            "meaningTr": "İçine baktığında",
+            "note": "When iki olayı bağlıyor. Kutunun içine bakınca sıradaki bilgiyi fark ediyor."
+          },
+          {
+            "surface": "he saw Mia's name under the lid",
+            "meaningTr": "Mia'nın adını kapağın altında gördü",
+            "note": "Under the lid yazının kapağın görünen üstünde değil, alt tarafında olduğunu söylüyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "İçine baktığında Mia'nın adını kapağın altında gördü."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The team came up with a new rule",
+            "meaningTr": "Ekip yeni bir kural düşündü",
+            "note": "Come up with, aklına bir çözüm veya fikir gelmesi demek. Burada çözüm basit bir kural."
+          },
+          {
+            "surface": "for everyone who uses the fridge",
+            "meaningTr": "buzdolabını kullanan herkes için",
+            "note": "Who uses the fridge ile herkes derken kimi kastettiğimiz netleşiyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Ekip, buzdolabını kullanan herkes için yeni bir kural düşündü."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Names are now written",
+            "meaningTr": "Artık isimler yazılıyor",
+            "note": "Are written, kimin yazdığından çok neyin yazıldığına odaklanıyor."
+          },
+          {
+            "surface": "on top of the lids",
+            "meaningTr": "kapakların üstüne",
+            "note": "On top of ile yazının dışarıdan görülebilen üst yüzeyde olduğunu anlıyoruz."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Artık isimler kapakların üstüne yazılıyor."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Mia also suggested a separate shelf",
+            "meaningTr": "Mia ayrı bir raf da önerdi",
+            "note": "Also, isim yazma kuralına ek bir öneri getiriyor. Separate shelf ayrı bir raf demek."
+          },
+          {
+            "surface": "for containers without names",
+            "meaningTr": "isimsiz kutular için",
+            "note": "Without names kutuların üzerinde kime ait olduklarının yazmadığını söylüyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Mia isimsiz kutular için ayrı bir raf da önerdi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "In the first week,",
+            "meaningTr": "İlk haftada",
+            "note": "In the first week, yeni kuraldan sonraki ilk haftayı kapsıyor."
+          },
+          {
+            "surface": "nobody took someone else's lunch again",
+            "meaningTr": "bir daha kimse başkasının öğle yemeğini almadı",
+            "note": "Someone else's, “başka birine ait” demek. Burada ait olan şey öğle yemeği."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "İlk haftada bir daha kimse başka birinin yemeğini almadı."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Kutular yeni kuraldan önce nerede saklanıyordu?",
+        "optionsTr": [
+          "Buzdolabında farklı raflarda",
+          "Buzdolabında aynı rafta",
+          "Masada tek bir sırada"
+        ],
+        "answer": 1,
+        "feedbackTr": "“On the same shelf” hepsinin aynı yerde durduğunu söylüyor.",
+        "evidence": 2
+      },
+      {
+        "promptTr": "İş arkadaşı kutunun Mia'ya ait olduğunu nasıl anladı?",
+        "optionsTr": [
+          "Mia kutuyu tarif etti",
+          "Kutuda Mia'nın fotoğrafını gördü",
+          "Kapağın altında adını gördü"
+        ],
+        "answer": 2,
+        "feedbackTr": "“Under the lid” adın kapağın altında, ilk bakışta görünmeyen yerde olduğunu anlatıyor.",
+        "evidence": 4
+      },
+      {
+        "promptTr": "Yeni kurala göre isimler nereye yazılıyor?",
+        "optionsTr": [
+          "Kapakların üstüne",
+          "Buzdolabının kapısına",
+          "Kutuların altına"
+        ],
+        "answer": 0,
+        "feedbackTr": "“On top of the lids” kapağın dışarıdan görülebilen üst kısmını gösteriyor.",
+        "evidence": 6
+      }
+    ]
+  },
+  {
+    "id": "en/room-switch",
+    "title": "A Room for the Workshop",
+    "titleTr": "Atölyeye Bir Oda",
+    "level": "B1",
+    "readTime": "4 dk",
+    "contextTr": "Jules, katılımcılar gelmeden hemen önce atölye odasıyla ilgili kötü bir haber alıyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "Jules had booked a bright room",
+            "meaningTr": "Jules aydınlık bir oda ayırmıştı",
+            "note": "Had booked, rezervasyonun az sonra anlatılacak değişiklikten önce tamamlandığını anlatıyor."
+          },
+          {
+            "surface": "for the afternoon workshop",
+            "meaningTr": "öğleden sonraki atölye için",
+            "note": "For, odanın hangi etkinlikte kullanılacağını söylüyor. Afternoon da atölyenin zamanını veriyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Jules öğleden sonraki atölye için aydınlık bir oda ayırmıştı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "A worker called to tell her",
+            "meaningTr": "Bir görevli ona söylemek için aradı",
+            "note": "Called to tell her, aramanın amacını söylüyor. Her burada Jules'u gösteriyor."
+          },
+          {
+            "surface": "that the ceiling was leaking",
+            "meaningTr": "tavanın su akıttığını",
+            "note": "Was leaking, tam o sırada sürmekte olan bir sorunu haber veriyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Bir görevli onu arayıp tavanın su akıttığını söyledi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Jules went to reception",
+            "meaningTr": "Jules danışmaya gitti",
+            "note": "Go to reception, bilgi almak için danışma bankosuna gitmek demek."
+          },
+          {
+            "surface": "to find another room",
+            "meaningTr": "başka bir oda bulmak için",
+            "note": "To find ile neden danışmaya gittiğini öğreniyoruz. Another room, ilkinden başka bir oda."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Jules başka bir oda bulmak için danışmaya gitti."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The receptionist said",
+            "meaningTr": "Danışmadaki görevli söyledi",
+            "note": "Said sonrasında görevlinin hangi bilgiyi verdiğini aktarıyoruz."
+          },
+          {
+            "surface": "the small meeting room upstairs might be free",
+            "meaningTr": "üst kattaki küçük toplantı odası boş olabilir",
+            "note": "Might be free ile boş olabileceğini söyledi ama henüz kesin değildi."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Danışmadaki görevli üst kattaki küçük toplantı odasının boş olabileceğini söyledi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Jules looked inside",
+            "meaningTr": "Jules içeri baktı",
+            "note": "Look inside, kapıdan veya pencereden odanın içine bakmak demek."
+          },
+          {
+            "surface": "and saw that the room was empty",
+            "meaningTr": "ve odanın boş olduğunu gördü",
+            "note": "Empty burada odada insan olmadığını söylüyor. Az önceki tahmin böylece doğrulandı."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Jules içeri baktı ve odanın boş olduğunu gördü."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "There was no projector in the new room,",
+            "meaningTr": "Yeni odada projektör yoktu",
+            "note": "There was no ile var olmayan bir şeyi vurguluyor. Bu eksiklik sunum biçimini değiştirecek."
+          },
+          {
+            "surface": "but there was a large whiteboard on the wall",
+            "meaningTr": "ama duvarda büyük bir beyaz tahta vardı",
+            "note": "But iki bilgiyi karşı karşıya getiriyor. Projektör olmasa da tahta kullanılabilir."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Yeni odada projektör yoktu ama duvarda büyük bir beyaz tahta vardı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Jules texted the participants",
+            "meaningTr": "Jules katılımcılara mesaj attı",
+            "note": "Text someone, birine telefonundan yazılı mesaj göndermek demek."
+          },
+          {
+            "surface": "with the new room number",
+            "meaningTr": "yeni oda numarasını içeren",
+            "note": "With burada mesajın hangi bilgiyi içerdiğini söylüyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Jules, katılımcılara yeni oda numarasını mesajla gönderdi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The workshop started on time",
+            "meaningTr": "Atölye zamanında başladı",
+            "note": "On time, tam planlanan zamanda demek. Erken başlaması gerekseydi early derdik."
+          },
+          {
+            "surface": "despite the change of room",
+            "meaningTr": "oda değişikliğine rağmen",
+            "note": "Despite, beklenmedik değişikliğin atölyeyi geciktirmediğini söylüyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Atölye, oda değişikliğine rağmen tam zamanında başladı."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "İlk oda neden kullanılamıyor?",
+        "optionsTr": [
+          "Projektör çalışmıyor",
+          "Tavan su akıtıyor",
+          "Oda zaten dolu"
+        ],
+        "answer": 1,
+        "feedbackTr": "“The ceiling was leaking” ifadesi ilk odadaki sorunu gösteriyor.",
+        "evidence": 2
+      },
+      {
+        "promptTr": "Yeni odada sunuma yardımcı olabilecek ne var?",
+        "optionsTr": [
+          "Büyük bir beyaz tahta",
+          "İki projektör",
+          "Bir televizyon"
+        ],
+        "answer": 0,
+        "feedbackTr": "“A large whiteboard” projektör olmadan kullanılabilecek aracı anlatıyor.",
+        "evidence": 6
+      },
+      {
+        "promptTr": "Oda değişikliği atölyenin saatini nasıl etkiliyor?",
+        "optionsTr": [
+          "Atölye erkene alınıyor",
+          "Atölye ertesi güne kalıyor",
+          "Atölye yine zamanında başlıyor"
+        ],
+        "answer": 2,
+        "feedbackTr": "“On time” ve “despite” birlikte değişikliğin gecikmeye yol açmadığını anlatıyor.",
+        "evidence": 8
+      }
+    ]
+  },
+  {
+    "id": "en/two-routes",
+    "title": "Two Ways to Work",
+    "titleTr": "İşe Giden İki Yol",
+    "level": "B1",
+    "readTime": "4 dk",
+    "contextTr": "Elena işe giderken iki farklı rotayı deniyor ve hangisinin kendisine uyduğunu araştırıyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "Elena decided to take the subway",
+            "meaningTr": "Elena metroya binmeye karar verdi",
+            "note": "Decide to, düşündükten sonra seçtiğin yolu söylemek için kullanılır. Take the subway da metroya binmek."
+          },
+          {
+            "surface": "and then walk to the office",
+            "meaningTr": "ve sonra ofise yürümeye",
+            "note": "Then iki aşamanın sırasını belirtiyor. Önce metro, sonra yürüyüş."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Elena ofise gitmek için önce metroya binip sonra yürümeye karar verdi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The subway is usually much faster than the bus",
+            "meaningTr": "Metro genellikle otobüsten çok daha hızlıdır",
+            "note": "Much faster farkın büyük olduğunu vurguluyor. Just faster dersen farkın büyüklüğünü söylememiş olursun."
+          },
+          {
+            "surface": "at that time of the morning",
+            "meaningTr": "sabahın o saatinde",
+            "note": "That time burada işe gidiş saatine dönüyor. Günün her saatinden söz etmiyoruz."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Sabahın o saatinde metro genellikle otobüsten çok daha hızlıdır."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "However,",
+            "meaningTr": "Ancak",
+            "note": "However metro hızlı olsa da yolculuğun devamında bir dezavantaj olduğunu haber veriyor."
+          },
+          {
+            "surface": "the walk from the station to the office takes twenty minutes",
+            "meaningTr": "istasyondan ofise yürümek yirmi dakika sürüyor",
+            "note": "From … to … yürüyüşün başlangıcıyla sonunu gösteriyor. Takes twenty minutes da süreyi anlatıyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Ancak istasyondan ofise yürümek yirmi dakika sürüyor."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Elena normally enjoys walking,",
+            "meaningTr": "Elena genelde yürümekten hoşlanır",
+            "note": "Enjoy walking ile sevdiğin etkinliği söyleyebilirsin. Enjoy'dan sonra walk değil, walking geliyor."
+          },
+          {
+            "surface": "but it's raining heavily today",
+            "meaningTr": "ama bugün çok yağmur yağıyor",
+            "note": "Heavily yağmurun şiddetini anlatıyor. A little kullanılsaydı hafif yağmur olurdu."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Elena genelde yürümekten hoşlanıyor ama bugün çok yağmur yağıyor."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "So she gets off one stop earlier",
+            "meaningTr": "Bu yüzden bir durak önce iniyor",
+            "note": "Earlier burada zaman kadar hattın üzerinde daha önceki bir durağı da anlatıyor."
+          },
+          {
+            "surface": "and takes a bus from there",
+            "meaningTr": "ve oradan otobüse biniyor",
+            "note": "From there, az önce indiği duraktan veya hemen çevresinden başlayacağını gösteriyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Bu yüzden bir metro durağı önce inip oradan otobüse biniyor."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The bus drops her off",
+            "meaningTr": "Otobüs onu indiriyor",
+            "note": "Drop someone off, bir aracı kullanarak birini gideceği yere bırakmak demek."
+          },
+          {
+            "surface": "right outside the building",
+            "meaningTr": "binanın tam önünde",
+            "note": "Right outside, uzağa yürümesi gerekmediğini vurguluyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Otobüs onu binanın tam önüne bırakıyor."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "At home, she makes a note of the journey",
+            "meaningTr": "Evde yolculuğu not ediyor",
+            "note": "Make a note of, daha sonra hatırlamak istediğin bir bilgiyi yazmak demek."
+          },
+          {
+            "surface": "so she can compare the two routes",
+            "meaningTr": "böylece iki rotayı karşılaştırabilir",
+            "note": "So she can ile notun amacı belli oluyor. Compare the routes iki güzergâha birlikte bakmak."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Eve dönünce iki yolun süresini karşılaştırmak için yolculuğu not ediyor."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "There's less than a five-minute difference",
+            "meaningTr": "Arada beş dakikadan az fark var",
+            "note": "Less than ile üst sınır veriyoruz. Five-minute, difference'ı tarif ederken tekil minute ile kurulur."
+          },
+          {
+            "surface": "between the two options",
+            "meaningTr": "iki seçenek arasında",
+            "note": "Between burada karşılaştırılan iki seçenek olduğunu açık ediyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "İki seçenek arasında beş dakikadan az fark var."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "İstasyondan ofise yürüyüş ne kadar sürüyor?",
+        "optionsTr": [
+          "Beş dakika",
+          "Yirmi dakika",
+          "Kırk dakika"
+        ],
+        "answer": 1,
+        "feedbackTr": "“Takes twenty minutes” yürüyüşün süresini veriyor.",
+        "evidence": 3
+      },
+      {
+        "promptTr": "Elena bugün neden yürümek yerine otobüs de kullanıyor?",
+        "optionsTr": [
+          "Metro daha pahalı",
+          "Ofisin yeri değişmiş",
+          "Şiddetli yağmur yağıyor"
+        ],
+        "answer": 2,
+        "feedbackTr": "“It's raining heavily today” bugün yürümeyi neden tercih etmediğini açıklıyor.",
+        "evidence": 4
+      },
+      {
+        "promptTr": "İki rota arasında ne kadar süre farkı var?",
+        "optionsTr": [
+          "Beş dakikadan az",
+          "Tam yirmi dakika",
+          "Yarım saatten fazla"
+        ],
+        "answer": 0,
+        "feedbackTr": "“Less than a five-minute difference” farkın beş dakikaya bile ulaşmadığını anlatıyor.",
+        "evidence": 8
+      }
+    ]
+  },
+  {
+    "id": "en/missing-slides",
+    "title": "The Missing Slides",
+    "titleTr": "Kayıp Sunum Dosyası",
+    "level": "B1",
+    "readTime": "4 dk",
+    "contextTr": "Geri bildirim toplantısından hemen önce Alex sunum dosyasını açamıyor.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "Alex prepared a short presentation",
+            "meaningTr": "Alex kısa bir sunum hazırladı",
+            "note": "Prepare a presentation, toplantıdan önce anlatacaklarını ve göstereceklerini hazırlamak demek."
+          },
+          {
+            "surface": "for the team last week",
+            "meaningTr": "geçen hafta ekip için",
+            "note": "For the team kimin izleyeceğini, last week ise hazırlığın ne zaman yapıldığını söylüyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Alex geçen hafta ekip için kısa bir sunum hazırladı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "On the morning of the meeting,",
+            "meaningTr": "Toplantı sabahı",
+            "note": "On the morning of ile sıradan bir sabahtan değil, toplantının yapıldığı günün sabahından söz ediyoruz."
+          },
+          {
+            "surface": "he found out that the file wouldn't open",
+            "meaningTr": "dosyanın açılmadığını fark etti",
+            "note": "Wouldn't open burada dosyayı açmayı denediğini ama açılmadığını anlatıyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Toplantı sabahı dosyanın açılmadığını fark etti."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "His colleague Deniz said",
+            "meaningTr": "İş arkadaşı Deniz söyledi",
+            "note": "His, Alex'i işaret ediyor. Deniz Alex'le aynı yerde çalışıyor."
+          },
+          {
+            "surface": "it might be a problem with the format",
+            "meaningTr": "dosya biçimiyle ilgili bir sorun olabileceğini",
+            "note": "Might be, Deniz'in kesin konuşmadığını gösteriyor. Format burada dosyanın türü."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Arkadaşı Deniz sorunun biçimden kaynaklanıyor olabileceğini söyledi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Alex looked for an older copy",
+            "meaningTr": "Alex daha eski bir kopya aradı",
+            "note": "Look for, bir şeyin yerini bulmaya çalışmak demek. Older copy daha önce kaydedilmiş kopya."
+          },
+          {
+            "surface": "but couldn't find one",
+            "meaningTr": "ama bir tane bulamadı",
+            "note": "One burada copy sözcüğünü tekrar etmeden bir kopyadan söz etmemizi sağlıyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Alex daha eski bir kopya aradı ama bulamadı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Then he remembered",
+            "meaningTr": "Sonra hatırladı",
+            "note": "Then sıradaki gelişmeyi başlatıyor. Alex bu kez neyi nereye gönderdiğini düşünüyor."
+          },
+          {
+            "surface": "sending Deniz a PDF the previous Friday",
+            "meaningTr": "önceki cuma Deniz'e bir PDF gönderdiğini",
+            "note": "Remember doing, zaten yaptığın bir işi hatırlamak demek. Previous Friday toplantıdan önceki cuma."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Sonra Deniz'e önceki cuma bir PDF gönderdiğini hatırladı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Deniz opened the PDF",
+            "meaningTr": "Deniz PDF'yi açtı",
+            "note": "The PDF az önce sözü geçen gönderilmiş kopya. Bu, açılamayan asıl sunum dosyası değil."
+          },
+          {
+            "surface": "and Alex shared it on screen",
+            "meaningTr": "ve Alex onu ekranda paylaştı",
+            "note": "It, PDF'yi gösteriyor. On screen, herkesin ekranda görebildiğini anlatıyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Deniz PDF'yi açtı ve Alex de ekranda paylaştı."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "The slides couldn't be edited,",
+            "meaningTr": "Slaytlar düzenlenemiyordu",
+            "note": "Couldn't be edited bir şeyi değiştirme olanağının bulunmadığını anlatır. Burada ekip sadece PDF'yi görüntüleyebildi."
+          },
+          {
+            "surface": "but the team could still give feedback",
+            "meaningTr": "ama ekip yine de geri bildirim verebildi",
+            "note": "Still bu engele rağmen ekibin sunumu değerlendirip fikir verebildiğini söylüyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "Slaytlar değiştirilemiyordu ama ekibin geri bildirim verebilmesi için yeterliydi."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Since that day,",
+            "meaningTr": "O günden beri",
+            "note": "Since that day, dosya sorununun yaşandığı günü başlangıç alıyor."
+          },
+          {
+            "surface": "Alex has saved a PDF copy of every presentation",
+            "meaningTr": "Alex her sunumun bir PDF kopyasını saklıyor",
+            "note": "Has saved, o günden bugüne uyguladığı yeni alışkanlığı anlatıyor. Every presentation, bunu her seferinde yaptığını gösteriyor."
+          }
+        ],
+        "ending": ".",
+        "translationTr": "O günden beri Alex her sunumun bir PDF kopyasını da saklıyor."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Deniz sorunun neden kaynaklanıyor olabileceğini düşünüyor?",
+        "optionsTr": [
+          "Ekran bağlantısından",
+          "Dosya biçiminden",
+          "Kötü internetten"
+        ],
+        "answer": 1,
+        "feedbackTr": "“A problem with the format” Deniz'in tahmininin dosya türüyle ilgili olduğunu söylüyor.",
+        "evidence": 3
+      },
+      {
+        "promptTr": "Alex önceki cuma ne yaptığını hatırlıyor?",
+        "optionsTr": [
+          "Toplantıyı iptal ettiğini",
+          "Dosyayı sildiğini",
+          "Deniz'e PDF gönderdiğini"
+        ],
+        "answer": 2,
+        "feedbackTr": "“Sending Deniz a PDF” ile sunumun başka bir kopyasının Deniz'de olduğunu öğreniyoruz.",
+        "evidence": 5
+      },
+      {
+        "promptTr": "Alex bu deneyimden sonra hangi alışkanlığı edindi?",
+        "optionsTr": [
+          "Her sunumu ayrıca PDF olarak saklamayı",
+          "Sunumları sadece tek biçimde kaydetmeyi",
+          "Slayt kullanmayı bırakmayı"
+        ],
+        "answer": 0,
+        "feedbackTr": "“A PDF copy of every presentation” bunu sonraki sunumların her biri için yaptığını anlatıyor.",
+        "evidence": 8
+      }
+    ]
+  }
+]

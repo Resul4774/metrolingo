@@ -1,0 +1,1920 @@
+[
+  {
+    "id": "jp/n4-plain-thought",
+    "title": "普通形・〜と思います · Bence…",
+    "explanation": "Bir tahminini kibarca söylerken 雨が降ると思います de. Düşüncenin içindeki fiil normal biçimde kalır: 降る. Olumsuzda 降らない, geçmişte 降った diyebilirsin. İsimle ya da 静か gibi sıfatla biten olumlu düşünceye だ ekle: 静かだと思います.",
+    "formula": "Normal biçim + と思います · isim/な sıfatı + だと思います",
+    "formulaRomaji": "futsuu-kei + to omoimasu · da to omoimasu",
+    "examples": [
+      {
+        "text": "明日は雨が降ると思います。",
+        "furigana": "あしたはあめがふるとおもいます。",
+        "romaji": "ashita wa ame ga furu to omoimasu.",
+        "translation": "Yarın yağmur yağacağını düşünüyorum."
+      },
+      {
+        "text": "この町は静かだと思います。",
+        "furigana": "このまちはしずかだとおもいます。",
+        "romaji": "kono machi wa shizuka da to omoimasu.",
+        "translation": "Bu şehrin sakin olduğunu düşünüyorum."
+      },
+      {
+        "text": "田中さんは来ないと思います。",
+        "furigana": "たなかさんはこないとおもいます。",
+        "romaji": "tanakasan wa konai to omoimasu.",
+        "translation": "Tanaka’nın gelmeyeceğini düşünüyorum."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n4-plain-thought/1",
+        "prompt": "“Yarın yağmur yağacağını düşünüyorum.”",
+        "feedback": "Kibar olan kısım 思います. Ondan önce düşünceni normal biçimde, 降る ile kur.",
+        "type": "fill",
+        "sentence": {
+          "text": "明日は雨が___と思います。",
+          "furigana": "あしたはあめが___とおもいます。",
+          "romaji": "ashita wa ame ga ___ to omoimasu."
+        },
+        "options": [
+          {
+            "text": "降る",
+            "furigana": "ふる",
+            "romaji": "furu"
+          },
+          {
+            "text": "降ります",
+            "furigana": "ふります",
+            "romaji": "furimasu"
+          },
+          {
+            "text": "降って",
+            "furigana": "ふって",
+            "romaji": "futte"
+          },
+          {
+            "text": "降れば",
+            "furigana": "ふれば",
+            "romaji": "fureba"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "id": "jp/n4-plain-thought/2",
+        "prompt": "“Bu şehrin sakin olduğunu düşünüyorum.”",
+        "feedback": "静か gibi bir な sıfatıyla biten olumlu düşüncede だ gerekiyor: 静かだと思います.",
+        "type": "fill",
+        "sentence": {
+          "text": "この町は静か___と思います。",
+          "furigana": "このまちはしずか___とおもいます。",
+          "romaji": "kono machi wa shizuka ___ to omoimasu."
+        },
+        "options": [
+          {
+            "text": "な",
+            "furigana": "な",
+            "romaji": "na"
+          },
+          {
+            "text": "だ",
+            "furigana": "だ",
+            "romaji": "da"
+          },
+          {
+            "text": "に",
+            "furigana": "に",
+            "romaji": "ni"
+          },
+          {
+            "text": "です",
+            "furigana": "です",
+            "romaji": "desu"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "jp/n4-plain-thought/3",
+        "prompt": "“Tanaka’nın gelmeyeceğini düşünüyorum.”",
+        "feedback": "来る fiilinin normal olumsuzu 来ない. Onu と ile 思います’a bağla.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "思います。",
+            "furigana": "おもいます。",
+            "romaji": "omoimasu."
+          },
+          {
+            "text": "田中さんは",
+            "furigana": "たなかさんは",
+            "romaji": "tanakasan wa"
+          },
+          {
+            "text": "来ないと",
+            "furigana": "こないと",
+            "romaji": "konai to"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "jp/n4-plain-thought/4",
+        "prompt": "“Sanırım bu Tanaka’nın kitabı.” Cümleye これは ile başla ve düşünceni 〜と思います ile söyle.",
+        "feedback": "本だ ile düşünceni tamamla. Ardından と思います ekleyerek bunun senin tahminin olduğunu söyle.",
+        "type": "type",
+        "answer": {
+          "text": "これは田中さんの本だと思います。",
+          "furigana": "これはたなかさんのほんだとおもいます。",
+          "romaji": "kore wa tanakasan no hon da to omoimasu."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "jp/n4-tari",
+    "title": "〜たり〜たりする · Yaptıklarından örnekler",
+    "explanation": "Hafta sonu yaptığın her şeyi saymak zorunda değilsin. 本を読んだり、映画を見たりします deyince kitap okumak ve film izlemek iki örnek oluyor. Zaman, sondaki します ya da しました ile belli olur.",
+    "formula": "Fiilin た biçimi + り … た biçimi + り + する",
+    "formulaRomaji": "ta + ri … ta + ri + suru",
+    "examples": [
+      {
+        "text": "日曜日は映画を見たり、本を読んだりします。",
+        "furigana": "にちようびはえいがをみたり、ほんをよんだりします。",
+        "romaji": "nichiyoubi wa eiga o mitari, hon o yondari shimasu.",
+        "translation": "Pazarları film izler, kitap okurum."
+      },
+      {
+        "text": "昨日は料理をしたり、部屋を掃除したりしました。",
+        "furigana": "きのうはりょうりをしたり、へやをそうじしたりしました。",
+        "romaji": "kinou wa ryouri o shitari, heya o souji shitari shimashita.",
+        "translation": "Dün yemek yaptım, odayı temizledim."
+      },
+      {
+        "text": "週末は散歩したり、音楽を聞いたりします。",
+        "furigana": "しゅうまつはさんぽしたり、おんがくをきいたりします。",
+        "romaji": "shuumatsu wa sanpo shitari, ongaku o kiitari shimasu.",
+        "translation": "Hafta sonları yürüyüş yapar, müzik dinlerim."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n4-tari/1",
+        "prompt": "“Pazarları film izler, kitap okurum.”",
+        "feedback": "見る önce 見た olur. Ona り ekleyince örneklerden biri hazır: 見たり.",
+        "type": "fill",
+        "sentence": {
+          "text": "日曜日は映画を___、本を読んだりします。",
+          "furigana": "にちようびはえいがを___、ほんをよんだりします。",
+          "romaji": "nichiyoubi wa eiga o ___, hon o yondari shimasu."
+        },
+        "options": [
+          {
+            "text": "見ながら",
+            "furigana": "みながら",
+            "romaji": "minagara"
+          },
+          {
+            "text": "見たり",
+            "furigana": "みたり",
+            "romaji": "mitari"
+          },
+          {
+            "text": "見れば",
+            "furigana": "みれば",
+            "romaji": "mireba"
+          },
+          {
+            "text": "見ます",
+            "furigana": "みます",
+            "romaji": "mimasu"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "jp/n4-tari/2",
+        "prompt": "“Dün yemek yaptım, odayı temizledim.”",
+        "feedback": "したり örneği kurar. Geçmişte yaptığını, cümlenin sonundaki しました söyler.",
+        "type": "fill",
+        "sentence": {
+          "text": "昨日は料理をしたり、部屋を掃除したり___。",
+          "furigana": "きのうはりょうりをしたり、へやをそうじしたり___。",
+          "romaji": "kinou wa ryouri o shitari, heya o souji shitari ___."
+        },
+        "options": [
+          {
+            "text": "します",
+            "furigana": "します",
+            "romaji": "shimasu"
+          },
+          {
+            "text": "しましょう",
+            "furigana": "しましょう",
+            "romaji": "shimashou"
+          },
+          {
+            "text": "しました",
+            "furigana": "しました",
+            "romaji": "shimashita"
+          },
+          {
+            "text": "しません",
+            "furigana": "しません",
+            "romaji": "shimasen"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "jp/n4-tari/3",
+        "prompt": "“Hafta sonları yürüyüş yapar, müzik dinlerim.”",
+        "feedback": "散歩したり ve 音楽を聞いたり iki örnek. Cümleyi en sondaki します tamamlıyor.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "音楽を聞いたりします。",
+            "furigana": "おんがくをきいたりします。",
+            "romaji": "ongaku o kiitari shimasu."
+          },
+          {
+            "text": "週末は",
+            "furigana": "しゅうまつは",
+            "romaji": "shuumatsu wa"
+          },
+          {
+            "text": "散歩したり、",
+            "furigana": "さんぽしたり、",
+            "romaji": "sanpo shitari,"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "jp/n4-tari/4",
+        "prompt": "“Tatil günlerinde kitap okur, yemek yaparım.” İki etkinliği 〜たり ile sırala ve cümleyi します ile bitir.",
+        "feedback": "読む → 読んだり, する → したり. Sonuna します eklemeyi unutma.",
+        "type": "type",
+        "answer": {
+          "text": "休みの日は本を読んだり、料理をしたりします。",
+          "furigana": "やすみのひはほんをよんだり、りょうりをしたりします。",
+          "romaji": "yasumi no hi wa hon o yondari, ryouri o shitari shimasu."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "jp/n4-potential",
+    "title": "可能形 · Yapabiliyorum",
+    "explanation": "Bir becerini söylerken 泳ぐ yerine 泳げる kullan. 食べる gibi fiillerde る gider, られる gelir: 食べられる. する → できる ve 来る → 来られる ayrı öğrenilir. Okuyabildiğin şeyi 漢字が読めます diye söyleyebilirsin.",
+    "formula": "五段: u → e + る · 一段: る → られる · する → できる · 来る → 来られる",
+    "formulaRomaji": "u → e + ru · rareru · dekiru · korareru",
+    "examples": [
+      {
+        "text": "私は漢字が読めます。",
+        "furigana": "わたしはかんじがよめます。",
+        "romaji": "watashi wa kanji ga yomemasu.",
+        "translation": "Kanji okuyabiliyorum."
+      },
+      {
+        "text": "辛い物が食べられますか。",
+        "furigana": "からいものがたべられますか。",
+        "romaji": "karai mono ga taberaremasu ka.",
+        "translation": "Acı yemek yiyebiliyor musun?"
+      },
+      {
+        "text": "私は五十メートル泳げます。",
+        "furigana": "わたしはごじゅうメートルおよげます。",
+        "romaji": "watashi wa gojuu meetoru oyogemasu.",
+        "translation": "Elli metre yüzebiliyorum."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n4-potential/1",
+        "prompt": "“Kanji okuyabiliyorum.”",
+        "feedback": "読む fiilinde む → める. Okuyabildiğini kibarca 読めます ile söylersin.",
+        "type": "fill",
+        "sentence": {
+          "text": "私は漢字が___。",
+          "furigana": "わたしはかんじが___。",
+          "romaji": "watashi wa kanji ga ___."
+        },
+        "options": [
+          {
+            "text": "読みます",
+            "furigana": "よみます",
+            "romaji": "yomimasu"
+          },
+          {
+            "text": "読まれます",
+            "furigana": "よまれます",
+            "romaji": "yomaremasu"
+          },
+          {
+            "text": "読めます",
+            "furigana": "よめます",
+            "romaji": "yomemasu"
+          },
+          {
+            "text": "読みましょう",
+            "furigana": "よみましょう",
+            "romaji": "yomimashou"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "jp/n4-potential/2",
+        "prompt": "“Acı yemek yiyebiliyor musun?”",
+        "feedback": "食べる içindeki る yerine られる getir. Bu soruda birinin acı yiyip yiyemediğini öğreniyorsun.",
+        "type": "fill",
+        "sentence": {
+          "text": "辛い物が___か。",
+          "furigana": "からいものが___か。",
+          "romaji": "karai mono ga ___ ka."
+        },
+        "options": [
+          {
+            "text": "食べさせます",
+            "furigana": "たべさせます",
+            "romaji": "tabesasemasu"
+          },
+          {
+            "text": "食べました",
+            "furigana": "たべました",
+            "romaji": "tabemashita"
+          },
+          {
+            "text": "食べています",
+            "furigana": "たべています",
+            "romaji": "tabete imasu"
+          },
+          {
+            "text": "食べられます",
+            "furigana": "たべられます",
+            "romaji": "taberaremasu"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": "jp/n4-potential/3",
+        "prompt": "“Elli metre yüzebiliyorum.”",
+        "feedback": "泳ぐ “yüzmek”, 泳げる “yüzebilmek”. 五十メートル ne kadar yüzebildiğini söylüyor.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "泳げます。",
+            "furigana": "およげます。",
+            "romaji": "oyogemasu."
+          },
+          {
+            "text": "私は",
+            "furigana": "わたしは",
+            "romaji": "watashi wa"
+          },
+          {
+            "text": "五十メートル",
+            "furigana": "ごじゅうメートル",
+            "romaji": "gojuu meetoru"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "jp/n4-potential/4",
+        "prompt": "“Yarın gelebilir misin?” 来る fiilinin yeterlik biçimini kullan ve cümleyi kibar bir soruyla bitir.",
+        "feedback": "来る fiili burada こられる diye okunur. 来られますか, gelip gelemeyeceğini soruyor.",
+        "type": "type",
+        "answer": {
+          "text": "明日来られますか。",
+          "furigana": "あしたこられますか。",
+          "romaji": "ashita koraremasu ka."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "jp/n4-volitional",
+    "title": "意向形 · Hadi yapalım",
+    "explanation": "Yakın bir arkadaşına “gidelim” derken 行こう de. 食べる için 食べよう dersin. Kendi niyetini anlatırken de bu biçimi kullanabilirsin: 勉強しようと思います “çalışmayı düşünüyorum”.",
+    "formula": "五段: u → o + う · 一段: る → よう · する → しよう",
+    "formulaRomaji": "u → o + u · you · shiyou",
+    "examples": [
+      {
+        "text": "雨がやんだら公園に行こう。",
+        "furigana": "あめがやんだらこうえんにいこう。",
+        "romaji": "ame ga yandara kouen ni ikou.",
+        "translation": "Yağmur durunca parka gidelim."
+      },
+      {
+        "text": "今日はうちで食べよう。",
+        "furigana": "きょうはうちでたべよう。",
+        "romaji": "kyou wa uchi de tabeyou.",
+        "translation": "Bugün evde yiyelim."
+      },
+      {
+        "text": "来週から早く起きようと思います。",
+        "furigana": "らいしゅうからはやくおきようとおもいます。",
+        "romaji": "raishuu kara hayaku okiyou to omoimasu.",
+        "translation": "Gelecek haftadan itibaren erken kalkmayı düşünüyorum."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n4-volitional/1",
+        "prompt": "“Yağmur durunca parka gidelim.”",
+        "feedback": "行く içindeki く, こう olur. 行こう arkadaşına birlikte gitmeyi öneriyor.",
+        "type": "fill",
+        "sentence": {
+          "text": "雨がやんだら公園に___。",
+          "furigana": "あめがやんだらこうえんに___。",
+          "romaji": "ame ga yandara kouen ni ___."
+        },
+        "options": [
+          {
+            "text": "行け",
+            "furigana": "いけ",
+            "romaji": "ike"
+          },
+          {
+            "text": "行ける",
+            "furigana": "いける",
+            "romaji": "ikeru"
+          },
+          {
+            "text": "行かない",
+            "furigana": "いかない",
+            "romaji": "ikanai"
+          },
+          {
+            "text": "行こう",
+            "furigana": "いこう",
+            "romaji": "ikou"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": "jp/n4-volitional/2",
+        "prompt": "“Bugün evde yiyelim.”",
+        "feedback": "食べる fiilinden る’yu çıkarıp よう ekle: 食べよう.",
+        "type": "fill",
+        "sentence": {
+          "text": "今日はうちで___。",
+          "furigana": "きょうはうちで___。",
+          "romaji": "kyou wa uchi de ___."
+        },
+        "options": [
+          {
+            "text": "食べよう",
+            "furigana": "たべよう",
+            "romaji": "tabeyou"
+          },
+          {
+            "text": "食べる",
+            "furigana": "たべる",
+            "romaji": "taberu"
+          },
+          {
+            "text": "食べられる",
+            "furigana": "たべられる",
+            "romaji": "taberareru"
+          },
+          {
+            "text": "食べた",
+            "furigana": "たべた",
+            "romaji": "tabeta"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "id": "jp/n4-volitional/3",
+        "prompt": "“Gelecek haftadan itibaren erken kalkmayı düşünüyorum.”",
+        "feedback": "起きようと思います kendi niyetini söyler. 来週から planın ne zaman başlayacağını ekliyor.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "起きようと思います。",
+            "furigana": "おきようとおもいます。",
+            "romaji": "okiyou to omoimasu."
+          },
+          {
+            "text": "来週から",
+            "furigana": "らいしゅうから",
+            "romaji": "raishuu kara"
+          },
+          {
+            "text": "早く",
+            "furigana": "はやく",
+            "romaji": "hayaku"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "jp/n4-volitional/4",
+        "prompt": "“Yarın kütüphanede ders çalışalım.” Bir arkadaşına teklif ediyorsun. 勉強する fiilinin 〜よう biçimini kullan.",
+        "feedback": "する fiilinin bu biçimi しよう. Kütüphane çalışacağınız yer olduğu için 図書館で de.",
+        "type": "type",
+        "answer": {
+          "text": "明日、図書館で勉強しよう。",
+          "furigana": "あした、としょかんでべんきょうしよう。",
+          "romaji": "ashita, toshokan de benkyou shiyou."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "jp/n4-try",
+    "title": "〜てみる · Bir deneyelim",
+    "explanation": "Bir yemeği tadıp nasıl olduğunu görmek istiyorsan 食べてみます de. Buradaki みる “görmek”ten çok “denemek” havası katar. İlk kez bir uygulama kullanırken 使ってみます tam yerinde olur.",
+    "formula": "て形 + みる",
+    "formulaRomaji": "te-kei + miru",
+    "examples": [
+      {
+        "text": "このアプリを使ってみます。",
+        "furigana": "このアプリをつかってみます。",
+        "romaji": "kono apuri o tsukatte mimasu.",
+        "translation": "Bu uygulamayı kullanmayı deneyeceğim."
+      },
+      {
+        "text": "この服を着てみてもいいですか。",
+        "furigana": "このふくをきてみてもいいですか。",
+        "romaji": "kono fuku o kite mite mo ii desu ka.",
+        "translation": "Bu giysiyi deneyebilir miyim?"
+      },
+      {
+        "text": "分からなければ、先生に聞いてみます。",
+        "furigana": "わからなければ、せんせいにきいてみます。",
+        "romaji": "wakaranakereba, sensei ni kiite mimasu.",
+        "translation": "Anlamazsam öğretmene sormayı deneyeceğim."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n4-try/1",
+        "prompt": "“Bu uygulamayı kullanmayı deneyeceğim.”",
+        "feedback": "使って eylemi, みます deneme niyetini veriyor. İlk kez kullanırken tam böyle söyleyebilirsin.",
+        "type": "fill",
+        "sentence": {
+          "text": "このアプリを使って___。",
+          "furigana": "このアプリをつかって___。",
+          "romaji": "kono apuri o tsukatte ___."
+        },
+        "options": [
+          {
+            "text": "みます",
+            "furigana": "みます",
+            "romaji": "mimasu"
+          },
+          {
+            "text": "います",
+            "furigana": "います",
+            "romaji": "imasu"
+          },
+          {
+            "text": "しまいます",
+            "furigana": "しまいます",
+            "romaji": "shimaimasu"
+          },
+          {
+            "text": "ください",
+            "furigana": "ください",
+            "romaji": "kudasai"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "id": "jp/n4-try/2",
+        "prompt": "“Bu giysiyi deneyebilir miyim?”",
+        "feedback": "着てみる “giyip denemek”. İzin sorarken onun sonunu みてもいいですか yap.",
+        "type": "fill",
+        "sentence": {
+          "text": "この服を着て___いいですか。",
+          "furigana": "このふくをきて___いいですか。",
+          "romaji": "kono fuku o kite ___ ii desu ka."
+        },
+        "options": [
+          {
+            "text": "みない",
+            "furigana": "みない",
+            "romaji": "minai"
+          },
+          {
+            "text": "みても",
+            "furigana": "みても",
+            "romaji": "mite mo"
+          },
+          {
+            "text": "しまって",
+            "furigana": "しまって",
+            "romaji": "shimatte"
+          },
+          {
+            "text": "くださって",
+            "furigana": "くださって",
+            "romaji": "kudasatte"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "jp/n4-try/3",
+        "prompt": "“Anlamazsam öğretmene sormayı deneyeceğim.”",
+        "feedback": "聞いてみます “bir sorayım bakalım” hissi verir. 先生に kime soracağını belirtir.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "聞いてみます。",
+            "furigana": "きいてみます。",
+            "romaji": "kiite mimasu."
+          },
+          {
+            "text": "分からなければ、",
+            "furigana": "わからなければ、",
+            "romaji": "wakaranakereba,"
+          },
+          {
+            "text": "先生に",
+            "furigana": "せんせいに",
+            "romaji": "sensei ni"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "jp/n4-try/4",
+        "prompt": "“Bu çorbayı yapmayı deneyeceğim.” 作る fiiline 〜てみます ekleyerek denemeyi anlat.",
+        "feedback": "作る fiilini 作って yap. Sonuna みます gelince ilk denemeni anlatabilirsin.",
+        "type": "type",
+        "answer": {
+          "text": "このスープを作ってみます。",
+          "furigana": "このスープをつくってみます。",
+          "romaji": "kono suupu o tsukutte mimasu."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "jp/n4-finish",
+    "title": "〜てしまう · Bitirdim ya da eyvah!",
+    "explanation": "鍵をなくしてしまいました dediğinde “Eyvah, anahtarımı kaybettim” hissi gelir. 本を全部読んでしまいました örneğinde ise kitabı baştan sona bitirdiğini söylüyorsun. Hangisi olduğunu anahtar kaybetmek ya da kitabı bitirmek gibi bağlamdan anlarsın.",
+    "formula": "て形 + しまう",
+    "formulaRomaji": "te-kei + shimau",
+    "examples": [
+      {
+        "text": "財布を落としてしまいました。",
+        "furigana": "さいふをおとしてしまいました。",
+        "romaji": "saifu o otoshite shimaimashita.",
+        "translation": "Eyvah, cüzdanımı düşürmüşüm."
+      },
+      {
+        "text": "今日中にこの本を全部読んでしまおう。",
+        "furigana": "きょうじゅうにこのほんをぜんぶよんでしまおう。",
+        "romaji": "kyoujuu ni kono hon o zenbu yonde shimaou.",
+        "translation": "Bugün bu kitabı okuyup bitirelim."
+      },
+      {
+        "text": "電車で傘を忘れてしまいました。",
+        "furigana": "でんしゃでかさをわすれてしまいました。",
+        "romaji": "densha de kasa o wasurete shimaimashita.",
+        "translation": "Şemsiyemi trende unutmuşum."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n4-finish/1",
+        "prompt": "“Eyvah, cüzdanımı düşürmüşüm.”",
+        "feedback": "落としてしまいました istenmeyen bir sonuca üzüldüğünü hissettiriyor.",
+        "type": "fill",
+        "sentence": {
+          "text": "財布を落として___。",
+          "furigana": "さいふをおとして___。",
+          "romaji": "saifu o otoshite ___."
+        },
+        "options": [
+          {
+            "text": "みました",
+            "furigana": "みました",
+            "romaji": "mimashita"
+          },
+          {
+            "text": "しまいました",
+            "furigana": "しまいました",
+            "romaji": "shimaimashita"
+          },
+          {
+            "text": "あります",
+            "furigana": "あります",
+            "romaji": "arimasu"
+          },
+          {
+            "text": "ください",
+            "furigana": "ください",
+            "romaji": "kudasai"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "jp/n4-finish/2",
+        "prompt": "“Bugün bu kitabı okuyup bitirelim.”",
+        "feedback": "全部 ve 今日中に işi tamamen bitirme niyetini güçlendiriyor. しまおう bu niyeti ifade ediyor.",
+        "type": "fill",
+        "sentence": {
+          "text": "今日中にこの本を全部読んで___。",
+          "furigana": "きょうじゅうにこのほんをぜんぶよんで___。",
+          "romaji": "kyoujuu ni kono hon o zenbu yonde ___."
+        },
+        "options": [
+          {
+            "text": "いよう",
+            "furigana": "いよう",
+            "romaji": "iyou"
+          },
+          {
+            "text": "みよう",
+            "furigana": "みよう",
+            "romaji": "miyou"
+          },
+          {
+            "text": "しまおう",
+            "furigana": "しまおう",
+            "romaji": "shimaou"
+          },
+          {
+            "text": "あげよう",
+            "furigana": "あげよう",
+            "romaji": "ageyou"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "jp/n4-finish/3",
+        "prompt": "“Şemsiyemi trende unutmuşum.”",
+        "feedback": "忘れてしまいました derken şemsiyeyi unutmayı istemediğin belli oluyor.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "忘れてしまいました。",
+            "furigana": "わすれてしまいました。",
+            "romaji": "wasurete shimaimashita."
+          },
+          {
+            "text": "電車で",
+            "furigana": "でんしゃで",
+            "romaji": "densha de"
+          },
+          {
+            "text": "傘を",
+            "furigana": "かさを",
+            "romaji": "kasa o"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "jp/n4-finish/4",
+        "prompt": "“Kekin hepsini yiyip bitirdim.” Hepsini bitirdiğini 全部 ile vurgula ve 〜てしまいました ile tamamla.",
+        "feedback": "全部 ile hepsini söylüyorsun. 食べてしまいました da geriye hiç kalmadığını vurguluyor.",
+        "type": "type",
+        "answer": {
+          "text": "ケーキを全部食べてしまいました。",
+          "furigana": "ケーキをぜんぶたべてしまいました。",
+          "romaji": "keeki o zenbu tabete shimaimashita."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "jp/n4-must",
+    "title": "〜なければならない · Yapmam gerekiyor",
+    "explanation": "Ödevini teslim etmen gerekiyorsa 宿題を出さなければなりません de. 出さない biçiminden ない’yi çıkar, なければなりません ekle. Aynı düşünceyi arkadaş arasında なければならない biçimiyle söyleyebilirsin.",
+    "formula": "ない biçimindeki ない → なければならない",
+    "formulaRomaji": "nakereba naranai",
+    "examples": [
+      {
+        "text": "明日までに宿題を出さなければなりません。",
+        "furigana": "あしたまでにしゅくだいをださなければなりません。",
+        "romaji": "ashita made ni shukudai o dasanakereba narimasen.",
+        "translation": "Ödevimi en geç yarın teslim etmem gerekiyor."
+      },
+      {
+        "text": "六時に起きなければなりません。",
+        "furigana": "ろくじにおきなければなりません。",
+        "romaji": "rokuji ni okinakereba narimasen.",
+        "translation": "Altıda kalkmam gerekiyor."
+      },
+      {
+        "text": "会議の前に資料を読まなければなりません。",
+        "furigana": "かいぎのまえにしりょうをよまなければなりません。",
+        "romaji": "kaigi no mae ni shiryou o yomanakereba narimasen.",
+        "translation": "Toplantıdan önce belgeleri okumam gerekiyor."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n4-must/1",
+        "prompt": "“Ödevimi en geç yarın teslim etmem gerekiyor.”",
+        "feedback": "出さない → 出さなければなりません. までに son teslim zamanını gösteriyor.",
+        "type": "fill",
+        "sentence": {
+          "text": "明日までに宿題を___。",
+          "furigana": "あしたまでにしゅくだいを___。",
+          "romaji": "ashita made ni shukudai o ___."
+        },
+        "options": [
+          {
+            "text": "出してはいけません",
+            "furigana": "だしてはいけません",
+            "romaji": "dashite wa ikemasen"
+          },
+          {
+            "text": "出せます",
+            "furigana": "だせます",
+            "romaji": "dasemasu"
+          },
+          {
+            "text": "出さなければなりません",
+            "furigana": "ださなければなりません",
+            "romaji": "dasanakereba narimasen"
+          },
+          {
+            "text": "出さなくてもいいです",
+            "furigana": "ださなくてもいいです",
+            "romaji": "dasanakute mo ii desu"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "jp/n4-must/2",
+        "prompt": "“Altıda kalkmam gerekiyor.”",
+        "feedback": "起きない biçiminden 起きなければ yap. なりません ile bunu bir zorunluluk olarak söylersin.",
+        "type": "fill",
+        "sentence": {
+          "text": "六時に___。",
+          "furigana": "ろくじに___。",
+          "romaji": "rokuji ni ___."
+        },
+        "options": [
+          {
+            "text": "起きてみます",
+            "furigana": "おきてみます",
+            "romaji": "okite mimasu"
+          },
+          {
+            "text": "起きてもいいです",
+            "furigana": "おきてもいいです",
+            "romaji": "okite mo ii desu"
+          },
+          {
+            "text": "起きられます",
+            "furigana": "おきられます",
+            "romaji": "okiraremasu"
+          },
+          {
+            "text": "起きなければなりません",
+            "furigana": "おきなければなりません",
+            "romaji": "okinakereba narimasen"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": "jp/n4-must/3",
+        "prompt": "“Toplantıdan önce belgeleri okumam gerekiyor.”",
+        "feedback": "Okunacak şey 資料. 読む fiilinin olumsuz kökü 読ま, bu yüzden 読まなければなりません.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "読まなければなりません。",
+            "furigana": "よまなければなりません。",
+            "romaji": "yomanakereba narimasen."
+          },
+          {
+            "text": "会議の前に",
+            "furigana": "かいぎのまえに",
+            "romaji": "kaigi no mae ni"
+          },
+          {
+            "text": "資料を",
+            "furigana": "しりょうを",
+            "romaji": "shiryou o"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "jp/n4-must/4",
+        "prompt": "“İlacımı almam gerekiyor.” İlacı almak için 薬を飲む, zorunluluk için 〜なければなりません kullan.",
+        "feedback": "飲まない biçimini düşün; ない yerine なければなりません getir.",
+        "type": "type",
+        "answer": {
+          "text": "薬を飲まなければなりません。",
+          "furigana": "くすりをのまなければなりません。",
+          "romaji": "kusuri o nomanakereba narimasen."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "jp/n4-reason",
+    "title": "〜ので・〜から · Bir neden anlatmak",
+    "explanation": "Gecikme nedenini daha yumuşak anlatmak için 電車が遅れたので der, sonra sonucu söylersin. から daha doğrudan duyulabilir: 遅れたから、走ろう. İsim veya な sıfatının normal olumlu biçiminde なので ve だから ayrımını hatırla: 休みなので, 休みだから.",
+    "formula": "Cümle + ので／から · isim/な sıfatı + なので／だから",
+    "formulaRomaji": "node / kara · na node / da kara",
+    "examples": [
+      {
+        "text": "電車が遅れたので、会議に間に合いませんでした。",
+        "furigana": "でんしゃがおくれたので、かいぎにまにあいませんでした。",
+        "romaji": "densha ga okureta node, kaigi ni maniaimasendeshita.",
+        "translation": "Tren geciktiği için toplantıya yetişemedim."
+      },
+      {
+        "text": "今日は休みなので、家にいます。",
+        "furigana": "きょうはやすみなので、いえにいます。",
+        "romaji": "kyou wa yasumi nanode, ie ni imasu.",
+        "translation": "Bugün tatil olduğu için evdeyim."
+      },
+      {
+        "text": "寒いから、窓を閉めよう。",
+        "furigana": "さむいから、まどをしめよう。",
+        "romaji": "samui kara, mado o shimeyou.",
+        "translation": "Hava soğuk, pencereyi kapatalım."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n4-reason/1",
+        "prompt": "“Tren geciktiği için toplantıya yetişemedim.”",
+        "feedback": "遅れたので gecikmeyi sakin bir dille gerekçe olarak veriyor. Sonrasında ne olduğunu söylüyorsun.",
+        "type": "fill",
+        "sentence": {
+          "text": "電車が遅れた___、会議に間に合いませんでした。",
+          "furigana": "でんしゃがおくれた___、かいぎにまにあいませんでした。",
+          "romaji": "densha ga okureta ___, kaigi ni maniaimasendeshita."
+        },
+        "options": [
+          {
+            "text": "のに",
+            "furigana": "のに",
+            "romaji": "noni"
+          },
+          {
+            "text": "まで",
+            "furigana": "まで",
+            "romaji": "made"
+          },
+          {
+            "text": "ながら",
+            "furigana": "ながら",
+            "romaji": "nagara"
+          },
+          {
+            "text": "ので",
+            "furigana": "ので",
+            "romaji": "node"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": "jp/n4-reason/2",
+        "prompt": "“Bugün tatil olduğu için evdeyim.”",
+        "feedback": "休み bir isim. Yumuşakça neden anlatırken 休みなので diye bağla.",
+        "type": "fill",
+        "sentence": {
+          "text": "今日は休み___、家にいます。",
+          "furigana": "きょうはやすみ___、いえにいます。",
+          "romaji": "kyou wa yasumi ___, ie ni imasu."
+        },
+        "options": [
+          {
+            "text": "なので",
+            "furigana": "なので",
+            "romaji": "nanode"
+          },
+          {
+            "text": "だので",
+            "furigana": "だので",
+            "romaji": "da node"
+          },
+          {
+            "text": "をので",
+            "furigana": "をので",
+            "romaji": "o node"
+          },
+          {
+            "text": "ならで",
+            "furigana": "ならで",
+            "romaji": "nara de"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "id": "jp/n4-reason/3",
+        "prompt": "“Hava soğuk, pencereyi kapatalım.”",
+        "feedback": "寒いから gerekçeyi doğrudan veriyor. 閉めよう da hemen ardından gelen teklif.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "閉めよう。",
+            "furigana": "しめよう。",
+            "romaji": "shimeyou."
+          },
+          {
+            "text": "寒いから、",
+            "furigana": "さむいから、",
+            "romaji": "samui kara,"
+          },
+          {
+            "text": "窓を",
+            "furigana": "まどを",
+            "romaji": "mado o"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "jp/n4-reason/4",
+        "prompt": "“Yağmur yağdığı için otobüsle geldim.” Gerekçeni ので ile bağla ve geldiğin aracı で ile söyle.",
+        "feedback": "降ったので nedenini, バスで hangi araçla geldiğini söylüyor.",
+        "type": "type",
+        "answer": {
+          "text": "雨が降ったので、バスで来ました。",
+          "furigana": "あめがふったので、バスできました。",
+          "romaji": "ame ga futta node, basu de kimashita."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "jp/n4-unexpected",
+    "title": "〜のに · Öyle olmasına rağmen",
+    "explanation": "“Çok çalıştım ama sınavı geçemedim” derken たくさん勉強したのに ile başlayabilirsin. İkinci kısım beklediğinin tersine gidiyor. İsimle 休みなのに, sıfatla 静かなのに diyebilirsin.",
+    "formula": "Normal biçim + のに · isim/な sıfatı + なのに",
+    "formulaRomaji": "noni · na noni",
+    "examples": [
+      {
+        "text": "たくさん勉強したのに、試験に落ちました。",
+        "furigana": "たくさんべんきょうしたのに、しけんにおちました。",
+        "romaji": "takusan benkyou shita noni, shiken ni ochimashita.",
+        "translation": "Çok çalışmama rağmen sınavı geçemedim."
+      },
+      {
+        "text": "今日は休みなのに、仕事をしています。",
+        "furigana": "きょうはやすみなのに、しごとをしています。",
+        "romaji": "kyou wa yasumi nanoni, shigoto o shite imasu.",
+        "translation": "Bugün tatil olmasına rağmen çalışıyorum."
+      },
+      {
+        "text": "安いのに、この店の料理はおいしいです。",
+        "furigana": "やすいのに、このみせのりょうりはおいしいです。",
+        "romaji": "yasui noni, kono mise no ryouri wa oishii desu.",
+        "translation": "Ucuz olmasına rağmen bu dükkânın yemekleri lezzetli."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n4-unexpected/1",
+        "prompt": "“Çok çalışmama rağmen sınavı geçemedim.”",
+        "feedback": "Çok çalışınca geçmeyi beklersin. のに, sonucun beklentinin tersine çıktığını gösteriyor.",
+        "type": "fill",
+        "sentence": {
+          "text": "たくさん勉強した___、試験に落ちました。",
+          "furigana": "たくさんべんきょうした___、しけんにおちました。",
+          "romaji": "takusan benkyou shita ___, shiken ni ochimashita."
+        },
+        "options": [
+          {
+            "text": "のに",
+            "furigana": "のに",
+            "romaji": "noni"
+          },
+          {
+            "text": "ので",
+            "furigana": "ので",
+            "romaji": "node"
+          },
+          {
+            "text": "から",
+            "furigana": "から",
+            "romaji": "kara"
+          },
+          {
+            "text": "まで",
+            "furigana": "まで",
+            "romaji": "made"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "id": "jp/n4-unexpected/2",
+        "prompt": "“Bugün tatil olmasına rağmen çalışıyorum.”",
+        "feedback": "休み bir isim olduğu için araya な giriyor. Tatil ve çalışma beklentiyi tersine çeviriyor.",
+        "type": "fill",
+        "sentence": {
+          "text": "今日は休み___、仕事をしています。",
+          "furigana": "きょうはやすみ___、しごとをしています。",
+          "romaji": "kyou wa yasumi ___, shigoto o shite imasu."
+        },
+        "options": [
+          {
+            "text": "だのに",
+            "furigana": "だのに",
+            "romaji": "da noni"
+          },
+          {
+            "text": "なのに",
+            "furigana": "なのに",
+            "romaji": "nanoni"
+          },
+          {
+            "text": "なので",
+            "furigana": "なので",
+            "romaji": "nanode"
+          },
+          {
+            "text": "までに",
+            "furigana": "までに",
+            "romaji": "made ni"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "jp/n4-unexpected/3",
+        "prompt": "“Ucuz olmasına rağmen bu dükkânın yemekleri lezzetli.”",
+        "feedback": "安い doğrudan のに alır. Konuşan, bu fiyata yemeğin bu kadar iyi olmasına şaşırıyor.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "おいしいです。",
+            "furigana": "おいしいです。",
+            "romaji": "oishii desu."
+          },
+          {
+            "text": "安いのに、",
+            "furigana": "やすいのに、",
+            "romaji": "yasui noni,"
+          },
+          {
+            "text": "この店の料理は",
+            "furigana": "このみせのりょうりは",
+            "romaji": "kono mise no ryouri wa"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "jp/n4-unexpected/4",
+        "prompt": "“Hava soğuk olmasına rağmen pencere açık.” Beklenmedik durumu のに ile bağla. Pencerenin açık oluşunu 開いています ile anlat.",
+        "feedback": "Soğukta pencerenin kapalı olmasını beklersin. Açık görünce 寒いのに diyebilirsin.",
+        "type": "type",
+        "answer": {
+          "text": "寒いのに、窓が開いています。",
+          "furigana": "さむいのに、まどがあいています。",
+          "romaji": "samui noni, mado ga aite imasu."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "jp/n4-while",
+    "title": "〜ながら · Bir yandan…",
+    "explanation": "Müzik dinlerken ders çalışıyorsan 音楽を聞きながら勉強します de. İki işi aynı kişi yapıyor. 聞きながら yan tarafta devam eden işi, en sondaki 勉強します ise asıl işi veriyor.",
+    "formula": "ます gövdesi + ながら + asıl eylem",
+    "formulaRomaji": "masu stem + nagara",
+    "examples": [
+      {
+        "text": "音楽を聞きながら勉強します。",
+        "furigana": "おんがくをききながらべんきょうします。",
+        "romaji": "ongaku o kikinagara benkyou shimasu.",
+        "translation": "Müzik dinlerken ders çalışıyorum."
+      },
+      {
+        "text": "歩きながら電話で話します。",
+        "furigana": "あるきながらでんわではなします。",
+        "romaji": "aruki nagara denwa de hanashimasu.",
+        "translation": "Yürürken telefonda konuşuyorum."
+      },
+      {
+        "text": "コーヒーを飲みながら本を読みます。",
+        "furigana": "コーヒーをのみながらほんをよみます。",
+        "romaji": "koohii o nominagara hon o yomimasu.",
+        "translation": "Kahve içerken kitap okuyorum."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n4-while/1",
+        "prompt": "“Müzik dinlerken ders çalışıyorum.”",
+        "feedback": "聞きます içindeki ます’ı çıkar. Kalan 聞き biçimine ながら ekle.",
+        "type": "fill",
+        "sentence": {
+          "text": "音楽を___勉強します。",
+          "furigana": "おんがくを___べんきょうします。",
+          "romaji": "ongaku o ___ benkyou shimasu."
+        },
+        "options": [
+          {
+            "text": "聞いたら",
+            "furigana": "きいたら",
+            "romaji": "kiitara"
+          },
+          {
+            "text": "聞きながら",
+            "furigana": "ききながら",
+            "romaji": "kikinagara"
+          },
+          {
+            "text": "聞いてから",
+            "furigana": "きいてから",
+            "romaji": "kiite kara"
+          },
+          {
+            "text": "聞くまで",
+            "furigana": "きくまで",
+            "romaji": "kiku made"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "jp/n4-while/2",
+        "prompt": "“Yürürken telefonda konuşuyorum.”",
+        "feedback": "Yürüyüş ve konuşma aynı anda. 歩きながら bunu tek cümlede söylüyor.",
+        "type": "fill",
+        "sentence": {
+          "text": "歩き___電話で話します。",
+          "furigana": "あるき___でんわではなします。",
+          "romaji": "aruki ___ denwa de hanashimasu."
+        },
+        "options": [
+          {
+            "text": "から",
+            "furigana": "から",
+            "romaji": "kara"
+          },
+          {
+            "text": "のに",
+            "furigana": "のに",
+            "romaji": "noni"
+          },
+          {
+            "text": "ながら",
+            "furigana": "ながら",
+            "romaji": "nagara"
+          },
+          {
+            "text": "まで",
+            "furigana": "まで",
+            "romaji": "made"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "jp/n4-while/3",
+        "prompt": "“Kahve içerken kitap okuyorum.”",
+        "feedback": "Yan tarafta sürüp giden iş 飲みながら, asıl iş 本を読みます.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "本を読みます。",
+            "furigana": "ほんをよみます。",
+            "romaji": "hon o yomimasu."
+          },
+          {
+            "text": "コーヒーを",
+            "furigana": "コーヒーを",
+            "romaji": "koohii o"
+          },
+          {
+            "text": "飲みながら",
+            "furigana": "のみながら",
+            "romaji": "nominagara"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "jp/n4-while/4",
+        "prompt": "“Televizyon izlerken akşam yemeği yiyorum.” Yan işi 見ながら ile, asıl işi 食べます ile söyle.",
+        "feedback": "見ます’tan 見 kalır. 見ながら deyip yemek yeme kısmını sona bırak.",
+        "type": "type",
+        "answer": {
+          "text": "テレビを見ながら晩ご飯を食べます。",
+          "furigana": "テレビをみながらばんごはんをたべます。",
+          "romaji": "terebi o minagara bangohan o tabemasu."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "jp/n4-conditions",
+    "title": "〜たら・〜ば・〜と · Şart ve sonuç",
+    "explanation": "Bir iş bitince ne yapacağını söylemek için 終わったら電話します de. Bir koşulun sonucu mümkün kıldığını vurgularken 時間があれば “vaktin varsa” iş görür. ボタンを押すとドアが開きます örneğinde と, düğmeye basınca oluşan otomatik sonucu veriyor.",
+    "formula": "た形 + ら · えば／ければ · sözlük biçimi + と",
+    "formulaRomaji": "tara · eba / kereba · to",
+    "examples": [
+      {
+        "text": "このボタンを押すと、ドアが開きます。",
+        "furigana": "このボタンをおすと、ドアがあきます。",
+        "romaji": "kono botan o osu to, doa ga akimasu.",
+        "translation": "Bu düğmeye basınca kapı açılıyor."
+      },
+      {
+        "text": "時間があれば、行けます。",
+        "furigana": "じかんがあれば、いけます。",
+        "romaji": "jikan ga areba, ikemasu.",
+        "translation": "Vaktim olursa gidebilirim."
+      },
+      {
+        "text": "家に着いたら、電話してください。",
+        "furigana": "いえについたら、でんわしてください。",
+        "romaji": "ie ni tsuitara, denwa shite kudasai.",
+        "translation": "Eve varınca beni ara lütfen."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n4-conditions/1",
+        "prompt": "“Bu düğmeye basınca kapı açılıyor.”",
+        "feedback": "Düğmeye basınca kapı her seferinde açılıyor. Düzenli veya otomatik sonuçlarda と çok doğal.",
+        "type": "fill",
+        "sentence": {
+          "text": "このボタンを押す___、ドアが開きます。",
+          "furigana": "このボタンをおす___、ドアがあきます。",
+          "romaji": "kono botan o osu ___, doa ga akimasu."
+        },
+        "options": [
+          {
+            "text": "のに",
+            "furigana": "のに",
+            "romaji": "noni"
+          },
+          {
+            "text": "まで",
+            "furigana": "まで",
+            "romaji": "made"
+          },
+          {
+            "text": "と",
+            "furigana": "と",
+            "romaji": "to"
+          },
+          {
+            "text": "ながら",
+            "furigana": "ながら",
+            "romaji": "nagara"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "jp/n4-conditions/2",
+        "prompt": "“Vaktim olursa gidebilirim.”",
+        "feedback": "ある → あれば. Burada gidebilmenin koşulu vaktinin olması.",
+        "type": "fill",
+        "sentence": {
+          "text": "時間が___、行けます。",
+          "furigana": "じかんが___、いけます。",
+          "romaji": "jikan ga ___, ikemasu."
+        },
+        "options": [
+          {
+            "text": "あるので",
+            "furigana": "あるので",
+            "romaji": "aru node"
+          },
+          {
+            "text": "あっても",
+            "furigana": "あっても",
+            "romaji": "atte mo"
+          },
+          {
+            "text": "ないと",
+            "furigana": "ないと",
+            "romaji": "nai to"
+          },
+          {
+            "text": "あれば",
+            "furigana": "あれば",
+            "romaji": "areba"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": "jp/n4-conditions/3",
+        "prompt": "“Eve varınca beni ara lütfen.”",
+        "feedback": "Önce eve varacaksın, sonra arayacaksın. 着いたら tamamlanmasını beklediğin adımı söylüyor.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "電話してください。",
+            "furigana": "でんわしてください。",
+            "romaji": "denwa shite kudasai."
+          },
+          {
+            "text": "家に",
+            "furigana": "いえに",
+            "romaji": "ie ni"
+          },
+          {
+            "text": "着いたら、",
+            "furigana": "ついたら、",
+            "romaji": "tsuitara,"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "jp/n4-conditions/4",
+        "prompt": "“Bahar gelince çiçekler açar.” Her bahar tekrarlanan sonucu と ile bağla. Çiçek açmak için 咲く kullan.",
+        "feedback": "Bu, mevsim dönünce tekrarlanan bir sonuç. なると ile o düzeni anlatıyorsun.",
+        "type": "type",
+        "answer": {
+          "text": "春になると、花が咲きます。",
+          "furigana": "はるになると、はながさきます。",
+          "romaji": "haru ni naru to, hana ga sakimasu."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "jp/n4-passive",
+    "title": "受身 · Edilgen anlatım",
+    "explanation": "先生が私をほめました cümlesinde öğretmen beni övüyor. 私は先生にほめられました dersen cümlenin odağı bana geçiyor: “Öğretmenim beni övdü.” 食べられる gibi biçimler yeterlikle aynı görünebilir. Burada 先生に gibi yapan kişiyi gösteren kısım ipucu verir.",
+    "formula": "五段: u → a + れる · 一段: る → られる · する → される",
+    "formulaRomaji": "u → a + reru · rareru · sareru",
+    "examples": [
+      {
+        "text": "私は先生にほめられました。",
+        "furigana": "わたしはせんせいにほめられました。",
+        "romaji": "watashi wa sensei ni homeraremashita.",
+        "translation": "Öğretmenim beni övdü."
+      },
+      {
+        "text": "駅で知らない人に名前を聞かれました。",
+        "furigana": "えきでしらないひとになまえをきかれました。",
+        "romaji": "eki de shiranai hito ni namae o kikaremashita.",
+        "translation": "İstasyonda tanımadığım biri adımı sordu."
+      },
+      {
+        "text": "私は友達にパーティーに誘われました。",
+        "furigana": "わたしはともだちにパーティーにさそわれました。",
+        "romaji": "watashi wa tomodachi ni paatii ni sasowaremashita.",
+        "translation": "Arkadaşım beni partiye davet etti."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n4-passive/1",
+        "prompt": "“Öğretmenim beni övdü.”",
+        "feedback": "Bu cümlede konu övülen kişi, 私. Öven kişiyi 先生に ile söyle.",
+        "type": "fill",
+        "sentence": {
+          "text": "私は先生に___。",
+          "furigana": "わたしはせんせいに___。",
+          "romaji": "watashi wa sensei ni ___."
+        },
+        "options": [
+          {
+            "text": "ほめました",
+            "furigana": "ほめました",
+            "romaji": "homemashita"
+          },
+          {
+            "text": "ほめさせました",
+            "furigana": "ほめさせました",
+            "romaji": "homesasemashita"
+          },
+          {
+            "text": "ほめてみました",
+            "furigana": "ほめてみました",
+            "romaji": "homete mimashita"
+          },
+          {
+            "text": "ほめられました",
+            "furigana": "ほめられました",
+            "romaji": "homeraremashita"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": "jp/n4-passive/2",
+        "prompt": "“İstasyonda tanımadığım biri adımı sordu.”",
+        "feedback": "聞く → 聞かれる. Soruyu soran kişi 知らない人に, soruyu alan kişi konuşan.",
+        "type": "fill",
+        "sentence": {
+          "text": "駅で知らない人に名前を___。",
+          "furigana": "えきでしらないひとになまえを___。",
+          "romaji": "eki de shiranai hito ni namae o ___."
+        },
+        "options": [
+          {
+            "text": "聞かれました",
+            "furigana": "きかれました",
+            "romaji": "kikaremashita"
+          },
+          {
+            "text": "聞きました",
+            "furigana": "ききました",
+            "romaji": "kikimashita"
+          },
+          {
+            "text": "聞けました",
+            "furigana": "きけました",
+            "romaji": "kikemashita"
+          },
+          {
+            "text": "聞きましょう",
+            "furigana": "ききましょう",
+            "romaji": "kikimashou"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "id": "jp/n4-passive/3",
+        "prompt": "“Arkadaşım beni partiye davet etti.”",
+        "feedback": "友達に davet eden kişiyi, パーティーに ise davetin nereye olduğunu söylüyor. 誘われました daveti alanı öne çıkarıyor.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "パーティーに誘われました。",
+            "furigana": "パーティーにさそわれました。",
+            "romaji": "paatii ni sasowaremashita."
+          },
+          {
+            "text": "私は",
+            "furigana": "わたしは",
+            "romaji": "watashi wa"
+          },
+          {
+            "text": "友達に",
+            "furigana": "ともだちに",
+            "romaji": "tomodachi ni"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "jp/n4-passive/4",
+        "prompt": "“Annem erkek kardeşime kızdı.” Cümleye 弟は ile başla ve 叱る fiilini edilgen biçime getir.",
+        "feedback": "Kızılan kişi 弟. 叱る → 叱られる ve kızan kişi 母に diye geçiyor.",
+        "type": "type",
+        "answer": {
+          "text": "弟は母に叱られました。",
+          "furigana": "おとうとはははにしかられました。",
+          "romaji": "otouto wa haha ni shikararemashita."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "jp/n4-causative",
+    "title": "使役 · Yaptırmak, izin vermek",
+    "explanation": "先生は学生に作文を書かせました derken öğretmen öğrencilere kompozisyon yazdırıyor. 子供を遊ばせます ise bağlama göre “çocuğun oynamasına izin veriyorum” olabilir. Başka birinin işi yapmasını sağlayan veya buna izin veren kişiyi düşün.",
+    "formula": "五段: u → a + せる · 一段: る → させる · する → させる",
+    "formulaRomaji": "u → a + seru · saseru",
+    "examples": [
+      {
+        "text": "先生は学生に作文を書かせました。",
+        "furigana": "せんせいはがくせいにさくぶんをかかせました。",
+        "romaji": "sensei wa gakusei ni sakubun o kakasemashita.",
+        "translation": "Öğretmen öğrencilere kompozisyon yazdırdı."
+      },
+      {
+        "text": "母は子供を公園で遊ばせました。",
+        "furigana": "はははこどもをこうえんであそばせました。",
+        "romaji": "haha wa kodomo o kouen de asobasemashita.",
+        "translation": "Anne çocuğunun parkta oynamasına izin verdi."
+      },
+      {
+        "text": "部長は私に説明させました。",
+        "furigana": "ぶちょうはわたしにせつめいさせました。",
+        "romaji": "buchou wa watashi ni setsumei sasemashita.",
+        "translation": "Bölüm müdürü açıklamayı bana yaptırdı."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n4-causative/1",
+        "prompt": "“Öğretmen öğrencilere kompozisyon yazdırdı.”",
+        "feedback": "Yazanlar öğrenciler, yazmalarını isteyen öğretmen. 書く → 書かせる bu ilişkiyi kuruyor.",
+        "type": "fill",
+        "sentence": {
+          "text": "先生は学生に作文を___。",
+          "furigana": "せんせいはがくせいにさくぶんを___。",
+          "romaji": "sensei wa gakusei ni sakubun o ___."
+        },
+        "options": [
+          {
+            "text": "書かせました",
+            "furigana": "かかせました",
+            "romaji": "kakasemashita"
+          },
+          {
+            "text": "書かれました",
+            "furigana": "かかれました",
+            "romaji": "kakaremashita"
+          },
+          {
+            "text": "書けました",
+            "furigana": "かけました",
+            "romaji": "kakemashita"
+          },
+          {
+            "text": "書いてみました",
+            "furigana": "かいてみました",
+            "romaji": "kaite mimashita"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "id": "jp/n4-causative/2",
+        "prompt": "“Anne çocuğunun parkta oynamasına izin verdi.”",
+        "feedback": "遊ぶ → 遊ばせる. Burada anne oyunu kendisi oynamıyor, çocuğa izin veriyor.",
+        "type": "fill",
+        "sentence": {
+          "text": "母は子供を公園で___。",
+          "furigana": "はははこどもをこうえんで___。",
+          "romaji": "haha wa kodomo o kouen de ___."
+        },
+        "options": [
+          {
+            "text": "遊びました",
+            "furigana": "あそびました",
+            "romaji": "asobimashita"
+          },
+          {
+            "text": "遊ばせました",
+            "furigana": "あそばせました",
+            "romaji": "asobasemashita"
+          },
+          {
+            "text": "遊べました",
+            "furigana": "あそべました",
+            "romaji": "asobemashita"
+          },
+          {
+            "text": "遊ばれました",
+            "furigana": "あそばれました",
+            "romaji": "asobaremashita"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "jp/n4-causative/3",
+        "prompt": "“Bölüm müdürü açıklamayı bana yaptırdı.”",
+        "feedback": "Açıklamayı yapan kişi 私に ile işaretleniyor. 説明する, yaptırma anlamıyla 説明させる oluyor.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "説明させました。",
+            "furigana": "せつめいさせました。",
+            "romaji": "setsumei sasemashita."
+          },
+          {
+            "text": "部長は",
+            "furigana": "ぶちょうは",
+            "romaji": "buchou wa"
+          },
+          {
+            "text": "私に",
+            "furigana": "わたしに",
+            "romaji": "watashi ni"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "jp/n4-causative/4",
+        "prompt": "“Öğretmen öğrencilere kitap okuttu.” Cümleye 先生は学生に ile başla ve 読む fiilinin yaptırma biçimini kullan.",
+        "feedback": "読む → 読ませる. Kitabı okuyanlar öğrenciler, işi veren kişi öğretmen.",
+        "type": "type",
+        "answer": {
+          "text": "先生は学生に本を読ませました。",
+          "furigana": "せんせいはがくせいにほんをよませました。",
+          "romaji": "sensei wa gakusei ni hon o yomasemashita."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "jp/n4-giving",
+    "title": "あげる・もらう・くれる · Kim kime verdi?",
+    "explanation": "Bir arkadaşına kitap verdiysen 友達に本をあげました de. Kitabı o sana verdiyse 友達が本をくれました olur. Aynı olayı “arkadaşımdan aldım” diye anlatırken 友達から本をもらいました de. Okun ucunun kime baktığına dikkat et.",
+    "formula": "Veren は alan に あげる／くれる · alan は veren に／から もらう",
+    "formulaRomaji": "ageru / kureru · morau",
+    "examples": [
+      {
+        "text": "私は妹に本をあげました。",
+        "furigana": "わたしはいもうとにほんをあげました。",
+        "romaji": "watashi wa imouto ni hon o agemashita.",
+        "translation": "Kız kardeşime kitap verdim."
+      },
+      {
+        "text": "友達が私に傘をくれました。",
+        "furigana": "ともだちがわたしにかさをくれました。",
+        "romaji": "tomodachi ga watashi ni kasa o kuremashita.",
+        "translation": "Arkadaşım bana bir şemsiye verdi."
+      },
+      {
+        "text": "私は友達からお土産をもらいました。",
+        "furigana": "わたしはともだちからおみやげをもらいました。",
+        "romaji": "watashi wa tomodachi kara omiyage o moraimashita.",
+        "translation": "Arkadaşımdan bir gezi hediyesi aldım."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jp/n4-giving/1",
+        "prompt": "“Kız kardeşime kitap verdim.”",
+        "feedback": "Hediye senden kardeşine gidiyor. 私が veren tarafta olduğun için あげました uygun.",
+        "type": "fill",
+        "sentence": {
+          "text": "私は妹に本を___。",
+          "furigana": "わたしはいもうとにほんを___。",
+          "romaji": "watashi wa imouto ni hon o ___."
+        },
+        "options": [
+          {
+            "text": "くれました",
+            "furigana": "くれました",
+            "romaji": "kuremashita"
+          },
+          {
+            "text": "あげました",
+            "furigana": "あげました",
+            "romaji": "agemashita"
+          },
+          {
+            "text": "もらいました",
+            "furigana": "もらいました",
+            "romaji": "moraimashita"
+          },
+          {
+            "text": "借りました",
+            "furigana": "かりました",
+            "romaji": "karimashita"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": "jp/n4-giving/2",
+        "prompt": "“Arkadaşım bana bir şemsiye verdi.”",
+        "feedback": "Şemsiyeyi veren arkadaşın, alan sensin. Sana gelen hediyeyi くれました ile anlat.",
+        "type": "fill",
+        "sentence": {
+          "text": "友達が私に傘を___。",
+          "furigana": "ともだちがわたしにかさを___。",
+          "romaji": "tomodachi ga watashi ni kasa o ___."
+        },
+        "options": [
+          {
+            "text": "あげました",
+            "furigana": "あげました",
+            "romaji": "agemashita"
+          },
+          {
+            "text": "もらいました",
+            "furigana": "もらいました",
+            "romaji": "moraimashita"
+          },
+          {
+            "text": "くれました",
+            "furigana": "くれました",
+            "romaji": "kuremashita"
+          },
+          {
+            "text": "借りました",
+            "furigana": "かりました",
+            "romaji": "karimashita"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": "jp/n4-giving/3",
+        "prompt": "“Arkadaşımdan bir gezi hediyesi aldım.”",
+        "feedback": "もらいました, olaya alan kişinin gözünden bakar. 友達から hediyenin kimden geldiğini söylüyor.",
+        "type": "build",
+        "chips": [
+          {
+            "text": "お土産をもらいました。",
+            "furigana": "おみやげをもらいました。",
+            "romaji": "omiyage o moraimashita."
+          },
+          {
+            "text": "私は",
+            "furigana": "わたしは",
+            "romaji": "watashi wa"
+          },
+          {
+            "text": "友達から",
+            "furigana": "ともだちから",
+            "romaji": "tomodachi kara"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "jp/n4-giving/4",
+        "prompt": "“Babamdan bir saat aldım.” Cümleye 私は ile başla, veren kişiyi から ile ve almayı もらいました ile göster.",
+        "feedback": "Hediyeyi alan sensin. 時計’yi kimden aldığını 父から ile söyleyip もらいました ile bitir.",
+        "type": "type",
+        "answer": {
+          "text": "私は父から時計をもらいました。",
+          "furigana": "わたしはちちからとけいをもらいました。",
+          "romaji": "watashi wa chichi kara tokei o moraimashita."
+        },
+        "acceptedAnswers": []
+      }
+    ]
+  }
+]

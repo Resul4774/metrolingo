@@ -1,0 +1,422 @@
+[
+  {
+    "character": "裁",
+    "strokes": 12,
+    "meaning": "karara bağlamak; kesip biçmek",
+    "on": "サイ",
+    "kun": "たつ・さばく",
+    "example": {
+      "text": "裁量",
+      "reading": "さいりょう",
+      "furigana": "さいりょう",
+      "romaji": "sairyou",
+      "translation": "karar verirken tanınan takdir alanı"
+    }
+  },
+  {
+    "character": "衝",
+    "strokes": 15,
+    "meaning": "çarpma, karşı karşıya gelme",
+    "on": "ショウ",
+    "kun": "—",
+    "example": {
+      "text": "衝突",
+      "reading": "しょうとつ",
+      "furigana": "しょうとつ",
+      "romaji": "shoutotsu",
+      "translation": "çarpışma, görüş ayrılığı"
+    }
+  },
+  {
+    "character": "摂",
+    "strokes": 13,
+    "meaning": "almak, bünyeye katmak",
+    "on": "セツ",
+    "kun": "—",
+    "example": {
+      "text": "摂取",
+      "reading": "せっしゅ",
+      "furigana": "せっしゅ",
+      "romaji": "sesshu",
+      "translation": "besin ya da su alma"
+    }
+  },
+  {
+    "character": "折",
+    "strokes": 7,
+    "meaning": "bükmek, katlamak; vesile",
+    "on": "セツ",
+    "kun": "おる・おり・おれる",
+    "example": {
+      "text": "折り合い",
+      "reading": "おりあい",
+      "furigana": "おりあい",
+      "romaji": "oriai",
+      "translation": "uzlaşma, orta yol"
+    }
+  },
+  {
+    "character": "轄",
+    "strokes": 17,
+    "meaning": "idari yetki kullanmak",
+    "on": "カツ",
+    "kun": "—",
+    "example": {
+      "text": "管轄区域",
+      "reading": "かんかつくいき",
+      "furigana": "かんかつくいき",
+      "romaji": "kankatsu kuiki",
+      "translation": "yetki kapsamındaki bölge"
+    }
+  },
+  {
+    "character": "迭",
+    "strokes": 8,
+    "meaning": "nöbetleşe değiştirmek",
+    "on": "テツ",
+    "kun": "—",
+    "example": {
+      "text": "更迭人事",
+      "reading": "こうてつじんじ",
+      "furigana": "こうてつじんじ",
+      "romaji": "koutetsu jinji",
+      "translation": "yöneticinin değiştirilmesine ilişkin atama"
+    }
+  },
+  {
+    "character": "拘",
+    "strokes": 8,
+    "meaning": "bağlamak, kısıtlamak",
+    "on": "コウ",
+    "kun": "—",
+    "example": {
+      "text": "拘る",
+      "reading": "こだわる",
+      "furigana": "こだわる",
+      "romaji": "kodawaru",
+      "translation": "bir ayrıntıya özel önem vermek"
+    }
+  },
+  {
+    "character": "諮",
+    "strokes": 16,
+    "meaning": "resmen danışmak",
+    "on": "シ",
+    "kun": "はかる",
+    "example": {
+      "text": "諮る",
+      "reading": "はかる",
+      "furigana": "はかる",
+      "romaji": "hakaru",
+      "translation": "bir kurula danışmak"
+    }
+  },
+  {
+    "character": "紛",
+    "strokes": 10,
+    "meaning": "karışmak, karıştırmak",
+    "on": "フン",
+    "kun": "まぎれる・まぎらす・まぎらわす・まぎらわしい",
+    "example": {
+      "text": "紛失届",
+      "reading": "ふんしつとどけ",
+      "furigana": "ふんしつとどけ",
+      "romaji": "funshitsutodoke",
+      "translation": "kayıp bildirimi"
+    }
+  },
+  {
+    "character": "糾",
+    "strokes": 9,
+    "meaning": "sorgulamak, karışmak",
+    "on": "キュウ",
+    "kun": "—",
+    "example": {
+      "text": "糾弾",
+      "reading": "きゅうだん",
+      "furigana": "きゅうだん",
+      "romaji": "kyuudan",
+      "translation": "açıkça suçlayıp kınama"
+    }
+  },
+  {
+    "character": "譲",
+    "strokes": 20,
+    "meaning": "devretmek, yol vermek",
+    "on": "ジョウ",
+    "kun": "ゆずる",
+    "example": {
+      "text": "譲歩",
+      "reading": "じょうほ",
+      "furigana": "じょうほ",
+      "romaji": "jouho",
+      "translation": "karşı tarafla uzlaşmak için taviz"
+    }
+  },
+  {
+    "character": "監",
+    "strokes": 15,
+    "meaning": "gözetmek, denetlemek",
+    "on": "カン",
+    "kun": "—",
+    "example": {
+      "text": "監督者",
+      "reading": "かんとくしゃ",
+      "furigana": "かんとくしゃ",
+      "romaji": "kantokusha",
+      "translation": "işi denetleyen kişi"
+    }
+  },
+  {
+    "character": "遡",
+    "strokes": 14,
+    "meaning": "geriye, kaynağa doğru gitmek",
+    "on": "ソ",
+    "kun": "さかのぼる",
+    "example": {
+      "text": "起源に遡る",
+      "reading": "きげんにさかのぼる",
+      "furigana": "きげんにさかのぼる",
+      "romaji": "kigen ni sakanoboru",
+      "translation": "kökenine kadar geri gitmek"
+    }
+  },
+  {
+    "character": "抵",
+    "strokes": 8,
+    "meaning": "karşı koymak, değmek",
+    "on": "テイ",
+    "kun": "—",
+    "example": {
+      "text": "抵抗感",
+      "reading": "ていこうかん",
+      "furigana": "ていこうかん",
+      "romaji": "teikoukan",
+      "translation": "bir şeyi kabullenmeye karşı içten gelen direnç"
+    }
+  },
+  {
+    "character": "遵",
+    "strokes": 15,
+    "meaning": "kurala uymak",
+    "on": "ジュン",
+    "kun": "—",
+    "example": {
+      "text": "法令遵守",
+      "reading": "ほうれいじゅんしゅ",
+      "furigana": "ほうれいじゅんしゅ",
+      "romaji": "hourei junshu",
+      "translation": "yasal düzenlemelere uyma"
+    }
+  },
+  {
+    "character": "措",
+    "strokes": 11,
+    "meaning": "bir önlem almak, işlem yapmak",
+    "on": "ソ",
+    "kun": "—",
+    "example": {
+      "text": "緊急措置",
+      "reading": "きんきゅうそち",
+      "furigana": "きんきゅうそち",
+      "romaji": "kinkyuu sochi",
+      "translation": "acil önlem"
+    }
+  },
+  {
+    "character": "喚",
+    "strokes": 12,
+    "meaning": "çağırmak, uyandırmak",
+    "on": "カン",
+    "kun": "—",
+    "example": {
+      "text": "召喚",
+      "reading": "しょうかん",
+      "furigana": "しょうかん",
+      "romaji": "shoukan",
+      "translation": "resmen çağırma"
+    }
+  },
+  {
+    "character": "抑",
+    "strokes": 7,
+    "meaning": "bastırmak, dizginlemek",
+    "on": "ヨク",
+    "kun": "おさえる",
+    "example": {
+      "text": "抑制",
+      "reading": "よくせい",
+      "furigana": "よくせい",
+      "romaji": "yokusei",
+      "translation": "kontrol altına alıp sınırlama"
+    }
+  },
+  {
+    "character": "撤",
+    "strokes": 15,
+    "meaning": "çekmek, kaldırmak",
+    "on": "テツ",
+    "kun": "—",
+    "example": {
+      "text": "撤回",
+      "reading": "てっかい",
+      "furigana": "てっかい",
+      "romaji": "tekkai",
+      "translation": "sözü veya öneriyi geri çekme"
+    }
+  },
+  {
+    "character": "逸",
+    "strokes": 11,
+    "meaning": "yoldan çıkmak; sıra dışı olmak",
+    "on": "イツ",
+    "kun": "—",
+    "example": {
+      "text": "逸話",
+      "reading": "いつわ",
+      "furigana": "いつわ",
+      "romaji": "itsuwa",
+      "translation": "tanınan biriyle ilgili kısa, ilginç olay"
+    }
+  },
+  {
+    "character": "濫",
+    "strokes": 18,
+    "meaning": "ölçüyü aşmak, taşmak",
+    "on": "ラン",
+    "kun": "—",
+    "example": {
+      "text": "濫発",
+      "reading": "らんぱつ",
+      "furigana": "らんぱつ",
+      "romaji": "ranpatsu",
+      "translation": "ölçüsüzce art arda çıkarma"
+    }
+  },
+  {
+    "character": "賠",
+    "strokes": 15,
+    "meaning": "zararı tazmin etmek",
+    "on": "バイ",
+    "kun": "—",
+    "example": {
+      "text": "賠償金",
+      "reading": "ばいしょうきん",
+      "furigana": "ばいしょうきん",
+      "romaji": "baishoukin",
+      "translation": "zarar karşılığı ödenen tazminat"
+    }
+  },
+  {
+    "character": "免",
+    "strokes": 8,
+    "meaning": "muaf olmak, sıyrılmak",
+    "on": "メン",
+    "kun": "まぬかれる",
+    "example": {
+      "text": "免除",
+      "reading": "めんじょ",
+      "furigana": "めんじょ",
+      "romaji": "menjo",
+      "translation": "bir yükümlülükten muaf tutma"
+    }
+  },
+  {
+    "character": "律",
+    "strokes": 9,
+    "meaning": "kural, düzen",
+    "on": "リツ・リチ",
+    "kun": "—",
+    "example": {
+      "text": "自律",
+      "reading": "じりつ",
+      "furigana": "じりつ",
+      "romaji": "jiritsu",
+      "translation": "kendi davranışını yönetebilme"
+    }
+  },
+  {
+    "character": "韻",
+    "strokes": 19,
+    "meaning": "uyak, yankı",
+    "on": "イン",
+    "kun": "—",
+    "example": {
+      "text": "韻を踏む",
+      "reading": "いんをふむ",
+      "furigana": "いんをふむ",
+      "romaji": "in o fumu",
+      "translation": "uyak yapmak"
+    }
+  },
+  {
+    "character": "紡",
+    "strokes": 10,
+    "meaning": "ip eğirmek; örmek",
+    "on": "ボウ",
+    "kun": "つむぐ",
+    "example": {
+      "text": "紡績",
+      "reading": "ぼうせき",
+      "furigana": "ぼうせき",
+      "romaji": "bouseki",
+      "translation": "liften iplik üretme"
+    }
+  },
+  {
+    "character": "兆",
+    "strokes": 6,
+    "meaning": "belirti, işaret",
+    "on": "チョウ",
+    "kun": "きざす・きざし",
+    "example": {
+      "text": "前兆",
+      "reading": "ぜんちょう",
+      "furigana": "ぜんちょう",
+      "romaji": "zenchou",
+      "translation": "önceden görülen belirti"
+    }
+  },
+  {
+    "character": "淡",
+    "strokes": 11,
+    "meaning": "soluk, hafif",
+    "on": "タン",
+    "kun": "あわい",
+    "example": {
+      "text": "淡水",
+      "reading": "たんすい",
+      "furigana": "たんすい",
+      "romaji": "tansui",
+      "translation": "tatlı su"
+    }
+  },
+  {
+    "character": "慈",
+    "strokes": 13,
+    "meaning": "şefkat göstermek",
+    "on": "ジ",
+    "kun": "いつくしむ",
+    "example": {
+      "text": "慈善活動",
+      "reading": "じぜんかつどう",
+      "furigana": "じぜんかつどう",
+      "romaji": "jizen katsudou",
+      "translation": "hayır işi, yardım faaliyeti"
+    }
+  },
+  {
+    "character": "葛",
+    "strokes": 12,
+    "meaning": "kudzu sarmaşığı; düğümlü durum",
+    "on": "カツ",
+    "kun": "くず",
+    "example": {
+      "text": "葛餅",
+      "reading": "くずもち",
+      "furigana": "くずもち",
+      "romaji": "kuzumochi",
+      "translation": "kudzu nişastasıyla yapılan tatlı"
+    }
+  }
+]

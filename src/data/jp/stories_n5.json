@@ -1,0 +1,690 @@
+[
+  {
+    "id": "jp/n5-morning",
+    "title": "家を出る前に",
+    "titleTr": "Evden çıkmadan önce",
+    "level": "N5",
+    "readTime": "2 dk",
+    "contextTr": "Aki evde güne hazırlanıyor. İşleri hangi sırayla yaptığını takip et.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "朝六時に",
+            "reading": "あさろくじに",
+            "romaji": "asa rokuji ni",
+            "meaningTr": "sabah altıda",
+            "note": "朝 ile sabahı, 六時に ile kalktığın saati söylüyorsun."
+          },
+          {
+            "surface": "起きます",
+            "reading": "おきます",
+            "romaji": "okimasu",
+            "meaningTr": "kalkıyorum",
+            "note": "Uykudan kalkmak için 起きます de. Yatarken 寝ます dersin."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Sabah altıda kalkıyorum."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "朝ご飯の前に",
+            "reading": "あさごはんのまえに",
+            "romaji": "asagohan no mae ni",
+            "meaningTr": "kahvaltıdan önce",
+            "note": "Bir öğünün öncesini söylemek için 朝ご飯の前に güzel bir örnek."
+          },
+          {
+            "surface": "手を洗います",
+            "reading": "てをあらいます",
+            "romaji": "te o araimasu",
+            "meaningTr": "ellerimi yıkıyorum",
+            "note": "手を ile neyi yıkadığını söyle. Aynı işi 石鹸で “sabunla” diye tarif edebilirsin."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Kahvaltıdan önce ellerimi yıkıyorum."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "卵とパンを",
+            "reading": "たまごとパンを",
+            "romaji": "tamago to pan o",
+            "meaningTr": "yumurta ve ekmek",
+            "note": "と iki yiyeceği bir araya getiriyor. Bunların ikisi de yediğin şey."
+          },
+          {
+            "surface": "食べます",
+            "reading": "たべます",
+            "romaji": "tabemasu",
+            "meaningTr": "yiyorum",
+            "note": "卵とパンを食べます ile tam bir kahvaltı cümlesi kurdun."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Yumurta ve ekmek yiyorum."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "食べてから",
+            "reading": "たべてから",
+            "romaji": "tabete kara",
+            "meaningTr": "yedikten sonra",
+            "note": "Önce kahvaltı bitiyor. 食べてから sonraki işe ne zaman geçtiğini anlatıyor."
+          },
+          {
+            "surface": "歯を磨きます",
+            "reading": "はをみがきます",
+            "romaji": "ha o migakimasu",
+            "meaningTr": "dişlerimi fırçalıyorum",
+            "note": "歯, diş demek. Türkçede “dişlerimi fırçalıyorum” dediğimiz yerde Japoncada 歯を磨きます de."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Yedikten sonra dişlerimi fırçalıyorum."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "かばんを",
+            "reading": "かばんを",
+            "romaji": "kaban o",
+            "meaningTr": "çantamı",
+            "note": "Çanta alınıp taşınan şey olduğu için かばん arkasından を geliyor."
+          },
+          {
+            "surface": "持ちます",
+            "reading": "もちます",
+            "romaji": "mochimasu",
+            "meaningTr": "elime alıyorum",
+            "note": "持ちます, çantayı eline alıp taşıdığını anlatıyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Çantamı alıyorum."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "七時半に",
+            "reading": "しちじはんに",
+            "romaji": "shichijihan ni",
+            "meaningTr": "yedi buçukta",
+            "note": "Saatin arkasına 半 ekleyince “buçuk” oluyor. に ile çıkış saatini söylüyorsun."
+          },
+          {
+            "surface": "家を出ます",
+            "reading": "いえをでます",
+            "romaji": "ie o demasu",
+            "meaningTr": "evden çıkıyorum",
+            "note": "家を出ます ifadesindeki を, ayrıldığın yeri gösteriyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Yedi buçukta evden çıkıyorum."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Aki saat kaçta kalkıyor?",
+        "optionsTr": [
+          "Altıda",
+          "Yedi buçukta",
+          "Sekizde"
+        ],
+        "answer": 0,
+        "feedbackTr": "朝六時に ifadesindeki 六時 altı demek. Yedi buçuk evden çıkış saati.",
+        "evidence": 1
+      },
+      {
+        "promptTr": "Kahvaltıdan önce ne yapıyor?",
+        "optionsTr": [
+          "Çantasını alıyor.",
+          "Ellerini yıkıyor.",
+          "Dişlerini fırçalıyor."
+        ],
+        "answer": 1,
+        "feedbackTr": "朝ご飯の前に ile kahvaltıdan öncesine bak. O sırada ellerini yıkıyor.",
+        "evidence": 2
+      },
+      {
+        "promptTr": "Dişlerini ne zaman fırçalıyor?",
+        "optionsTr": [
+          "Uyandıktan hemen sonra",
+          "Evden çıktıktan sonra",
+          "Yemekten sonra"
+        ],
+        "answer": 2,
+        "feedbackTr": "食べてから “yedikten sonra”. Yemeğini bitirip öyle dişlerini fırçalıyor.",
+        "evidence": 4
+      }
+    ]
+  },
+  {
+    "id": "jp/n5-library",
+    "title": "土曜日の図書館",
+    "titleTr": "Cumartesi kütüphanede",
+    "level": "N5",
+    "readTime": "2 dk",
+    "contextTr": "Emre kütüphaneye ilk kez gidiyor. Raflarda aradığı şeyi bulabilecek mi?",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "土曜日に",
+            "reading": "どようびに",
+            "romaji": "doyoubi ni",
+            "meaningTr": "cumartesi günü",
+            "note": "土曜日 cumartesi. Buradaki に ziyaretin gününü işaretliyor."
+          },
+          {
+            "surface": "図書館に行きます",
+            "reading": "としょかんにいきます",
+            "romaji": "toshokan ni ikimasu",
+            "meaningTr": "kütüphaneye gidiyorum",
+            "note": "Bu に ise zaman değil, varış yeri gösteriyor. Aynı cümlede iki görevi de görebilirsin."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Cumartesi kütüphaneye gidiyorum."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "図書館は",
+            "reading": "としょかんは",
+            "romaji": "toshokan wa",
+            "meaningTr": "kütüphane",
+            "note": "Okuma yerinden söz etmeye başladığın için 図書館は ile giriş yap."
+          },
+          {
+            "surface": "九時から五時まで",
+            "reading": "くじからごじまで",
+            "romaji": "kuji kara goji made",
+            "meaningTr": "dokuzdan beşe kadar",
+            "note": "から başlangıcı, まで bitişi söylüyor. Burada ikisi de saatle kullanılıyor."
+          },
+          {
+            "surface": "開いています",
+            "reading": "あいています",
+            "romaji": "aite imasu",
+            "meaningTr": "açık",
+            "note": "Kapıların şu anda açık olduğu gibi, bir yerin hangi saatlerde açık olduğunu da böyle söyleyebilirsin."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Kütüphane dokuzdan beşe kadar açık."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "入口で",
+            "reading": "いりぐちで",
+            "romaji": "iriguchi de",
+            "meaningTr": "girişte",
+            "note": "入口 “giriş”. Burada で konuşmanın olduğu yeri gösteriyor."
+          },
+          {
+            "surface": "人に聞きます",
+            "reading": "ひとにききます",
+            "romaji": "hito ni kikimasu",
+            "meaningTr": "birine soruyorum",
+            "note": "聞く hem duymak hem sormak olabilir. Burada 人に ile kime sorduğunu duyuyorsun."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Girişte bir görevliye soruyorum."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "この本を",
+            "reading": "このほんを",
+            "romaji": "kono hon o",
+            "meaningTr": "bu kitabı",
+            "note": "この yanında bir isimle gelir. Bu örnekte parmağınla gösterdiğin şey 本."
+          },
+          {
+            "surface": "借りてもいいですか",
+            "reading": "かりてもいいですか",
+            "romaji": "karite mo ii desu ka",
+            "meaningTr": "ödünç alabilir miyim",
+            "note": "Bir kitabı eve götürmeden önce izin isterken 借りてもいいですか de."
+          }
+        ],
+        "ending": "？",
+        "translationTr": "Bu kitabı ödünç alabilir miyim?"
+      },
+      {
+        "tokens": [
+          {
+            "surface": "その人は",
+            "reading": "そのひとは",
+            "romaji": "sono hito wa",
+            "meaningTr": "o kişi",
+            "note": "その人 az önce girişte konuştuğun görevliyi işaret ediyor."
+          },
+          {
+            "surface": "はい、どうぞと言います",
+            "reading": "はい、どうぞといいます",
+            "romaji": "hai, douzo to iimasu",
+            "meaningTr": "evet, tabii diyor",
+            "note": "はい、どうぞ cevabına と言います ekleyince görevlinin sözlerini aktarmış oluyorsun."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Görevli “Evet, tabii” diyor."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "本を借りて",
+            "reading": "ほんをかりて",
+            "romaji": "hon o karite",
+            "meaningTr": "kitabı ödünç alıp",
+            "note": "借りて cümlenin ilk işini söylüyor. Hemen ardından dönüş geliyor."
+          },
+          {
+            "surface": "家に帰ります",
+            "reading": "いえにかえります",
+            "romaji": "ie ni kaerimasu",
+            "meaningTr": "eve dönüyorum",
+            "note": "Gidersen 行きます, evine dönersen 帰ります. Burada dönüş yeri 家."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Kitabı alıp eve dönüyorum."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Kütüphane kaçta kapanıyor?",
+        "optionsTr": [
+          "Dokuzda",
+          "Beşte",
+          "Altıda"
+        ],
+        "answer": 1,
+        "feedbackTr": "五時まで ifadesinde まで bitişi söylüyor. Beşten sonra kütüphane kapalı.",
+        "evidence": 2
+      },
+      {
+        "promptTr": "Emre görevliye ne soruyor?",
+        "optionsTr": [
+          "Ne zaman açılacağını",
+          "Eve nasıl gideceğini",
+          "Kitabı ödünç alıp alamayacağını"
+        ],
+        "answer": 2,
+        "feedbackTr": "この本を借りてもいいですか, tam bir ödünç alma ricası.",
+        "evidence": 4
+      },
+      {
+        "promptTr": "Kitabı ödünç alınca nereye gidiyor?",
+        "optionsTr": [
+          "Evine",
+          "Okuluna",
+          "Bir kafeye"
+        ],
+        "answer": 0,
+        "feedbackTr": "家に帰ります ifadesi kitabı aldıktan sonra eve döndüğünü söylüyor.",
+        "evidence": 6
+      }
+    ]
+  },
+  {
+    "id": "jp/n5-picnic",
+    "title": "公園のお昼ご飯",
+    "titleTr": "Parkta öğle yemeği",
+    "level": "N5",
+    "readTime": "2 dk",
+    "contextTr": "Yui ve ablası parkta öğle yemeği yiyecek. Neyi sevdiklerine ve parkın kurallarına bak.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "今日は",
+            "reading": "きょうは",
+            "romaji": "kyou wa",
+            "meaningTr": "bugün",
+            "note": "Bugünkü planı öne çıkarmak için 今日は ile başla."
+          },
+          {
+            "surface": "姉と",
+            "reading": "あねと",
+            "romaji": "ane to",
+            "meaningTr": "ablamla",
+            "note": "Kendi ablandan söz ederken 姉, yanında olduğunu belirtirken 姉と de."
+          },
+          {
+            "surface": "公園に行きます",
+            "reading": "こうえんにいきます",
+            "romaji": "kouen ni ikimasu",
+            "meaningTr": "parka gidiyorum",
+            "note": "公園, gezmeye ve pikniğe gittiğin park. に hedefi gösteriyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Bugün ablamla parka gidiyorum."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "姉は",
+            "reading": "あねは",
+            "romaji": "ane wa",
+            "meaningTr": "ablam",
+            "note": "Şimdi konu ablan. Nasıl yemek yaptığını hemen ardından öğreniyoruz."
+          },
+          {
+            "surface": "料理が上手です",
+            "reading": "りょうりがじょうずです",
+            "romaji": "ryouri ga jouzu desu",
+            "meaningTr": "güzel yemek yapar",
+            "note": "İyi olduğu işi が ile söyle. Şarkı için 歌が上手です diyebilirsin."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Ablam yemek yapmada iyidir."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "姉は",
+            "reading": "あねは",
+            "romaji": "ane wa",
+            "meaningTr": "ablam",
+            "note": "İşi kimin yaptığını takip et. Yemekleri hazırlayan kişi yine abla."
+          },
+          {
+            "surface": "おにぎりを二つ",
+            "reading": "おにぎりをふたつ",
+            "romaji": "onigiri o futatsu",
+            "meaningTr": "iki pirinç topu",
+            "note": "二つ ile pirinç toplarını sayıyorsun. Bir tane için 一つ de."
+          },
+          {
+            "surface": "作ります",
+            "reading": "つくります",
+            "romaji": "tsukurimasu",
+            "meaningTr": "yapıyor",
+            "note": "作ります evde bir yemek hazırlarken kullanabileceğin fiil."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Ablam iki pirinç topu yapıyor."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "飲み物の中で",
+            "reading": "のみもののなかで",
+            "romaji": "nomimono no naka de",
+            "meaningTr": "içecekler arasında",
+            "note": "の中で, seçimin hangi grup içinde olduğunu gösteriyor."
+          },
+          {
+            "surface": "冷たい水が一番好きです",
+            "reading": "つめたいみずがいちばんすきです",
+            "romaji": "tsumetai mizu ga ichiban suki desu",
+            "meaningTr": "en çok soğuk suyu seviyorum",
+            "note": "一番好き ile birinci tercihini söylüyorsun. Soğuk su için 冷たい水 de."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "İçecekler arasında en çok soğuk suyu seviyorum."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "公園で",
+            "reading": "こうえんで",
+            "romaji": "kouen de",
+            "meaningTr": "parkta",
+            "note": "Bu kez parka gitmiyoruz. で yasağın geçerli olduğu yeri söylüyor."
+          },
+          {
+            "surface": "火を使ってはいけません",
+            "reading": "ひをつかってはいけません",
+            "romaji": "hi o tsukatte wa ikemasen",
+            "meaningTr": "ateş yakmak yasak",
+            "note": "火を使う ateş kullanmak demek. てはいけません görünce buna izin olmadığını bil."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Parkta ateş yakmak yasak."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "木の下で",
+            "reading": "きのしたで",
+            "romaji": "ki no shita de",
+            "meaningTr": "ağacın altında",
+            "note": "木の下 ile oturduğun yeri tarif et. Sondaki で orada bir iş yaptığını gösteriyor."
+          },
+          {
+            "surface": "ご飯を食べます",
+            "reading": "ごはんをたべます",
+            "romaji": "gohan o tabemasu",
+            "meaningTr": "yemek yiyoruz",
+            "note": "ご飯 burada öğünün tamamını anlatıyor. Pilav anlamında da karşına çıkar."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Ağacın altında yemek yiyoruz."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Abla kaç pirinç topu hazırlıyor?",
+        "optionsTr": [
+          "Bir",
+          "Üç",
+          "İki"
+        ],
+        "answer": 2,
+        "feedbackTr": "おにぎりを二つ derken 二つ, iki tane anlamına geliyor.",
+        "evidence": 3
+      },
+      {
+        "promptTr": "Yui en çok ne içmeyi seviyor?",
+        "optionsTr": [
+          "Soğuk su",
+          "Sıcak çay",
+          "Elma suyu"
+        ],
+        "answer": 0,
+        "feedbackTr": "冷たい水が一番好きです cümlesinde birinci sırada soğuk su var.",
+        "evidence": 4
+      },
+      {
+        "promptTr": "Parkta ne yapmak yasak?",
+        "optionsTr": [
+          "Ağacın altında yemek",
+          "Ateş yakmak",
+          "Su içmek"
+        ],
+        "answer": 1,
+        "feedbackTr": "火を使ってはいけません, ateş kullanmaya izin olmadığını söylüyor.",
+        "evidence": 5
+      }
+    ]
+  },
+  {
+    "id": "jp/n5-birthday",
+    "title": "赤いかばん",
+    "titleTr": "Kırmızı çanta",
+    "level": "N5",
+    "readTime": "2 dk",
+    "contextTr": "Aki, kız kardeşine doğum günü hediyesi seçiyor. İki çantayı karşılaştırmasına yardım et.",
+    "sentences": [
+      {
+        "tokens": [
+          {
+            "surface": "明日は",
+            "reading": "あしたは",
+            "romaji": "ashita wa",
+            "meaningTr": "yarın",
+            "note": "Yarının planını anlatırken 明日は ile başlayabilirsin."
+          },
+          {
+            "surface": "妹の誕生日です",
+            "reading": "いもうとのたんじょうびです",
+            "romaji": "imouto no tanjoubi desu",
+            "meaningTr": "kız kardeşimin doğum günü",
+            "note": "妹の, doğum gününün kime ait olduğunu söylüyor. Kendi doğum günün için 私の誕生日 de."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Yarın kız kardeşimin doğum günü."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "駅の前の店に",
+            "reading": "えきのまえのみせに",
+            "romaji": "eki no mae no mise ni",
+            "meaningTr": "istasyonun önündeki dükkâna",
+            "note": "İlk の ile 駅の前 “istasyonun önü”, ikinci の ile oradaki dükkânı tarif ediyorsun."
+          },
+          {
+            "surface": "行きます",
+            "reading": "いきます",
+            "romaji": "ikimasu",
+            "meaningTr": "gidiyorum",
+            "note": "店に行きます bir dükkâna gittiğini söyler. に, dükkânı hedef yapıyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "İstasyonun önündeki dükkâna gidiyorum."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "赤いかばんは",
+            "reading": "あかいかばんは",
+            "romaji": "akai kaban wa",
+            "meaningTr": "kırmızı çanta",
+            "note": "Karşılaştırmanın konusu kırmızı çanta. 赤い sözcüğü rengini anlatıyor."
+          },
+          {
+            "surface": "青いかばんより",
+            "reading": "あおいかばんより",
+            "romaji": "aoi kaban yori",
+            "meaningTr": "mavi çantadan",
+            "note": "より, kıyas için ölçü aldığın çantanın hemen arkasında."
+          },
+          {
+            "surface": "軽いです",
+            "reading": "かるいです",
+            "romaji": "karui desu",
+            "meaningTr": "hafif",
+            "note": "軽い burada tartıdaki ağırlığı anlatıyor. Ağır olsaydı 重い derdin."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Kırmızı çanta mavi çantadan daha hafif."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "妹は",
+            "reading": "いもうとは",
+            "romaji": "imouto wa",
+            "meaningTr": "kız kardeşim",
+            "note": "Şimdi soru çantaların ağırlığı değil, kız kardeşinin zevki."
+          },
+          {
+            "surface": "赤が好きです",
+            "reading": "あかがすきです",
+            "romaji": "aka ga suki desu",
+            "meaningTr": "kırmızıyı sever",
+            "note": "Sevdiğin rengi が ile göster. 赤が好きです derken kırmızı bir renk adı."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Kız kardeşim kırmızıyı sever."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "かばんを",
+            "reading": "かばんを",
+            "romaji": "kaban o",
+            "meaningTr": "çantayı",
+            "note": "を ne satın aldığını söylüyor. Bağlamdan bunun kırmızı çanta olduğunu biliyoruz."
+          },
+          {
+            "surface": "買います",
+            "reading": "かいます",
+            "romaji": "kaimasu",
+            "meaningTr": "satın alıyorum",
+            "note": "Dükkândan bir şey almak için 買います. Ödünç almak için 借ります de."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Çantayı satın alıyorum."
+      },
+      {
+        "tokens": [
+          {
+            "surface": "家に帰る前に",
+            "reading": "いえにかえるまえに",
+            "romaji": "ie ni kaeru mae ni",
+            "meaningTr": "eve dönmeden önce",
+            "note": "帰る sözlük biçiminde kalıyor. 前に bize kartın daha önce yazıldığını söylüyor."
+          },
+          {
+            "surface": "カードを書きます",
+            "reading": "カードをかきます",
+            "romaji": "kaado o kakimasu",
+            "meaningTr": "kart yazıyorum",
+            "note": "カード burada doğum günü kartı. 書きます, üzerine bir mesaj yazdığını anlatıyor."
+          }
+        ],
+        "ending": "。",
+        "translationTr": "Eve dönmeden önce bir kart yazıyorum."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Ertesi gün kimin doğum günü?",
+        "optionsTr": [
+          "Kız kardeşinin",
+          "Ablasının",
+          "Annesinin"
+        ],
+        "answer": 0,
+        "feedbackTr": "妹 kendi kız kardeşin için kullandığın sözcük. Doğum günü onun.",
+        "evidence": 1
+      },
+      {
+        "promptTr": "Hangi çanta daha hafif?",
+        "optionsTr": [
+          "Mavi",
+          "Kırmızı",
+          "İkisi de aynı"
+        ],
+        "answer": 1,
+        "feedbackTr": "赤いかばんは cümlenin konusu; 軽いです de kırmızı çantanın daha hafif olduğunu söylüyor.",
+        "evidence": 3
+      },
+      {
+        "promptTr": "Aki kartı ne zaman yazıyor?",
+        "optionsTr": [
+          "Eve döndükten sonra",
+          "Ertesi sabah",
+          "Eve dönmeden önce"
+        ],
+        "answer": 2,
+        "feedbackTr": "帰る前に dendiği için kartı eve varmadan yazıyor.",
+        "evidence": 6
+      }
+    ]
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "front": "secure buy-in",
+    "meaning": "bir karar için ilgili kişilerin desteğini almak",
+    "example": "We secured buy-in from branch managers by letting them test the timetable before it went live.",
+    "translation": "Şube yöneticilerine tarifeyi uygulamadan önce deneme fırsatı vererek desteklerini aldık."
+  },
+  {
+    "front": "manage expectations",
+    "meaning": "beklentileri gerçekçi tutmak",
+    "example": "To manage expectations, we told clients which changes would have to wait until autumn.",
+    "translation": "Beklentiler gerçekçi olsun diye müşterilere hangi değişikliklerin sonbaharı bekleyeceğini söyledik."
+  },
+  {
+    "front": "table an amendment",
+    "meaning": "bir değişikliği resmî görüşmeye sunmak",
+    "example": "The councillor tabled an amendment extending the consultation by two weeks.",
+    "translation": "Meclis üyesi görüş alma sürecini iki hafta uzatan bir değişiklik önergesi sundu."
+  },
+  {
+    "front": "escalate an issue",
+    "meaning": "bir sorunu yetkili üst kademeye taşımak",
+    "example": "If the agent can't release the payment, escalate the issue to finance with the invoice attached.",
+    "translation": "Görevli ödemeyi onaylayamazsa faturayı ekleyip konuyu finans birimine ilet."
+  },
+  {
+    "front": "retain oversight",
+    "meaning": "denetim yetkisini elinde tutmak",
+    "example": "The board retained oversight of spending while giving the team freedom to choose suppliers.",
+    "translation": "Kurul, ekibi tedarikçi seçiminde serbest bırakırken harcamaları denetleme yetkisini elinde tuttu."
+  },
+  {
+    "front": "exercise discretion",
+    "meaning": "duruma göre takdir yetkisini kullanmak",
+    "example": "Managers may exercise discretion if an employee can't reach the office because of flooding.",
+    "translation": "Sel yüzünden bir çalışan ofise ulaşamıyorsa yöneticiler duruma göre karar verebilir."
+  },
+  {
+    "front": "provisional approval",
+    "meaning": "geçici veya koşullu onay",
+    "example": "The scheme received provisional approval pending a review of the access plan.",
+    "translation": "Erişim planı incelenene kadar projeye geçici onay verildi."
+  },
+  {
+    "front": "an actionable recommendation",
+    "meaning": "somut bir adıma dönüştürülebilen öneri",
+    "example": "Giving each station a named contact is an actionable recommendation; asking people to communicate better is too vague.",
+    "translation": "Her istasyona belirli bir irtibat kişisi atamak uygulanabilir bir öneri, ama daha iyi iletişim kurun demek fazla belirsiz."
+  },
+  {
+    "front": "a phased rollout",
+    "meaning": "aşamalı uygulamaya geçiş",
+    "example": "A phased rollout would expose problems before the new process reached every branch.",
+    "translation": "Yeni süreci aşama aşama uygulamak, bütün şubelere geçmeden sorunları ortaya çıkarır."
+  },
+  {
+    "front": "operational resilience",
+    "meaning": "işleyişin aksiliklere dayanma kapasitesi",
+    "example": "Keeping a second supplier improved operational resilience when deliveries became unreliable.",
+    "translation": "Teslimatlar aksayınca ikinci bir tedarikçiyle çalışmak işlerin devam etmesini kolaylaştırdı."
+  },
+  {
+    "front": "key dependencies",
+    "meaning": "bir işin bağlı olduğu temel koşullar",
+    "example": "The briefing lists key dependencies, including permits that no team can issue itself.",
+    "translation": "Bilgilendirme notu, hiçbir ekibin kendi başına çıkaramayacağı izinler dâhil temel önkoşulları sıralıyor."
+  },
+  {
+    "front": "a binding commitment",
+    "meaning": "bağlayıcı taahhüt",
+    "example": "The draft sets out our intentions without creating a binding commitment to purchase equipment.",
+    "translation": "Taslak niyetimizi ortaya koyuyor, ama ekipman satın alma yükümlülüğü getirmiyor."
+  },
+  {
+    "front": "a qualified endorsement",
+    "meaning": "çekince veya koşul içeren destek",
+    "example": "The advisory group gave a qualified endorsement, asking for the charges to be reviewed after six months.",
+    "translation": "Danışma grubu, ücretler altı ay sonra yeniden incelensin kaydıyla destek verdi."
+  },
+  {
+    "front": "material deviation",
+    "meaning": "sonucu etkileyen önemli sapma",
+    "example": "Any material deviation from the agreed budget must be explained before the next vote.",
+    "translation": "Üzerinde anlaşılan bütçeden ciddi bir sapma olursa bunun bir sonraki oylamadan önce açıklanması gerekiyor."
+  },
+  {
+    "front": "a clear mandate",
+    "meaning": "açıkça verilmiş yetki",
+    "example": "The committee has a clear mandate to negotiate, but the members will vote on the final price.",
+    "translation": "Komitenin pazarlık yapma yetkisi açık, son fiyatı ise üyeler oylayacak."
+  },
+  {
+    "front": "an interim measure",
+    "meaning": "kalıcı çözüm bulunana dek alınan önlem",
+    "example": "As an interim measure, the museum will lend visitors portable stools while benches are being repaired.",
+    "translation": "Banklar onarılırken müze geçici çözüm olarak ziyaretçilere taşınabilir tabure verecek."
+  },
+  {
+    "front": "due diligence",
+    "meaning": "karar öncesi ayrıntılı inceleme",
+    "example": "During due diligence, the buyers discovered that the café didn't own the courtyard.",
+    "translation": "Alıcılar satın alma öncesi incelemede avlunun kafeye ait olmadığını öğrendi."
+  },
+  {
+    "front": "a succession plan",
+    "meaning": "yönetim devri planı",
+    "example": "The chair's sudden departure made it clear that the charity needed a succession plan.",
+    "translation": "Başkan aniden ayrılınca derneğin görevi kimin devralacağına dair plan yapması gerektiği ortaya çıktı."
+  },
+  {
+    "front": "delegated authority",
+    "meaning": "devredilmiş karar yetkisi",
+    "example": "Local teams have delegated authority to replace damaged displays within the spending limit.",
+    "translation": "Yerel ekiplere, harcama sınırı içinde hasarlı panoları değiştirme yetkisi verilmiş."
+  },
+  {
+    "front": "report against a target",
+    "meaning": "bir hedefe göre sonuçları raporlamak",
+    "example": "From April, branches will report against a target of answering queries within two days.",
+    "translation": "Nisandan itibaren şubeler, sorulara iki gün içinde yanıt verme hedefine ne kadar ulaştıklarını raporlayacak."
+  },
+  {
+    "front": "a decision brief",
+    "meaning": "karar vermeye yardımcı kısa bilgi notu",
+    "example": "The decision brief sets out what we gain and lose with each lease option.",
+    "translation": "Karar notu her kira seçeneğinin bize ne kazandırıp ne kaybettireceğini gösteriyor."
+  },
+  {
+    "front": "flag an exception",
+    "meaning": "istisna oluşturan bir duruma dikkat çekmek",
+    "example": "Please flag any exceptions, such as branches that cannot receive weekend deliveries.",
+    "translation": "Hafta sonu teslimat alamayan şubeler gibi istisnaları lütfen belirtin."
+  },
+  {
+    "front": "a point of escalation",
+    "meaning": "sorun çözülemezse başvurulacak yetkili kişi veya birim",
+    "example": "Every branch needs a named point of escalation for disputed refunds.",
+    "translation": "Her şube, anlaşmazlık çıkan iadeleri kime ileteceğini bilmeli."
+  },
+  {
+    "front": "a competing priority",
+    "meaning": "aynı kaynakları gerektiren başka bir öncelik",
+    "example": "We had to defer the training because a competing priority required the same room and staff.",
+    "translation": "Aynı oda ve personele başka bir öncelik için ihtiyaç duyulduğundan eğitimi erteledik."
+  },
+  {
+    "front": "ring-fence funding",
+    "meaning": "bir bütçeyi başka işlerde kullanılmayacak şekilde ayırmak",
+    "example": "The board ring-fenced funding for repairs so it couldn't be diverted to advertising.",
+    "translation": "Kurul, reklama aktarılmaması için onarım bütçesini ayrı tuttu."
+  },
+  {
+    "front": "a review mechanism",
+    "meaning": "düzenli gözden geçirme usulü",
+    "example": "Without a review mechanism, a temporary rule can stay in place for years.",
+    "translation": "Düzenli bir gözden geçirme yolu yoksa geçici bir kural yıllarca yürürlükte kalabilir."
+  },
+  {
+    "front": "an implementation gap",
+    "meaning": "planla uygulama arasındaki boşluk",
+    "example": "The implementation gap became obvious when staff still couldn't answer questions about the new policy.",
+    "translation": "Çalışanlar yeni kuralla ilgili soruları hâlâ yanıtlayamayınca planın sahaya yansımadığı belli oldu."
+  },
+  {
+    "front": "an audit trail",
+    "meaning": "işlemlerin takibini sağlayan kayıt zinciri",
+    "example": "An audit trail shows who changed each booking and when.",
+    "translation": "İşlem kayıtları her rezervasyonun kim tarafından ne zaman değiştirildiğini gösteriyor."
+  },
+  {
+    "front": "defer a decision",
+    "meaning": "kararı sonraya bırakmak",
+    "example": "Rather than defer the decision indefinitely, the panel set a deadline for missing evidence.",
+    "translation": "Kurul kararı belirsiz bir tarihe bırakmak yerine eksik kanıtların verilmesi için son gün belirledi."
+  },
+  {
+    "front": "seek clarification",
+    "meaning": "bir noktayı açıklığa kavuşturmak için soru sormak",
+    "example": "Before committing to the revised rate, I sought clarification on whether it included weekend support.",
+    "translation": "Yeni ücreti kabul etmeden önce hafta sonu desteğinin fiyata dâhil olup olmadığını sordum."
+  }
+]

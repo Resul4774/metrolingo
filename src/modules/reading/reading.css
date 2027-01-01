@@ -1,0 +1,227 @@
+.story-library,
+.story-quiz,
+.story-question {
+  display: grid;
+  gap: 12px;
+}
+.story-tile {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  padding: 15px 17px;
+  text-align: left;
+}
+.story-tile strong {
+  display: block;
+  margin: 5px 0 1px;
+  font-size: 18px;
+}
+.story-tile > svg {
+  flex: none;
+  color: var(--muted);
+}
+.story-meta,
+.story-completed {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.story-meta b,
+.story-completed {
+  color: var(--accent);
+  font-weight: 650;
+}
+.story-meta b {
+  margin-right: 4px;
+  padding: 2px 8px;
+  border-radius: 8px;
+  background: var(--tint);
+}
+.story-completed {
+  margin-top: 7px;
+}
+@media (min-width: 680px) {
+  .story-library {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .story-tile {
+    height: 100%;
+  }
+}
+.story-reader {
+  max-width: 660px;
+  margin: auto;
+}
+.story-reader header {
+  margin: 10px 0 16px;
+}
+.story-reader h1 {
+  margin: 9px 0;
+}
+.story-reader header p + p,
+.story-help {
+  margin-top: 6px;
+  color: var(--muted);
+}
+.story-help {
+  margin-top: 14px;
+  font-size: 14px;
+}
+.story-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  color: var(--accent);
+  font-weight: 650;
+  font-size: 14px;
+}
+.story-text {
+  padding: 2px 14px;
+}
+.story-text li {
+  padding: 12px 0 7px;
+}
+.story-text li + li {
+  border-top: 1px solid var(--border);
+}
+.story-line {
+  font-size: clamp(18px, 5vw, 23px);
+  line-height: 1.6;
+}
+.story-chunk {
+  display: inline-block;
+  max-width: 100%;
+}
+.story-token {
+  min-height: 44px;
+  max-width: 100%;
+  padding: 0 4px;
+  overflow-wrap: anywhere;
+  border-radius: 6px;
+  text-decoration: underline dotted var(--muted) 1px;
+  text-underline-offset: 5px;
+}
+.story-token[data-selected="true"] {
+  background: var(--tint);
+  color: var(--accent);
+}
+.story-token rt,
+.word-sheet rt {
+  color: var(--muted);
+  font-size: 0.6em;
+}
+.story-token small {
+  line-height: 1.2;
+  font-size: 0.59em;
+}
+.story-translation {
+  min-height: 44px;
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 650;
+}
+.story-tr {
+  padding: 8px 11px;
+  margin-bottom: 6px;
+  border-inline-start: 2px solid var(--accent);
+  color: var(--text);
+  background: var(--bg);
+}
+.story-quiz {
+  margin-top: 24px;
+}
+.story-question {
+  min-width: 0;
+  padding: 12px;
+}
+.story-question legend {
+  padding: 0 5px;
+  font-weight: 650;
+}
+.story-question button {
+  min-height: 46px;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  background: var(--bg);
+  text-align: left;
+}
+.story-question button:disabled,
+.word-sheet button:disabled {
+  cursor: default;
+}
+.story-question [data-result="correct"] {
+  color: var(--accent);
+  border-color: var(--accent);
+  background: var(--tint);
+}
+.story-question [data-result="incorrect"] {
+  border-color: #d6675e;
+}
+.story-question p {
+  font-size: 14px;
+}
+.story-result {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px;
+  color: var(--accent);
+}
+html:has(.word-sheet[open]) {
+  overflow: hidden;
+}
+.word-sheet {
+  position: fixed;
+  inset: auto 0 0;
+  width: min(100%, 560px);
+  max-width: none;
+  max-height: 85dvh;
+  margin: auto;
+  border: 1px solid var(--border);
+  border-radius: 24px 24px 0 0;
+  background: var(--surface);
+  color: var(--text);
+}
+.word-sheet::backdrop {
+  background: #05091299;
+}
+.word-sheet-content {
+  position: relative;
+  padding: 22px 20px calc(18px + env(safe-area-inset-bottom));
+}
+.word-sheet .square {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 44px;
+  height: 44px;
+}
+.word-sheet h2 {
+  padding-inline-end: 45px;
+  font-size: 29px;
+}
+.word-meaning {
+  margin-top: 9px;
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 20px;
+}
+.word-note {
+  margin-top: 5px;
+  color: var(--muted);
+}
+.word-sheet .primary:disabled {
+  background: var(--tint);
+  color: var(--accent);
+}
+.story-library button:focus-visible,
+.story-reader button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}

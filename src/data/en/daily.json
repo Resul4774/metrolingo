@@ -1,0 +1,352 @@
+[
+  {
+    "front": "Good morning",
+    "hint": "gud morninğ",
+    "meaning": "Günaydın",
+    "example": "Good morning, everyone!",
+    "translation": "Herkese günaydın!"
+  },
+  {
+    "front": "How are you?",
+    "hint": "hau ar yu",
+    "meaning": "Nasılsın?",
+    "example": "Hi, how are you today?",
+    "translation": "Merhaba, bugün nasılsın?"
+  },
+  {
+    "front": "Nice to meet you",
+    "hint": "nays tu miit yu",
+    "meaning": "Tanıştığıma memnun oldum",
+    "example": "Nice to meet you, Emma.",
+    "translation": "Tanıştığıma memnun oldum Emma."
+  },
+  {
+    "front": "Thank you",
+    "hint": "tenk yu · İlk sesi çıkarırken dilinin ucunu dişlerinin arasına hafifçe getir ve hava ver.",
+    "meaning": "Teşekkür ederim",
+    "example": "Thank you for your help.",
+    "translation": "Yardımın için teşekkür ederim."
+  },
+  {
+    "front": "You're welcome",
+    "hint": "yor velkım",
+    "meaning": "Rica ederim",
+    "example": "You're welcome, Ali.",
+    "translation": "Rica ederim Ali."
+  },
+  {
+    "front": "Excuse me",
+    "hint": "ikskiuz mi",
+    "meaning": "Affedersiniz",
+    "example": "Excuse me, is this seat free?",
+    "translation": "Affedersiniz, bu koltuk boş mu?"
+  },
+  {
+    "front": "I'm sorry",
+    "hint": "aym sori",
+    "meaning": "Özür dilerim",
+    "example": "I'm sorry I'm late.",
+    "translation": "Geç kaldığım için özür dilerim."
+  },
+  {
+    "front": "See you later",
+    "hint": "sii yu leytır",
+    "meaning": "Sonra görüşürüz",
+    "example": "See you later at the café.",
+    "translation": "Sonra kafede görüşürüz."
+  },
+  {
+    "front": "How much is it?",
+    "hint": "hau maç iz it",
+    "meaning": "Ne kadar?",
+    "example": "I like this bag. How much is it?",
+    "translation": "Bu çantayı beğendim. Ne kadar?"
+  },
+  {
+    "front": "I'd like",
+    "hint": "ayd layk",
+    "meaning": "İstiyorum",
+    "example": "I'd like a cup of tea, please.",
+    "translation": "Bir fincan çay istiyorum, lütfen."
+  },
+  {
+    "front": "hungry",
+    "hint": "hangri",
+    "meaning": "aç",
+    "example": "I'm very hungry.",
+    "translation": "Çok açım."
+  },
+  {
+    "front": "thirsty",
+    "hint": "törsti",
+    "meaning": "susamış",
+    "example": "Are you thirsty?",
+    "translation": "Susadın mı?"
+  },
+  {
+    "front": "breakfast",
+    "hint": "brekfıst",
+    "meaning": "kahvaltı",
+    "example": "I have breakfast at seven.",
+    "translation": "Saat yedide kahvaltı yaparım."
+  },
+  {
+    "front": "usually",
+    "hint": "yujuıli",
+    "meaning": "genellikle",
+    "example": "I usually walk home.",
+    "translation": "Eve genellikle yürüyerek giderim."
+  },
+  {
+    "front": "nearby",
+    "hint": "niırbay",
+    "meaning": "yakınlarda",
+    "example": "Is there a bank nearby?",
+    "translation": "Yakınlarda banka var mı?"
+  },
+  {
+    "front": "tomorrow",
+    "hint": "tumorou",
+    "meaning": "yarın",
+    "example": "Can we meet tomorrow?",
+    "translation": "Yarın buluşabilir miyiz?"
+  },
+  {
+    "front": "tired",
+    "hint": "tayıırd",
+    "meaning": "yorgun",
+    "example": "I feel tired today.",
+    "translation": "Bugün kendimi yorgun hissediyorum."
+  },
+  {
+    "front": "I don't understand",
+    "hint": "ay dount andırstend",
+    "meaning": "Anlamıyorum",
+    "example": "I don't understand this word.",
+    "translation": "Bu kelimeyi anlamıyorum."
+  },
+  {
+    "front": "Can you help me?",
+    "hint": "ken yu help mi",
+    "meaning": "Bana yardım eder misin?",
+    "example": "Can you help me with this bag?",
+    "translation": "Bu çantayı taşımama yardım eder misin?"
+  },
+  {
+    "front": "Take care",
+    "hint": "teyk ker",
+    "meaning": "Kendine iyi bak",
+    "example": "Take care and call me soon.",
+    "translation": "Kendine iyi bak, yakında beni ara."
+  },
+  {
+    "front": "wake up",
+    "hint": "veyk ap",
+    "meaning": "uyanmak",
+    "example": "I wake up at six on Mondays.",
+    "translation": "Pazartesi günleri altıda uyanırım."
+  },
+  {
+    "front": "get dressed",
+    "hint": "get drest",
+    "meaning": "giyinmek",
+    "example": "I get dressed before breakfast.",
+    "translation": "Kahvaltıdan önce giyinirim."
+  },
+  {
+    "front": "brush my teeth",
+    "hint": "braş may tiit",
+    "meaning": "dişlerimi fırçalamak",
+    "example": "I brush my teeth after breakfast.",
+    "translation": "Kahvaltıdan sonra dişlerimi fırçalarım."
+  },
+  {
+    "front": "take a shower",
+    "hint": "teyk ı şauır",
+    "meaning": "duş almak",
+    "example": "I take a shower after a run.",
+    "translation": "Koştuktan sonra duş alırım."
+  },
+  {
+    "front": "make the bed",
+    "hint": "meyk dı bed",
+    "meaning": "yatağı toplamak",
+    "example": "My son makes the bed every morning.",
+    "translation": "Oğlum her sabah yatağını toplar."
+  },
+  {
+    "front": "feed the cat",
+    "hint": "fiid dı ket",
+    "meaning": "kediyi beslemek",
+    "example": "Can you feed the cat tonight?",
+    "translation": "Bu akşam kediyi besleyebilir misin?"
+  },
+  {
+    "front": "wash the dishes",
+    "hint": "voş dı dişız",
+    "meaning": "bulaşıkları yıkamak",
+    "example": "We wash the dishes after dinner.",
+    "translation": "Akşam yemeğinden sonra bulaşıkları yıkarız."
+  },
+  {
+    "front": "do the laundry",
+    "hint": "du dı londri",
+    "meaning": "çamaşır yıkamak",
+    "example": "I do the laundry on Sundays.",
+    "translation": "Pazar günleri çamaşır yıkarım."
+  },
+  {
+    "front": "take out the trash",
+    "hint": "teyk aut dı treş",
+    "meaning": "çöpü çıkarmak",
+    "example": "Please take out the trash before you leave.",
+    "translation": "Çıkmadan önce çöpü çıkarır mısın?"
+  },
+  {
+    "front": "go home",
+    "hint": "gou houm",
+    "meaning": "eve gitmek",
+    "example": "Let's go home before it rains.",
+    "translation": "Yağmur başlamadan eve gidelim."
+  },
+  {
+    "front": "front door",
+    "hint": "frant dor",
+    "meaning": "evin giriş kapısı",
+    "example": "I left my shoes by the front door.",
+    "translation": "Ayakkabılarımı giriş kapısının yanına bıraktım."
+  },
+  {
+    "front": "kitchen",
+    "hint": "kiçın",
+    "meaning": "mutfak",
+    "example": "Dad is in the kitchen.",
+    "translation": "Babam mutfakta."
+  },
+  {
+    "front": "living room",
+    "hint": "livinğ ruum",
+    "meaning": "oturma odası",
+    "example": "There's a green chair in the living room.",
+    "translation": "Oturma odasında yeşil bir sandalye var."
+  },
+  {
+    "front": "bathroom",
+    "hint": "batruum",
+    "meaning": "banyo",
+    "example": "The bathroom is upstairs.",
+    "translation": "Banyo üst katta."
+  },
+  {
+    "front": "towel",
+    "hint": "tauıl",
+    "meaning": "havlu",
+    "example": "There's a clean towel on the chair.",
+    "translation": "Sandalyenin üzerinde temiz bir havlu var."
+  },
+  {
+    "front": "toothbrush",
+    "hint": "tuutbraş",
+    "meaning": "diş fırçası",
+    "example": "I need a new toothbrush.",
+    "translation": "Yeni bir diş fırçasına ihtiyacım var."
+  },
+  {
+    "front": "pillow",
+    "hint": "pilou",
+    "meaning": "yastık",
+    "example": "Could I have another pillow, please?",
+    "translation": "Bir yastık daha alabilir miyim?"
+  },
+  {
+    "front": "blanket",
+    "hint": "blenkit",
+    "meaning": "battaniye",
+    "example": "This blanket keeps me warm.",
+    "translation": "Bu battaniye beni sıcak tutuyor."
+  },
+  {
+    "front": "light",
+    "hint": "layt",
+    "meaning": "ışık",
+    "example": "Can you turn off the light?",
+    "translation": "Işığı kapatabilir misin?"
+  },
+  {
+    "front": "window",
+    "hint": "vindou",
+    "meaning": "pencere",
+    "example": "Open the window a little, please.",
+    "translation": "Pencereyi biraz açar mısın?"
+  },
+  {
+    "front": "keys",
+    "hint": "kiiz",
+    "meaning": "anahtarlar",
+    "example": "My keys are in my coat pocket.",
+    "translation": "Anahtarlarım montumun cebinde."
+  },
+  {
+    "front": "meal",
+    "hint": "miil",
+    "meaning": "öğün, yemek",
+    "example": "We cook one hot meal a day.",
+    "translation": "Günde bir öğün sıcak yemek yapıyoruz."
+  },
+  {
+    "front": "dinner",
+    "hint": "dinır",
+    "meaning": "akşam yemeği",
+    "example": "What are we having for dinner?",
+    "translation": "Akşam yemeğinde ne yiyeceğiz?"
+  },
+  {
+    "front": "set the table",
+    "hint": "set dı teybıl",
+    "meaning": "sofrayı kurmak",
+    "example": "I'll set the table for four.",
+    "translation": "Dört kişilik sofra kurarım."
+  },
+  {
+    "front": "clean up",
+    "hint": "kliin ap",
+    "meaning": "ortalığı toplamak",
+    "example": "Let's clean up before our guests arrive.",
+    "translation": "Misafirler gelmeden ortalığı toplayalım."
+  },
+  {
+    "front": "go for a walk",
+    "hint": "gou for ı vok",
+    "meaning": "yürüyüşe çıkmak",
+    "example": "We often go for a walk after dinner.",
+    "translation": "Akşam yemeğinden sonra sık sık yürüyüşe çıkarız."
+  },
+  {
+    "front": "water the plants",
+    "hint": "votır dı plents",
+    "meaning": "bitkileri sulamak",
+    "example": "I water the plants twice a week.",
+    "translation": "Bitkileri haftada iki kez sularım."
+  },
+  {
+    "front": "neighbor",
+    "hint": "neybır",
+    "meaning": "komşu",
+    "example": "Our neighbor has a small dog.",
+    "translation": "Komşumuzun küçük bir köpeği var."
+  },
+  {
+    "front": "stay in",
+    "hint": "stey in",
+    "meaning": "evde kalmak",
+    "example": "It's cold tonight, so let's stay in.",
+    "translation": "Bu akşam hava soğuk, evde kalalım."
+  },
+  {
+    "front": "go to bed",
+    "hint": "gou tu bed",
+    "meaning": "yatmaya gitmek",
+    "example": "I go to bed around eleven.",
+    "translation": "On bir gibi yatarım."
+  }
+]

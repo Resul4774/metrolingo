@@ -1,0 +1,492 @@
+[
+  {
+    "character": "議",
+    "strokes": 20,
+    "meaning": "tartışma, görüşme",
+    "on": "ギ",
+    "kun": "—",
+    "example": {
+      "text": "議題",
+      "reading": "ぎだい",
+      "furigana": "ぎだい",
+      "romaji": "gidai",
+      "translation": "toplantıda ele alınan konu"
+    }
+  },
+  {
+    "character": "承",
+    "strokes": 8,
+    "meaning": "kabul etmek, devralmak",
+    "on": "ショウ",
+    "kun": "うけたまわる",
+    "example": {
+      "text": "承諾",
+      "reading": "しょうだく",
+      "furigana": "しょうだく",
+      "romaji": "shoudaku",
+      "translation": "bir isteği kabul etme"
+    }
+  },
+  {
+    "character": "交",
+    "strokes": 6,
+    "meaning": "kesişmek, karşılıklı",
+    "on": "コウ",
+    "kun": "まじわる・まじえる・まじる・まざる・まぜる・かう・かわす",
+    "example": {
+      "text": "交代",
+      "reading": "こうたい",
+      "furigana": "こうたい",
+      "romaji": "koutai",
+      "translation": "sıranın veya görevin el değiştirmesi"
+    }
+  },
+  {
+    "character": "渉",
+    "strokes": 11,
+    "meaning": "işe karışmak, ilişki kurmak",
+    "on": "ショウ",
+    "kun": "—",
+    "example": {
+      "text": "渉外",
+      "reading": "しょうがい",
+      "furigana": "しょうがい",
+      "romaji": "shougai",
+      "translation": "kurumun dış ilişkileri"
+    }
+  },
+  {
+    "character": "約",
+    "strokes": 9,
+    "meaning": "sözleşme, yaklaşık",
+    "on": "ヤク",
+    "kun": "—",
+    "example": {
+      "text": "契約書",
+      "reading": "けいやくしょ",
+      "furigana": "けいやくしょ",
+      "romaji": "keiyakusho",
+      "translation": "sözleşme belgesi"
+    }
+  },
+  {
+    "character": "発",
+    "strokes": 9,
+    "meaning": "başlatmak, çıkmak",
+    "on": "ハツ・ホツ",
+    "kun": "—",
+    "example": {
+      "text": "出発時刻",
+      "reading": "しゅっぱつじこく",
+      "furigana": "しゅっぱつじこく",
+      "romaji": "shuppatsu jikoku",
+      "translation": "kalkış saati"
+    }
+  },
+  {
+    "character": "貿",
+    "strokes": 12,
+    "meaning": "ticaret yapmak",
+    "on": "ボウ",
+    "kun": "—",
+    "example": {
+      "text": "貿易",
+      "reading": "ぼうえき",
+      "furigana": "ぼうえき",
+      "romaji": "boueki",
+      "translation": "dış ticaret"
+    }
+  },
+  {
+    "character": "倉",
+    "strokes": 10,
+    "meaning": "depo, ambar",
+    "on": "ソウ",
+    "kun": "くら",
+    "example": {
+      "text": "倉庫",
+      "reading": "そうこ",
+      "furigana": "そうこ",
+      "romaji": "souko",
+      "translation": "eşya deposu"
+    }
+  },
+  {
+    "character": "庫",
+    "strokes": 10,
+    "meaning": "saklama yeri, depo",
+    "on": "コ・ク",
+    "kun": "—",
+    "example": {
+      "text": "金庫",
+      "reading": "きんこ",
+      "furigana": "きんこ",
+      "romaji": "kinko",
+      "translation": "para kasası"
+    }
+  },
+  {
+    "character": "益",
+    "strokes": 10,
+    "meaning": "yarar, kazanç",
+    "on": "エキ・ヤク",
+    "kun": "—",
+    "example": {
+      "text": "利益率",
+      "reading": "りえきりつ",
+      "furigana": "りえきりつ",
+      "romaji": "riekiritsu",
+      "translation": "kâr oranı"
+    }
+  },
+  {
+    "character": "経",
+    "strokes": 11,
+    "meaning": "geçmek, yönetmek",
+    "on": "ケイ・キョウ",
+    "kun": "へる",
+    "example": {
+      "text": "経由",
+      "reading": "けいゆ",
+      "furigana": "けいゆ",
+      "romaji": "keiyu",
+      "translation": "bir yere uğrayarak gitme"
+    }
+  },
+  {
+    "character": "請",
+    "strokes": 15,
+    "meaning": "istemek, kabul etmek",
+    "on": "セイ・シン",
+    "kun": "こう・うける",
+    "example": {
+      "text": "申請",
+      "reading": "しんせい",
+      "furigana": "しんせい",
+      "romaji": "shinsei",
+      "translation": "resmî başvuru"
+    }
+  },
+  {
+    "character": "率",
+    "strokes": 11,
+    "meaning": "oran; önderlik etmek",
+    "on": "ソツ・リツ",
+    "kun": "ひきいる",
+    "example": {
+      "text": "出席率",
+      "reading": "しゅっせきりつ",
+      "furigana": "しゅっせきりつ",
+      "romaji": "shussekiritsu",
+      "translation": "katılım oranı"
+    }
+  },
+  {
+    "character": "置",
+    "strokes": 13,
+    "meaning": "koymak, yerleştirmek",
+    "on": "チ",
+    "kun": "おく",
+    "example": {
+      "text": "物置",
+      "reading": "ものおき",
+      "furigana": "ものおき",
+      "romaji": "monooki",
+      "translation": "eşya koyma odası"
+    }
+  },
+  {
+    "character": "施",
+    "strokes": 9,
+    "meaning": "uygulamak, yapmak",
+    "on": "シ・セ",
+    "kun": "ほどこす",
+    "example": {
+      "text": "施設管理",
+      "reading": "しせつかんり",
+      "furigana": "しせつかんり",
+      "romaji": "shisetsu kanri",
+      "translation": "tesis yönetimi"
+    }
+  },
+  {
+    "character": "策",
+    "strokes": 12,
+    "meaning": "önlem, plan",
+    "on": "サク",
+    "kun": "—",
+    "example": {
+      "text": "対策",
+      "reading": "たいさく",
+      "furigana": "たいさく",
+      "romaji": "taisaku",
+      "translation": "soruna karşı alınan önlem"
+    }
+  },
+  {
+    "character": "雇",
+    "strokes": 12,
+    "meaning": "işe almak",
+    "on": "コ",
+    "kun": "やとう",
+    "example": {
+      "text": "雇い主",
+      "reading": "やといぬし",
+      "furigana": "やといぬし",
+      "romaji": "yatoinushi",
+      "translation": "işveren"
+    }
+  },
+  {
+    "character": "格",
+    "strokes": 10,
+    "meaning": "derece, statü, ölçü",
+    "on": "カク・コウ",
+    "kun": "—",
+    "example": {
+      "text": "資格試験",
+      "reading": "しかくしけん",
+      "furigana": "しかくしけん",
+      "romaji": "shikaku shiken",
+      "translation": "yeterlilik sınavı"
+    }
+  },
+  {
+    "character": "差",
+    "strokes": 10,
+    "meaning": "fark; uzatmak",
+    "on": "サ",
+    "kun": "さす",
+    "example": {
+      "text": "時差",
+      "reading": "じさ",
+      "furigana": "じさ",
+      "romaji": "jisa",
+      "translation": "saat farkı"
+    }
+  },
+  {
+    "character": "世",
+    "strokes": 5,
+    "meaning": "dünya, nesil",
+    "on": "セイ・セ",
+    "kun": "よ",
+    "example": {
+      "text": "世代",
+      "reading": "せだい",
+      "furigana": "せだい",
+      "romaji": "sedai",
+      "translation": "kuşak"
+    }
+  },
+  {
+    "character": "祉",
+    "strokes": 8,
+    "meaning": "refah, iyilik",
+    "on": "シ",
+    "kun": "—",
+    "example": {
+      "text": "社会福祉",
+      "reading": "しゃかいふくし",
+      "furigana": "しゃかいふくし",
+      "romaji": "shakai fukushi",
+      "translation": "sosyal refah hizmetleri"
+    }
+  },
+  {
+    "character": "補",
+    "strokes": 12,
+    "meaning": "eksiği kapatmak",
+    "on": "ホ",
+    "kun": "おぎなう",
+    "example": {
+      "text": "補修",
+      "reading": "ほしゅう",
+      "furigana": "ほしゅう",
+      "romaji": "hoshuu",
+      "translation": "hasarlı yeri onarma"
+    }
+  },
+  {
+    "character": "統",
+    "strokes": 12,
+    "meaning": "birleştirmek, yönetmek",
+    "on": "トウ",
+    "kun": "すべる",
+    "example": {
+      "text": "統合",
+      "reading": "とうごう",
+      "furigana": "とうごう",
+      "romaji": "tougou",
+      "translation": "bir çatı altında birleştirme"
+    }
+  },
+  {
+    "character": "価",
+    "strokes": 8,
+    "meaning": "fiyat, değer",
+    "on": "カ",
+    "kun": "あたい",
+    "example": {
+      "text": "値上げ前の価格",
+      "reading": "ねあげまえのかかく",
+      "furigana": "ねあげまえのかかく",
+      "romaji": "neage mae no kakaku",
+      "translation": "zamdan önceki fiyat"
+    }
+  },
+  {
+    "character": "景",
+    "strokes": 12,
+    "meaning": "manzara, görünüş",
+    "on": "ケイ",
+    "kun": "—",
+    "example": {
+      "text": "背景",
+      "reading": "はいけい",
+      "furigana": "はいけい",
+      "romaji": "haikei",
+      "translation": "arka plan"
+    }
+  },
+  {
+    "character": "供",
+    "strokes": 8,
+    "meaning": "sağlamak, sunmak",
+    "on": "キョウ・ク",
+    "kun": "そなえる・とも",
+    "example": {
+      "text": "提供",
+      "reading": "ていきょう",
+      "furigana": "ていきょう",
+      "romaji": "teikyou",
+      "translation": "bir hizmeti ya da ürünü sunma"
+    }
+  },
+  {
+    "character": "普",
+    "strokes": 12,
+    "meaning": "genel, yaygın",
+    "on": "フ",
+    "kun": "—",
+    "example": {
+      "text": "普通列車",
+      "reading": "ふつうれっしゃ",
+      "furigana": "ふつうれっしゃ",
+      "romaji": "futsuu ressha",
+      "translation": "her durakta duran yerel tren"
+    }
+  },
+  {
+    "character": "制",
+    "strokes": 8,
+    "meaning": "düzen, denetim",
+    "on": "セイ",
+    "kun": "—",
+    "example": {
+      "text": "制度",
+      "reading": "せいど",
+      "furigana": "せいど",
+      "romaji": "seido",
+      "translation": "kurallar bütünü, sistem"
+    }
+  },
+  {
+    "character": "避",
+    "strokes": 16,
+    "meaning": "kaçınmak, uzak durmak",
+    "on": "ヒ",
+    "kun": "さける",
+    "example": {
+      "text": "回避",
+      "reading": "かいひ",
+      "furigana": "かいひ",
+      "romaji": "kaihi",
+      "translation": "riskli bir durumdan kaçınma"
+    }
+  },
+  {
+    "character": "復",
+    "strokes": 12,
+    "meaning": "geri dönmek, eski hâline gelmek",
+    "on": "フク",
+    "kun": "—",
+    "example": {
+      "text": "往復切符",
+      "reading": "おうふくきっぷ",
+      "furigana": "おうふくきっぷ",
+      "romaji": "oufuku kippu",
+      "translation": "gidiş dönüş bileti"
+    }
+  },
+  {
+    "character": "被",
+    "strokes": 10,
+    "meaning": "örtmek; başına gelmek",
+    "on": "ヒ",
+    "kun": "こうむる",
+    "example": {
+      "text": "被災地",
+      "reading": "ひさいち",
+      "furigana": "ひさいち",
+      "romaji": "hisaichi",
+      "translation": "afetten etkilenen bölge"
+    }
+  },
+  {
+    "character": "排",
+    "strokes": 11,
+    "meaning": "dışarı atmak, sıra hâline koymak",
+    "on": "ハイ",
+    "kun": "—",
+    "example": {
+      "text": "排水",
+      "reading": "はいすい",
+      "furigana": "はいすい",
+      "romaji": "haisui",
+      "translation": "suyun boşaltılması"
+    }
+  },
+  {
+    "character": "資",
+    "strokes": 13,
+    "meaning": "kaynak, sermaye",
+    "on": "シ",
+    "kun": "—",
+    "example": {
+      "text": "資料室",
+      "reading": "しりょうしつ",
+      "furigana": "しりょうしつ",
+      "romaji": "shiryoushitsu",
+      "translation": "belgelerin saklandığı arşiv odası"
+    }
+  },
+  {
+    "character": "根",
+    "strokes": 10,
+    "meaning": "kök, temel",
+    "on": "コン",
+    "kun": "ね",
+    "example": {
+      "text": "根本原因",
+      "reading": "こんぽんげんいん",
+      "furigana": "こんぽんげんいん",
+      "romaji": "konpon gen'in",
+      "translation": "temel neden"
+    }
+  },
+  {
+    "character": "概",
+    "strokes": 14,
+    "meaning": "genel hat, yaklaşık",
+    "on": "ガイ",
+    "kun": "—",
+    "example": {
+      "text": "概要",
+      "reading": "がいよう",
+      "furigana": "がいよう",
+      "romaji": "gaiyou",
+      "translation": "genel özet"
+    }
+  }
+]
